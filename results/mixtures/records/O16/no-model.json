@@ -1,0 +1,167 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O16-tb",
+ "when": "2026-12-15 10:58:00",
+ "analysis_seconds": 674.9,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: Na+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Na; nmrshiftdb2: No matching local reference environments for this structure).",
+  "15 of 17 compounds predicted; 15 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5900 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.000 ppm 13C); phase fine; tallest point 114 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.045 ppm 13C); signs usable; tallest point 816 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 397 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4900 times the noise.",
+  "1 structure is suggested for what the list leaves unexplained.",
+  "21 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C18H30N6O2)",
+   "smiles": "CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Benzoic acid",
+   "smiles": "O=C(O)c1ccccc1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H22N6)",
+   "smiles": "CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Toluene",
+   "smiles": "Cc1ccccc1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Methanol",
+   "smiles": "CO",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Na+",
+   "smiles": "[Na+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydroxide ion",
+   "smiles": "[OH-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen chloride",
+   "smiles": "Cl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base (C18H31N6O2+), isomer 1",
+   "smiles": "CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2cc(NCC3CC3)[nH+]c(N)n2)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C18H31N6O2+), isomer 2",
+   "smiles": "CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)[nH+]2)C1",
+   "word": "Possibly",
+   "amount": 0.3140949717499135,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C13H23N6+), isomer 1",
+   "smiles": "CN[C@@H]1CCN(c2cc(NCC3CC3)[nH+]c(N)n2)C1",
+   "word": "Not checked",
+   "amount": 0.911145268958283,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C13H23N6+), isomer 2",
+   "smiles": "CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)[nH+]2)C1",
+   "word": "Possibly",
+   "amount": 1.089926233373438,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Friedel-Crafts tert-butylation (C22H38N6O2)",
+   "smiles": "CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2nc(N)nc(NCC3CC3)c2C(C)(C)C)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Friedel-Crafts tert-butylation (C17H30N6)",
+   "smiles": "CN[C@@H]1CCN(c2nc(N)nc(NCC3CC3)c2C(C)(C)C)C1",
+   "word": "Possibly",
+   "amount": 0.8142609597340856,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Tert-butyl alcohol",
+   "smiles": "CC(C)(C)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": 0.08435654010047429,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O11-tb",
+ "when": "2026-12-15 10:47:45",
+ "analysis_seconds": 664.0,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/2 13C: The spectrum's chemical-shift scale appears offset: the 6 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -0.76 ppm (\u00b9\u00b3C).",
+  "16 of 18 compounds predicted; 16 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6013 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.759 ppm 13C); phase fine; tallest point 107 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.021 ppm 13C); signs usable; tallest point 783 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 393 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5058 times the noise.",
+  "10 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C16H23N3O3)",
+   "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C20H20N4O3S)",
+   "smiles": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Acetonitrile",
+   "smiles": "CC#N",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "8-Quinolinesulfonyl chloride",
+   "smiles": "O=S(=O)(Cl)c1cccc2cccnc12",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "N-methylmorpholine",
+   "smiles": "CN1CCOCC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen chloride",
+   "smiles": "Cl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Sulfonic acid",
+   "smiles": "O=S(=O)(O)c1cccc2cccnc12",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C9H7ClNO2S+)",
+   "smiles": "O=S(=O)(Cl)c1cccc2ccc[nH+]c12",
+   "word": "Possibly",
+   "amount": 0.546109048085995,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C5H12NO+)",
+   "smiles": "C[NH+]1CCOCC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C20H21N4O3S+)",
+   "smiles": "O=C(c1ccc(NS(=O)(=O)c2cccc3ccc[nH+]c23)cc1)N1CCNCC1",
+   "word": "Possibly",
+   "amount": 0.18134970587791324,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Friedel-Crafts tert-butylation (C20H31N3O3)",
+   "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)c(C(C)(C)C)c2)CC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Friedel-Crafts tert-butylation (C24H28N4O3S)",
+   "smiles": "CC(C)(C)c1cc(C(=O)N2CCNCC2)ccc1NS(=O)(=O)c1cccc2cccnc12",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Boc removal product",
+   "smiles": "Nc1ccc(C(=O)N2CCNCC2)cc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Tert-butyl alcohol",
+   "smiles": "CC(C)(C)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

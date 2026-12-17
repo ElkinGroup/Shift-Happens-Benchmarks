@@ -1,0 +1,375 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O23",
+ "seconds": 300.1,
+ "dollars": 1.6132,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 16,
+ "tokens_detail": {
+  "input": 36,
+  "output": 28375,
+  "cache_write": 41899,
+  "cache_read": 294513
+ },
+ "calls": [
+  {
+   "seconds": 298.8,
+   "stop": "end_turn",
+   "tokens": [
+    36,
+    28375,
+    41899,
+    294513
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.74,
+ "reply": "**Result:** the crude contains four pyranone species: the product aldehyde (major), an aldol-type enal dimer, the hydrolysed enamine (aryl-acetaldehyde) and residual starting material, plus traces of water and TMS. The dimer's structure is deduced from the spectra rather than given in the scheme, and its E/Z geometry and ring-by-ring assignment are not established.\n\nI processed the raw FIDs myself (1H, 13C, COSY, edited HSQC, HMBC). Amounts come from line-fitted 1H integrals (30\u00b0 pulse, 10 s delay), normalised to the product CHO singlet = 1.00.\n\n| # | Compound | Mol. amount (product = 1.00) | Share of pyranone units |\n|---|---|---|---|\n| 1 | Product, 3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde | 1.00 | 51 % |\n| 2 | Enal dimer, 2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)acrylaldehyde | 0.337 | 34 % (two units each) |\n| 3 | 2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde | 0.170 | 9 % |\n| 4 | Starting enamine | 0.131 | 7 % |\n| \u2013 | Water (1.56 ppm) | \u22480.16 | \u2013 |\n| \u2013 | TMS (0.00 ppm) | \u22480.014 | \u2013 |\n\nConversion of the enamine is about 93 %, but only about half of the pyranone material is the desired aldehyde. No DMF, THF, benzaldehyde or benzyl alcohol is detectable.\n\n**Assignments (CDCl3, 500 MHz; 13C from the 1D spectrum, HSQC and HMBC)**\n\n1. **Product (1.00)**\n   - 1H: 10.07 (s, CHO), 7.46 (d, J = 5.0 Hz, H-6), 6.87 (d, J = 5.0 Hz, H-5), 5.11 (s, OCH2), 7.30\u20137.40 (m, Ph).\n   - 13C: 181.7 (CHO), 175.1 (C-4), 152.6 (C-6), 150.2 (C-2), 141.5 (C-3), 135.6 (Ph ipso), 128.6/128.3/127.9 (Ph CH), 116.7 (C-5), 75.4 (OCH2).\n   - Support: COSY 7.46\u21946.87; HMBC from CHO to C-2 and C-3, H-6 to C-2/C-4, H-5 to C-3/C-4.\n\n2. **Enal dimer (0.337)**\n   - Formally the aldol condensation of compound 3 with the product.\n   - 1H: 10.28 (s, CHO), 7.72 (s, =CH), ring a 7.61/6.51 (d, J = 5.0 Hz), ring b \u22487.35 (hidden under Ph, from HSQC)/6.55 (d), two OCH2 singlets at 5.15 and 4.89.\n   - 13C: 189.3 (CHO), 138.3 (=CH), 133.4 (C\u03b1), 151.5/112.8 (ring a C-6/C-5), 152.3/114.0 (ring b C-6/C-5), 73.6 and 74.6 (OCH2); from HMBC only (\u00b11 ppm): \u2248172.6 and \u2248174.8 (C-4), \u2248150 (C-2), \u2248136 (C-3/ipso).\n   - Support: all these signals integrate to the same 0.337 and share one linewidth; HMBC from =CH to CHO, C\u03b1 and ring C-2, and from CHO to C\u03b1.\n   - Not established: which ring and which OCH2 sit on C\u03b1 versus C\u03b2.\n\n3. **Aryl-acetaldehyde (0.170)**\n   - 1H: 9.72 (t, J = 2.0 Hz, CHO), 3.62 (d, J = 2.0 Hz, CH2), 7.54 (d, H-6), 6.62 (d, H-5), 5.09 (s, OCH2).\n   - 13C: 196.1 (CHO), 43.7 (CH2), 152.9 (C-6), 113.7 (C-5), \u224874.0 (OCH2); from HMBC: \u2248153 (C-2), \u2248139 (C-3).\n   - Support: COSY 9.72\u21943.62 and 7.54\u21946.62.\n\n4. **Starting enamine (0.131)**\n   - 1H: 2.97 (s, NMe2), 7.52 (d, J = 15.9 Hz, N\u2013CH=), 5.19 (d, J = 15.9 Hz, =CH\u2013Ar), 6.33 (d, H-5), \u22487.25 (H-6, hidden, from HSQC), 5.05 (s, OCH2).\n   - 13C: 41.4 (NMe2), 148.2 (N\u2013CH=), 87.5 (=CH\u2013Ar), 151.7 (C-6), 109.8 (C-5), \u224874.0 (OCH2).\n   - Support: COSY 7.52\u21945.19; HMBC NMe2\u2194N\u2013CH=.\n\nIndependent signals of each compound agree within about 1 %. The two OCH2 singlets at 5.05 and 5.09 were split between compounds 4 and 3 by integral and linewidth.\n\n```json\n{\n  \"unit\": \"product 3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde = 1.0 (mol/mol, from 1H integrals)\",\n  \"compounds\": [\n    {\n      \"name\": \"3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde (product)\",\n      \"smiles\": \"O=Cc1occc(=O)c1OCc1ccccc1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"CHO\", \"nucleus\": \"1H\", \"shift\": \"10.07 (s, 1H)\"},\n        {\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"7.46 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"6.87 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"OCH2Ph\", \"nucleus\": \"1H\", \"shift\": \"5.11 (s, 2H)\"},\n        {\"atoms\": \"Ph\", \"nucleus\": \"1H\", \"shift\": \"7.30-7.40 (m, 5H)\"},\n        {\"atoms\": \"CHO\", \"nucleus\": \"13C\", \"shift\": \"181.7\"},\n        {\"atoms\": \"C-4 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"175.1\"},\n        {\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"152.6\"},\n        {\"atoms\": \"C-2\", \"nucleus\": \"13C\", \"shift\": \"150.2\"},\n        {\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"141.5\"},\n        {\"atoms\": \"Ph ipso\", \"nucleus\": \"13C\", \"shift\": \"135.6\"},\n        {\"atoms\": \"Ph CH\", \"nucleus\": \"13C\", \"shift\": \"128.6, 128.3, 127.9\"},\n        {\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"116.7\"},\n        {\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"75.4\"}\n      ]\n    },\n    {\n      \"name\": \"2,3-bis(3-(benzyloxy)-4-oxo-4H-pyran-2-yl)acrylaldehyde (aldol condensation dimer; E/Z not determined)\",\n      \"smiles\": \"O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1\",\n      \"amount\": 0.337,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CHO\", \"nucleus\": \"1H\", \"shift\": \"10.28 (s, 1H)\"},\n        {\"atoms\": \"vinyl =CH\", \"nucleus\": \"1H\", \"shift\": \"7.72 (s, 1H)\"},\n        {\"atoms\": \"ring a H-6\", \"nucleus\": \"1H\", \"shift\": \"7.61 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"ring a H-5\", \"nucleus\": \"1H\", \"shift\": \"6.51 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"ring b H-6\", \"nucleus\": \"1H\", \"shift\": \"~7.35 (overlapped with Ph, from HSQC)\"},\n        {\"atoms\": \"ring b H-5\", \"nucleus\": \"1H\", \"shift\": \"6.55 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"OCH2Ph (first)\", \"nucleus\": \"1H\", \"shift\": \"5.15 (s, 2H)\"},\n        {\"atoms\": \"OCH2Ph (second)\", \"nucleus\": \"1H\", \"shift\": \"4.89 (s, 2H)\"},\n        {\"atoms\": \"2 x Ph\", \"nucleus\": \"1H\", \"shift\": \"7.20-7.40 (m, 10H)\"},\n        {\"atoms\": \"CHO\", \"nucleus\": \"13C\", \"shift\": \"189.3\"},\n        {\"atoms\": \"vinyl =CH\", \"nucleus\": \"13C\", \"shift\": \"138.3\"},\n        {\"atoms\": \"C-alpha (=C-CHO)\", \"nucleus\": \"13C\", \"shift\": \"133.4\"},\n        {\"atoms\": \"ring a C-6 / C-5\", \"nucleus\": \"13C\", \"shift\": \"151.5 / 112.8\"},\n        {\"atoms\": \"ring b C-6 / C-5\", \"nucleus\": \"13C\", \"shift\": \"152.3 / 114.0\"},\n        {\"atoms\": \"C-4 (2 x C=O)\", \"nucleus\": \"13C\", \"shift\": \"~172.6, ~174.8 (HMBC)\"},\n        {\"atoms\": \"ring C-2 / C-3\", \"nucleus\": \"13C\", \"shift\": \"~150 / ~136 (HMBC)\"},\n        {\"atoms\": \"OCH2 (H 5.15) / OCH2 (H 4.89)\", \"nucleus\": \"13C\", \"shift\": \"73.6 / 74.6\"}\n      ]\n    },\n    {\n      \"name\": \"2-(3-(benzyloxy)-4-oxo-4H-pyran-2-yl)acetaldehyde (enamine hydrolysis product)\",\n      \"smiles\": \"O=CCc1occc(=O)c1OCc1ccccc1\",\n      \"amount\": 0.17,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"CHO\", \"nucleus\": \"1H\", \"shift\": \"9.72 (t, J=2.0 Hz, 1H)\"},\n        {\"atoms\": \"CH2CHO\", \"nucleus\": \"1H\", \"shift\": \"3.62 (d, J=2.0 Hz, 2H)\"},\n        {\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"7.54 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"6.62 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"OCH2Ph\", \"nucleus\": \"1H\", \"shift\": \"5.09 (s, 2H)\"},\n        {\"atoms\": \"Ph\", \"nucleus\": \"1H\", \"shift\": \"7.25-7.40 (m, 5H, overlapped)\"},\n        {\"atoms\": \"CHO\", \"nucleus\": \"13C\", \"shift\": \"196.1\"},\n        {\"atoms\": \"CH2\", \"nucleus\": \"13C\", \"shift\": \"43.7\"},\n        {\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"152.9\"},\n        {\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"113.7\"},\n        {\"atoms\": \"C-2 / C-3\", \"nucleus\": \"13C\", \"shift\": \"~153 / ~139 (HMBC)\"},\n        {\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"~74.0\"}\n      ]\n    },\n    {\n      \"name\": \"(E)-3-(benzyloxy)-2-(2-(dimethylamino)vinyl)-4H-pyran-4-one (starting material)\",\n      \"smiles\": \"CN(C)/C=C/c1occc(=O)c1OCc1ccccc1\",\n      \"amount\": 0.131,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"1H\", \"shift\": \"2.97 (s, 6H)\"},\n        {\"atoms\": \"N-CH=\", \"nucleus\": \"1H\", \"shift\": \"7.52 (d, J=15.9 Hz, 1H)\"},\n        {\"atoms\": \"=CH-Ar\", \"nucleus\": \"1H\", \"shift\": \"5.19 (d, J=15.9 Hz, 1H)\"},\n        {\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"6.33 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"~7.25 (overlapped, from HSQC)\"},\n        {\"atoms\": \"OCH2Ph\", \"nucleus\": \"1H\", \"shift\": \"5.05 (s, 2H)\"},\n        {\"atoms\": \"Ph\", \"nucleus\": \"1H\", \"shift\": \"7.25-7.40 (m, 5H, overlapped)\"},\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"41.4\"},\n        {\"atoms\": \"N-CH=\", \"nucleus\": \"13C\", \"shift\": \"148.2\"},\n        {\"atoms\": \"=CH-Ar\", \"nucleus\": \"13C\", \"shift\": \"87.5\"},\n        {\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"151.7\"},\n        {\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"109.8\"},\n        {\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"~74.0\"}\n      ]\n    },\n    {\n      \"name\": \"water (residual)\",\n      \"smiles\": \"O\",\n      \"amount\": 0.16,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2O\", \"nucleus\": \"1H\", \"shift\": \"1.56 (br s)\"}\n      ]\n    },\n    {\n      \"name\": \"tetramethylsilane (shift reference in CDCl3)\",\n      \"smiles\": \"C[Si](C)(C)C\",\n      \"amount\": 0.014,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"Si(CH3)4\", \"nucleus\": \"1H\", \"shift\": \"0.00 (s)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product 3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde = 1.0 (mol/mol, from 1H integrals)",
+  "compounds": [
+   {
+    "name": "3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde (product)",
+    "smiles": "O=Cc1occc(=O)c1OCc1ccccc1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "CHO",
+      "nucleus": "1H",
+      "shift": "10.07 (s, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "7.46 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "6.87 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "nucleus": "1H",
+      "shift": "5.11 (s, 2H)"
+     },
+     {
+      "atoms": "Ph",
+      "nucleus": "1H",
+      "shift": "7.30-7.40 (m, 5H)"
+     },
+     {
+      "atoms": "CHO",
+      "nucleus": "13C",
+      "shift": "181.7"
+     },
+     {
+      "atoms": "C-4 (C=O)",
+      "nucleus": "13C",
+      "shift": "175.1"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "152.6"
+     },
+     {
+      "atoms": "C-2",
+      "nucleus": "13C",
+      "shift": "150.2"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "141.5"
+     },
+     {
+      "atoms": "Ph ipso",
+      "nucleus": "13C",
+      "shift": "135.6"
+     },
+     {
+      "atoms": "Ph CH",
+      "nucleus": "13C",
+      "shift": "128.6, 128.3, 127.9"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "116.7"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "75.4"
+     }
+    ]
+   },
+   {
+    "name": "2,3-bis(3-(benzyloxy)-4-oxo-4H-pyran-2-yl)acrylaldehyde (aldol condensation dimer; E/Z not determined)",
+    "smiles": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+    "amount": 0.337,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CHO",
+      "nucleus": "1H",
+      "shift": "10.28 (s, 1H)"
+     },
+     {
+      "atoms": "vinyl =CH",
+      "nucleus": "1H",
+      "shift": "7.72 (s, 1H)"
+     },
+     {
+      "atoms": "ring a H-6",
+      "nucleus": "1H",
+      "shift": "7.61 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "ring a H-5",
+      "nucleus": "1H",
+      "shift": "6.51 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "ring b H-6",
+      "nucleus": "1H",
+      "shift": "~7.35 (overlapped with Ph, from HSQC)"
+     },
+     {
+      "atoms": "ring b H-5",
+      "nucleus": "1H",
+      "shift": "6.55 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH2Ph (first)",
+      "nucleus": "1H",
+      "shift": "5.15 (s, 2H)"
+     },
+     {
+      "atoms": "OCH2Ph (second)",
+      "nucleus": "1H",
+      "shift": "4.89 (s, 2H)"
+     },
+     {
+      "atoms": "2 x Ph",
+      "nucleus": "1H",
+      "shift": "7.20-7.40 (m, 10H)"
+     },
+     {
+      "atoms": "CHO",
+      "nucleus": "13C",
+      "shift": "189.3"
+     },
+     {
+      "atoms": "vinyl =CH",
+      "nucleus": "13C",
+      "shift": "138.3"
+     },
+     {
+      "atoms": "C-alpha (=C-CHO)",
+      "nucleus": "13C",
+      "shift": "133.4"
+     },
+     {
+      "atoms": "ring a C-6 / C-5",
+      "nucleus": "13C",
+      "shift": "151.5 / 112.8"
+     },
+     {
+      "atoms": "ring b C-6 / C-5",
+      "nucleus": "13C",
+      "shift": "152.3 / 114.0"
+     },
+     {
+      "atoms": "C-4 (2 x C=O)",
+      "nucleus": "13C",
+      "shift": "~172.6, ~174.8 (HMBC)"
+     },
+     {
+      "atoms": "ring C-2 / C-3",
+      "nucleus": "13C",
+      "shift": "~150 / ~136 (HMBC)"
+     },
+     {
+      "atoms": "OCH2 (H 5.15) / OCH2 (H 4.89)",
+      "nucleus": "13C",
+      "shift": "73.6 / 74.6"
+     }
+    ]
+   },
+   {
+    "name": "2-(3-(benzyloxy)-4-oxo-4H-pyran-2-yl)acetaldehyde (enamine hydrolysis product)",
+    "smiles": "O=CCc1occc(=O)c1OCc1ccccc1",
+    "amount": 0.17,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "CHO",
+      "nucleus": "1H",
+      "shift": "9.72 (t, J=2.0 Hz, 1H)"
+     },
+     {
+      "atoms": "CH2CHO",
+      "nucleus": "1H",
+      "shift": "3.62 (d, J=2.0 Hz, 2H)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "7.54 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "6.62 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "nucleus": "1H",
+      "shift": "5.09 (s, 2H)"
+     },
+     {
+      "atoms": "Ph",
+      "nucleus": "1H",
+      "shift": "7.25-7.40 (m, 5H, overlapped)"
+     },
+     {
+      "atoms": "CHO",
+      "nucleus": "13C",
+      "shift": "196.1"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "13C",
+      "shift": "43.7"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "152.9"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "113.7"
+     },
+     {
+      "atoms": "C-2 / C-3",
+      "nucleus": "13C",
+      "shift": "~153 / ~139 (HMBC)"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "~74.0"
+     }
+    ]
+   },
+   {
+    "name": "(E)-3-(benzyloxy)-2-(2-(dimethylamino)vinyl)-4H-pyran-4-one (starting material)",
+    "smiles": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+    "amount": 0.131,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "1H",
+      "shift": "2.97 (s, 6H)"
+     },
+     {
+      "atoms": "N-CH=",
+      "nucleus": "1H",
+      "shift": "7.52 (d, J=15.9 Hz, 1H)"
+     },
+     {
+      "atoms": "=CH-Ar",
+      "nucleus": "1H",
+      "shift": "5.19 (d, J=15.9 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "6.33 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "~7.25 (overlapped, from HSQC)"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "nucleus": "1H",
+      "shift": "5.05 (s, 2H)"
+     },
+     {
+      "atoms": "Ph",
+      "nucleus": "1H",
+      "shift": "7.25-7.40 (m, 5H, overlapped)"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "13C",
+      "shift": "41.4"
+     },
+     {
+      "atoms": "N-CH=",
+      "nucleus": "13C",
+      "shift": "148.2"
+     },
+     {
+      "atoms": "=CH-Ar",
+      "nucleus": "13C",
+      "shift": "87.5"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "151.7"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "109.8"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "~74.0"
+     }
+    ]
+   },
+   {
+    "name": "water (residual)",
+    "smiles": "O",
+    "amount": 0.16,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "nucleus": "1H",
+      "shift": "1.56 (br s)"
+     }
+    ]
+   },
+   {
+    "name": "tetramethylsilane (shift reference in CDCl3)",
+    "smiles": "C[Si](C)(C)C",
+    "amount": 0.014,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4",
+      "nucleus": "1H",
+      "shift": "0.00 (s)"
+     }
+    ]
+   }
+  ]
+ }
+}

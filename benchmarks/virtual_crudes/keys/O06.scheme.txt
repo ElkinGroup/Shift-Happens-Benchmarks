@@ -1,0 +1,9 @@
+name: O06
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: O=c1ccc2ccc(O)cc2[nH]1
+product: O=c1ccc2ccc(OCCCCCl)cc2[nH]1
+reagent: O=C([O-])[O-].[K+].[K+]
+reagent: ClCCCCBr
+reagent: CN(C)C=O
+reagent: O
+timepoint: crude (reaction): crude

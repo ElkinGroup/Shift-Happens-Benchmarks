@@ -1,0 +1,1440 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O22",
+ "seconds": 938.5,
+ "dollars": 4.3145,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 35,
+ "tokens_detail": {
+  "input": 74,
+  "output": 72423,
+  "cache_write": 112925,
+  "cache_read": 1438671
+ },
+ "calls": [
+  {
+   "seconds": 883.4,
+   "stop": "end_turn",
+   "tokens": [
+    74,
+    72423,
+    112925,
+    1438671
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude is a three-component indole mixture: the tetrahydropyridine product (1.00), unreacted starting indole (0.48) and a small amount of the undehydrated tertiary-alcohol intermediate (0.037), plus water.\n\nOne thing was not done as asked: RDKit is not installed in the sandbox, so the atom numbers were not checked with RDKit. I checked them instead with a small SMILES-order parser and a bond-distance test on every 2D pair, which follows the same numbering rule.\n\n| Compound | Mol per product | Share of indole | Confidence | Key evidence |\n|---|---|---|---|---|\n| Product (tetrahydropyridinyl indole) | 1.00 | 66% | certain | All 17 carbons and 14 proton environments found; HMBC ties the ring to indole C-3 and the side chain to C-5 |\n| Starting material | 0.48 \u00b1 0.01 | 32% | certain | H-3 at 6.49 on C-3 at 103.7, COSY H-2/H-3, 11 carbons; five resolved signals agree at 0.474\u20130.480 |\n| Carbinol intermediate (4-hydroxypiperidin-4-yl) | 0.037 \u00b1 0.004 | 2.4% | probable | Symmetric N-methylpiperidine; CH2 at 2.149/36.7 shows HMBC to a quaternary C\u2013O at 68.8 and an aromatic carbon at 124.2 |\n| Water | 0.15 | \u2013 | probable | Broad singlet at 1.56 |\n\n- **Conversion:** about 68%, and about 97% of the converted indole is the dehydrated product. These are relative molar amounts only; there is no internal standard, so no absolute yield.\n- **Not detected:** N-methyl-4-piperidone and methanol, each at most 0.003. KOH and other inorganics are NMR-silent and not assessed.\n- **ArCH2 / CH2SO2 proton order:** the triplets at 3.30 (product) and 3.24 (starting material) sit on the 31 ppm carbons and show HMBC to C-4 and C-6, so they are ArCH2; the 3.18/3.17 triplets are CH2SO2.\n- **Starting-material NH signals:** the broad signals at 8.41 and 5.33 are given to the starting material on integral alone (each about 0.45 H), not through any correlation.\n- **Carbinol is only partly observed:** its piperidine part and two aromatic lines are seen directly; the rest is hidden under the major components, which is why it is probable rather than certain.\n- **Overlap in the 2D maps:** some starting-material HSQC coordinates come from shoulders or line fits, and a few product HMBC carbon coordinates are displaced by up to 0.9 ppm; each is flagged in the JSON.\n\nThe JSON below is also exported as `answer.json`.\n\n```json\n{\"unit\":\"product (N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide) = 1.0 mol\",\"mass_balance\":\"Indole balance by 1H qNMR (zg30, D1 = 10 s, Lorentzian line fits, product = 1.00): product 1.00, unreacted starting indole 0.48, tertiary-alcohol (aldol-type) intermediate 0.037 -> 66 mol% product, 32 mol% starting material, 2.4 mol% carbinol; i.e. about 68% conversion, and about 97% of the converted indole is the dehydrated product. No other indole species above ~1 mol%: every 13C line above 5 sigma and every 1H line above ~0.5% of the product is accounted for. N-methyl-4-piperidone and methanol are not detected (removed in work-up/evaporation); KOH/inorganics are NMR-silent and not assessed, and no internal mass standard is present, so these are relative molar amounts only, not an absolute yield. Also present: water 0.15 (1.56 ppm), TMS (0.00 ppm, ~0.013) and residual CHCl3 (7.26 ppm) from the NMR solvent. Caveats: the 1H shifts of the ArCH2/CH2SO2 pair are assigned from HSQC/HMBC (the 3.30/3.24 ppm triplets sit on the 31 ppm carbons and show HMBC to C-4/C-6, so they are ArCH2). The 8.41 and 5.33 ppm broad NH signals are given to the starting material because each integrates 0.45 H (0.93-0.94 H per SM molecule), not through any correlation. Atom numbers follow SMILES atom order (the RDKit rule) and were checked with a small SMILES parser and graph-distance test; RDKit itself is not installed in the sandbox, so the requested RDKit check could not be run. Not assigned: (1) Carbinol intermediate - H-2, H-6, indole NH, SO2NH, OH and the ArCH2CH2SO2 protons are not located (hidden under product/SM multiplets; the 7.04-7.14 and 3.15-3.33 ppm regions carry ~0.05 H and ~0.1 H of excess area consistent with them); its 13C lines are below the noise except 53.22 and 36.65 (4-5 sigma), with C-OH (68.8), indole C-3 (124.2) and N-CH3 (46.5) seen only as 2D F1 coordinates; all its other HSQC/HMBC/COSY peaks are below the noise or overlapped. (2) Product - COSY ring CH2(2.91)/NCH2(2.85) cross-peak not resolved from the diagonal (0.06 ppm apart, F1 resolution ~0.1 ppm); no HMBC seen from SO2NH-CH3 or the NH protons; no COSY to NH. (3) Starting material - COSY ArCH2(3.24)/CH2SO2(3.17) cross-peak not resolved from the diagonal and t1 side-lobes; HMBC peaks from CH2SO2 (3.17) and from H-6 to C-7a/C-5 are overlapped by the product columns; no HMBC from SO2NH-CH3. (4) HSQC CH2SO2/NHCH3/H-6 peaks of product and SM overlap in F1 (resolution ~1.6 ppm); the SM coordinates are from shoulders/line fits. HMBC F1 maxima near 125.3 and 122.2 ppm (C-3a, C-6 of the product) are displaced by up to 0.9 ppm from the 1D lines by magnitude-mode overlap. (5) No 19F, 31P or chromatographic data were recorded.\",\"compounds\":[{\"name\":\"N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide (product)\",\"smiles\":\"CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"reference; mean 1H area per H from N-CH3 2.461 (3H), SO2NH-CH3 2.677 (3H), H-4 7.717, H-2 7.213, =CH 6.148 and NCH2 3.455 (2H), which agree within 0.3%\",\"confidence\":\"certain\",\"reason\":\"All 17 carbons and all 14 proton environments found; HSQC multiplicities match; HMBC links the tetrahydropyridine (CH2 2.91 -> indole C-3 115.9; NCH2 3.455 -> C-4' 130.4) to indole C-3 and the side chain (ArCH2 -> C-4/C-5/C-6) to C-5; H-2 is a singlet and there is no H-3 signal.\",\"forms_by\":\"KOH-mediated addition of indole C-3 of the starting material to N-methyl-4-piperidone, then dehydration of the tertiary alcohol\",\"assignments\":[{\"atoms\":\"indole N-H (br s, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"8.02\"},{\"atoms\":\"H-4 (d, J=1.6 Hz, 1H)\",\"atom_numbers\":[23],\"nucleus\":\"1H\",\"shift\":\"7.717\"},{\"atoms\":\"H-7 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.340\"},{\"atoms\":\"H-2 (s, 1H)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"7.213\"},{\"atoms\":\"H-6 (dd, J=7.8, 1.6 Hz, 1H)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.097\"},{\"atoms\":\"tetrahydropyridine =CH (t, J=6.5 Hz, 1H)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"6.148\"},{\"atoms\":\"SO2NH (br, 1H)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"4.50\"},{\"atoms\":\"NCH2-CH= (d, J=6.5 Hz, 2H)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"3.455\"},{\"atoms\":\"ArCH2 (t, J=7 Hz, 2H)\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"3.295\"},{\"atoms\":\"CH2SO2 (t, J=7 Hz, 2H)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"3.178\"},{\"atoms\":\"ring CH2-C= (t, 2H)\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"2.910\"},{\"atoms\":\"ring NCH2 (t, 2H)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"2.849\"},{\"atoms\":\"SO2NH-CH3 (s, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.677\"},{\"atoms\":\"ring N-CH3 (s, 3H)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"2.461\"},{\"atoms\":\"C-7a\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"135.38\"},{\"atoms\":\"tetrahydropyridine C-4' (quaternary =C)\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"130.37\"},{\"atoms\":\"C-5\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"128.87\"},{\"atoms\":\"C-3a\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"124.89\"},{\"atoms\":\"C-2\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"123.66\"},{\"atoms\":\"C-6\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"123.04\"},{\"atoms\":\"C-4\",\"atom_numbers\":[23],\"nucleus\":\"13C\",\"shift\":\"120.42\"},{\"atoms\":\"=CH\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"117.94\"},{\"atoms\":\"C-3\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"115.90\"},{\"atoms\":\"C-7\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"110.79\"},{\"atoms\":\"NCH2-CH=\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"57.39\"},{\"atoms\":\"ring NCH2\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"54.18\"},{\"atoms\":\"CH2SO2\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"54.14\"},{\"atoms\":\"ring N-CH3\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"45.80\"},{\"atoms\":\"ArCH2\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"31.29\"},{\"atoms\":\"SO2NH-CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"30.07\"},{\"atoms\":\"ring CH2-C=\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"27.72\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[23,23],\"nucleus\":\"HSQC\",\"shift\":\"7.717, 120.41\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.340, 110.77\"},{\"atoms\":\"H-2/C-2\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"7.213, 123.65\"},{\"atoms\":\"H-6/C-6\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.095, 123.07\"},{\"atoms\":\"=CH\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"6.147, 117.94\"},{\"atoms\":\"NCH2-CH= (CH2 phase)\",\"atom_numbers\":[17,17],\"nucleus\":\"HSQC\",\"shift\":\"3.455, 57.39\"},{\"atoms\":\"ArCH2 (CH2 phase)\",\"atom_numbers\":[7,7],\"nucleus\":\"HSQC\",\"shift\":\"3.293, 31.29\"},{\"atoms\":\"CH2SO2 (CH2 phase; maximum pulled upfield by the SM CH2SO2 peak, F1 line fit gives 54.13)\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"3.177, 53.99\"},{\"atoms\":\"ring CH2-C= (CH2 phase)\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"2.910, 27.72\"},{\"atoms\":\"ring NCH2 (CH2 phase)\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"2.848, 54.17\"},{\"atoms\":\"SO2NH-CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"2.677, 30.03\"},{\"atoms\":\"ring N-CH3\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"2.460, 45.79\"},{\"atoms\":\"H-4 -> C-5\",\"atom_numbers\":[23,8],\"nucleus\":\"HMBC\",\"shift\":\"7.717, 129.03\"},{\"atoms\":\"H-4 -> C-3a (F1 maximum displaced by neighbouring peaks)\",\"atom_numbers\":[23,22],\"nucleus\":\"HMBC\",\"shift\":\"7.717, 125.27\"},{\"atoms\":\"H-4 -> C-6 (F1 maximum displaced)\",\"atom_numbers\":[23,9],\"nucleus\":\"HMBC\",\"shift\":\"7.717, 122.14\"},{\"atoms\":\"H-4 -> C-3\",\"atom_numbers\":[23,14],\"nucleus\":\"HMBC\",\"shift\":\"7.717, 115.90\"},{\"atoms\":\"H-7 -> C-7a\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.341, 135.35\"},{\"atoms\":\"H-7 -> C-5\",\"atom_numbers\":[10,8],\"nucleus\":\"HMBC\",\"shift\":\"7.340, 129.06\"},{\"atoms\":\"H-7 -> C-3a (F1 maximum displaced)\",\"atom_numbers\":[10,22],\"nucleus\":\"HMBC\",\"shift\":\"7.340, 125.33\"},{\"atoms\":\"H-7 -> C-6 (F1 maximum displaced)\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.340, 122.26\"},{\"atoms\":\"H-2 -> C-7a\",\"atom_numbers\":[13,11],\"nucleus\":\"HMBC\",\"shift\":\"7.213, 135.36\"},{\"atoms\":\"H-2 -> C-3a\",\"atom_numbers\":[13,22],\"nucleus\":\"HMBC\",\"shift\":\"7.213, 124.92\"},{\"atoms\":\"H-2 -> C-3\",\"atom_numbers\":[13,14],\"nucleus\":\"HMBC\",\"shift\":\"7.213, 115.90\"},{\"atoms\":\"H-6 -> C-7a\",\"atom_numbers\":[9,11],\"nucleus\":\"HMBC\",\"shift\":\"7.097, 135.30\"},{\"atoms\":\"H-6 -> C-5\",\"atom_numbers\":[9,8],\"nucleus\":\"HMBC\",\"shift\":\"7.099, 128.82\"},{\"atoms\":\"H-6 -> C-4\",\"atom_numbers\":[9,23],\"nucleus\":\"HMBC\",\"shift\":\"7.099, 120.43\"},{\"atoms\":\"H-6 -> ArCH2\",\"atom_numbers\":[9,7],\"nucleus\":\"HMBC\",\"shift\":\"7.100, 31.20\"},{\"atoms\":\"=CH -> NCH2\",\"atom_numbers\":[16,17],\"nucleus\":\"HMBC\",\"shift\":\"6.147, 57.41\"},{\"atoms\":\"=CH -> ring CH2\",\"atom_numbers\":[16,21],\"nucleus\":\"HMBC\",\"shift\":\"6.147, 27.73\"},{\"atoms\":\"NCH2-CH= -> C-4'\",\"atom_numbers\":[17,15],\"nucleus\":\"HMBC\",\"shift\":\"3.455, 130.36\"},{\"atoms\":\"NCH2 -> =CH\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"3.455, 117.95\"},{\"atoms\":\"NCH2 -> other NCH2\",\"atom_numbers\":[17,20],\"nucleus\":\"HMBC\",\"shift\":\"3.455, 54.18\"},{\"atoms\":\"NCH2 -> N-CH3\",\"atom_numbers\":[17,19],\"nucleus\":\"HMBC\",\"shift\":\"3.455, 45.82\"},{\"atoms\":\"ArCH2 -> C-5\",\"atom_numbers\":[7,8],\"nucleus\":\"HMBC\",\"shift\":\"3.293, 128.91\"},{\"atoms\":\"ArCH2 -> C-6\",\"atom_numbers\":[7,9],\"nucleus\":\"HMBC\",\"shift\":\"3.294, 123.06\"},{\"atoms\":\"ArCH2 -> C-4\",\"atom_numbers\":[7,23],\"nucleus\":\"HMBC\",\"shift\":\"3.294, 120.27\"},{\"atoms\":\"ArCH2 -> CH2SO2\",\"atom_numbers\":[7,6],\"nucleus\":\"HMBC\",\"shift\":\"3.294, 54.13\"},{\"atoms\":\"CH2SO2 -> C-5\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"3.178, 128.87\"},{\"atoms\":\"CH2SO2 -> ArCH2\",\"atom_numbers\":[6,7],\"nucleus\":\"HMBC\",\"shift\":\"3.178, 31.28\"},{\"atoms\":\"ring CH2 -> C-4'\",\"atom_numbers\":[21,15],\"nucleus\":\"HMBC\",\"shift\":\"2.910, 130.37\"},{\"atoms\":\"ring CH2 -> =CH\",\"atom_numbers\":[21,16],\"nucleus\":\"HMBC\",\"shift\":\"2.910, 118.40\"},{\"atoms\":\"ring CH2 -> indole C-3\",\"atom_numbers\":[21,14],\"nucleus\":\"HMBC\",\"shift\":\"2.910, 115.39\"},{\"atoms\":\"ring CH2 -> ring NCH2\",\"atom_numbers\":[21,20],\"nucleus\":\"HMBC\",\"shift\":\"2.910, 54.18\"},{\"atoms\":\"ring NCH2 -> NCH2-CH=\",\"atom_numbers\":[20,17],\"nucleus\":\"HMBC\",\"shift\":\"2.849, 57.38\"},{\"atoms\":\"ring NCH2 -> N-CH3\",\"atom_numbers\":[20,19],\"nucleus\":\"HMBC\",\"shift\":\"2.848, 45.81\"},{\"atoms\":\"ring NCH2 -> ring CH2\",\"atom_numbers\":[20,21],\"nucleus\":\"HMBC\",\"shift\":\"2.849, 27.72\"},{\"atoms\":\"N-CH3 -> NCH2-CH=\",\"atom_numbers\":[19,17],\"nucleus\":\"HMBC\",\"shift\":\"2.460, 57.35\"},{\"atoms\":\"N-CH3 -> ring NCH2\",\"atom_numbers\":[19,20],\"nucleus\":\"HMBC\",\"shift\":\"2.460, 54.31\"},{\"atoms\":\"H-4/H-6 (meta)\",\"atom_numbers\":[23,9],\"nucleus\":\"COSY\",\"shift\":\"7.717, 7.088\"},{\"atoms\":\"H-7/H-6\",\"atom_numbers\":[10,9],\"nucleus\":\"COSY\",\"shift\":\"7.340, 7.091\"},{\"atoms\":\"=CH/NCH2\",\"atom_numbers\":[16,17],\"nucleus\":\"COSY\",\"shift\":\"6.148, 3.455\"},{\"atoms\":\"ArCH2/CH2SO2 (both coordinates read on F2 from the two symmetric cross-peaks; F1 maxima 3.13/3.34 are pushed off by the diagonal)\",\"atom_numbers\":[7,6],\"nucleus\":\"COSY\",\"shift\":\"3.294, 3.177\"}]},{\"name\":\"2-(1H-indol-5-yl)-N-methylethanesulfonamide (starting material)\",\"smiles\":\"CNS(=O)(=O)CCc1ccc2[nH]ccc2c1\",\"role\":\"unreacted starting material\",\"amount\":0.48,\"amount_basis\":\"1H line fits: SO2NH-CH3 2.703 (3H) 0.479, H-4 7.499 0.478, H-3 6.492 0.480, H-2 7.280 0.475, H-7 7.398 0.474 relative to product = 1; estimated +/-0.01\",\"confidence\":\"certain\",\"reason\":\"Complete 3-unsubstituted indole set: H-3 6.49 on C-3 103.7, COSY H-2/H-3, 11 carbons at about half the product intensity, HMBC consistent with 5-substitution.\",\"forms_by\":\"not formed - unconverted starting material\",\"assignments\":[{\"atoms\":\"indole N-H (br s, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"8.41\"},{\"atoms\":\"H-4 (d, J=1.6 Hz)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.499\"},{\"atoms\":\"H-7 (d, J=7.8 Hz)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.398\"},{\"atoms\":\"H-2 (d, J=3.4 Hz)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"7.280\"},{\"atoms\":\"H-6 (dd, J=7.8, 1.6 Hz; overlaps product H-6)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.079\"},{\"atoms\":\"H-3 (d, J=3.4 Hz)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"6.492\"},{\"atoms\":\"SO2NH (br, 1H)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"5.33\"},{\"atoms\":\"ArCH2 (t, 2H)\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"3.239\"},{\"atoms\":\"CH2SO2 (t, 2H; interleaved with product CH2SO2 triplet)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"3.173\"},{\"atoms\":\"SO2NH-CH3 (s, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.703\"},{\"atoms\":\"C-7a\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"134.20\"},{\"atoms\":\"C-5\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"129.42\"},{\"atoms\":\"C-3a\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"126.82\"},{\"atoms\":\"C-2\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"125.87\"},{\"atoms\":\"C-6\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"123.23\"},{\"atoms\":\"C-4\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"120.45\"},{\"atoms\":\"C-7\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"111.01\"},{\"atoms\":\"C-3\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"103.69\"},{\"atoms\":\"CH2SO2\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"52.75\"},{\"atoms\":\"ArCH2\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"31.65\"},{\"atoms\":\"SO2NH-CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"29.16\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.498, 120.44\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.397, 110.98\"},{\"atoms\":\"H-2/C-2\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"7.279, 125.87\"},{\"atoms\":\"H-3/C-3\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"6.491, 103.66\"},{\"atoms\":\"H-6/C-6 (shoulder of the product H-6 peak, read on the SM-only lines)\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.071, 123.17\"},{\"atoms\":\"ArCH2 (CH2 phase)\",\"atom_numbers\":[7,7],\"nucleus\":\"HSQC\",\"shift\":\"3.239, 31.60\"},{\"atoms\":\"CH2SO2 (shoulder of product peak; F1 from two-line fit of the columns at 3.164-3.170)\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"3.167, 52.76\"},{\"atoms\":\"SO2NH-CH3 (shoulder of product peak; F1 from two-line fit of the column)\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"2.701, 29.17\"},{\"atoms\":\"H-4 -> C-7a\",\"atom_numbers\":[16,11],\"nucleus\":\"HMBC\",\"shift\":\"7.498, 134.12\"},{\"atoms\":\"H-4 -> C-5\",\"atom_numbers\":[16,8],\"nucleus\":\"HMBC\",\"shift\":\"7.499, 129.43\"},{\"atoms\":\"H-4 -> C-6\",\"atom_numbers\":[16,9],\"nucleus\":\"HMBC\",\"shift\":\"7.499, 123.21\"},{\"atoms\":\"H-4 -> C-3\",\"atom_numbers\":[16,14],\"nucleus\":\"HMBC\",\"shift\":\"7.498, 103.72\"},{\"atoms\":\"H-7 -> C-7a\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.396, 134.21\"},{\"atoms\":\"H-7 -> C-3a\",\"atom_numbers\":[10,15],\"nucleus\":\"HMBC\",\"shift\":\"7.398, 126.81\"},{\"atoms\":\"H-2 -> C-7a\",\"atom_numbers\":[13,11],\"nucleus\":\"HMBC\",\"shift\":\"7.279, 134.24\"},{\"atoms\":\"H-2 -> C-3a\",\"atom_numbers\":[13,15],\"nucleus\":\"HMBC\",\"shift\":\"7.280, 126.52\"},{\"atoms\":\"H-2 -> C-3\",\"atom_numbers\":[13,14],\"nucleus\":\"HMBC\",\"shift\":\"7.279, 103.71\"},{\"atoms\":\"H-3 -> C-7a\",\"atom_numbers\":[14,11],\"nucleus\":\"HMBC\",\"shift\":\"6.491, 134.21\"},{\"atoms\":\"H-3 -> C-3a\",\"atom_numbers\":[14,15],\"nucleus\":\"HMBC\",\"shift\":\"6.492, 126.80\"},{\"atoms\":\"H-3 -> C-4\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"6.491, 120.49\"},{\"atoms\":\"H-6 -> C-4 (read on the SM-only line)\",\"atom_numbers\":[9,16],\"nucleus\":\"HMBC\",\"shift\":\"7.068, 120.44\"},{\"atoms\":\"H-6 -> ArCH2 (read on the SM-only line)\",\"atom_numbers\":[9,7],\"nucleus\":\"HMBC\",\"shift\":\"7.068, 31.56\"},{\"atoms\":\"ArCH2 -> C-5\",\"atom_numbers\":[7,8],\"nucleus\":\"HMBC\",\"shift\":\"3.243, 129.22\"},{\"atoms\":\"ArCH2 -> C-6\",\"atom_numbers\":[7,9],\"nucleus\":\"HMBC\",\"shift\":\"3.238, 123.23\"},{\"atoms\":\"ArCH2 -> C-4\",\"atom_numbers\":[7,16],\"nucleus\":\"HMBC\",\"shift\":\"3.238, 120.49\"},{\"atoms\":\"ArCH2 -> CH2SO2\",\"atom_numbers\":[7,6],\"nucleus\":\"HMBC\",\"shift\":\"3.239, 52.80\"},{\"atoms\":\"H-7/H-6\",\"atom_numbers\":[10,9],\"nucleus\":\"COSY\",\"shift\":\"7.398, 7.074\"},{\"atoms\":\"H-4/H-6 (meta; weak)\",\"atom_numbers\":[16,9],\"nucleus\":\"COSY\",\"shift\":\"7.499, 7.058\"},{\"atoms\":\"H-2/H-3\",\"atom_numbers\":[13,14],\"nucleus\":\"COSY\",\"shift\":\"7.280, 6.494\"}]},{\"name\":\"2-[3-(4-hydroxy-1-methylpiperidin-4-yl)-1H-indol-5-yl]-N-methylethanesulfonamide (carbinol intermediate)\",\"smiles\":\"CNS(=O)(=O)CCc1ccc2[nH]cc(C3(O)CCN(C)CC3)c2c1\",\"role\":\"intermediate / by-product (undehydrated aldol-type adduct)\",\"amount\":0.037,\"amount_basis\":\"1H line fits: N-CH3 2.316 (3H) 0.038, C(OH)CH2 2.149 (4H) 0.037, SO2NH-CH3 2.688 (3H) 0.036, H-4 7.660 0.038, NCH2 2.787 (4H) 0.034; estimated +/-0.004\",\"confidence\":\"probable\",\"reason\":\"Symmetric N-methylpiperidine (two 4H triplets coupled in COSY, N-CH3 2.316/46.5) whose CH2 at 2.149/36.7 shows HMBC to a quaternary C-O at 68.8 and to an aromatic carbon at 124.2, plus a matching indole H-4 doublet and NHCH3 singlet at the same 0.037 level. Not N-methyl-4-piperidone (no 2.36/2.45 signals, no 41 ppm CH2, wrong C shifts) and no OCH3 singlet for a methyl ether. Only the piperidine part and two aromatic lines are seen directly, hence probable rather than certain.\",\"forms_by\":\"addition of indole C-3 to the ketone of N-methyl-4-piperidone without the subsequent loss of water\",\"assignments\":[{\"atoms\":\"H-4 (d, J=1.6 Hz)\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"7.660\"},{\"atoms\":\"H-7 (d, J~7.9 Hz; only the upfield line at 7.319 is clear, the other sits under the product H-7 line)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.327\"},{\"atoms\":\"piperidine NCH2 x2 (t, 4H)\",\"atom_numbers\":[18,21],\"nucleus\":\"1H\",\"shift\":\"2.787\"},{\"atoms\":\"SO2NH-CH3 (s, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.688\"},{\"atoms\":\"piperidine N-CH3 (s, 3H)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"2.316\"},{\"atoms\":\"piperidine C(OH)-CH2 x2 (t, 4H)\",\"atom_numbers\":[17,22],\"nucleus\":\"1H\",\"shift\":\"2.149\"},{\"atoms\":\"piperidine NCH2 x2 (4.7 sigma only)\",\"atom_numbers\":[18,21],\"nucleus\":\"13C\",\"shift\":\"53.22\"},{\"atoms\":\"piperidine C(OH)-CH2 x2 (4.2 sigma only)\",\"atom_numbers\":[17,22],\"nucleus\":\"13C\",\"shift\":\"36.65\"},{\"atoms\":\"H-4/C-4 (weak, ~11 sigma)\",\"atom_numbers\":[24,24],\"nucleus\":\"HSQC\",\"shift\":\"7.658, 120.1\"},{\"atoms\":\"NCH2 x2 (CH2 phase)\",\"atom_numbers\":[18,18,21,21],\"nucleus\":\"HSQC\",\"shift\":\"2.790, 53.5\"},{\"atoms\":\"N-CH3\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"2.314, 46.53\"},{\"atoms\":\"C(OH)-CH2 x2 (CH2 phase)\",\"atom_numbers\":[17,17,22,22],\"nucleus\":\"HSQC\",\"shift\":\"2.148, 36.67\"},{\"atoms\":\"C(OH)-CH2 -> indole C-3\",\"atom_numbers\":[17,14,22,14],\"nucleus\":\"HMBC\",\"shift\":\"2.149, 124.22\"},{\"atoms\":\"C(OH)-CH2 -> C-OH (quaternary carbinol carbon)\",\"atom_numbers\":[17,15,22,15],\"nucleus\":\"HMBC\",\"shift\":\"2.149, 68.79\"},{\"atoms\":\"C(OH)-CH2 -> NCH2\",\"atom_numbers\":[17,18,22,21],\"nucleus\":\"HMBC\",\"shift\":\"2.148, 53.29\"},{\"atoms\":\"C(OH)-CH2 -> other C(OH)-CH2\",\"atom_numbers\":[17,22,22,17],\"nucleus\":\"HMBC\",\"shift\":\"2.149, 36.55\"},{\"atoms\":\"N-CH3 -> NCH2 x2\",\"atom_numbers\":[20,18,20,21],\"nucleus\":\"HMBC\",\"shift\":\"2.315, 53.30\"},{\"atoms\":\"NCH2 -> C(OH)-CH2 (weak)\",\"atom_numbers\":[18,17,21,22],\"nucleus\":\"HMBC\",\"shift\":\"2.785, 36.3\"},{\"atoms\":\"NCH2/C(OH)-CH2\",\"atom_numbers\":[18,17,21,22],\"nucleus\":\"COSY\",\"shift\":\"2.790, 2.149\"}]},{\"name\":\"water\",\"smiles\":\"O\",\"role\":\"residual water in CDCl3 / from work-up\",\"amount\":0.15,\"amount_basis\":\"1H area at 1.560 ppm taken as 2H (0.153); exchange-broadened, approximate\",\"confidence\":\"probable\",\"reason\":\"Broadened singlet at the usual position of water in CDCl3; no HSQC/HMBC partner.\",\"forms_by\":\"not a reaction product\",\"assignments\":[{\"atoms\":\"H2O (br s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.560\"}]}],\"sets\":[],\"unknowns\":[],\"absent\":[{\"name\":\"N-methyl-4-piperidone (reagent)\",\"smiles\":\"CN1CCC(=O)CC1\",\"at_most\":0.003,\"amount_basis\":\"no N-CH3 singlet near 2.36 ppm above 4 sigma (2.33-2.42 ppm is baseline); no HSQC CH2 near 2.45/41 or 2.74/55.5; no 13C C=O near 208\"},{\"name\":\"methanol (reaction solvent)\",\"smiles\":\"CO\",\"at_most\":0.003,\"amount_basis\":\"no singlet at 3.49 ppm above 4 sigma in 1H; no HSQC peak near 3.49/50.6\"}]}\n```",
+ "report": {
+  "unit": "product (N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide) = 1.0 mol",
+  "mass_balance": "Indole balance by 1H qNMR (zg30, D1 = 10 s, Lorentzian line fits, product = 1.00): product 1.00, unreacted starting indole 0.48, tertiary-alcohol (aldol-type) intermediate 0.037 -> 66 mol% product, 32 mol% starting material, 2.4 mol% carbinol; i.e. about 68% conversion, and about 97% of the converted indole is the dehydrated product. No other indole species above ~1 mol%: every 13C line above 5 sigma and every 1H line above ~0.5% of the product is accounted for. N-methyl-4-piperidone and methanol are not detected (removed in work-up/evaporation); KOH/inorganics are NMR-silent and not assessed, and no internal mass standard is present, so these are relative molar amounts only, not an absolute yield. Also present: water 0.15 (1.56 ppm), TMS (0.00 ppm, ~0.013) and residual CHCl3 (7.26 ppm) from the NMR solvent. Caveats: the 1H shifts of the ArCH2/CH2SO2 pair are assigned from HSQC/HMBC (the 3.30/3.24 ppm triplets sit on the 31 ppm carbons and show HMBC to C-4/C-6, so they are ArCH2). The 8.41 and 5.33 ppm broad NH signals are given to the starting material because each integrates 0.45 H (0.93-0.94 H per SM molecule), not through any correlation. Atom numbers follow SMILES atom order (the RDKit rule) and were checked with a small SMILES parser and graph-distance test; RDKit itself is not installed in the sandbox, so the requested RDKit check could not be run. Not assigned: (1) Carbinol intermediate - H-2, H-6, indole NH, SO2NH, OH and the ArCH2CH2SO2 protons are not located (hidden under product/SM multiplets; the 7.04-7.14 and 3.15-3.33 ppm regions carry ~0.05 H and ~0.1 H of excess area consistent with them); its 13C lines are below the noise except 53.22 and 36.65 (4-5 sigma), with C-OH (68.8), indole C-3 (124.2) and N-CH3 (46.5) seen only as 2D F1 coordinates; all its other HSQC/HMBC/COSY peaks are below the noise or overlapped. (2) Product - COSY ring CH2(2.91)/NCH2(2.85) cross-peak not resolved from the diagonal (0.06 ppm apart, F1 resolution ~0.1 ppm); no HMBC seen from SO2NH-CH3 or the NH protons; no COSY to NH. (3) Starting material - COSY ArCH2(3.24)/CH2SO2(3.17) cross-peak not resolved from the diagonal and t1 side-lobes; HMBC peaks from CH2SO2 (3.17) and from H-6 to C-7a/C-5 are overlapped by the product columns; no HMBC from SO2NH-CH3. (4) HSQC CH2SO2/NHCH3/H-6 peaks of product and SM overlap in F1 (resolution ~1.6 ppm); the SM coordinates are from shoulders/line fits. HMBC F1 maxima near 125.3 and 122.2 ppm (C-3a, C-6 of the product) are displaced by up to 0.9 ppm from the 1D lines by magnitude-mode overlap. (5) No 19F, 31P or chromatographic data were recorded.",
+  "compounds": [
+   {
+    "name": "N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide (product)",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; mean 1H area per H from N-CH3 2.461 (3H), SO2NH-CH3 2.677 (3H), H-4 7.717, H-2 7.213, =CH 6.148 and NCH2 3.455 (2H), which agree within 0.3%",
+    "confidence": "certain",
+    "reason": "All 17 carbons and all 14 proton environments found; HSQC multiplicities match; HMBC links the tetrahydropyridine (CH2 2.91 -> indole C-3 115.9; NCH2 3.455 -> C-4' 130.4) to indole C-3 and the side chain (ArCH2 -> C-4/C-5/C-6) to C-5; H-2 is a singlet and there is no H-3 signal.",
+    "forms_by": "KOH-mediated addition of indole C-3 of the starting material to N-methyl-4-piperidone, then dehydration of the tertiary alcohol",
+    "assignments": [
+     {
+      "atoms": "indole N-H (br s, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "8.02"
+     },
+     {
+      "atoms": "H-4 (d, J=1.6 Hz, 1H)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.717"
+     },
+     {
+      "atoms": "H-7 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.340"
+     },
+     {
+      "atoms": "H-2 (s, 1H)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.213"
+     },
+     {
+      "atoms": "H-6 (dd, J=7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.097"
+     },
+     {
+      "atoms": "tetrahydropyridine =CH (t, J=6.5 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "6.148"
+     },
+     {
+      "atoms": "SO2NH (br, 1H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "4.50"
+     },
+     {
+      "atoms": "NCH2-CH= (d, J=6.5 Hz, 2H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "3.455"
+     },
+     {
+      "atoms": "ArCH2 (t, J=7 Hz, 2H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.295"
+     },
+     {
+      "atoms": "CH2SO2 (t, J=7 Hz, 2H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.178"
+     },
+     {
+      "atoms": "ring CH2-C= (t, 2H)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "2.910"
+     },
+     {
+      "atoms": "ring NCH2 (t, 2H)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "2.849"
+     },
+     {
+      "atoms": "SO2NH-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.677"
+     },
+     {
+      "atoms": "ring N-CH3 (s, 3H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "2.461"
+     },
+     {
+      "atoms": "C-7a",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "135.38"
+     },
+     {
+      "atoms": "tetrahydropyridine C-4' (quaternary =C)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "130.37"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "128.87"
+     },
+     {
+      "atoms": "C-3a",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "124.89"
+     },
+     {
+      "atoms": "C-2",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.66"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "123.04"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "120.42"
+     },
+     {
+      "atoms": "=CH",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "117.94"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "115.90"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "110.79"
+     },
+     {
+      "atoms": "NCH2-CH=",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "57.39"
+     },
+     {
+      "atoms": "ring NCH2",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "54.18"
+     },
+     {
+      "atoms": "CH2SO2",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "54.14"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "45.80"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "31.29"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "30.07"
+     },
+     {
+      "atoms": "ring CH2-C=",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "27.72"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.717, 120.41"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.340, 110.77"
+     },
+     {
+      "atoms": "H-2/C-2",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.213, 123.65"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.095, 123.07"
+     },
+     {
+      "atoms": "=CH",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.147, 117.94"
+     },
+     {
+      "atoms": "NCH2-CH= (CH2 phase)",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.455, 57.39"
+     },
+     {
+      "atoms": "ArCH2 (CH2 phase)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.293, 31.29"
+     },
+     {
+      "atoms": "CH2SO2 (CH2 phase; maximum pulled upfield by the SM CH2SO2 peak, F1 line fit gives 54.13)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.177, 53.99"
+     },
+     {
+      "atoms": "ring CH2-C= (CH2 phase)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.910, 27.72"
+     },
+     {
+      "atoms": "ring NCH2 (CH2 phase)",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.848, 54.17"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.677, 30.03"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.460, 45.79"
+     },
+     {
+      "atoms": "H-4 -> C-5",
+      "atom_numbers": [
+       23,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.717, 129.03"
+     },
+     {
+      "atoms": "H-4 -> C-3a (F1 maximum displaced by neighbouring peaks)",
+      "atom_numbers": [
+       23,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.717, 125.27"
+     },
+     {
+      "atoms": "H-4 -> C-6 (F1 maximum displaced)",
+      "atom_numbers": [
+       23,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.717, 122.14"
+     },
+     {
+      "atoms": "H-4 -> C-3",
+      "atom_numbers": [
+       23,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.717, 115.90"
+     },
+     {
+      "atoms": "H-7 -> C-7a",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.341, 135.35"
+     },
+     {
+      "atoms": "H-7 -> C-5",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.340, 129.06"
+     },
+     {
+      "atoms": "H-7 -> C-3a (F1 maximum displaced)",
+      "atom_numbers": [
+       10,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.340, 125.33"
+     },
+     {
+      "atoms": "H-7 -> C-6 (F1 maximum displaced)",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.340, 122.26"
+     },
+     {
+      "atoms": "H-2 -> C-7a",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.213, 135.36"
+     },
+     {
+      "atoms": "H-2 -> C-3a",
+      "atom_numbers": [
+       13,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.213, 124.92"
+     },
+     {
+      "atoms": "H-2 -> C-3",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.213, 115.90"
+     },
+     {
+      "atoms": "H-6 -> C-7a",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.097, 135.30"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.099, 128.82"
+     },
+     {
+      "atoms": "H-6 -> C-4",
+      "atom_numbers": [
+       9,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.099, 120.43"
+     },
+     {
+      "atoms": "H-6 -> ArCH2",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.100, 31.20"
+     },
+     {
+      "atoms": "=CH -> NCH2",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.147, 57.41"
+     },
+     {
+      "atoms": "=CH -> ring CH2",
+      "atom_numbers": [
+       16,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.147, 27.73"
+     },
+     {
+      "atoms": "NCH2-CH= -> C-4'",
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.455, 130.36"
+     },
+     {
+      "atoms": "NCH2 -> =CH",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.455, 117.95"
+     },
+     {
+      "atoms": "NCH2 -> other NCH2",
+      "atom_numbers": [
+       17,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.455, 54.18"
+     },
+     {
+      "atoms": "NCH2 -> N-CH3",
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.455, 45.82"
+     },
+     {
+      "atoms": "ArCH2 -> C-5",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.293, 128.91"
+     },
+     {
+      "atoms": "ArCH2 -> C-6",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.294, 123.06"
+     },
+     {
+      "atoms": "ArCH2 -> C-4",
+      "atom_numbers": [
+       7,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.294, 120.27"
+     },
+     {
+      "atoms": "ArCH2 -> CH2SO2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.294, 54.13"
+     },
+     {
+      "atoms": "CH2SO2 -> C-5",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.178, 128.87"
+     },
+     {
+      "atoms": "CH2SO2 -> ArCH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.178, 31.28"
+     },
+     {
+      "atoms": "ring CH2 -> C-4'",
+      "atom_numbers": [
+       21,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.910, 130.37"
+     },
+     {
+      "atoms": "ring CH2 -> =CH",
+      "atom_numbers": [
+       21,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.910, 118.40"
+     },
+     {
+      "atoms": "ring CH2 -> indole C-3",
+      "atom_numbers": [
+       21,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.910, 115.39"
+     },
+     {
+      "atoms": "ring CH2 -> ring NCH2",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.910, 54.18"
+     },
+     {
+      "atoms": "ring NCH2 -> NCH2-CH=",
+      "atom_numbers": [
+       20,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.849, 57.38"
+     },
+     {
+      "atoms": "ring NCH2 -> N-CH3",
+      "atom_numbers": [
+       20,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.848, 45.81"
+     },
+     {
+      "atoms": "ring NCH2 -> ring CH2",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.849, 27.72"
+     },
+     {
+      "atoms": "N-CH3 -> NCH2-CH=",
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.460, 57.35"
+     },
+     {
+      "atoms": "N-CH3 -> ring NCH2",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.460, 54.31"
+     },
+     {
+      "atoms": "H-4/H-6 (meta)",
+      "atom_numbers": [
+       23,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.717, 7.088"
+     },
+     {
+      "atoms": "H-7/H-6",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.340, 7.091"
+     },
+     {
+      "atoms": "=CH/NCH2",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "6.148, 3.455"
+     },
+     {
+      "atoms": "ArCH2/CH2SO2 (both coordinates read on F2 from the two symmetric cross-peaks; F1 maxima 3.13/3.34 are pushed off by the diagonal)",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "3.294, 3.177"
+     }
+    ]
+   },
+   {
+    "name": "2-(1H-indol-5-yl)-N-methylethanesulfonamide (starting material)",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]ccc2c1",
+    "role": "unreacted starting material",
+    "amount": 0.48,
+    "amount_basis": "1H line fits: SO2NH-CH3 2.703 (3H) 0.479, H-4 7.499 0.478, H-3 6.492 0.480, H-2 7.280 0.475, H-7 7.398 0.474 relative to product = 1; estimated +/-0.01",
+    "confidence": "certain",
+    "reason": "Complete 3-unsubstituted indole set: H-3 6.49 on C-3 103.7, COSY H-2/H-3, 11 carbons at about half the product intensity, HMBC consistent with 5-substitution.",
+    "forms_by": "not formed - unconverted starting material",
+    "assignments": [
+     {
+      "atoms": "indole N-H (br s, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "8.41"
+     },
+     {
+      "atoms": "H-4 (d, J=1.6 Hz)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.499"
+     },
+     {
+      "atoms": "H-7 (d, J=7.8 Hz)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.398"
+     },
+     {
+      "atoms": "H-2 (d, J=3.4 Hz)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.280"
+     },
+     {
+      "atoms": "H-6 (dd, J=7.8, 1.6 Hz; overlaps product H-6)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.079"
+     },
+     {
+      "atoms": "H-3 (d, J=3.4 Hz)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "6.492"
+     },
+     {
+      "atoms": "SO2NH (br, 1H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "5.33"
+     },
+     {
+      "atoms": "ArCH2 (t, 2H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.239"
+     },
+     {
+      "atoms": "CH2SO2 (t, 2H; interleaved with product CH2SO2 triplet)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.173"
+     },
+     {
+      "atoms": "SO2NH-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.703"
+     },
+     {
+      "atoms": "C-7a",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "134.20"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "129.42"
+     },
+     {
+      "atoms": "C-3a",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "126.82"
+     },
+     {
+      "atoms": "C-2",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "125.87"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "123.23"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "120.45"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "111.01"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "103.69"
+     },
+     {
+      "atoms": "CH2SO2",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "52.75"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "31.65"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "29.16"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.498, 120.44"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.397, 110.98"
+     },
+     {
+      "atoms": "H-2/C-2",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.279, 125.87"
+     },
+     {
+      "atoms": "H-3/C-3",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.491, 103.66"
+     },
+     {
+      "atoms": "H-6/C-6 (shoulder of the product H-6 peak, read on the SM-only lines)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.071, 123.17"
+     },
+     {
+      "atoms": "ArCH2 (CH2 phase)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.239, 31.60"
+     },
+     {
+      "atoms": "CH2SO2 (shoulder of product peak; F1 from two-line fit of the columns at 3.164-3.170)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.167, 52.76"
+     },
+     {
+      "atoms": "SO2NH-CH3 (shoulder of product peak; F1 from two-line fit of the column)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.701, 29.17"
+     },
+     {
+      "atoms": "H-4 -> C-7a",
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.498, 134.12"
+     },
+     {
+      "atoms": "H-4 -> C-5",
+      "atom_numbers": [
+       16,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.499, 129.43"
+     },
+     {
+      "atoms": "H-4 -> C-6",
+      "atom_numbers": [
+       16,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.499, 123.21"
+     },
+     {
+      "atoms": "H-4 -> C-3",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.498, 103.72"
+     },
+     {
+      "atoms": "H-7 -> C-7a",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.396, 134.21"
+     },
+     {
+      "atoms": "H-7 -> C-3a",
+      "atom_numbers": [
+       10,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.398, 126.81"
+     },
+     {
+      "atoms": "H-2 -> C-7a",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.279, 134.24"
+     },
+     {
+      "atoms": "H-2 -> C-3a",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.280, 126.52"
+     },
+     {
+      "atoms": "H-2 -> C-3",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.279, 103.71"
+     },
+     {
+      "atoms": "H-3 -> C-7a",
+      "atom_numbers": [
+       14,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.491, 134.21"
+     },
+     {
+      "atoms": "H-3 -> C-3a",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.492, 126.80"
+     },
+     {
+      "atoms": "H-3 -> C-4",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.491, 120.49"
+     },
+     {
+      "atoms": "H-6 -> C-4 (read on the SM-only line)",
+      "atom_numbers": [
+       9,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.068, 120.44"
+     },
+     {
+      "atoms": "H-6 -> ArCH2 (read on the SM-only line)",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.068, 31.56"
+     },
+     {
+      "atoms": "ArCH2 -> C-5",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.243, 129.22"
+     },
+     {
+      "atoms": "ArCH2 -> C-6",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.238, 123.23"
+     },
+     {
+      "atoms": "ArCH2 -> C-4",
+      "atom_numbers": [
+       7,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.238, 120.49"
+     },
+     {
+      "atoms": "ArCH2 -> CH2SO2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.239, 52.80"
+     },
+     {
+      "atoms": "H-7/H-6",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.398, 7.074"
+     },
+     {
+      "atoms": "H-4/H-6 (meta; weak)",
+      "atom_numbers": [
+       16,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.499, 7.058"
+     },
+     {
+      "atoms": "H-2/H-3",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "7.280, 6.494"
+     }
+    ]
+   },
+   {
+    "name": "2-[3-(4-hydroxy-1-methylpiperidin-4-yl)-1H-indol-5-yl]-N-methylethanesulfonamide (carbinol intermediate)",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]cc(C3(O)CCN(C)CC3)c2c1",
+    "role": "intermediate / by-product (undehydrated aldol-type adduct)",
+    "amount": 0.037,
+    "amount_basis": "1H line fits: N-CH3 2.316 (3H) 0.038, C(OH)CH2 2.149 (4H) 0.037, SO2NH-CH3 2.688 (3H) 0.036, H-4 7.660 0.038, NCH2 2.787 (4H) 0.034; estimated +/-0.004",
+    "confidence": "probable",
+    "reason": "Symmetric N-methylpiperidine (two 4H triplets coupled in COSY, N-CH3 2.316/46.5) whose CH2 at 2.149/36.7 shows HMBC to a quaternary C-O at 68.8 and to an aromatic carbon at 124.2, plus a matching indole H-4 doublet and NHCH3 singlet at the same 0.037 level. Not N-methyl-4-piperidone (no 2.36/2.45 signals, no 41 ppm CH2, wrong C shifts) and no OCH3 singlet for a methyl ether. Only the piperidine part and two aromatic lines are seen directly, hence probable rather than certain.",
+    "forms_by": "addition of indole C-3 to the ketone of N-methyl-4-piperidone without the subsequent loss of water",
+    "assignments": [
+     {
+      "atoms": "H-4 (d, J=1.6 Hz)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.660"
+     },
+     {
+      "atoms": "H-7 (d, J~7.9 Hz; only the upfield line at 7.319 is clear, the other sits under the product H-7 line)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.327"
+     },
+     {
+      "atoms": "piperidine NCH2 x2 (t, 4H)",
+      "atom_numbers": [
+       18,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "2.787"
+     },
+     {
+      "atoms": "SO2NH-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.688"
+     },
+     {
+      "atoms": "piperidine N-CH3 (s, 3H)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "2.316"
+     },
+     {
+      "atoms": "piperidine C(OH)-CH2 x2 (t, 4H)",
+      "atom_numbers": [
+       17,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "2.149"
+     },
+     {
+      "atoms": "piperidine NCH2 x2 (4.7 sigma only)",
+      "atom_numbers": [
+       18,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "53.22"
+     },
+     {
+      "atoms": "piperidine C(OH)-CH2 x2 (4.2 sigma only)",
+      "atom_numbers": [
+       17,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "36.65"
+     },
+     {
+      "atoms": "H-4/C-4 (weak, ~11 sigma)",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.658, 120.1"
+     },
+     {
+      "atoms": "NCH2 x2 (CH2 phase)",
+      "atom_numbers": [
+       18,
+       18,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.790, 53.5"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.314, 46.53"
+     },
+     {
+      "atoms": "C(OH)-CH2 x2 (CH2 phase)",
+      "atom_numbers": [
+       17,
+       17,
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.148, 36.67"
+     },
+     {
+      "atoms": "C(OH)-CH2 -> indole C-3",
+      "atom_numbers": [
+       17,
+       14,
+       22,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.149, 124.22"
+     },
+     {
+      "atoms": "C(OH)-CH2 -> C-OH (quaternary carbinol carbon)",
+      "atom_numbers": [
+       17,
+       15,
+       22,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.149, 68.79"
+     },
+     {
+      "atoms": "C(OH)-CH2 -> NCH2",
+      "atom_numbers": [
+       17,
+       18,
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.148, 53.29"
+     },
+     {
+      "atoms": "C(OH)-CH2 -> other C(OH)-CH2",
+      "atom_numbers": [
+       17,
+       22,
+       22,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.149, 36.55"
+     },
+     {
+      "atoms": "N-CH3 -> NCH2 x2",
+      "atom_numbers": [
+       20,
+       18,
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.315, 53.30"
+     },
+     {
+      "atoms": "NCH2 -> C(OH)-CH2 (weak)",
+      "atom_numbers": [
+       18,
+       17,
+       21,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.785, 36.3"
+     },
+     {
+      "atoms": "NCH2/C(OH)-CH2",
+      "atom_numbers": [
+       18,
+       17,
+       21,
+       22
+      ],
+      "nucleus": "COSY",
+      "shift": "2.790, 2.149"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "residual water in CDCl3 / from work-up",
+    "amount": 0.15,
+    "amount_basis": "1H area at 1.560 ppm taken as 2H (0.153); exchange-broadened, approximate",
+    "confidence": "probable",
+    "reason": "Broadened singlet at the usual position of water in CDCl3; no HSQC/HMBC partner.",
+    "forms_by": "not a reaction product",
+    "assignments": [
+     {
+      "atoms": "H2O (br s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "N-methyl-4-piperidone (reagent)",
+    "smiles": "CN1CCC(=O)CC1",
+    "at_most": 0.003,
+    "amount_basis": "no N-CH3 singlet near 2.36 ppm above 4 sigma (2.33-2.42 ppm is baseline); no HSQC CH2 near 2.45/41 or 2.74/55.5; no 13C C=O near 208"
+   },
+   {
+    "name": "methanol (reaction solvent)",
+    "smiles": "CO",
+    "at_most": 0.003,
+    "amount_basis": "no singlet at 3.49 ppm above 4 sigma in 1H; no HSQC peak near 3.49/50.6"
+   }
+  ]
+ }
+}

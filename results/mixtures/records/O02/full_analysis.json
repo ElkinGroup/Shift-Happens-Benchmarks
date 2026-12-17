@@ -1,0 +1,1799 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O02",
+ "seconds": 528.7,
+ "dollars": 3.7351,
+ "turns": 15,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 22,
+  "output": 31124,
+  "cache_write": 97347,
+  "cache_read": 630464
+ },
+ "dollars_second_pass": 2.3447,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 10 turns, ran its own code 12 times and made 2 other data requests in a second pass on what the first pass of 5 turns left open; both took 9 min, about $3.74. Its report is kept.",
+  "error": null,
+  "dollars": 3.7350794,
+  "turns": 15,
+  "seconds": 527.9031506000028,
+  "record_id": "90cd0c13-4486-467c-bd9d-d180a7b28eb2",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No free N-methyl singlet near 2.45 ppm with a carbon near 28 ppm; the only singlet there (2.415, carbon 30.0) shows HMBC to the 73.1 carbon and belongs to the amino ketone. Volatile, removed on evaporation.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methylamine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH2 multiplets between 2.5 and 2.9 ppm (window empty within noise) and every ring seen is a symmetric cyclopentane.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Ketamine (ring-expanded 2-(2-chlorophenyl)-2-(methylamino)cyclohexanone)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CNC1(c2ccccc2Cl)CCCCC1=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No vinyl hydrogen: the 1H spectrum holds no line above 5 times noise between 3.4 and 7.2 ppm. No allylic CH2 near 2.6 ppm in the 1H or HSQC. The ketone carbon found is at 202.9, not near 193.",
+    "at_most": 0.015,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Enone (2-chlorophenyl cyclopent-1-enyl ketone)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(C1=CCCC1)c1ccccc1Cl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH2 multiplets between 2.5 and 3.2 ppm above the wing of the 3.345 singlet, and no HSQC cross-peak there.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Ring-expanded hydroxy ketone (2-(2-chlorophenyl)-2-hydroxycyclohexanone)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C1CCCCC1(O)c1ccccc1Cl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No methine multiplet near 3.55 ppm: nothing above 5 times noise between 3.4 and 3.8 ppm.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-Chlorophenyl cyclopentyl ketone (ketone without bromine)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(c1ccccc1Cl)C1CCCC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No doublet near 8.0 ppm above the baseline noise between 7.8 and 8.3 ppm; the 7.70 ppm hydrogen correlates to a ketone carbon (202.9), not to an acid carbon near 167-171.",
+    "at_most": 0.015,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-Chlorobenzoic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(O)c1ccccc1Cl",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC carbon axis reads 0.1 to 0.5 ppm below the 13C lines; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "NCH3 singlet at 3.345 ppm counted as 3 H; it is the unit. The ring CH2 at 1.72 ppm gives 3.9 H against it.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY or ROESY was run, so the C=N geometry is not shown; only one N-methyl imine singlet is seen.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "3.345 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.97 m, 4 H",
+      "shows": "ring CH2 next to C-OH (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.97 m, 4 H",
+      "shows": "ring CH2 next to C-OH (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.72 m, 4 H",
+      "shows": "outer ring CH2 (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.72 m, 4 H",
+      "shows": "outer ring CH2 (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.696",
+      "shows": "outer ring CH2, outer lines of the multiplet",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.747",
+      "shows": "outer ring CH2, outer lines of the multiplet",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "about 1.82 br, exchangeable",
+      "shows": "OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.49 dd, J 7.5, 1.5 Hz, 1 H",
+      "shows": "H-6 (ortho to C=N)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.40 m, 1 H",
+      "shows": "H-3 (ortho to Cl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.38 m, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.30 m, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "40.24",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "39.57",
+      "shows": "ring CH2 next to C-OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "23.78",
+      "shows": "outer ring CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "84.71",
+      "shows": "C-OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "174.08",
+      "shows": "C=N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "130.15",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "130.15",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "130.81",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "127.69",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "132.85",
+      "shows": "C-Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "132.16",
+      "shows": "C-1 (ipso)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "3.342, 39.9",
+      "shows": "NCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       16,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 39.5",
+      "shows": "ring CH2 next to C-OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14,
+       15,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.717, 23.5",
+      "shows": "outer ring CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.493, 129.7",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.404, 130.1",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.379, 130.5",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.303, 127.2",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       16,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 23.7",
+      "shows": "CH2 to outer CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11,
+       16,
+       11
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 84.8",
+      "shows": "CH2 to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16,
+       16,
+       13
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 39.9",
+      "shows": "CH2 to the other CH2 next to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       3,
+       16,
+       3
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 174.2",
+      "shows": "CH2 to C=N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13,
+       15,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.717, 39.4",
+      "shows": "outer CH2 to CH2 next to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       11,
+       15,
+       11
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.717, 84.8",
+      "shows": "outer CH2 to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       15,
+       14
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.717, 23.7",
+      "shows": "outer CH2 to outer CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.493, 174.2",
+      "shows": "H-6 to C=N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.493, 132.9",
+      "shows": "H-6 to C-Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.493, 127.9",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.379, 130.2",
+      "shows": "H-4 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.379, 132.9",
+      "shows": "H-4 to C-Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.303, 129.7",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.303, 132.9",
+      "shows": "H-5 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.404, 132.9",
+      "shows": "H-3 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       16,
+       15
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.971, 1.717",
+      "shows": "CH2 to outer CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13,
+       15,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.717, 1.971",
+      "shows": "outer CH2 to CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.493, 7.277",
+      "shows": "H-6 to H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "2.003",
+      "shows": "ring CH2 next to C-OH, outer line",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (hydroxy imine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M17",
+     "M4",
+     "M5",
+     "M3",
+     "M6",
+     "M10",
+     "M11",
+     "M7",
+     "M19",
+     "M20",
+     "M21",
+     "M22"
+    ],
+    "smiles": "CN=C(c1ccccc1Cl)C1(O)CCCC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.33 to 0.36",
+    "amount_basis": "NCH3 singlet at 2.415 ppm as 3 H gives 0.33; CH2 at 2.19 ppm as 4 H gives 0.355.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.415 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.19 m, 4 H",
+      "shows": "ring CH2 next to C-N (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.175",
+      "shows": "ring CH2 next to C-N, outer line",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.85 m, 4 H",
+      "shows": "outer ring CH2 (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.85 m, 4 H",
+      "shows": "outer ring CH2 (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "7.47 dd, J 7.7, 1.5 Hz, 1 H",
+      "shows": "H-6 (ortho to C=O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9,
+       10
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "7.25-7.36 m, 3 H",
+      "shows": "H-3, H-4, H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "30.38",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "34.99",
+      "shows": "ring CH2 next to C-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "25.08",
+      "shows": "outer ring CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "129.89, 129.12, 127.05, 130.2",
+      "shows": "aromatic CH (four, not placed one by one)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "131.44",
+      "shows": "C-Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.415, 30.0",
+      "shows": "NCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       16,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 35.0",
+      "shows": "CH2 next to C-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14,
+       15,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.856, 24.7",
+      "shows": "outer CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.415, 73.1",
+      "shows": "NCH3 to quaternary C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       16,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 25.0",
+      "shows": "CH2 to outer CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       3,
+       16,
+       3
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 73.1",
+      "shows": "CH2 to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16,
+       16,
+       13
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 34.9",
+      "shows": "CH2 to the other CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       4,
+       16,
+       4
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 201.1",
+      "shows": "CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13,
+       15,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.856, 34.9",
+      "shows": "outer CH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       3,
+       15,
+       3
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.856, 73.1",
+      "shows": "outer CH2 to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       15,
+       14
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.856, 25.0",
+      "shows": "outer CH2 to outer CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       4
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "7.468, 201.1",
+      "shows": "H-6 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "7.468, 136.0",
+      "shows": "H-6 to C-1 (ipso)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       16,
+       15
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.199, 1.844",
+      "shows": "CH2 to outer CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13,
+       15,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "1.856, 2.199",
+      "shows": "outer CH2 to CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+      "observed": "2.209",
+      "shows": "ring CH2 next to C-N, outer line",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M14",
+     "M13",
+     "M12",
+     "M9",
+     "M8",
+     "M18",
+     "M22"
+    ],
+    "smiles": "CNC1(C(=O)c2ccccc2Cl)CCCC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.17 to 0.19",
+    "amount_basis": "CH2 at 2.46 ppm as 4 H gives 0.176; the H-6 doublet at 7.55 ppm as 1 H gives 0.185.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.46 m (t-like, 7.0 Hz), 4 H",
+      "shows": "ring CH2 next to C-Br (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.46 m",
+      "shows": "ring CH2 next to C-Br (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "1.96 m, 4 H, under the product CH2",
+      "shows": "outer ring CH2 (4 H)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "7.55 dd, J 7.5, 1.5 Hz, 1 H",
+      "shows": "H-6 (ortho to C=O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6,
+       7
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "7.3-7.4 m, 3 H, under the product",
+      "shows": "remaining aromatic H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "41.70",
+      "shows": "ring CH2 next to C-Br",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "24.62",
+      "shows": "outer ring CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "194.64 (weak, 4.5 times noise)",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12,
+       15,
+       15
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 41.5",
+      "shows": "CH2 next to C-Br",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "1.958, 24.3",
+      "shows": "outer CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "7.544, 130.5",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       15,
+       14
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 24.6",
+      "shows": "CH2 to outer CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10,
+       15,
+       10
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 67.7",
+      "shows": "CH2 to C-Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       2,
+       15,
+       2
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 195.3",
+      "shows": "CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       15,
+       15,
+       12
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 41.7",
+      "shows": "CH2 to the other CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       10,
+       14,
+       10
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "1.958, 67.7",
+      "shows": "outer CH2 to C-Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       15,
+       14
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "2.466, 1.971",
+      "shows": "CH2 to outer CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "130.69 (weak)",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+      "observed": "7.544, 195.3",
+      "shows": "H-6 to C=O",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (bromo ketone)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M15",
+     "M16",
+     "M23",
+     "M10",
+     "M19"
+    ],
+    "smiles": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.07 to 0.085",
+    "amount_basis": "H-6 doublet of doublets at 7.70 ppm counted as 1 H against the product NCH3 singlet (3 H): 0.07 with a local baseline, 0.085 from a four-line fit.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.70 dd, J 7.6, 1.8 Hz, 1 H",
+      "shows": "H-6 (ortho to C=O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "about 7.34 (from the COSY only; under the product aromatic multiplet), 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "about 1.985 (from the HMBC only; under the product CH2 at 1.97), 4 H",
+      "shows": "ring CH2 next to C-OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.696, 130.1",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.696, 7.354",
+      "shows": "H-6 to H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "7.696, 202.9",
+      "shows": "H-6 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       2,
+       15,
+       2
+      ],
+      "atoms_in": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+      "observed": "1.983, 202.9",
+      "shows": "ring CH2 to C=O",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "",
+    "name": "alpha-Hydroxy ketone (2-chlorophenyl 1-hydroxycyclopentyl ketone)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M24",
+     "M19",
+     "M11"
+    ],
+    "smiles": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.14",
+    "amount_basis": "singlet at 1.56 ppm as 2 H",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "probable",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "O",
+      "observed": "1.56 s",
+      "shows": "H2O",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2"
+    ],
+    "smiles": "O",
+    "source": "report"
+   },
+   {
+    "amount": "0.013",
+    "amount_basis": "singlet at 0.00 ppm as 12 H",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.00 s",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "alpha-Hydroxy ketone (2-chlorophenyl 1-hydroxycyclopentyl ketone)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.7005,
+    "size": "2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (bromo ketone)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.5491,
+    "size": "5.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.4792,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.399,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3847,
+    "size": "48 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.3179,
+    "size": "68 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2749,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.3454,
+    "size": "56 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (bromo ketone)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.461,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (bromo ketone)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.4607,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.4147,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.1931,
+    "size": "27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.1745,
+    "size": "0.25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.9724,
+    "size": "56 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.969,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.8524,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.8523,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.8219,
+    "size": "7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.7473,
+    "size": "6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.7208,
+    "size": "77 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.7207,
+    "size": "82 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (hydroxy imine)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.6955,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Water",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.5597,
+    "size": "5.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0005,
+    "size": "3 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the drawn hydroxy imine (Product 1), with about one third as much of an isomeric alpha-methylamino ketone, about one sixth as much unreacted bromo ketone, and a few percent of what is most likely the alpha-hydroxy ketone. The reaction with methylamine was done but is neither complete nor selective.\nMain compound: Product 1 (hydroxy imine), 1 (the unit; no internal standard was added).\nMinor: alpha-methylamino ketone 0.33 to 0.36 mol per mol of product; starting bromo ketone 0.17 to 0.19; alpha-hydroxy ketone (probable) 0.07 to 0.085; water 0.14.\nWhere the material went: of the 2-chlorophenyl units seen, about 62 % are product, 21 % the amino ketone, 11 % starting material left and 5 % the hydroxy ketone. Free methylamine is not seen (removed on evaporation). No yield can be given because nothing was weighed against a standard.\nDo the integrals add up? Between 1.60 and 2.06 ppm the 1H spectrum holds 12.6 H per product NCH3 (3 H). The product (8 H), the amino ketone outer CH2 (1.4 H) and the bromo ketone outer CH2 (0.7 H) explain 10.1 H; the product OH and amino ketone NH on the broad hump add about 1.3 H. That leaves about 1 H, which has room for the 0.6 H of ring CH2 the hydroxy ketone needs; the broad hump makes this figure uncertain by about 0.5 H, so it supports the hydroxy ketone but does not prove it. The aromatic region 7.24 to 7.60 ppm holds 6.8 H against 6.3 H from the four compounds; the difference is residual chloroform at 7.26 ppm.\nStill unexplained: the hydroxy ketone rests on one resolved hydrogen (7.70 ppm) and two weak HMBC peaks to a ketone carbon at 202.9; its C-OH carbon and OH are not seen, so LC-MS (m/z 225/227) is needed to make it certain. The product NCH3 singlet at 3.345 ppm shows no HMBC peak to the C=N carbon; a longer HMBC would confirm the N-methyl imine link. The C=N geometry is not determined; a NOESY would show it. The broad hump near 1.82 ppm holds about 1.2 H and is taken as the exchanging product OH and amino ketone NH.\nNot assigned: for the hydroxy ketone, H-3, H-4, the outer ring CH2, the OH and every carbon except C-6 (130.1, HSQC) and C=O (202.9, HMBC) are not assigned: its hydrogens lie under the product multiplets and its 13C lines are below the noise. The aromatic carbons of the amino ketone and of the starting material are not placed one by one (overlap, weak lines); the amino ketone C=O (201.1) and C-N (73.1) and the starting material C-Br (67.7) are seen only in the HMBC, not in the 13C spectrum; the amino ketone NH is not located on its own. No LC-MS was run.\nSecond pass: the unknown with the 7.70 ppm doublet is now recorded as the alpha-hydroxy ketone (probable); the enone candidate is ruled out (no vinyl hydrogen, at most 0.015). One correction to the first pass: the 7.55 ppm doublet of the bromo ketone is H-6 (HMBC to C=O 195.3), not left open between H-3 and H-6.\nSmall lines at 1.25 and 1.36 ppm (under 0.5 % of the area) are taken as grease-type residue; the rise near 12.9 ppm is the edge of the baseline.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the drawn hydroxy imine (Product 1), with about one third as much of an isomeric alpha-methylamino ketone, about one sixth as much unreacted bromo ketone, and a few percent of what is most likely the alpha-hydroxy ketone. The reaction with methylamine was done but is neither complete nor selective.\nMain compound: Product 1 (hydroxy imine), 1 (the unit; no internal standard was added).\nMinor: alpha-methylamino ketone 0.33 to 0.36 mol per mol of product; starting bromo ketone 0.17 to 0.19; alpha-hydroxy ketone (probable) 0.07 to 0.085; water 0.14.\nWhere the material went: of the 2-chlorophenyl units seen, about 62 % are product, 21 % the amino ketone, 11 % starting material left and 5 % the hydroxy ketone. Free methylamine is not seen (removed on evaporation). No yield can be given because nothing was weighed against a standard.\nDo the integrals add up? Between 1.60 and 2.06 ppm the 1H spectrum holds 12.6 H per product NCH3 (3 H). The product (8 H), the amino ketone outer CH2 (1.4 H) and the bromo ketone outer CH2 (0.7 H) explain 10.1 H; the product OH and amino ketone NH on the broad hump add about 1.3 H. That leaves about 1 H, which has room for the 0.6 H of ring CH2 the hydroxy ketone needs; the broad hump makes this figure uncertain by about 0.5 H, so it supports the hydroxy ketone but does not prove it. The aromatic region 7.24 to 7.60 ppm holds 6.8 H against 6.3 H from the four compounds; the difference is residual chloroform at 7.26 ppm.\nStill unexplained: the hydroxy ketone rests on one resolved hydrogen (7.70 ppm) and two weak HMBC peaks to a ketone carbon at 202.9; its C-OH carbon and OH are not seen, so LC-MS (m/z 225/227) is needed to make it certain. The product NCH3 singlet at 3.345 ppm shows no HMBC peak to the C=N carbon; a longer HMBC would confirm the N-methyl imine link. The C=N geometry is not determined; a NOESY would show it. The broad hump near 1.82 ppm holds about 1.2 H and is taken as the exchanging product OH and amino ketone NH.\nNot assigned: for the hydroxy ketone, H-3, H-4, the outer ring CH2, the OH and every carbon except C-6 (130.1, HSQC) and C=O (202.9, HMBC) are not assigned: its hydrogens lie under the product multiplets and its 13C lines are below the noise. The aromatic carbons of the amino ketone and of the starting material are not placed one by one (overlap, weak lines); the amino ketone C=O (201.1) and C-N (73.1) and the starting material C-Br (67.7) are seen only in the HMBC, not in the 13C spectrum; the amino ketone NH is not located on its own. No LC-MS was run.\nSecond pass: the unknown with the 7.70 ppm doublet is now recorded as the alpha-hydroxy ketone (probable); the enone candidate is ruled out (no vinyl hydrogen, at most 0.015). One correction to the first pass: the 7.55 ppm doublet of the bromo ketone is H-6 (HMBC to C=O 195.3), not left open between H-3 and H-6.\nSmall lines at 1.25 and 1.36 ppm (under 0.5 % of the area) are taken as grease-type residue; the rise near 12.9 ppm is the edge of the baseline."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the alpha-hydroxy ketone (m/z 225/227, one chlorine) against any other minor 2-chlorophenyl ketone, and confirms the product and amino ketone (both m/z 238/240) and the bromo ketone."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY: The C=N geometry of the product (NCH3 against ring CH2 or aromatic H-6)."
+    },
+    {
+     "settle_by": "",
+     "text": "13C with more scans and a longer HMBC: The C-OH carbon of the hydroxy ketone (expected near 87 ppm), the quaternary carbons seen only in the HMBC (202.9, 201.1, 73.1, 67.7) and the missing NCH3 to C=N correlation."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of 1-bromocyclopentyl 2-chlorophenyl ketone with methylamine (T1); 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC carbon axis reads 0.1 to 0.5 ppm below the 13C lines; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (hydroxy imine)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "Product 1 (hydroxy imine)",
+   "M11": "Product 1 (hydroxy imine)",
+   "M12": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+   "M13": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+   "M14": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+   "M15": "Starting material 1 (bromo ketone)",
+   "M16": "Starting material 1 (bromo ketone)",
+   "M17": "Product 1 (hydroxy imine)",
+   "M18": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+   "M19": "Product 1 (hydroxy imine)",
+   "M2": "Water",
+   "M20": "Product 1 (hydroxy imine)",
+   "M21": "Product 1 (hydroxy imine)",
+   "M22": "Product 1 (hydroxy imine)",
+   "M23": "Starting material 1 (bromo ketone)",
+   "M24": "alpha-Hydroxy ketone (2-chlorophenyl 1-hydroxycyclopentyl ketone)",
+   "M3": "Product 1 (hydroxy imine)",
+   "M4": "Product 1 (hydroxy imine)",
+   "M5": "Product 1 (hydroxy imine)",
+   "M6": "Product 1 (hydroxy imine)",
+   "M7": "Product 1 (hydroxy imine)",
+   "M8": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+   "M9": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of 1-bromocyclopentyl 2-chlorophenyl ketone with methylamine (T1); 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the drawn hydroxy imine (Product 1), with about one third as much of an isomeric alpha-methylamino ketone, about one sixth as much unreacted bromo ketone, and a few percent of what is most likely the alpha-hydroxy ketone. The reaction with methylamine was done but is neither complete nor selective.\nMain compound: Product 1 (hydroxy imine), 1 (the unit; no internal standard was added).\nMinor: alpha-methylamino ketone 0.33 to 0.36 mol per mol of product; starting bromo ketone 0.17 to 0.19; alpha-hydroxy ketone (probable) 0.07 to 0.085; water 0.14.\nWhere the material went: of the 2-chlorophenyl units seen, about 62 % are product, 21 % the amino ketone, 11 % starting material left and 5 % the hydroxy ketone. Free methylamine is not seen (removed on evaporation). No yield can be given because nothing was weighed against a standard.\nDo the integrals add up? Between 1.60 and 2.06 ppm the 1H spectrum holds 12.6 H per product NCH3 (3 H). The product (8 H), the amino ketone outer CH2 (1.4 H) and the bromo ketone outer CH2 (0.7 H) explain 10.1 H; the product OH and amino ketone NH on the broad hump add about 1.3 H. That leaves about 1 H, which has room for the 0.6 H of ring CH2 the hydroxy ketone needs; the broad hump makes this figure uncertain by about 0.5 H, so it supports the hydroxy ketone but does not prove it. The aromatic region 7.24 to 7.60 ppm holds 6.8 H against 6.3 H from the four compounds; the difference is residual chloroform at 7.26 ppm.\nStill unexplained: the hydroxy ketone rests on one resolved hydrogen (7.70 ppm) and two weak HMBC peaks to a ketone carbon at 202.9; its C-OH carbon and OH are not seen, so LC-MS (m/z 225/227) is needed to make it certain. The product NCH3 singlet at 3.345 ppm shows no HMBC peak to the C=N carbon; a longer HMBC would confirm the N-methyl imine link. The C=N geometry is not determined; a NOESY would show it. The broad hump near 1.82 ppm holds about 1.2 H and is taken as the exchanging product OH and amino ketone NH.\nNot assigned: for the hydroxy ketone, H-3, H-4, the outer ring CH2, the OH and every carbon except C-6 (130.1, HSQC) and C=O (202.9, HMBC) are not assigned: its hydrogens lie under the product multiplets and its 13C lines are below the noise. The aromatic carbons of the amino ketone and of the starting material are not placed one by one (overlap, weak lines); the amino ketone C=O (201.1) and C-N (73.1) and the starting material C-Br (67.7) are seen only in the HMBC, not in the 13C spectrum; the amino ketone NH is not located on its own. No LC-MS was run.\nSecond pass: the unknown with the 7.70 ppm doublet is now recorded as the alpha-hydroxy ketone (probable); the enone candidate is ruled out (no vinyl hydrogen, at most 0.015). One correction to the first pass: the 7.55 ppm doublet of the bromo ketone is H-6 (HMBC to C=O 195.3), not left open between H-3 and H-6.\nSmall lines at 1.25 and 1.36 ppm (under 0.5 % of the area) are taken as grease-type residue; the rise near 12.9 ppm is the edge of the baseline.",
+  "unexplained": [],
+  "unit": "Product 1 (hydroxy imine)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.17 to 0.19",
+    "candidate_id": "57279e8e-354c-495e-b359-be84026cd50d",
+    "name": "Starting material 1 (C12H12BrClO)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "0e688c97-22ff-49ee-bda4-162f34a90fb2",
+    "name": "Product 1 (C13H16ClNO)",
+    "verdict": "present"
+   },
+   "C29": {
+    "basis": "recorded by the report: certain, 0.33 to 0.36",
+    "candidate_id": "31bd4913-5a7a-43c8-ae5d-421c5388e584",
+    "name": "alpha-Methylamino ketone (2-chlorophenyl 1-(methylamino)cyclopentyl ketone)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No free N-methyl singlet near 2.45 ppm with a carbon near 28 ppm; the only singlet there (2.415, carbon 30.0) shows HMBC to the 73.1 carbon and belongs to the amino ketone. Volatile, removed on evaporation.",
+    "candidate_id": "9e8db4e6-4633-4f19-b16f-a29904d7f285",
+    "name": "Methylamine",
+    "verdict": "absent"
+   },
+   "C30": {
+    "basis": "recorded by the report: certain, 0.07 to 0.085",
+    "candidate_id": "78e36f4d-3c16-41b8-9c7c-7e574a887ff5",
+    "name": "alpha-Hydroxy ketone (2-chlorophenyl 1-hydroxycyclopentyl ketone)",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "recorded by the report: probable, 0.14",
+    "candidate_id": "da95e467-38c6-44b8-9157-d771b8487caa",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "130d0c6f-dddb-473d-b8e6-593988ea6536",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C6": {
+    "basis": "recorded by the report: certain, 0.013",
+    "candidate_id": "5f64e974-8144-4f48-8099-c043fd5f8a3c",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 2.3446987999999997,
+  "turns": 10,
+  "input_tokens": 22,
+  "output_tokens": 31124,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

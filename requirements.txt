@@ -1,0 +1,5 @@
+# The scripts import the app: install it first (pip install -e ../Shift-Happens), which brings numpy, scipy, rdkit and PySide6.
+# Scripts that predict shifts also need the app's predict extra (pip install -e "../Shift-Happens[predict]"): PyTorch,
+# pandas, scikit-learn and tqdm.
+matplotlib>=3.8
+anthropic>=2.12          # run_arm.py only (billed runs)

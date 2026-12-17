@@ -1,0 +1,2751 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O24",
+ "seconds": 1643.3,
+ "dollars": 8.2645,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 41,
+ "tokens_detail": {
+  "input": 86,
+  "output": 125610,
+  "cache_write": 271807,
+  "cache_read": 2606869
+ },
+ "calls": [
+  {
+   "seconds": 1564.1,
+   "stop": "end_turn",
+   "tokens": [
+    86,
+    125610,
+    271807,
+    2606869
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains four organic species: the desired N1\u2011aryl product, its N2\u2011aryl regioisomer, an N1,O\u2011bis\u2011arylated by\u2011product and unreacted aryl bromide. Amounts are mol per mol of product, from a line\u2011shape fit of the 1H spectrum processed from the raw FIDs.\n\n| Species | Amount | Share of aryl bromide | Confidence |\n|---|---|---|---|\n| N1\u2011aryl product | 1.00 | 60 % | certain |\n| N2\u2011aryl regioisomer | 0.26 | 16 % | certain |\n| N1,O\u2011bis\u2011arylated by\u2011product | 0.15 | 18 % (two aryl groups each) | probable |\n| Unreacted aryl bromide | 0.11 | 7 % | certain |\n\nConversion is about 93 % and N1:N2 is about 4:1.\n\n- **Atom numbers were not checked with RDKit.** RDKit is not installed in the sandbox, so I numbered atoms with my own SMILES\u2011order parser, the convention the brief describes for RDKit. Please re\u2011run the check if you have RDKit to hand.\n- **N2 regioisomer:** its indazole H3 (8.24 ppm, on C3 at 124.7) shows a three\u2011bond HMBC to the aryl C\u2013N carbon at 141.3, which is only possible with the aryl on N2.\n- **Bis\u2011arylated by\u2011product:** no HMBC correlation bridges its rings. The structure rests on a third N1\u2011type indazole with no OH, an aryloxy\u2011benzamide ring, a second N\u2011aryl benzamide ring and two extra THF rings, all at the same 0.15 level.\n- **NH and OH labels are tentative.** The six broad exchangeable signals have no 2D correlations; I distributed them by area and expectation only.\n- **Not detected:** free 5\u2011hydroxyindazole, the hydrodehalogenated amide and the O\u2011aryl\u2011only product (each at most 0.03); dba, ligand and 3\u2011methyl\u2011THF (each at most 0.005).\n- **2D precision is limited by the acquisition.** Cross\u2011peaks were measured in the maps, but F1 coordinates are only good to about \u00b10.3 ppm (HSQC), \u00b10.7 ppm (HMBC) and \u00b10.03 ppm (COSY).\n- **No chromatographic, 19F or 31P data** were in the upload, so none are assigned.\n\nThe same report is saved as `nmr_report.json`.\n\n```json\n{\"unit\":\"N1-arylated product 3-(5-hydroxy-1H-indazol-1-yl)-N-(tetrahydrofuran-3-yl)benzamide = 1.0 (mol/mol)\",\"mass_balance\":\"Unit: N1-arylated product = 1.00 (mean of its eight aromatic 1H multiplets from a line-shape fit of the 500 MHz 1H spectrum, d1 10 s). Found, mol per mol product: N1 product 1.00; N2-aryl regioisomer 0.26 (0.25-0.28); N1,O-bis-arylated by-product 0.15 (0.12-0.16); unreacted aryl bromide 0.11 (0.10-0.12). Aryl-bromide balance (1.67 aryl units in total): 60 % in the desired product, 16 % in the N2 isomer, 18 % in the bis-arylated by-product (2 aryl each), 7 % still starting bromide, i.e. about 93 % conversion and N1:N2 about 4:1. Mole fractions of the four organics: 66 / 17 / 10 / 7 %. Every aromatic and THF 1H signal is accounted for by these four species (fit residuals <= 4 % of one product proton); no free 5-hydroxyindazole, dba, phosphine ligand, 3-methyl-THF or hydrodehalogenated amide is visible. Also present: water 0.15, residual CHCl3 0.09, TMS 0.013. Six broad exchangeable signals (6.60, 6.54, 6.09, 5.87, 5.70, 5.35 ppm; total 21.8 vs 20.6 H-units expected) were distributed by area only. 13C is not quantitative (zgpg30, 256 scans, S/N about 45 on product CH). HSQC/HMBC F1 digital resolution is about 0.2 ppm per point after zero-filling (true resolution about 1.6-1.8 ppm), COSY F1 about 0.1 ppm, so 2D carbon/F1 coordinates are good to roughly +/-0.3 ppm (HMBC +/-0.7) and +/-0.03 ppm. No 19F, 31P or chromatographic data were supplied, so none are assigned. Atom numbers were checked with an in-house SMILES-order parser because RDKit was not available in the sandbox.\\nNot assigned: (product) COSY H4/H6 of the indazole (4J, not resolved from the diagonal) and HMBC THF H2->C3 (not found); NH and OH of all species have no 2D correlation, labels are by expectation and area. (N2 isomer) HSQC of indazole H4/C4 (7.427/104.15) is not resolved from the product cross-peak at 7.415/105.6; THF H4/C4 HSQC and COSY F2 traces are under the product signal at 2.02; HMBC from benzamide H2 (8.461) and H4->C6 are overlapped by product/bis signals; four quaternary 13C lines are only 3.5-4.6 sigma. (aryl bromide) NH not located (area suggests it lies under the 5.70 signal); HSQC of H6 (7.760) and aromatic COSY other than H5/H4 are overlapped by the N2 isomer and product; C=O and C1 13C lines are 3.7-3.8 sigma. (bis-arylated by-product) 13C lines of N-aryl benzamide C1, C2, C3, C5, C6 and its C=O, of the second THF C4/C5, are hidden under product lines; indazole C5, C3a, C7a and O-aryl benzamide C1, C3, C=O are below the 13C noise (C3a 124.8, C7a 136.3, C3' 155.7 and C=O 164.9 are seen only in HMBC); 1H of the second THF CH2 (about 2.02) is under the product q; HSQC/COSY of N-aryl H2, H5, H6 and indazole H7 are overlapped by the product; which THF ring and which NH belongs to which benzamide arm is not determined. (TMS) 13C line below noise.\",\"compounds\":[{\"name\":\"3-(5-hydroxy-1H-indazol-1-yl)-N-(tetrahydrofuran-3-yl)benzamide (desired N1-arylation product)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"reference; mean fitted area of the 8 aromatic 1H multiplets (7.04 +/- 0.13 area units per H; THF signals give 6.9-7.2)\",\"confidence\":\"certain\",\"reason\":\"Dominant species. Complete spin systems in COSY; indazole H3 8.08/C3 135.6 and C7 111.4, C7a 134.6 are those of an N1-substituted indazole; H3 shows HMBC only to C3a/C4/C7a and none to the aryl C-N carbon; C5-OH at 152.3 with a free OH; benzamide H2/H6 -> C=O 166.9, THF CH -> same C=O.\",\"forms_by\":\"Pd/tBuXPhos-type C-N coupling of the aryl bromide at indazole N1\",\"assignments\":[{\"atoms\":\"benzamide H2 (between C-N and C-C=O), t J 1.5\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"8.468\"},{\"atoms\":\"indazole H3, s\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"8.082\"},{\"atoms\":\"benzamide H4 (ortho to N), ddd J 7.8/1.5/1.5\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.893\"},{\"atoms\":\"benzamide H6 (ortho to C=O), ddd J 7.8/1.5/1.5\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.869\"},{\"atoms\":\"indazole H7, d J 7.8\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"7.790\"},{\"atoms\":\"benzamide H5, t J 7.8\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.597\"},{\"atoms\":\"indazole H4, d J 1.5\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"7.416\"},{\"atoms\":\"indazole H6, dd J 7.8/1.5\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"7.205\"},{\"atoms\":\"amide NH, br s (NH vs OH label by expectation only, no 2D support)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"6.093\"},{\"atoms\":\"phenol OH, br s (NH vs OH label by expectation only)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"5.698\"},{\"atoms\":\"THF H3 (CH-N), quint J 7.0\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"4.272\"},{\"atoms\":\"THF H5 (OCH2CH2), t J 7.0\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"3.959\"},{\"atoms\":\"THF H2 (OCH2CH), d J 7.0\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"3.898\"},{\"atoms\":\"THF H4 (CH2), q J 7.0\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"2.020\"},{\"atoms\":\"amide C=O\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"166.90\"},{\"atoms\":\"indazole C5 (C-OH)\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"152.33\"},{\"atoms\":\"benzamide C3 (C-N)\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"139.89\"},{\"atoms\":\"benzamide C1 (C-C=O)\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"135.74\"},{\"atoms\":\"indazole C3\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"135.59\"},{\"atoms\":\"indazole C7a\",\"atom_numbers\":[23],\"nucleus\":\"13C\",\"shift\":\"134.58\"},{\"atoms\":\"benzamide C5\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"129.42\"},{\"atoms\":\"benzamide C6\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"125.95\"},{\"atoms\":\"benzamide C4\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"125.43\"},{\"atoms\":\"indazole C3a\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"125.17\"},{\"atoms\":\"benzamide C2\",\"atom_numbers\":[24],\"nucleus\":\"13C\",\"shift\":\"121.80\"},{\"atoms\":\"indazole C6\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"116.46\"},{\"atoms\":\"indazole C7\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"111.36\"},{\"atoms\":\"indazole C4\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"105.61\"},{\"atoms\":\"THF C2\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"73.04\"},{\"atoms\":\"THF C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"67.93\"},{\"atoms\":\"THF C3 (CH-N)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"52.54\"},{\"atoms\":\"THF C4\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"32.45\"},{\"atoms\":\"benzamide C2-H\",\"atom_numbers\":[24,24],\"nucleus\":\"HSQC\",\"shift\":\"8.466, 121.86\"},{\"atoms\":\"indazole C3-H\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"8.081, 135.60\"},{\"atoms\":\"benzamide C4-H\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.890, 125.47\"},{\"atoms\":\"benzamide C6-H\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.868, 125.87\"},{\"atoms\":\"indazole C7-H\",\"atom_numbers\":[22,22],\"nucleus\":\"HSQC\",\"shift\":\"7.790, 111.38\"},{\"atoms\":\"benzamide C5-H\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.596, 129.42\"},{\"atoms\":\"indazole C4-H\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"7.415, 105.57\"},{\"atoms\":\"indazole C6-H\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"7.204, 116.46\"},{\"atoms\":\"THF C3-H (CH, positive)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"4.270, 52.44\"},{\"atoms\":\"THF C5-H2 (CH2, negative)\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"3.958, 67.93\"},{\"atoms\":\"THF C2-H2 (negative)\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"3.897, 73.04\"},{\"atoms\":\"THF C4-H2 (negative)\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"2.019, 32.48\"},{\"atoms\":\"benzamide H2 -> C=O\",\"atom_numbers\":[24,2],\"nucleus\":\"HMBC\",\"shift\":\"8.469, 167.0\"},{\"atoms\":\"benzamide H2 -> C3 (C-N)\",\"atom_numbers\":[24,13],\"nucleus\":\"HMBC\",\"shift\":\"8.469, 139.5\"},{\"atoms\":\"benzamide H2 -> C1\",\"atom_numbers\":[24,9],\"nucleus\":\"HMBC\",\"shift\":\"8.467, 135.8\"},{\"atoms\":\"benzamide H2 -> C4 and C6 (not resolved in F1)\",\"atom_numbers\":[24,12,24,10],\"nucleus\":\"HMBC\",\"shift\":\"8.467, 125.6\"},{\"atoms\":\"indazole H3 -> C7a\",\"atom_numbers\":[16,23],\"nucleus\":\"HMBC\",\"shift\":\"8.082, 134.5\"},{\"atoms\":\"indazole H3 -> C3a\",\"atom_numbers\":[16,17],\"nucleus\":\"HMBC\",\"shift\":\"8.083, 125.1\"},{\"atoms\":\"indazole H3 -> C4\",\"atom_numbers\":[16,18],\"nucleus\":\"HMBC\",\"shift\":\"8.082, 105.6\"},{\"atoms\":\"benzamide H4 -> C3 (C-N)\",\"atom_numbers\":[12,13],\"nucleus\":\"HMBC\",\"shift\":\"7.893, 139.9\"},{\"atoms\":\"benzamide H4 -> C6\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"7.894, 126.4\"},{\"atoms\":\"benzamide H4 -> C2\",\"atom_numbers\":[12,24],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 121.9\"},{\"atoms\":\"benzamide H6 -> C=O\",\"atom_numbers\":[10,2],\"nucleus\":\"HMBC\",\"shift\":\"7.869, 167.0\"},{\"atoms\":\"benzamide H6 -> C1\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.868, 135.7\"},{\"atoms\":\"benzamide H6 -> C5\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.864, 129.4\"},{\"atoms\":\"benzamide H6 -> C2\",\"atom_numbers\":[10,24],\"nucleus\":\"HMBC\",\"shift\":\"7.866, 121.9\"},{\"atoms\":\"indazole H7 -> C5\",\"atom_numbers\":[22,19],\"nucleus\":\"HMBC\",\"shift\":\"7.790, 152.5\"},{\"atoms\":\"indazole H7 -> C3a\",\"atom_numbers\":[22,17],\"nucleus\":\"HMBC\",\"shift\":\"7.794, 125.0\"},{\"atoms\":\"indazole H7 -> C6\",\"atom_numbers\":[22,21],\"nucleus\":\"HMBC\",\"shift\":\"7.790, 116.4\"},{\"atoms\":\"benzamide H5 -> C3 (C-N), shoulder\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.596, 139.6\"},{\"atoms\":\"benzamide H5 -> C1\",\"atom_numbers\":[11,9],\"nucleus\":\"HMBC\",\"shift\":\"7.597, 135.7\"},{\"atoms\":\"benzamide H5 -> C4 and C6 (not resolved)\",\"atom_numbers\":[11,12,11,10],\"nucleus\":\"HMBC\",\"shift\":\"7.597, 125.5\"},{\"atoms\":\"indazole H4 -> C5\",\"atom_numbers\":[18,19],\"nucleus\":\"HMBC\",\"shift\":\"7.416, 152.2\"},{\"atoms\":\"indazole H4 -> C3 (C7a not excluded at this F1 resolution)\",\"atom_numbers\":[18,16],\"nucleus\":\"HMBC\",\"shift\":\"7.417, 135.7\"},{\"atoms\":\"indazole H4 -> C3a\",\"atom_numbers\":[18,17],\"nucleus\":\"HMBC\",\"shift\":\"7.412, 125.2\"},{\"atoms\":\"indazole H4 -> C6\",\"atom_numbers\":[18,21],\"nucleus\":\"HMBC\",\"shift\":\"7.417, 116.5\"},{\"atoms\":\"indazole H6 -> C7a\",\"atom_numbers\":[21,23],\"nucleus\":\"HMBC\",\"shift\":\"7.204, 134.6\"},{\"atoms\":\"indazole H6 -> C7\",\"atom_numbers\":[21,22],\"nucleus\":\"HMBC\",\"shift\":\"7.205, 111.3\"},{\"atoms\":\"indazole H6 -> C4\",\"atom_numbers\":[21,18],\"nucleus\":\"HMBC\",\"shift\":\"7.204, 105.7\"},{\"atoms\":\"THF H3 -> C=O\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"4.271, 167.0\"},{\"atoms\":\"THF H3 -> C2\",\"atom_numbers\":[4,8],\"nucleus\":\"HMBC\",\"shift\":\"4.273, 73.0\"},{\"atoms\":\"THF H3 -> C5\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"4.272, 68.0\"},{\"atoms\":\"THF H3 -> C4\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"4.271, 32.4\"},{\"atoms\":\"THF H5 -> C2\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"3.959, 73.0\"},{\"atoms\":\"THF H5 -> C3\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"3.958, 52.5\"},{\"atoms\":\"THF H5 -> C4\",\"atom_numbers\":[6,5],\"nucleus\":\"HMBC\",\"shift\":\"3.961, 32.5\"},{\"atoms\":\"THF H2 -> C5\",\"atom_numbers\":[8,6],\"nucleus\":\"HMBC\",\"shift\":\"3.898, 67.9\"},{\"atoms\":\"THF H2 -> C4\",\"atom_numbers\":[8,5],\"nucleus\":\"HMBC\",\"shift\":\"3.897, 32.4\"},{\"atoms\":\"THF H4 -> C2\",\"atom_numbers\":[5,8],\"nucleus\":\"HMBC\",\"shift\":\"2.020, 73.0\"},{\"atoms\":\"THF H4 -> C5\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"2.020, 68.2\"},{\"atoms\":\"THF H4 -> C3\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"2.020, 52.4\"},{\"atoms\":\"benzamide H2 / H4 and H6 (one unresolved F1 maximum)\",\"atom_numbers\":[24,12,24,10],\"nucleus\":\"COSY\",\"shift\":\"8.468, 7.886\"},{\"atoms\":\"benzamide H4 / H2\",\"atom_numbers\":[12,24],\"nucleus\":\"COSY\",\"shift\":\"7.894, 8.468\"},{\"atoms\":\"benzamide H6 / H2\",\"atom_numbers\":[10,24],\"nucleus\":\"COSY\",\"shift\":\"7.862, 8.462\"},{\"atoms\":\"benzamide H4 / H5\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"7.895, 7.606\"},{\"atoms\":\"benzamide H6 / H5\",\"atom_numbers\":[10,11],\"nucleus\":\"COSY\",\"shift\":\"7.865, 7.606\"},{\"atoms\":\"benzamide H5 / H4 and H6 (unresolved in F1)\",\"atom_numbers\":[11,12,11,10],\"nucleus\":\"COSY\",\"shift\":\"7.597, 7.880\"},{\"atoms\":\"indazole H7 / H6\",\"atom_numbers\":[22,21],\"nucleus\":\"COSY\",\"shift\":\"7.790, 7.208\"},{\"atoms\":\"indazole H6 / H7\",\"atom_numbers\":[21,22],\"nucleus\":\"COSY\",\"shift\":\"7.205, 7.789\"},{\"atoms\":\"THF H3 / H2\",\"atom_numbers\":[4,8],\"nucleus\":\"COSY\",\"shift\":\"4.270, 3.895\"},{\"atoms\":\"THF H2 / H3\",\"atom_numbers\":[8,4],\"nucleus\":\"COSY\",\"shift\":\"3.899, 4.267\"},{\"atoms\":\"THF H3 / H4\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"4.271, 2.017\"},{\"atoms\":\"THF H4 / H3\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"2.020, 4.251\"},{\"atoms\":\"THF H5 / H4\",\"atom_numbers\":[6,5],\"nucleus\":\"COSY\",\"shift\":\"3.959, 2.020\"},{\"atoms\":\"THF H4 / H5\",\"atom_numbers\":[5,6],\"nucleus\":\"COSY\",\"shift\":\"2.020, 3.956\"}]},{\"name\":\"3-(5-hydroxy-2H-indazol-2-yl)-N-(tetrahydrofuran-3-yl)benzamide (N2-aryl regioisomer)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1\",\"role\":\"by-product (regioisomer)\",\"amount\":0.26,\"amount_basis\":\"mean fitted area of its 8 aromatic 1H multiplets (1.82/7.04 = 0.258; isolated H3 singlet 8.241 gives 0.265, THF CH/OCH2 give 0.27-0.28)\",\"confidence\":\"certain\",\"reason\":\"Second full set of indazole + 1,3-disubstituted benzamide + THF signals with 2 exchangeable H. H3 8.24 on C3 124.7, C7a 145.5 and C7 119.7 are the 2H-indazole pattern, and H3 shows a three-bond HMBC to the aryl C-N carbon (141.3), which is only possible when the aryl sits on N2. C5 154.5 still carries OH.\",\"forms_by\":\"same C-N coupling at indazole N2\",\"assignments\":[{\"atoms\":\"benzamide H2, t J 1.5 (shoulder on the product H2)\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"8.461\"},{\"atoms\":\"indazole H3, s\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"8.241\"},{\"atoms\":\"benzamide H4 (ortho to N), ddd J 7.8/1.5/1.5\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.964\"},{\"atoms\":\"benzamide H6 (ortho to C=O), ddd\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.756\"},{\"atoms\":\"indazole H7, d J 7.8\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"7.723\"},{\"atoms\":\"benzamide H5, t J 7.8\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.507\"},{\"atoms\":\"indazole H4, d J 1.5\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"7.427\"},{\"atoms\":\"indazole H6, dd J 7.8/1.5\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"7.120\"},{\"atoms\":\"amide NH, br s (tentative: matched by area only)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"5.870\"},{\"atoms\":\"phenol OH, br s (tentative: matched by area only)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"5.345\"},{\"atoms\":\"THF H3 (CH-N), quint J 7.0\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"4.400\"},{\"atoms\":\"THF H5 (OCH2CH2), t J 7.0\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.092\"},{\"atoms\":\"THF H2 (OCH2CH), d J 7.0\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"3.968\"},{\"atoms\":\"THF H4 (CH2), q, hidden under the product q at 2.02; position from line fit and COSY\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"2.03\"},{\"atoms\":\"amide C=O\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"167.35\"},{\"atoms\":\"indazole C5 (C-OH), weak (4 sigma), confirmed by HMBC\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"154.46\"},{\"atoms\":\"indazole C7a, weak (3.7 sigma), confirmed by HMBC\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"145.46\"},{\"atoms\":\"benzamide C3 (C-N), weak (3.5 sigma), confirmed by HMBC\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"141.26\"},{\"atoms\":\"benzamide C1, weak (4.6 sigma), confirmed by HMBC\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"135.90\"},{\"atoms\":\"benzamide C5\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"129.37\"},{\"atoms\":\"indazole C3 (pair 124.69/124.68 with benzamide C6 not distinguishable)\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"124.69\"},{\"atoms\":\"benzamide C6\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"124.68\"},{\"atoms\":\"indazole C3a, weak (4.6 sigma), HMBC-supported\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"124.58\"},{\"atoms\":\"benzamide C4\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"121.56\"},{\"atoms\":\"indazole C7\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"119.66\"},{\"atoms\":\"benzamide C2\",\"atom_numbers\":[24],\"nucleus\":\"13C\",\"shift\":\"118.66\"},{\"atoms\":\"indazole C6\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"116.74\"},{\"atoms\":\"indazole C4\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"104.15\"},{\"atoms\":\"THF C2\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"72.97\"},{\"atoms\":\"THF C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"68.59\"},{\"atoms\":\"THF C3\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"52.17\"},{\"atoms\":\"THF C4\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"32.78\"},{\"atoms\":\"benzamide C2-H\",\"atom_numbers\":[24,24],\"nucleus\":\"HSQC\",\"shift\":\"8.459, 118.68\"},{\"atoms\":\"indazole C3-H\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"8.240, 124.65\"},{\"atoms\":\"benzamide C4-H\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.962, 121.56\"},{\"atoms\":\"benzamide C6-H (F1 pulled up by overlapping SM C6-H)\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.756, 124.94\"},{\"atoms\":\"indazole C7-H\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"7.721, 119.66\"},{\"atoms\":\"benzamide C5-H\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.507, 129.35\"},{\"atoms\":\"indazole C6-H\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"7.119, 116.72\"},{\"atoms\":\"THF C3-H\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"4.399, 52.17\"},{\"atoms\":\"THF C5-H2\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.091, 68.60\"},{\"atoms\":\"THF C2-H2\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"3.967, 72.95\"},{\"atoms\":\"indazole H3 -> benzamide C3 (C-N; three bonds through N2: proves N2-aryl)\",\"atom_numbers\":[15,13],\"nucleus\":\"HMBC\",\"shift\":\"8.241, 141.3\"},{\"atoms\":\"indazole H3 -> C3a\",\"atom_numbers\":[15,16],\"nucleus\":\"HMBC\",\"shift\":\"8.240, 124.6\"},{\"atoms\":\"indazole H3 -> C4\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"8.241, 104.2\"},{\"atoms\":\"benzamide H4 -> C2\",\"atom_numbers\":[12,24],\"nucleus\":\"HMBC\",\"shift\":\"7.963, 118.6\"},{\"atoms\":\"benzamide H6 -> C=O\",\"atom_numbers\":[10,2],\"nucleus\":\"HMBC\",\"shift\":\"7.757, 167.3\"},{\"atoms\":\"benzamide H6 -> C1\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.755, 135.9\"},{\"atoms\":\"benzamide H6 -> C5\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.757, 129.6\"},{\"atoms\":\"benzamide H6 -> C2\",\"atom_numbers\":[10,24],\"nucleus\":\"HMBC\",\"shift\":\"7.755, 118.5\"},{\"atoms\":\"indazole H7 -> C5\",\"atom_numbers\":[21,18],\"nucleus\":\"HMBC\",\"shift\":\"7.723, 154.5\"},{\"atoms\":\"indazole H7 -> C7a\",\"atom_numbers\":[21,22],\"nucleus\":\"HMBC\",\"shift\":\"7.722, 145.6\"},{\"atoms\":\"indazole H7 -> C3a\",\"atom_numbers\":[21,16],\"nucleus\":\"HMBC\",\"shift\":\"7.721, 124.6\"},{\"atoms\":\"benzamide H5 -> C3 (C-N)\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.509, 141.1\"},{\"atoms\":\"benzamide H5 -> C1 (weak)\",\"atom_numbers\":[11,9],\"nucleus\":\"HMBC\",\"shift\":\"7.497, 136.2\"},{\"atoms\":\"benzamide H5 -> C6\",\"atom_numbers\":[11,10],\"nucleus\":\"HMBC\",\"shift\":\"7.506, 124.5\"},{\"atoms\":\"indazole H4 -> C7a\",\"atom_numbers\":[17,22],\"nucleus\":\"HMBC\",\"shift\":\"7.427, 145.5\"},{\"atoms\":\"indazole H6 -> C5\",\"atom_numbers\":[20,18],\"nucleus\":\"HMBC\",\"shift\":\"7.119, 154.5\"},{\"atoms\":\"indazole H6 -> C7a\",\"atom_numbers\":[20,22],\"nucleus\":\"HMBC\",\"shift\":\"7.118, 145.3\"},{\"atoms\":\"indazole H6 -> C4\",\"atom_numbers\":[20,17],\"nucleus\":\"HMBC\",\"shift\":\"7.120, 104.2\"},{\"atoms\":\"THF H3 -> C=O\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"4.400, 167.4\"},{\"atoms\":\"THF H3 -> C2\",\"atom_numbers\":[4,8],\"nucleus\":\"HMBC\",\"shift\":\"4.401, 72.9\"},{\"atoms\":\"THF H3 -> C5\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"4.400, 68.7\"},{\"atoms\":\"THF H5 -> C2\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"4.092, 72.9\"},{\"atoms\":\"THF H5 -> C4\",\"atom_numbers\":[6,5],\"nucleus\":\"HMBC\",\"shift\":\"4.093, 32.9\"},{\"atoms\":\"THF H2 -> C5\",\"atom_numbers\":[8,6],\"nucleus\":\"HMBC\",\"shift\":\"3.969, 68.6\"},{\"atoms\":\"benzamide H4 / H2 (F1 blended with bis-product)\",\"atom_numbers\":[12,24],\"nucleus\":\"COSY\",\"shift\":\"7.967, 8.449\"},{\"atoms\":\"benzamide H6 / H2\",\"atom_numbers\":[10,24],\"nucleus\":\"COSY\",\"shift\":\"7.755, 8.456\"},{\"atoms\":\"benzamide H4 / H5\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"7.962, 7.495\"},{\"atoms\":\"benzamide H5 / H4\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"7.508, 7.950\"},{\"atoms\":\"benzamide H6 / H5\",\"atom_numbers\":[10,11],\"nucleus\":\"COSY\",\"shift\":\"7.756, 7.482\"},{\"atoms\":\"indazole H7 / H6\",\"atom_numbers\":[21,20],\"nucleus\":\"COSY\",\"shift\":\"7.722, 7.127\"},{\"atoms\":\"indazole H6 / H7\",\"atom_numbers\":[20,21],\"nucleus\":\"COSY\",\"shift\":\"7.119, 7.722\"},{\"atoms\":\"indazole H6 / H4 (weak, 4J)\",\"atom_numbers\":[20,17],\"nucleus\":\"COSY\",\"shift\":\"7.118, 7.393\"},{\"atoms\":\"THF H3 / H2\",\"atom_numbers\":[4,8],\"nucleus\":\"COSY\",\"shift\":\"4.400, 3.968\"},{\"atoms\":\"THF H2 / H3\",\"atom_numbers\":[8,4],\"nucleus\":\"COSY\",\"shift\":\"3.968, 4.395\"},{\"atoms\":\"THF H3 / H4\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"4.400, 2.020\"},{\"atoms\":\"THF H5 / H4\",\"atom_numbers\":[6,5],\"nucleus\":\"COSY\",\"shift\":\"4.092, 2.019\"}]},{\"name\":\"3-[[1-[3-(tetrahydrofuran-3-ylcarbamoyl)phenyl]-1H-indazol-5-yl]oxy]-N-(tetrahydrofuran-3-yl)benzamide (N1,O-bis-arylated by-product)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1cccc(Oc2ccc3c(cnn3-c3cccc(C(=O)N[C@@H]4CCOC4)c3)c2)c1\",\"role\":\"by-product (over-arylation)\",\"amount\":0.15,\"amount_basis\":\"fitted 1H areas: isolated indazole H3 8.184 / H4 7.665 / O-aryl H4 7.245 give 0.15; mean of all 12 aromatic H 0.154; the two THF rings give 0.12-0.13 each\",\"confidence\":\"probable\",\"reason\":\"Third indazole set of N1-aryl type (H3 8.18/C3 135.3, H7 7.795/C7 111.5) with C4/C6 and H4/H6 shifted downfield (107.4/119.2; 7.66/7.43) and no OH; an extra 3-aryloxybenzamide ring (H 7.54, 7.54, 7.40, 7.245; C-O 155.7 and C=O 164.9 by HMBC); a further N-aryl benzamide ring (8.463, 7.971, 7.861, 7.622) and two extra THF rings, all in 1:1 ratio at 0.15, plus two NH. No HMBC bridges the rings, so the connectivity rests on intensities and shift analogy with the product.\",\"forms_by\":\"second coupling (C-O arylation of the phenol) of the N1 product with another aryl bromide\",\"assignments\":[{\"atoms\":\"N-aryl benzamide H2, t, buried in the 8.46 multiplet (from line fit)\",\"atom_numbers\":[36],\"nucleus\":\"1H\",\"shift\":\"8.463\"},{\"atoms\":\"indazole H3, s\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"8.184\"},{\"atoms\":\"N-aryl benzamide H4 (ortho to N), ddd\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"7.971\"},{\"atoms\":\"N-aryl benzamide H6 (ortho to C=O), ddd, under product H6 (from line fit)\",\"atom_numbers\":[26],\"nucleus\":\"1H\",\"shift\":\"7.861\"},{\"atoms\":\"indazole H7, d J 7.8 (shoulder on product H7)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"7.795\"},{\"atoms\":\"indazole H4, d J 1.5\",\"atom_numbers\":[37],\"nucleus\":\"1H\",\"shift\":\"7.665\"},{\"atoms\":\"N-aryl benzamide H5, t J 7.8\",\"atom_numbers\":[25],\"nucleus\":\"1H\",\"shift\":\"7.622\"},{\"atoms\":\"O-aryl benzamide H6 (ortho to C=O), ddd\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.540\"},{\"atoms\":\"O-aryl benzamide H2 (between O and C=O), t J 1.5\",\"atom_numbers\":[38],\"nucleus\":\"1H\",\"shift\":\"7.538\"},{\"atoms\":\"indazole H6, dd J 7.8/1.5\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.427\"},{\"atoms\":\"O-aryl benzamide H5, t J 7.8\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.400\"},{\"atoms\":\"O-aryl benzamide H4 (ortho to O), ddd\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.245\"},{\"atoms\":\"amide NH, br s (tentative, by area; the two NH are interchangeable)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"6.60\"},{\"atoms\":\"amide NH, br s (tentative; interchangeable with 6.60)\",\"atom_numbers\":[30],\"nucleus\":\"1H\",\"shift\":\"6.54\"},{\"atoms\":\"THF H3 of the O-aryl benzamide arm, quint under product H3 (line fit; ring pairing by analogy)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"4.257\"},{\"atoms\":\"THF H3 of the N-aryl benzamide arm, quint under product H3 (line fit)\",\"atom_numbers\":[31],\"nucleus\":\"1H\",\"shift\":\"4.275\"},{\"atoms\":\"THF H5 (OCH2CH2), t J 7.0 (which arm: not determined)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"3.883\"},{\"atoms\":\"THF H5 of the other arm, t under the product d (line fit)\",\"atom_numbers\":[33],\"nucleus\":\"1H\",\"shift\":\"3.894\"},{\"atoms\":\"THF H2 (OCH2CH), d J 7.0 (interchangeable with 3.843)\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"3.857\"},{\"atoms\":\"THF H2 of the other arm, d J 7.0\",\"atom_numbers\":[35],\"nucleus\":\"1H\",\"shift\":\"3.843\"},{\"atoms\":\"THF H4 (CH2), q J 7.0\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"1.963\"},{\"atoms\":\"indazole C3\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"135.30\"},{\"atoms\":\"O-aryl benzamide C5\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"129.08\"},{\"atoms\":\"N-aryl benzamide C4\",\"atom_numbers\":[24],\"nucleus\":\"13C\",\"shift\":\"126.34\"},{\"atoms\":\"O-aryl benzamide C6\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"121.15\"},{\"atoms\":\"O-aryl benzamide C4\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"120.77\"},{\"atoms\":\"indazole C6\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"119.16\"},{\"atoms\":\"O-aryl benzamide C2\",\"atom_numbers\":[38],\"nucleus\":\"13C\",\"shift\":\"116.63\"},{\"atoms\":\"indazole C7\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"111.51\"},{\"atoms\":\"indazole C4\",\"atom_numbers\":[37],\"nucleus\":\"13C\",\"shift\":\"107.42\"},{\"atoms\":\"THF C2 of both arms (one line; HSQC from both doublets)\",\"atom_numbers\":[8,35],\"nucleus\":\"13C\",\"shift\":\"73.19\"},{\"atoms\":\"THF C5 (other arm overlapped at 68.3-68.45)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"68.31\"},{\"atoms\":\"THF C3 (51.57/51.42 pair interchangeable between arms)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"51.57\"},{\"atoms\":\"THF C3 of the other arm\",\"atom_numbers\":[31],\"nucleus\":\"13C\",\"shift\":\"51.42\"},{\"atoms\":\"THF C4 (arm with the 1.963 q)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"31.68\"},{\"atoms\":\"indazole C3-H\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"8.183, 135.32\"},{\"atoms\":\"N-aryl benzamide C4-H\",\"atom_numbers\":[24,24],\"nucleus\":\"HSQC\",\"shift\":\"7.969, 126.33\"},{\"atoms\":\"indazole C4-H\",\"atom_numbers\":[37,37],\"nucleus\":\"HSQC\",\"shift\":\"7.663, 107.44\"},{\"atoms\":\"O-aryl benzamide C6-H\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.540, 121.14\"},{\"atoms\":\"O-aryl benzamide C2-H\",\"atom_numbers\":[38,38],\"nucleus\":\"HSQC\",\"shift\":\"7.537, 116.62\"},{\"atoms\":\"indazole C6-H\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.426, 119.14\"},{\"atoms\":\"O-aryl benzamide C5-H\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.398, 129.15\"},{\"atoms\":\"O-aryl benzamide C4-H\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.244, 120.75\"},{\"atoms\":\"THF C5-H2, both arms merged\",\"atom_numbers\":[6,6,33,33],\"nucleus\":\"HSQC\",\"shift\":\"3.887, 68.39\"},{\"atoms\":\"THF C2-H2, both arms merged\",\"atom_numbers\":[8,8,35,35],\"nucleus\":\"HSQC\",\"shift\":\"3.850, 73.20\"},{\"atoms\":\"THF C4-H2\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"1.963, 31.92\"},{\"atoms\":\"indazole H3 -> C3a\",\"atom_numbers\":[20,19],\"nucleus\":\"HMBC\",\"shift\":\"8.182, 124.8\"},{\"atoms\":\"indazole H3 -> C4\",\"atom_numbers\":[20,37],\"nucleus\":\"HMBC\",\"shift\":\"8.184, 107.4\"},{\"atoms\":\"N-aryl benzamide H4 -> C3 (C-N)\",\"atom_numbers\":[24,23],\"nucleus\":\"HMBC\",\"shift\":\"7.971, 139.9\"},{\"atoms\":\"N-aryl benzamide H4 -> C2\",\"atom_numbers\":[24,36],\"nucleus\":\"HMBC\",\"shift\":\"7.973, 122.6\"},{\"atoms\":\"indazole H7 -> C7a\",\"atom_numbers\":[17,18],\"nucleus\":\"HMBC\",\"shift\":\"7.800, 136.4\"},{\"atoms\":\"indazole H7 -> C6\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"7.798, 120.0\"},{\"atoms\":\"indazole H4 -> C7a (C3 not excluded)\",\"atom_numbers\":[37,18],\"nucleus\":\"HMBC\",\"shift\":\"7.671, 136.3\"},{\"atoms\":\"O-aryl benzamide H6 -> C=O\",\"atom_numbers\":[10,2],\"nucleus\":\"HMBC\",\"shift\":\"7.537, 164.9\"},{\"atoms\":\"O-aryl benzamide H6 -> C5\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.538, 129.2\"},{\"atoms\":\"O-aryl benzamide H2 -> C4\",\"atom_numbers\":[38,12],\"nucleus\":\"HMBC\",\"shift\":\"7.536, 120.7\"},{\"atoms\":\"O-aryl benzamide H6 -> C2\",\"atom_numbers\":[10,38],\"nucleus\":\"HMBC\",\"shift\":\"7.539, 116.8\"},{\"atoms\":\"indazole H6 -> C4\",\"atom_numbers\":[16,37],\"nucleus\":\"HMBC\",\"shift\":\"7.425, 107.3\"},{\"atoms\":\"O-aryl benzamide H5 -> C4 and C6 (unresolved)\",\"atom_numbers\":[11,12,11,10],\"nucleus\":\"HMBC\",\"shift\":\"7.400, 120.9\"},{\"atoms\":\"O-aryl benzamide H4 -> C3 (C-O)\",\"atom_numbers\":[12,13],\"nucleus\":\"HMBC\",\"shift\":\"7.244, 155.7\"},{\"atoms\":\"O-aryl benzamide H4 -> C5\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"7.245, 129.1\"},{\"atoms\":\"O-aryl benzamide H4 -> C2\",\"atom_numbers\":[12,38],\"nucleus\":\"HMBC\",\"shift\":\"7.247, 116.7\"},{\"atoms\":\"THF H5 -> C2\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"3.881, 73.4\"},{\"atoms\":\"THF H5 -> C3\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"3.884, 51.5\"},{\"atoms\":\"THF H2 -> C3\",\"atom_numbers\":[8,4],\"nucleus\":\"HMBC\",\"shift\":\"3.852, 51.7\"},{\"atoms\":\"THF H2 -> C4\",\"atom_numbers\":[8,5],\"nucleus\":\"HMBC\",\"shift\":\"3.849, 32.2\"},{\"atoms\":\"THF H4 -> C2\",\"atom_numbers\":[5,8],\"nucleus\":\"HMBC\",\"shift\":\"1.961, 73.4\"},{\"atoms\":\"THF H4 -> C3\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"1.960, 51.7\"},{\"atoms\":\"THF H4 -> C5\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"1.973, 68.5\"},{\"atoms\":\"indazole H6 / H7\",\"atom_numbers\":[16,17],\"nucleus\":\"COSY\",\"shift\":\"7.427, 7.817\"},{\"atoms\":\"THF H2 / H3 (arm not determined)\",\"atom_numbers\":[35,31],\"nucleus\":\"COSY\",\"shift\":\"3.841, 4.256\"},{\"atoms\":\"THF H4 / H3\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"1.957, 4.250\"},{\"atoms\":\"THF H4 / H5\",\"atom_numbers\":[5,6],\"nucleus\":\"COSY\",\"shift\":\"1.961, 3.900\"},{\"atoms\":\"THF H5 / H4, both arms merged\",\"atom_numbers\":[6,5,33,32],\"nucleus\":\"COSY\",\"shift\":\"3.887, 2.000\"}]},{\"name\":\"3-bromo-N-(tetrahydrofuran-3-yl)benzamide (unreacted aryl bromide)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1cccc(Br)c1\",\"role\":\"starting material\",\"amount\":0.11,\"amount_basis\":\"fitted 1H areas: aromatic H2/H4/H5/H6 mean 0.106; THF CH, OCH2, CH2 signals (4.476, 4.200, 4.177, 2.162) 0.12\",\"confidence\":\"certain\",\"reason\":\"Four-proton 1,3-disubstituted pattern (8.067 t, 7.760, 7.597, 7.346 t) with C-Br at 123.0 and CH carbons 133.9/130.1/129.7/125.7, own THF set and own C=O (165.6) reached in HMBC from both aryl H2 and THF CH; no indazole partner.\",\"forms_by\":\"unconverted starting material\",\"assignments\":[{\"atoms\":\"aryl H2 (between Br and C=O), t J 1.5\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"8.067\"},{\"atoms\":\"aryl H6 (ortho to C=O), ddd, overlapped with N2-isomer H6\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.760\"},{\"atoms\":\"aryl H4 (ortho to Br), ddd, under the product H5 triplet\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.597\"},{\"atoms\":\"aryl H5, t J 7.8\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.346\"},{\"atoms\":\"THF H3 (CH-N), quint J 7.0\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"4.476\"},{\"atoms\":\"THF H5 (OCH2CH2), t J 7.0\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.200\"},{\"atoms\":\"THF H2 (OCH2CH), d J 7.0\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"4.177\"},{\"atoms\":\"THF H4 (CH2), q J 7.0\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"2.162\"},{\"atoms\":\"amide C=O, weak (3.8 sigma), HMBC-confirmed\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"165.58\"},{\"atoms\":\"aryl C1, weak (3.7 sigma), tentative\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"136.37\"},{\"atoms\":\"aryl C4\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"133.89\"},{\"atoms\":\"aryl C5\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"130.05\"},{\"atoms\":\"aryl C2\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"129.71\"},{\"atoms\":\"aryl C6\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"125.66\"},{\"atoms\":\"aryl C3 (C-Br)\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"123.00\"},{\"atoms\":\"THF C2\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"73.30\"},{\"atoms\":\"THF C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"68.45\"},{\"atoms\":\"THF C3\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"51.14\"},{\"atoms\":\"THF C4\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"33.35\"},{\"atoms\":\"aryl C2-H\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"8.066, 129.76\"},{\"atoms\":\"aryl C4-H\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.597, 133.91\"},{\"atoms\":\"aryl C5-H\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.345, 130.03\"},{\"atoms\":\"THF C3-H\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"4.474, 51.13\"},{\"atoms\":\"THF C5-H2\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.198, 68.48\"},{\"atoms\":\"THF C2-H2\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"4.175, 73.32\"},{\"atoms\":\"THF C4-H2\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"2.160, 33.41\"},{\"atoms\":\"aryl H2 -> C=O\",\"atom_numbers\":[15,2],\"nucleus\":\"HMBC\",\"shift\":\"8.067, 165.6\"},{\"atoms\":\"aryl H5 -> C1 (weak)\",\"atom_numbers\":[11,9],\"nucleus\":\"HMBC\",\"shift\":\"7.347, 137.7\"},{\"atoms\":\"aryl H5 -> C3 (C-Br; weak, F1 low by ~1.4 ppm)\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.347, 121.6\"},{\"atoms\":\"THF H3 -> C=O\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"4.474, 165.7\"},{\"atoms\":\"THF H3 -> C4\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"4.477, 33.3\"},{\"atoms\":\"THF H5 -> C2\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"4.201, 73.2\"},{\"atoms\":\"THF H5 -> C3\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"4.200, 51.1\"},{\"atoms\":\"THF H2 -> C5\",\"atom_numbers\":[8,6],\"nucleus\":\"HMBC\",\"shift\":\"4.177, 68.4\"},{\"atoms\":\"THF H2 -> C4\",\"atom_numbers\":[8,5],\"nucleus\":\"HMBC\",\"shift\":\"4.179, 33.3\"},{\"atoms\":\"THF H4 -> C2\",\"atom_numbers\":[5,8],\"nucleus\":\"HMBC\",\"shift\":\"2.162, 73.3\"},{\"atoms\":\"THF H4 -> C5\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"2.161, 68.6\"},{\"atoms\":\"THF H4 -> C3\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"2.161, 51.2\"},{\"atoms\":\"aryl H5 / H4\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"7.347, 7.602\"},{\"atoms\":\"THF H3 / H2\",\"atom_numbers\":[4,8],\"nucleus\":\"COSY\",\"shift\":\"4.475, 4.185\"},{\"atoms\":\"THF H2 / H3\",\"atom_numbers\":[8,4],\"nucleus\":\"COSY\",\"shift\":\"4.177, 4.469\"},{\"atoms\":\"THF H3 / H4\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"4.474, 2.156\"},{\"atoms\":\"THF H4 / H3\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"2.161, 4.471\"},{\"atoms\":\"THF H5 / H4\",\"atom_numbers\":[6,5],\"nucleus\":\"COSY\",\"shift\":\"4.199, 2.153\"},{\"atoms\":\"THF H4 / H5\",\"atom_numbers\":[5,6],\"nucleus\":\"COSY\",\"shift\":\"2.161, 4.202\"}]},{\"name\":\"water\",\"smiles\":\"O\",\"role\":\"adventitious water in CDCl3\",\"amount\":0.15,\"amount_basis\":\"1.560 ppm singlet, area 2.17 for 2 H vs 7.04 per product H\",\"confidence\":\"certain\",\"reason\":\"sharp singlet at the CDCl3 water position\",\"forms_by\":\"moisture\",\"assignments\":[{\"atoms\":\"H2O\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.560\"}]},{\"name\":\"chloroform (residual CHCl3 of the CDCl3 solvent)\",\"smiles\":\"ClC(Cl)Cl\",\"role\":\"NMR solvent\",\"amount\":0.09,\"amount_basis\":\"7.260 ppm singlet, fitted area 0.61 vs 7.04 per product H (CHCl3 only; CDCl3 itself not quantified)\",\"confidence\":\"certain\",\"reason\":\"7.260 singlet, 13C 1:1:1 triplet at 77.16\",\"forms_by\":\"solvent\",\"assignments\":[{\"atoms\":\"CHCl3\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"7.260\"},{\"atoms\":\"CDCl3 triplet (77.41/77.16/76.90)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"77.16\"},{\"atoms\":\"CHCl3\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"7.259, 77.18\"}]},{\"name\":\"tetramethylsilane\",\"smiles\":\"C[Si](C)(C)C\",\"role\":\"shift reference\",\"amount\":0.013,\"amount_basis\":\"0.000 ppm singlet, area 1.08 for 12 H\",\"confidence\":\"certain\",\"reason\":\"singlet at 0.000 ppm\",\"forms_by\":\"added reference\",\"assignments\":[{\"atoms\":\"Si(CH3)4\",\"atom_numbers\":[1,3,4,5],\"nucleus\":\"1H\",\"shift\":\"0.000\"}]}],\"sets\":[],\"unknowns\":[],\"absent\":[{\"name\":\"5-hydroxy-1H-indazole (coupling partner)\",\"smiles\":\"Oc1ccc2[nH]ncc2c1\",\"at_most\":0.03,\"amount_basis\":\"no fifth indazole H3 singlet / spin system; aromatic fit residuals <= 4 % of one product proton; no unassigned 13C line above 5 sigma\"},{\"name\":\"N-(tetrahydrofuran-3-yl)benzamide (hydrodehalogenation)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1ccccc1\",\"at_most\":0.03,\"amount_basis\":\"no additional THF set (all five rings assigned) and no 2H/2H/1H phenyl pattern beyond fit residuals\"},{\"name\":\"3-(1H-indazol-5-yloxy)-N-(tetrahydrofuran-3-yl)benzamide (O-aryl only)\",\"smiles\":\"O=C(N[C@@H]1CCOC1)c1cccc(Oc2ccc3[nH]ncc3c2)c1\",\"at_most\":0.03,\"amount_basis\":\"the only aryloxy-benzamide ring present is accompanied 1:1 by an N-aryl ring and an N1-aryl-type indazole; no further set\"},{\"name\":\"dibenzylideneacetone (from Pd(dba)2)\",\"smiles\":\"O=C(/C=C/c1ccccc1)/C=C/c1ccccc1\",\"at_most\":0.005,\"amount_basis\":\"no 16 Hz vinyl doublets; 6.9-7.1 ppm empty above 4 sigma\"},{\"name\":\"tBuXPhos-type biaryl phosphine ligand (or its oxide)\",\"smiles\":\"CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1\",\"at_most\":0.002,\"amount_basis\":\"no tert-butyl / isopropyl signals: 0.3-1.5 ppm empty above 4 sigma apart from water\"},{\"name\":\"3-methyltetrahydrofuran (reaction solvent)\",\"smiles\":\"CC1CCOC1\",\"at_most\":0.003,\"amount_basis\":\"no CH3 doublet near 1.05 ppm above 4 sigma\"}]}\n```",
+ "report": {
+  "unit": "N1-arylated product 3-(5-hydroxy-1H-indazol-1-yl)-N-(tetrahydrofuran-3-yl)benzamide = 1.0 (mol/mol)",
+  "mass_balance": "Unit: N1-arylated product = 1.00 (mean of its eight aromatic 1H multiplets from a line-shape fit of the 500 MHz 1H spectrum, d1 10 s). Found, mol per mol product: N1 product 1.00; N2-aryl regioisomer 0.26 (0.25-0.28); N1,O-bis-arylated by-product 0.15 (0.12-0.16); unreacted aryl bromide 0.11 (0.10-0.12). Aryl-bromide balance (1.67 aryl units in total): 60 % in the desired product, 16 % in the N2 isomer, 18 % in the bis-arylated by-product (2 aryl each), 7 % still starting bromide, i.e. about 93 % conversion and N1:N2 about 4:1. Mole fractions of the four organics: 66 / 17 / 10 / 7 %. Every aromatic and THF 1H signal is accounted for by these four species (fit residuals <= 4 % of one product proton); no free 5-hydroxyindazole, dba, phosphine ligand, 3-methyl-THF or hydrodehalogenated amide is visible. Also present: water 0.15, residual CHCl3 0.09, TMS 0.013. Six broad exchangeable signals (6.60, 6.54, 6.09, 5.87, 5.70, 5.35 ppm; total 21.8 vs 20.6 H-units expected) were distributed by area only. 13C is not quantitative (zgpg30, 256 scans, S/N about 45 on product CH). HSQC/HMBC F1 digital resolution is about 0.2 ppm per point after zero-filling (true resolution about 1.6-1.8 ppm), COSY F1 about 0.1 ppm, so 2D carbon/F1 coordinates are good to roughly +/-0.3 ppm (HMBC +/-0.7) and +/-0.03 ppm. No 19F, 31P or chromatographic data were supplied, so none are assigned. Atom numbers were checked with an in-house SMILES-order parser because RDKit was not available in the sandbox.\nNot assigned: (product) COSY H4/H6 of the indazole (4J, not resolved from the diagonal) and HMBC THF H2->C3 (not found); NH and OH of all species have no 2D correlation, labels are by expectation and area. (N2 isomer) HSQC of indazole H4/C4 (7.427/104.15) is not resolved from the product cross-peak at 7.415/105.6; THF H4/C4 HSQC and COSY F2 traces are under the product signal at 2.02; HMBC from benzamide H2 (8.461) and H4->C6 are overlapped by product/bis signals; four quaternary 13C lines are only 3.5-4.6 sigma. (aryl bromide) NH not located (area suggests it lies under the 5.70 signal); HSQC of H6 (7.760) and aromatic COSY other than H5/H4 are overlapped by the N2 isomer and product; C=O and C1 13C lines are 3.7-3.8 sigma. (bis-arylated by-product) 13C lines of N-aryl benzamide C1, C2, C3, C5, C6 and its C=O, of the second THF C4/C5, are hidden under product lines; indazole C5, C3a, C7a and O-aryl benzamide C1, C3, C=O are below the 13C noise (C3a 124.8, C7a 136.3, C3' 155.7 and C=O 164.9 are seen only in HMBC); 1H of the second THF CH2 (about 2.02) is under the product q; HSQC/COSY of N-aryl H2, H5, H6 and indazole H7 are overlapped by the product; which THF ring and which NH belongs to which benzamide arm is not determined. (TMS) 13C line below noise.",
+  "compounds": [
+   {
+    "name": "3-(5-hydroxy-1H-indazol-1-yl)-N-(tetrahydrofuran-3-yl)benzamide (desired N1-arylation product)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; mean fitted area of the 8 aromatic 1H multiplets (7.04 +/- 0.13 area units per H; THF signals give 6.9-7.2)",
+    "confidence": "certain",
+    "reason": "Dominant species. Complete spin systems in COSY; indazole H3 8.08/C3 135.6 and C7 111.4, C7a 134.6 are those of an N1-substituted indazole; H3 shows HMBC only to C3a/C4/C7a and none to the aryl C-N carbon; C5-OH at 152.3 with a free OH; benzamide H2/H6 -> C=O 166.9, THF CH -> same C=O.",
+    "forms_by": "Pd/tBuXPhos-type C-N coupling of the aryl bromide at indazole N1",
+    "assignments": [
+     {
+      "atoms": "benzamide H2 (between C-N and C-C=O), t J 1.5",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "8.468"
+     },
+     {
+      "atoms": "indazole H3, s",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "8.082"
+     },
+     {
+      "atoms": "benzamide H4 (ortho to N), ddd J 7.8/1.5/1.5",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.893"
+     },
+     {
+      "atoms": "benzamide H6 (ortho to C=O), ddd J 7.8/1.5/1.5",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.869"
+     },
+     {
+      "atoms": "indazole H7, d J 7.8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.790"
+     },
+     {
+      "atoms": "benzamide H5, t J 7.8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.597"
+     },
+     {
+      "atoms": "indazole H4, d J 1.5",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.416"
+     },
+     {
+      "atoms": "indazole H6, dd J 7.8/1.5",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.205"
+     },
+     {
+      "atoms": "amide NH, br s (NH vs OH label by expectation only, no 2D support)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "6.093"
+     },
+     {
+      "atoms": "phenol OH, br s (NH vs OH label by expectation only)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "5.698"
+     },
+     {
+      "atoms": "THF H3 (CH-N), quint J 7.0",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.272"
+     },
+     {
+      "atoms": "THF H5 (OCH2CH2), t J 7.0",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.959"
+     },
+     {
+      "atoms": "THF H2 (OCH2CH), d J 7.0",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "3.898"
+     },
+     {
+      "atoms": "THF H4 (CH2), q J 7.0",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.020"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "166.90"
+     },
+     {
+      "atoms": "indazole C5 (C-OH)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "152.33"
+     },
+     {
+      "atoms": "benzamide C3 (C-N)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "139.89"
+     },
+     {
+      "atoms": "benzamide C1 (C-C=O)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "135.74"
+     },
+     {
+      "atoms": "indazole C3",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "135.59"
+     },
+     {
+      "atoms": "indazole C7a",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "134.58"
+     },
+     {
+      "atoms": "benzamide C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "129.42"
+     },
+     {
+      "atoms": "benzamide C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "125.95"
+     },
+     {
+      "atoms": "benzamide C4",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "125.43"
+     },
+     {
+      "atoms": "indazole C3a",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "125.17"
+     },
+     {
+      "atoms": "benzamide C2",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "121.80"
+     },
+     {
+      "atoms": "indazole C6",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "116.46"
+     },
+     {
+      "atoms": "indazole C7",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "111.36"
+     },
+     {
+      "atoms": "indazole C4",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "105.61"
+     },
+     {
+      "atoms": "THF C2",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "73.04"
+     },
+     {
+      "atoms": "THF C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "67.93"
+     },
+     {
+      "atoms": "THF C3 (CH-N)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "52.54"
+     },
+     {
+      "atoms": "THF C4",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "32.45"
+     },
+     {
+      "atoms": "benzamide C2-H",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.466, 121.86"
+     },
+     {
+      "atoms": "indazole C3-H",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.081, 135.60"
+     },
+     {
+      "atoms": "benzamide C4-H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.890, 125.47"
+     },
+     {
+      "atoms": "benzamide C6-H",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.868, 125.87"
+     },
+     {
+      "atoms": "indazole C7-H",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.790, 111.38"
+     },
+     {
+      "atoms": "benzamide C5-H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.596, 129.42"
+     },
+     {
+      "atoms": "indazole C4-H",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.415, 105.57"
+     },
+     {
+      "atoms": "indazole C6-H",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.204, 116.46"
+     },
+     {
+      "atoms": "THF C3-H (CH, positive)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.270, 52.44"
+     },
+     {
+      "atoms": "THF C5-H2 (CH2, negative)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.958, 67.93"
+     },
+     {
+      "atoms": "THF C2-H2 (negative)",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.897, 73.04"
+     },
+     {
+      "atoms": "THF C4-H2 (negative)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.019, 32.48"
+     },
+     {
+      "atoms": "benzamide H2 -> C=O",
+      "atom_numbers": [
+       24,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.469, 167.0"
+     },
+     {
+      "atoms": "benzamide H2 -> C3 (C-N)",
+      "atom_numbers": [
+       24,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.469, 139.5"
+     },
+     {
+      "atoms": "benzamide H2 -> C1",
+      "atom_numbers": [
+       24,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.467, 135.8"
+     },
+     {
+      "atoms": "benzamide H2 -> C4 and C6 (not resolved in F1)",
+      "atom_numbers": [
+       24,
+       12,
+       24,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.467, 125.6"
+     },
+     {
+      "atoms": "indazole H3 -> C7a",
+      "atom_numbers": [
+       16,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.082, 134.5"
+     },
+     {
+      "atoms": "indazole H3 -> C3a",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.083, 125.1"
+     },
+     {
+      "atoms": "indazole H3 -> C4",
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.082, 105.6"
+     },
+     {
+      "atoms": "benzamide H4 -> C3 (C-N)",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.893, 139.9"
+     },
+     {
+      "atoms": "benzamide H4 -> C6",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.894, 126.4"
+     },
+     {
+      "atoms": "benzamide H4 -> C2",
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 121.9"
+     },
+     {
+      "atoms": "benzamide H6 -> C=O",
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.869, 167.0"
+     },
+     {
+      "atoms": "benzamide H6 -> C1",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.868, 135.7"
+     },
+     {
+      "atoms": "benzamide H6 -> C5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.864, 129.4"
+     },
+     {
+      "atoms": "benzamide H6 -> C2",
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.866, 121.9"
+     },
+     {
+      "atoms": "indazole H7 -> C5",
+      "atom_numbers": [
+       22,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.790, 152.5"
+     },
+     {
+      "atoms": "indazole H7 -> C3a",
+      "atom_numbers": [
+       22,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.794, 125.0"
+     },
+     {
+      "atoms": "indazole H7 -> C6",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.790, 116.4"
+     },
+     {
+      "atoms": "benzamide H5 -> C3 (C-N), shoulder",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.596, 139.6"
+     },
+     {
+      "atoms": "benzamide H5 -> C1",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.597, 135.7"
+     },
+     {
+      "atoms": "benzamide H5 -> C4 and C6 (not resolved)",
+      "atom_numbers": [
+       11,
+       12,
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.597, 125.5"
+     },
+     {
+      "atoms": "indazole H4 -> C5",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.416, 152.2"
+     },
+     {
+      "atoms": "indazole H4 -> C3 (C7a not excluded at this F1 resolution)",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.417, 135.7"
+     },
+     {
+      "atoms": "indazole H4 -> C3a",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.412, 125.2"
+     },
+     {
+      "atoms": "indazole H4 -> C6",
+      "atom_numbers": [
+       18,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.417, 116.5"
+     },
+     {
+      "atoms": "indazole H6 -> C7a",
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.204, 134.6"
+     },
+     {
+      "atoms": "indazole H6 -> C7",
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.205, 111.3"
+     },
+     {
+      "atoms": "indazole H6 -> C4",
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.204, 105.7"
+     },
+     {
+      "atoms": "THF H3 -> C=O",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.271, 167.0"
+     },
+     {
+      "atoms": "THF H3 -> C2",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.273, 73.0"
+     },
+     {
+      "atoms": "THF H3 -> C5",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.272, 68.0"
+     },
+     {
+      "atoms": "THF H3 -> C4",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.271, 32.4"
+     },
+     {
+      "atoms": "THF H5 -> C2",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.959, 73.0"
+     },
+     {
+      "atoms": "THF H5 -> C3",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.958, 52.5"
+     },
+     {
+      "atoms": "THF H5 -> C4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.961, 32.5"
+     },
+     {
+      "atoms": "THF H2 -> C5",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.898, 67.9"
+     },
+     {
+      "atoms": "THF H2 -> C4",
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.897, 32.4"
+     },
+     {
+      "atoms": "THF H4 -> C2",
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.020, 73.0"
+     },
+     {
+      "atoms": "THF H4 -> C5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.020, 68.2"
+     },
+     {
+      "atoms": "THF H4 -> C3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.020, 52.4"
+     },
+     {
+      "atoms": "benzamide H2 / H4 and H6 (one unresolved F1 maximum)",
+      "atom_numbers": [
+       24,
+       12,
+       24,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "8.468, 7.886"
+     },
+     {
+      "atoms": "benzamide H4 / H2",
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.894, 8.468"
+     },
+     {
+      "atoms": "benzamide H6 / H2",
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.862, 8.462"
+     },
+     {
+      "atoms": "benzamide H4 / H5",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.895, 7.606"
+     },
+     {
+      "atoms": "benzamide H6 / H5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.865, 7.606"
+     },
+     {
+      "atoms": "benzamide H5 / H4 and H6 (unresolved in F1)",
+      "atom_numbers": [
+       11,
+       12,
+       11,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "7.597, 7.880"
+     },
+     {
+      "atoms": "indazole H7 / H6",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "7.790, 7.208"
+     },
+     {
+      "atoms": "indazole H6 / H7",
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "nucleus": "COSY",
+      "shift": "7.205, 7.789"
+     },
+     {
+      "atoms": "THF H3 / H2",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "4.270, 3.895"
+     },
+     {
+      "atoms": "THF H2 / H3",
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.899, 4.267"
+     },
+     {
+      "atoms": "THF H3 / H4",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.271, 2.017"
+     },
+     {
+      "atoms": "THF H4 / H3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "2.020, 4.251"
+     },
+     {
+      "atoms": "THF H5 / H4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "3.959, 2.020"
+     },
+     {
+      "atoms": "THF H4 / H5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.020, 3.956"
+     }
+    ]
+   },
+   {
+    "name": "3-(5-hydroxy-2H-indazol-2-yl)-N-(tetrahydrofuran-3-yl)benzamide (N2-aryl regioisomer)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+    "role": "by-product (regioisomer)",
+    "amount": 0.26,
+    "amount_basis": "mean fitted area of its 8 aromatic 1H multiplets (1.82/7.04 = 0.258; isolated H3 singlet 8.241 gives 0.265, THF CH/OCH2 give 0.27-0.28)",
+    "confidence": "certain",
+    "reason": "Second full set of indazole + 1,3-disubstituted benzamide + THF signals with 2 exchangeable H. H3 8.24 on C3 124.7, C7a 145.5 and C7 119.7 are the 2H-indazole pattern, and H3 shows a three-bond HMBC to the aryl C-N carbon (141.3), which is only possible when the aryl sits on N2. C5 154.5 still carries OH.",
+    "forms_by": "same C-N coupling at indazole N2",
+    "assignments": [
+     {
+      "atoms": "benzamide H2, t J 1.5 (shoulder on the product H2)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "8.461"
+     },
+     {
+      "atoms": "indazole H3, s",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.241"
+     },
+     {
+      "atoms": "benzamide H4 (ortho to N), ddd J 7.8/1.5/1.5",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.964"
+     },
+     {
+      "atoms": "benzamide H6 (ortho to C=O), ddd",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.756"
+     },
+     {
+      "atoms": "indazole H7, d J 7.8",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.723"
+     },
+     {
+      "atoms": "benzamide H5, t J 7.8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.507"
+     },
+     {
+      "atoms": "indazole H4, d J 1.5",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.427"
+     },
+     {
+      "atoms": "indazole H6, dd J 7.8/1.5",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.120"
+     },
+     {
+      "atoms": "amide NH, br s (tentative: matched by area only)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "5.870"
+     },
+     {
+      "atoms": "phenol OH, br s (tentative: matched by area only)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "5.345"
+     },
+     {
+      "atoms": "THF H3 (CH-N), quint J 7.0",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.400"
+     },
+     {
+      "atoms": "THF H5 (OCH2CH2), t J 7.0",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.092"
+     },
+     {
+      "atoms": "THF H2 (OCH2CH), d J 7.0",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "3.968"
+     },
+     {
+      "atoms": "THF H4 (CH2), q, hidden under the product q at 2.02; position from line fit and COSY",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.03"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "167.35"
+     },
+     {
+      "atoms": "indazole C5 (C-OH), weak (4 sigma), confirmed by HMBC",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "154.46"
+     },
+     {
+      "atoms": "indazole C7a, weak (3.7 sigma), confirmed by HMBC",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "145.46"
+     },
+     {
+      "atoms": "benzamide C3 (C-N), weak (3.5 sigma), confirmed by HMBC",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "141.26"
+     },
+     {
+      "atoms": "benzamide C1, weak (4.6 sigma), confirmed by HMBC",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "135.90"
+     },
+     {
+      "atoms": "benzamide C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "129.37"
+     },
+     {
+      "atoms": "indazole C3 (pair 124.69/124.68 with benzamide C6 not distinguishable)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "124.69"
+     },
+     {
+      "atoms": "benzamide C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "124.68"
+     },
+     {
+      "atoms": "indazole C3a, weak (4.6 sigma), HMBC-supported",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "124.58"
+     },
+     {
+      "atoms": "benzamide C4",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "121.56"
+     },
+     {
+      "atoms": "indazole C7",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "119.66"
+     },
+     {
+      "atoms": "benzamide C2",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "118.66"
+     },
+     {
+      "atoms": "indazole C6",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "116.74"
+     },
+     {
+      "atoms": "indazole C4",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "104.15"
+     },
+     {
+      "atoms": "THF C2",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "72.97"
+     },
+     {
+      "atoms": "THF C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "68.59"
+     },
+     {
+      "atoms": "THF C3",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "52.17"
+     },
+     {
+      "atoms": "THF C4",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "32.78"
+     },
+     {
+      "atoms": "benzamide C2-H",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.459, 118.68"
+     },
+     {
+      "atoms": "indazole C3-H",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.240, 124.65"
+     },
+     {
+      "atoms": "benzamide C4-H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.962, 121.56"
+     },
+     {
+      "atoms": "benzamide C6-H (F1 pulled up by overlapping SM C6-H)",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.756, 124.94"
+     },
+     {
+      "atoms": "indazole C7-H",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.721, 119.66"
+     },
+     {
+      "atoms": "benzamide C5-H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.507, 129.35"
+     },
+     {
+      "atoms": "indazole C6-H",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.119, 116.72"
+     },
+     {
+      "atoms": "THF C3-H",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.399, 52.17"
+     },
+     {
+      "atoms": "THF C5-H2",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.091, 68.60"
+     },
+     {
+      "atoms": "THF C2-H2",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.967, 72.95"
+     },
+     {
+      "atoms": "indazole H3 -> benzamide C3 (C-N; three bonds through N2: proves N2-aryl)",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.241, 141.3"
+     },
+     {
+      "atoms": "indazole H3 -> C3a",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.240, 124.6"
+     },
+     {
+      "atoms": "indazole H3 -> C4",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.241, 104.2"
+     },
+     {
+      "atoms": "benzamide H4 -> C2",
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.963, 118.6"
+     },
+     {
+      "atoms": "benzamide H6 -> C=O",
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.757, 167.3"
+     },
+     {
+      "atoms": "benzamide H6 -> C1",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.755, 135.9"
+     },
+     {
+      "atoms": "benzamide H6 -> C5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.757, 129.6"
+     },
+     {
+      "atoms": "benzamide H6 -> C2",
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.755, 118.5"
+     },
+     {
+      "atoms": "indazole H7 -> C5",
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.723, 154.5"
+     },
+     {
+      "atoms": "indazole H7 -> C7a",
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.722, 145.6"
+     },
+     {
+      "atoms": "indazole H7 -> C3a",
+      "atom_numbers": [
+       21,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.721, 124.6"
+     },
+     {
+      "atoms": "benzamide H5 -> C3 (C-N)",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.509, 141.1"
+     },
+     {
+      "atoms": "benzamide H5 -> C1 (weak)",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.497, 136.2"
+     },
+     {
+      "atoms": "benzamide H5 -> C6",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.506, 124.5"
+     },
+     {
+      "atoms": "indazole H4 -> C7a",
+      "atom_numbers": [
+       17,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.427, 145.5"
+     },
+     {
+      "atoms": "indazole H6 -> C5",
+      "atom_numbers": [
+       20,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.119, 154.5"
+     },
+     {
+      "atoms": "indazole H6 -> C7a",
+      "atom_numbers": [
+       20,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.118, 145.3"
+     },
+     {
+      "atoms": "indazole H6 -> C4",
+      "atom_numbers": [
+       20,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.120, 104.2"
+     },
+     {
+      "atoms": "THF H3 -> C=O",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.400, 167.4"
+     },
+     {
+      "atoms": "THF H3 -> C2",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.401, 72.9"
+     },
+     {
+      "atoms": "THF H3 -> C5",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.400, 68.7"
+     },
+     {
+      "atoms": "THF H5 -> C2",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.092, 72.9"
+     },
+     {
+      "atoms": "THF H5 -> C4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.093, 32.9"
+     },
+     {
+      "atoms": "THF H2 -> C5",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.969, 68.6"
+     },
+     {
+      "atoms": "benzamide H4 / H2 (F1 blended with bis-product)",
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.967, 8.449"
+     },
+     {
+      "atoms": "benzamide H6 / H2",
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.755, 8.456"
+     },
+     {
+      "atoms": "benzamide H4 / H5",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.962, 7.495"
+     },
+     {
+      "atoms": "benzamide H5 / H4",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.508, 7.950"
+     },
+     {
+      "atoms": "benzamide H6 / H5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.756, 7.482"
+     },
+     {
+      "atoms": "indazole H7 / H6",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "7.722, 7.127"
+     },
+     {
+      "atoms": "indazole H6 / H7",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "7.119, 7.722"
+     },
+     {
+      "atoms": "indazole H6 / H4 (weak, 4J)",
+      "atom_numbers": [
+       20,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "7.118, 7.393"
+     },
+     {
+      "atoms": "THF H3 / H2",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "4.400, 3.968"
+     },
+     {
+      "atoms": "THF H2 / H3",
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.968, 4.395"
+     },
+     {
+      "atoms": "THF H3 / H4",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.400, 2.020"
+     },
+     {
+      "atoms": "THF H5 / H4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.092, 2.019"
+     }
+    ]
+   },
+   {
+    "name": "3-[[1-[3-(tetrahydrofuran-3-ylcarbamoyl)phenyl]-1H-indazol-5-yl]oxy]-N-(tetrahydrofuran-3-yl)benzamide (N1,O-bis-arylated by-product)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(Oc2ccc3c(cnn3-c3cccc(C(=O)N[C@@H]4CCOC4)c3)c2)c1",
+    "role": "by-product (over-arylation)",
+    "amount": 0.15,
+    "amount_basis": "fitted 1H areas: isolated indazole H3 8.184 / H4 7.665 / O-aryl H4 7.245 give 0.15; mean of all 12 aromatic H 0.154; the two THF rings give 0.12-0.13 each",
+    "confidence": "probable",
+    "reason": "Third indazole set of N1-aryl type (H3 8.18/C3 135.3, H7 7.795/C7 111.5) with C4/C6 and H4/H6 shifted downfield (107.4/119.2; 7.66/7.43) and no OH; an extra 3-aryloxybenzamide ring (H 7.54, 7.54, 7.40, 7.245; C-O 155.7 and C=O 164.9 by HMBC); a further N-aryl benzamide ring (8.463, 7.971, 7.861, 7.622) and two extra THF rings, all in 1:1 ratio at 0.15, plus two NH. No HMBC bridges the rings, so the connectivity rests on intensities and shift analogy with the product.",
+    "forms_by": "second coupling (C-O arylation of the phenol) of the N1 product with another aryl bromide",
+    "assignments": [
+     {
+      "atoms": "N-aryl benzamide H2, t, buried in the 8.46 multiplet (from line fit)",
+      "atom_numbers": [
+       36
+      ],
+      "nucleus": "1H",
+      "shift": "8.463"
+     },
+     {
+      "atoms": "indazole H3, s",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "8.184"
+     },
+     {
+      "atoms": "N-aryl benzamide H4 (ortho to N), ddd",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.971"
+     },
+     {
+      "atoms": "N-aryl benzamide H6 (ortho to C=O), ddd, under product H6 (from line fit)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.861"
+     },
+     {
+      "atoms": "indazole H7, d J 7.8 (shoulder on product H7)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.795"
+     },
+     {
+      "atoms": "indazole H4, d J 1.5",
+      "atom_numbers": [
+       37
+      ],
+      "nucleus": "1H",
+      "shift": "7.665"
+     },
+     {
+      "atoms": "N-aryl benzamide H5, t J 7.8",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "7.622"
+     },
+     {
+      "atoms": "O-aryl benzamide H6 (ortho to C=O), ddd",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.540"
+     },
+     {
+      "atoms": "O-aryl benzamide H2 (between O and C=O), t J 1.5",
+      "atom_numbers": [
+       38
+      ],
+      "nucleus": "1H",
+      "shift": "7.538"
+     },
+     {
+      "atoms": "indazole H6, dd J 7.8/1.5",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.427"
+     },
+     {
+      "atoms": "O-aryl benzamide H5, t J 7.8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.400"
+     },
+     {
+      "atoms": "O-aryl benzamide H4 (ortho to O), ddd",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.245"
+     },
+     {
+      "atoms": "amide NH, br s (tentative, by area; the two NH are interchangeable)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "6.60"
+     },
+     {
+      "atoms": "amide NH, br s (tentative; interchangeable with 6.60)",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "6.54"
+     },
+     {
+      "atoms": "THF H3 of the O-aryl benzamide arm, quint under product H3 (line fit; ring pairing by analogy)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.257"
+     },
+     {
+      "atoms": "THF H3 of the N-aryl benzamide arm, quint under product H3 (line fit)",
+      "atom_numbers": [
+       31
+      ],
+      "nucleus": "1H",
+      "shift": "4.275"
+     },
+     {
+      "atoms": "THF H5 (OCH2CH2), t J 7.0 (which arm: not determined)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.883"
+     },
+     {
+      "atoms": "THF H5 of the other arm, t under the product d (line fit)",
+      "atom_numbers": [
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "3.894"
+     },
+     {
+      "atoms": "THF H2 (OCH2CH), d J 7.0 (interchangeable with 3.843)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "3.857"
+     },
+     {
+      "atoms": "THF H2 of the other arm, d J 7.0",
+      "atom_numbers": [
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "3.843"
+     },
+     {
+      "atoms": "THF H4 (CH2), q J 7.0",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.963"
+     },
+     {
+      "atoms": "indazole C3",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "135.30"
+     },
+     {
+      "atoms": "O-aryl benzamide C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "129.08"
+     },
+     {
+      "atoms": "N-aryl benzamide C4",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "126.34"
+     },
+     {
+      "atoms": "O-aryl benzamide C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "121.15"
+     },
+     {
+      "atoms": "O-aryl benzamide C4",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "120.77"
+     },
+     {
+      "atoms": "indazole C6",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "119.16"
+     },
+     {
+      "atoms": "O-aryl benzamide C2",
+      "atom_numbers": [
+       38
+      ],
+      "nucleus": "13C",
+      "shift": "116.63"
+     },
+     {
+      "atoms": "indazole C7",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "111.51"
+     },
+     {
+      "atoms": "indazole C4",
+      "atom_numbers": [
+       37
+      ],
+      "nucleus": "13C",
+      "shift": "107.42"
+     },
+     {
+      "atoms": "THF C2 of both arms (one line; HSQC from both doublets)",
+      "atom_numbers": [
+       8,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "73.19"
+     },
+     {
+      "atoms": "THF C5 (other arm overlapped at 68.3-68.45)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "68.31"
+     },
+     {
+      "atoms": "THF C3 (51.57/51.42 pair interchangeable between arms)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "51.57"
+     },
+     {
+      "atoms": "THF C3 of the other arm",
+      "atom_numbers": [
+       31
+      ],
+      "nucleus": "13C",
+      "shift": "51.42"
+     },
+     {
+      "atoms": "THF C4 (arm with the 1.963 q)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "31.68"
+     },
+     {
+      "atoms": "indazole C3-H",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.183, 135.32"
+     },
+     {
+      "atoms": "N-aryl benzamide C4-H",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.969, 126.33"
+     },
+     {
+      "atoms": "indazole C4-H",
+      "atom_numbers": [
+       37,
+       37
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.663, 107.44"
+     },
+     {
+      "atoms": "O-aryl benzamide C6-H",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.540, 121.14"
+     },
+     {
+      "atoms": "O-aryl benzamide C2-H",
+      "atom_numbers": [
+       38,
+       38
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.537, 116.62"
+     },
+     {
+      "atoms": "indazole C6-H",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.426, 119.14"
+     },
+     {
+      "atoms": "O-aryl benzamide C5-H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.398, 129.15"
+     },
+     {
+      "atoms": "O-aryl benzamide C4-H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.244, 120.75"
+     },
+     {
+      "atoms": "THF C5-H2, both arms merged",
+      "atom_numbers": [
+       6,
+       6,
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.887, 68.39"
+     },
+     {
+      "atoms": "THF C2-H2, both arms merged",
+      "atom_numbers": [
+       8,
+       8,
+       35,
+       35
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.850, 73.20"
+     },
+     {
+      "atoms": "THF C4-H2",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.963, 31.92"
+     },
+     {
+      "atoms": "indazole H3 -> C3a",
+      "atom_numbers": [
+       20,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.182, 124.8"
+     },
+     {
+      "atoms": "indazole H3 -> C4",
+      "atom_numbers": [
+       20,
+       37
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.184, 107.4"
+     },
+     {
+      "atoms": "N-aryl benzamide H4 -> C3 (C-N)",
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.971, 139.9"
+     },
+     {
+      "atoms": "N-aryl benzamide H4 -> C2",
+      "atom_numbers": [
+       24,
+       36
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.973, 122.6"
+     },
+     {
+      "atoms": "indazole H7 -> C7a",
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.800, 136.4"
+     },
+     {
+      "atoms": "indazole H7 -> C6",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.798, 120.0"
+     },
+     {
+      "atoms": "indazole H4 -> C7a (C3 not excluded)",
+      "atom_numbers": [
+       37,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.671, 136.3"
+     },
+     {
+      "atoms": "O-aryl benzamide H6 -> C=O",
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.537, 164.9"
+     },
+     {
+      "atoms": "O-aryl benzamide H6 -> C5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.538, 129.2"
+     },
+     {
+      "atoms": "O-aryl benzamide H2 -> C4",
+      "atom_numbers": [
+       38,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.536, 120.7"
+     },
+     {
+      "atoms": "O-aryl benzamide H6 -> C2",
+      "atom_numbers": [
+       10,
+       38
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.539, 116.8"
+     },
+     {
+      "atoms": "indazole H6 -> C4",
+      "atom_numbers": [
+       16,
+       37
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.425, 107.3"
+     },
+     {
+      "atoms": "O-aryl benzamide H5 -> C4 and C6 (unresolved)",
+      "atom_numbers": [
+       11,
+       12,
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.400, 120.9"
+     },
+     {
+      "atoms": "O-aryl benzamide H4 -> C3 (C-O)",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.244, 155.7"
+     },
+     {
+      "atoms": "O-aryl benzamide H4 -> C5",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.245, 129.1"
+     },
+     {
+      "atoms": "O-aryl benzamide H4 -> C2",
+      "atom_numbers": [
+       12,
+       38
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.247, 116.7"
+     },
+     {
+      "atoms": "THF H5 -> C2",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.881, 73.4"
+     },
+     {
+      "atoms": "THF H5 -> C3",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.884, 51.5"
+     },
+     {
+      "atoms": "THF H2 -> C3",
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.852, 51.7"
+     },
+     {
+      "atoms": "THF H2 -> C4",
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.849, 32.2"
+     },
+     {
+      "atoms": "THF H4 -> C2",
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.961, 73.4"
+     },
+     {
+      "atoms": "THF H4 -> C3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.960, 51.7"
+     },
+     {
+      "atoms": "THF H4 -> C5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.973, 68.5"
+     },
+     {
+      "atoms": "indazole H6 / H7",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "7.427, 7.817"
+     },
+     {
+      "atoms": "THF H2 / H3 (arm not determined)",
+      "atom_numbers": [
+       35,
+       31
+      ],
+      "nucleus": "COSY",
+      "shift": "3.841, 4.256"
+     },
+     {
+      "atoms": "THF H4 / H3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.957, 4.250"
+     },
+     {
+      "atoms": "THF H4 / H5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.961, 3.900"
+     },
+     {
+      "atoms": "THF H5 / H4, both arms merged",
+      "atom_numbers": [
+       6,
+       5,
+       33,
+       32
+      ],
+      "nucleus": "COSY",
+      "shift": "3.887, 2.000"
+     }
+    ]
+   },
+   {
+    "name": "3-bromo-N-(tetrahydrofuran-3-yl)benzamide (unreacted aryl bromide)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(Br)c1",
+    "role": "starting material",
+    "amount": 0.11,
+    "amount_basis": "fitted 1H areas: aromatic H2/H4/H5/H6 mean 0.106; THF CH, OCH2, CH2 signals (4.476, 4.200, 4.177, 2.162) 0.12",
+    "confidence": "certain",
+    "reason": "Four-proton 1,3-disubstituted pattern (8.067 t, 7.760, 7.597, 7.346 t) with C-Br at 123.0 and CH carbons 133.9/130.1/129.7/125.7, own THF set and own C=O (165.6) reached in HMBC from both aryl H2 and THF CH; no indazole partner.",
+    "forms_by": "unconverted starting material",
+    "assignments": [
+     {
+      "atoms": "aryl H2 (between Br and C=O), t J 1.5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.067"
+     },
+     {
+      "atoms": "aryl H6 (ortho to C=O), ddd, overlapped with N2-isomer H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.760"
+     },
+     {
+      "atoms": "aryl H4 (ortho to Br), ddd, under the product H5 triplet",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.597"
+     },
+     {
+      "atoms": "aryl H5, t J 7.8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.346"
+     },
+     {
+      "atoms": "THF H3 (CH-N), quint J 7.0",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.476"
+     },
+     {
+      "atoms": "THF H5 (OCH2CH2), t J 7.0",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.200"
+     },
+     {
+      "atoms": "THF H2 (OCH2CH), d J 7.0",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "4.177"
+     },
+     {
+      "atoms": "THF H4 (CH2), q J 7.0",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.162"
+     },
+     {
+      "atoms": "amide C=O, weak (3.8 sigma), HMBC-confirmed",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "165.58"
+     },
+     {
+      "atoms": "aryl C1, weak (3.7 sigma), tentative",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "136.37"
+     },
+     {
+      "atoms": "aryl C4",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "133.89"
+     },
+     {
+      "atoms": "aryl C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "130.05"
+     },
+     {
+      "atoms": "aryl C2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "129.71"
+     },
+     {
+      "atoms": "aryl C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "125.66"
+     },
+     {
+      "atoms": "aryl C3 (C-Br)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.00"
+     },
+     {
+      "atoms": "THF C2",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "73.30"
+     },
+     {
+      "atoms": "THF C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "68.45"
+     },
+     {
+      "atoms": "THF C3",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "51.14"
+     },
+     {
+      "atoms": "THF C4",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "33.35"
+     },
+     {
+      "atoms": "aryl C2-H",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.066, 129.76"
+     },
+     {
+      "atoms": "aryl C4-H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.597, 133.91"
+     },
+     {
+      "atoms": "aryl C5-H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.345, 130.03"
+     },
+     {
+      "atoms": "THF C3-H",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.474, 51.13"
+     },
+     {
+      "atoms": "THF C5-H2",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.198, 68.48"
+     },
+     {
+      "atoms": "THF C2-H2",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.175, 73.32"
+     },
+     {
+      "atoms": "THF C4-H2",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.160, 33.41"
+     },
+     {
+      "atoms": "aryl H2 -> C=O",
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.067, 165.6"
+     },
+     {
+      "atoms": "aryl H5 -> C1 (weak)",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.347, 137.7"
+     },
+     {
+      "atoms": "aryl H5 -> C3 (C-Br; weak, F1 low by ~1.4 ppm)",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.347, 121.6"
+     },
+     {
+      "atoms": "THF H3 -> C=O",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.474, 165.7"
+     },
+     {
+      "atoms": "THF H3 -> C4",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.477, 33.3"
+     },
+     {
+      "atoms": "THF H5 -> C2",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.201, 73.2"
+     },
+     {
+      "atoms": "THF H5 -> C3",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.200, 51.1"
+     },
+     {
+      "atoms": "THF H2 -> C5",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.177, 68.4"
+     },
+     {
+      "atoms": "THF H2 -> C4",
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.179, 33.3"
+     },
+     {
+      "atoms": "THF H4 -> C2",
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.162, 73.3"
+     },
+     {
+      "atoms": "THF H4 -> C5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.161, 68.6"
+     },
+     {
+      "atoms": "THF H4 -> C3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.161, 51.2"
+     },
+     {
+      "atoms": "aryl H5 / H4",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.347, 7.602"
+     },
+     {
+      "atoms": "THF H3 / H2",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "4.475, 4.185"
+     },
+     {
+      "atoms": "THF H2 / H3",
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "4.177, 4.469"
+     },
+     {
+      "atoms": "THF H3 / H4",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.474, 2.156"
+     },
+     {
+      "atoms": "THF H4 / H3",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "2.161, 4.471"
+     },
+     {
+      "atoms": "THF H5 / H4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.199, 2.153"
+     },
+     {
+      "atoms": "THF H4 / H5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.161, 4.202"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "adventitious water in CDCl3",
+    "amount": 0.15,
+    "amount_basis": "1.560 ppm singlet, area 2.17 for 2 H vs 7.04 per product H",
+    "confidence": "certain",
+    "reason": "sharp singlet at the CDCl3 water position",
+    "forms_by": "moisture",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   },
+   {
+    "name": "chloroform (residual CHCl3 of the CDCl3 solvent)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent",
+    "amount": 0.09,
+    "amount_basis": "7.260 ppm singlet, fitted area 0.61 vs 7.04 per product H (CHCl3 only; CDCl3 itself not quantified)",
+    "confidence": "certain",
+    "reason": "7.260 singlet, 13C 1:1:1 triplet at 77.16",
+    "forms_by": "solvent",
+    "assignments": [
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.260"
+     },
+     {
+      "atoms": "CDCl3 triplet (77.41/77.16/76.90)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16"
+     },
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.259, 77.18"
+     }
+    ]
+   },
+   {
+    "name": "tetramethylsilane",
+    "smiles": "C[Si](C)(C)C",
+    "role": "shift reference",
+    "amount": 0.013,
+    "amount_basis": "0.000 ppm singlet, area 1.08 for 12 H",
+    "confidence": "certain",
+    "reason": "singlet at 0.000 ppm",
+    "forms_by": "added reference",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "5-hydroxy-1H-indazole (coupling partner)",
+    "smiles": "Oc1ccc2[nH]ncc2c1",
+    "at_most": 0.03,
+    "amount_basis": "no fifth indazole H3 singlet / spin system; aromatic fit residuals <= 4 % of one product proton; no unassigned 13C line above 5 sigma"
+   },
+   {
+    "name": "N-(tetrahydrofuran-3-yl)benzamide (hydrodehalogenation)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1ccccc1",
+    "at_most": 0.03,
+    "amount_basis": "no additional THF set (all five rings assigned) and no 2H/2H/1H phenyl pattern beyond fit residuals"
+   },
+   {
+    "name": "3-(1H-indazol-5-yloxy)-N-(tetrahydrofuran-3-yl)benzamide (O-aryl only)",
+    "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(Oc2ccc3[nH]ncc3c2)c1",
+    "at_most": 0.03,
+    "amount_basis": "the only aryloxy-benzamide ring present is accompanied 1:1 by an N-aryl ring and an N1-aryl-type indazole; no further set"
+   },
+   {
+    "name": "dibenzylideneacetone (from Pd(dba)2)",
+    "smiles": "O=C(/C=C/c1ccccc1)/C=C/c1ccccc1",
+    "at_most": 0.005,
+    "amount_basis": "no 16 Hz vinyl doublets; 6.9-7.1 ppm empty above 4 sigma"
+   },
+   {
+    "name": "tBuXPhos-type biaryl phosphine ligand (or its oxide)",
+    "smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1",
+    "at_most": 0.002,
+    "amount_basis": "no tert-butyl / isopropyl signals: 0.3-1.5 ppm empty above 4 sigma apart from water"
+   },
+   {
+    "name": "3-methyltetrahydrofuran (reaction solvent)",
+    "smiles": "CC1CCOC1",
+    "at_most": 0.003,
+    "amount_basis": "no CH3 doublet near 1.05 ppm above 4 sigma"
+   }
+  ]
+ }
+}

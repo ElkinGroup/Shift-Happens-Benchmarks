@@ -1,0 +1,2915 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O15",
+ "seconds": 479.4,
+ "dollars": 3.3585,
+ "turns": 8,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 18,
+  "output": 47058,
+  "cache_write": 136354,
+  "cache_read": 562275
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 8 turns, ran its own code 7 times and made 2 other data requests in 8 min, about $3.36. Its report is kept.",
+  "error": null,
+  "dollars": 3.3584590000000003,
+  "turns": 8,
+  "seconds": 478.9307220999908,
+  "record_id": "c8eed44c-90ce-461f-98bf-6d719c4a9f42",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No singlet near 2.10 above five times the noise; the 2.189 singlet is an aryl methyl (HSQC 19.1, HMBC to 137.8 and 127.9).",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 1.2 to 1.35 above five times the noise; lost on evaporation if formed.",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tert-butyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No second tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation (C24H29ClN4O2)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1nc(Cl)ncc1C(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No C-tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation (C26H26N6), isomer 1",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1nc(Nc2ccc(C#N)cc2)ncc1C(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No C-tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation (C26H26N6), isomer 2",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2C(C)(C)C)n1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No doublet with J near 12 Hz between 5.2 and 5.7 above five times the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Z isomer of rilpivirine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(/C=C\\C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC 13C axis moved +0.30 ppm by the app and still reads about 0.2 to 0.3 ppm above the 1D 13C lines; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit. =CH-CN doublet at 5.805 (1 H, 2.0e6 area per hydrogen); the methyl singlet 2.320 (6 H), aryl singlet 7.217 (2 H) and pyrimidine doublets 7.910 and 6.290 (1 H each) agree within 10 %.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "E from the 16.0 Hz coupling of the two alkene hydrogens.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "2.320 s, 6 H",
+      "shows": "2,6-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.217 s, 2 H",
+      "shows": "H-3/H-5 (dimethylphenyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.191 d, J 16.0, 1 H",
+      "shows": "CH= (beta, next to the ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805 d, J 16.0, 1 H",
+      "shows": "=CH-CN (alpha)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.290 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.910 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.603 (AB part, J 8), 2 H",
+      "shows": "cyanophenyl H ortho to CN",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.571 (AB part, J 8), 2 H",
+      "shows": "cyanophenyl H ortho to NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.33 br, about 1 H",
+      "shows": "NH (one of the two; broad)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "18.01",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "131.43",
+      "shows": "C-CH3 (by intensity, 2 C)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "127.09",
+      "shows": "ArCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "131.25",
+      "shows": "C-vinyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "149.08",
+      "shows": "CH= beta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "94.05",
+      "shows": "=CH-CN",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "118.53",
+      "shows": "vinyl C#N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "142.20",
+      "shows": "C-N of dimethylphenyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "162.28",
+      "shows": "pyrimidine C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "102.03",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "155.06",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "158.28",
+      "shows": "pyrimidine C-2 (no HMBC of its own; by intensity)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "142.77",
+      "shows": "cyanophenyl C-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "118.16",
+      "shows": "CH ortho to NH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "133.23",
+      "shows": "CH ortho to CN",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "104.12",
+      "shows": "C-CN",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "118.69",
+      "shows": "aryl C#N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "2.326, 18.3",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805, 94.1",
+      "shows": "=CH-CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.189, 149.5",
+      "shows": "CH= beta",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.214, 127.4",
+      "shows": "ArCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.287, 102.4",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.912, 155.3",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22,
+       26,
+       26
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.595, 133.5",
+      "shows": "CH ortho CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21,
+       27,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.569, 118.4",
+      "shows": "CH ortho NH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.912, 6.287",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.287, 7.912",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805, 7.201",
+      "shows": "alpha/beta",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.189, 5.805",
+      "shows": "beta/alpha",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21,
+       26,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.607, 7.582",
+      "shows": "cyanophenyl AB",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2,
+       11,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "2.314, 131.5",
+      "shows": "CH3 to C-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       12,
+       11,
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "2.314, 142.3",
+      "shows": "CH3 to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "2.314, 127.0",
+      "shows": "CH3 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.214, 131.5",
+      "shows": "ArH to C-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.214, 149.0",
+      "shows": "ArH to CH= beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.214, 17.8",
+      "shows": "ArH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       12,
+       9,
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.214, 142.3",
+      "shows": "ArH to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3,
+       5,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.189, 127.0",
+      "shows": "H-beta to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.189, 118.5",
+      "shows": "H-beta to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.189, 94.2",
+      "shows": "H-beta to C-alpha",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805, 131.1",
+      "shows": "H-alpha to C-vinyl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805, 118.5",
+      "shows": "H-alpha to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "5.805, 149.0",
+      "shows": "H-alpha to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.287, 154.9",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "6.287, 162.5",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.912, 162.1",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24,
+       26,
+       24
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.607, 118.5",
+      "shows": "H ortho CN to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       26,
+       26,
+       22
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.607, 133.3",
+      "shows": "H ortho CN to its mirror CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       20,
+       26,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.607, 142.7",
+      "shows": "H ortho CN to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23,
+       27,
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.569, 104.1",
+      "shows": "H ortho NH to C-CN",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       27,
+       27,
+       21
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+      "observed": "7.569, 118.0",
+      "shows": "H ortho NH to its mirror CH",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Rilpivirine",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M6",
+     "M7",
+     "M10",
+     "M13",
+     "M14",
+     "M15",
+     "M20",
+     "M21",
+     "M25",
+     "M26",
+     "M27",
+     "M32"
+    ],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.31 (0.28 to 0.36)",
+    "amount_basis": "=CH-CN doublet 5.957 (1 H, lines fitted), methyl singlet 2.335 (6 H), aryl singlet 7.278 (2 H), pyrimidine doublets 7.956 and 6.463 (1 H each), benzamide doublet 7.826 (2 H); each against the 5.805 doublet of rilpivirine.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "E from the 16.0 Hz coupling of the two alkene hydrogens.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "2.335 s, 6 H",
+      "shows": "2,6-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.278 s, 2 H",
+      "shows": "H-3/H-5 (dimethylphenyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.301 d, J 16.0, 1 H",
+      "shows": "CH= beta",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957 d, J 16.0, 1 H",
+      "shows": "=CH-CN",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "6.463 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.956 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.826 d, J 7.6, 2 H",
+      "shows": "benzamide H ortho to C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       28
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.552 d, J 7.7, 2 H",
+      "shows": "benzamide H ortho to NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.74 br, about 2 H",
+      "shows": "CONH2 (broad)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "127.49",
+      "shows": "ArCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "148.91",
+      "shows": "CH= beta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "93.54",
+      "shows": "=CH-CN",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "101.65",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "155.27",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "129.00",
+      "shows": "benzamide CH ortho to C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       28
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "118.08",
+      "shows": "benzamide CH ortho to NH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22,
+       27,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 129.4",
+      "shows": "benzamide CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.277, 127.8",
+      "shows": "ArCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.303, 149.1",
+      "shows": "CH= beta",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957, 93.7",
+      "shows": "=CH-CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.950, 155.7",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "6.465, 101.9",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21,
+       27,
+       28
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 7.557",
+      "shows": "benzamide ortho pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22,
+       28,
+       27
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.557, 7.811",
+      "shows": "benzamide ortho pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.950, 6.465",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "6.465, 7.963",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957, 7.303",
+      "shows": "alpha/beta",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.303, 5.957",
+      "shows": "beta/alpha",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24,
+       27,
+       24
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 166.6",
+      "shows": "H ortho C=O to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       20,
+       27,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 142.3",
+      "shows": "H ortho C=O to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21,
+       27,
+       28
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 118.0",
+      "shows": "H ortho C=O to CH ortho NH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       23,
+       27,
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.823, 127.5",
+      "shows": "H ortho C=O to C-C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23,
+       28,
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.557, 128.4",
+      "shows": "H ortho NH to C-C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20,
+       28,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.544, 142.3",
+      "shows": "H ortho NH to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       28,
+       28,
+       21
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.544, 118.0",
+      "shows": "H ortho NH to its mirror CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.950, 159.4",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.963, 101.9",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "6.465, 163.0",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957, 149.0",
+      "shows": "H-alpha to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957, 118.9",
+      "shows": "H-alpha to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "5.957, 131.5",
+      "shows": "H-alpha to C-vinyl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       12,
+       9,
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.277, 141.4",
+      "shows": "ArH to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9,
+       9,
+       3
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.277, 127.5",
+      "shows": "ArH to mirror ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.277, 18.3",
+      "shows": "ArH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.303, 93.8",
+      "shows": "H-beta to C-alpha",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "7.303, 118.9",
+      "shows": "H-beta to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "166.6",
+      "shows": "C=O (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "142.3",
+      "shows": "benzamide C-N (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "159.4",
+      "shows": "pyrimidine C-2 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "163.0",
+      "shows": "pyrimidine C-4 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+      "observed": "18.09",
+      "shows": "CH3 (shoulder)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M9",
+     "M11",
+     "M17",
+     "M22",
+     "M25",
+     "M30",
+     "M31",
+     "M32",
+     "M7"
+    ],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.25 (0.22 to 0.28)",
+    "amount_basis": "Methyl singlet 2.376 (6 H), aryl singlet 7.298 (2 H), =CH-CN doublet 5.989 (1 H, lines fitted), pyrimidine doublet 8.114 (1 H); each against the 5.805 doublet of rilpivirine. The 6.433 doublet reads lower (0.2) because it stands on a broad NH hump.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "E from the 16.0 Hz coupling of the two alkene hydrogens.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "2.376 s, 6 H",
+      "shows": "2,6-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "7.298 s, 2 H",
+      "shows": "H-3/H-5 (dimethylphenyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "7.289 d, J 16.0, 1 H",
+      "shows": "CH= beta",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "5.989 d, J 16.0, 1 H",
+      "shows": "=CH-CN",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "6.433 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.114 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "17.98",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "127.26",
+      "shows": "ArCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "97.60",
+      "shows": "=CH-CN",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "103.62",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "154.15",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "2.377, 18.3",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "5.982, 97.8",
+      "shows": "=CH-CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.115, 154.4",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "6.427, 104.0",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.115, 6.440",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "6.427, 8.115",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "5.995, 7.277",
+      "shows": "alpha/beta",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "7.277, 5.982",
+      "shows": "beta/alpha",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.115, 161.2",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.115, 156.7",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "8.115, 103.7",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "6.427, 154.4",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "5.982, 148.1",
+      "shows": "H-alpha to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "5.982, 117.6",
+      "shows": "H-alpha to C#N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       12,
+       11,
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "2.377, 141.4",
+      "shows": "CH3 to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "2.377, 127.5",
+      "shows": "CH3 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "7.290, 148.1",
+      "shows": "ArH to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "7.290, 97.4",
+      "shows": "H-beta to C-alpha",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "161.2",
+      "shows": "pyrimidine C-2 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "156.7",
+      "shows": "pyrimidine C-4 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "147.78",
+      "shows": "CH= beta (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+      "observed": "141.4",
+      "shows": "C-N of dimethylphenyl (HMBC only)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M8",
+     "M11",
+     "M16",
+     "M22",
+     "M33"
+    ],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.13 (0.12 to 0.15)",
+    "amount_basis": "Methyl singlet 2.189 (6 H), aryl singlet 7.396 (2 H), =CH-CN doublet 6.178 (1 H), pyrimidine doublets 8.157 and 6.968 (1 H each); the tert-butyl singlet 1.560 (9 H) reads 0.16, probably with water under it.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "E from the 16.0 Hz coupling of the two alkene hydrogens.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       18,
+       19,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "1.560 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "2.189 s, 6 H",
+      "shows": "2,6-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.396 s, 2 H",
+      "shows": "H-3/H-5 (dimethylphenyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.178 d, J 16.0, 1 H",
+      "shows": "=CH-CN",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.174 d, J 16.0, 1 H",
+      "shows": "CH= beta",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.968 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "8.157 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "28.25",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "18.92",
+      "shows": "ArCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18,
+       19,
+       19,
+       20,
+       20
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "1.564, 28.5",
+      "shows": "C(CH3)3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "2.187, 19.1",
+      "shows": "ArCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.392, 128.2",
+      "shows": "ArCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.173, 99.5",
+      "shows": "=CH-CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.973, 111.4",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "8.153, 157.3",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       22
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "8.153, 6.973",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.973, 8.141",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.173, 7.176",
+      "shows": "alpha/beta",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.176, 6.186",
+      "shows": "beta/alpha",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17,
+       19,
+       17,
+       20,
+       17
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "1.564, 83.0",
+      "shows": "CH3 of tBu to O-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19,
+       19,
+       20,
+       20,
+       18
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "1.564, 28.2",
+      "shows": "CH3 of tBu to the other CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2,
+       11,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "2.187, 137.8",
+      "shows": "ArCH3 to C-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "2.187, 127.9",
+      "shows": "ArCH3 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.392, 18.7",
+      "shows": "ArH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.392, 137.8",
+      "shows": "ArH to C-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4,
+       9,
+       4
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.392, 134.7",
+      "shows": "ArH to C-vinyl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "7.392, 148.1",
+      "shows": "ArH to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.173, 148.1",
+      "shows": "H-alpha to C-beta",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "8.153, 158.5",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "6.973, 158.5",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "128.2",
+      "shows": "ArCH (from HSQC, no 13C line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "111.07",
+      "shows": "pyrimidine C-5 (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "99.5",
+      "shows": "=CH-CN (from HSQC, no 13C line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "157.3",
+      "shows": "pyrimidine C-6 (from HSQC, no 13C line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "83.0",
+      "shows": "O-C(CH3)3 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "158.5",
+      "shows": "pyrimidine C-4 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       10
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "137.8",
+      "shows": "C-CH3 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "134.7",
+      "shows": "C-vinyl (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+      "observed": "148.1",
+      "shows": "CH= beta (HMBC only)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M5",
+     "M12",
+     "M18",
+     "M19",
+     "M23",
+     "M24",
+     "M33"
+    ],
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.12 (0.08 to 0.13)",
+    "amount_basis": "Doublets 7.753 and 7.675 (2 H each, fitted lines and local-baseline integrals) against the 5.805 doublet of rilpivirine; both stand on a broad hump.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4,
+       9
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.753 d, J 7.6, 2 H",
+      "shows": "H ortho to CN",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.675 d, J 7.7, 2 H",
+      "shows": "H ortho to N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "125.32",
+      "shows": "CH ortho to N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       9,
+       9
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.747, 133.9",
+      "shows": "CH ortho to CN",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       8,
+       8
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.671, 125.7",
+      "shows": "CH ortho to N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3,
+       9,
+       3
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.747, 110.4",
+      "shows": "H ortho CN to C-CN",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6,
+       9,
+       6
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.747, 141.8",
+      "shows": "H ortho CN to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       9,
+       8
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.747, 125.2",
+      "shows": "H ortho CN to CH ortho N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       9,
+       9,
+       4
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.747, 133.8",
+      "shows": "H ortho CN to mirror CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3,
+       8,
+       3
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.671, 109.9",
+      "shows": "H ortho N to C-CN",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8,
+       8,
+       5
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "7.671, 125.7",
+      "shows": "H ortho N to mirror CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       9
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "133.69",
+      "shows": "CH ortho to CN (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "110.2",
+      "shows": "C-CN (HMBC only, no 13C line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "N#Cc1ccc(N)cc1",
+      "observed": "141.8",
+      "shows": "C-N (HMBC only, no 13C line)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "P-aminobenzonitrile (present as its anilinium salt)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "reagent or its by-product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M28",
+     "M29"
+    ],
+    "smiles": "N#Cc1ccc(N)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.014",
+    "amount_basis": "Singlet at 0.000 (12 H) against the 5.805 doublet of rilpivirine.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 8.1357,
+    "size": "6.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.9332,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.8382,
+    "size": "0.16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.8263,
+    "size": "9.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "P-aminobenzonitrile (present as its anilinium salt)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.7533,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "P-aminobenzonitrile (present as its anilinium salt)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.6745,
+    "size": "4.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.611,
+    "size": "8.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.5952,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.5705,
+    "size": "34 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.3996,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.3961,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2899,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2153,
+    "size": "31 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.175,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.1584,
+    "size": "0.37 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.9683,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 6.4477,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.4263,
+    "size": "7.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.3887,
+    "size": "3.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.3308,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.2904,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.1778,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 5.973,
+    "size": "9.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.8048,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.737,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.3756,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.3272,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Rilpivirine",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.3142,
+    "size": "2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.1889,
+    "size": "9.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 2.184,
+    "size": "9.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.5599,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5544,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "2 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly rilpivirine, with three other compounds of the same skeleton and leftover 4-aminobenzonitrile; the reaction is incomplete and part of the product has its aromatic nitrile hydrated.\nMain compound: rilpivirine, 1 (the unit; about 59 % of the pyrimidine-containing material).\nMinor: rilpivirine primary amide 0.31; Boc removal product (2-chloro, NH) 0.25; starting material 0.13; 4-aminobenzonitrile as its anilinium salt about 0.12; all in moles per mole of rilpivirine. No internal standard was added, so no absolute yield can be given.\nWhere the material went: of the starting material found (1.69 per rilpivirine), 59 % is rilpivirine, 18 % the amide of rilpivirine, 15 % has lost Boc but kept chlorine, 8 % is unchanged. Boc removal and chloride displacement are both shown; both are incomplete. Acetic acid and tert-butyl alcohol are not seen (the singlet at 2.19 is an aryl methyl and the singlet at 1.56 is the Boc tert-butyl, by HSQC and HMBC).\nDo the integrals add up? The sharp signals do: each compound's own signals agree within about 15 % in hydrogens. Broad humps at 5.74 (about 2 H of the amide, read as CONH2) and 6.33 to 6.39 (about 1 H of rilpivirine, read as NH) carry the exchangeable hydrogens; the other NH hydrogens lie under broad humps near 7.2 and 7.6 and are not counted.\nStill unexplained: whether the bases are present as hydrochlorides (pyrimidine and anilinium shifts suggest protonation; NMR in fast exchange cannot count the acid). The formula of the amide and the chlorine of the Boc removal product rest on NMR alone; LC-MS would settle both (M+H 385, 285/287). The 4-cyanophenyl ring at 7.75/7.68 is read as protonated 4-aminobenzonitrile; an N-acylated form is not excluded and a spike with authentic amine after a base wash would settle it.\nNot assigned: quaternary carbons of the three minor skeleton compounds and of 4-aminobenzonitrile have no 13C line above the noise (seen only through HMBC); the methyl HSQC and HMBC peaks of the amide are merged with those of rilpivirine; the alkene CH next to the ring and the aryl CH of the Boc removal product are merged in the HSQC with those of the amide; one NH of rilpivirine and the NH of the other compounds are not located.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly rilpivirine, with three other compounds of the same skeleton and leftover 4-aminobenzonitrile; the reaction is incomplete and part of the product has its aromatic nitrile hydrated.\nMain compound: rilpivirine, 1 (the unit; about 59 % of the pyrimidine-containing material).\nMinor: rilpivirine primary amide 0.31; Boc removal product (2-chloro, NH) 0.25; starting material 0.13; 4-aminobenzonitrile as its anilinium salt about 0.12; all in moles per mole of rilpivirine. No internal standard was added, so no absolute yield can be given.\nWhere the material went: of the starting material found (1.69 per rilpivirine), 59 % is rilpivirine, 18 % the amide of rilpivirine, 15 % has lost Boc but kept chlorine, 8 % is unchanged. Boc removal and chloride displacement are both shown; both are incomplete. Acetic acid and tert-butyl alcohol are not seen (the singlet at 2.19 is an aryl methyl and the singlet at 1.56 is the Boc tert-butyl, by HSQC and HMBC).\nDo the integrals add up? The sharp signals do: each compound's own signals agree within about 15 % in hydrogens. Broad humps at 5.74 (about 2 H of the amide, read as CONH2) and 6.33 to 6.39 (about 1 H of rilpivirine, read as NH) carry the exchangeable hydrogens; the other NH hydrogens lie under broad humps near 7.2 and 7.6 and are not counted.\nStill unexplained: whether the bases are present as hydrochlorides (pyrimidine and anilinium shifts suggest protonation; NMR in fast exchange cannot count the acid). The formula of the amide and the chlorine of the Boc removal product rest on NMR alone; LC-MS would settle both (M+H 385, 285/287). The 4-cyanophenyl ring at 7.75/7.68 is read as protonated 4-aminobenzonitrile; an N-acylated form is not excluded and a spike with authentic amine after a base wash would settle it.\nNot assigned: quaternary carbons of the three minor skeleton compounds and of 4-aminobenzonitrile have no 13C line above the noise (seen only through HMBC); the methyl HSQC and HMBC peaks of the amide are merged with those of rilpivirine; the alkene CH next to the ring and the aryl CH of the Boc removal product are merged in the HSQC with those of the amide; one NH of rilpivirine and the NH of the other compounds are not located."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms the amide (M+H 385) against rilpivirine (367), the chlorine of the Boc removal product (285/287) and the starting material (385/387 or its fragment); shows whether any N-Boc coupled intermediate is present."
+    },
+    {
+     "settle_by": "",
+     "text": "Wash an aliquot with aqueous bicarbonate and re-run the 1H in CDCl3 (or DMSO-d6), with a spike of authentic 4-aminobenzonitrile: Whether the 7.75/7.68 ring is protonated 4-aminobenzonitrile (signals move to 7.40/6.64) and whether rilpivirine is present as its hydrochloride."
+    },
+    {
+     "settle_by": "",
+     "text": "1H with an internal standard of known mass: Absolute yield of rilpivirine and of each by-product."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the acid-mediated coupling of the N-Boc 2-chloropyrimidine with 4-aminobenzonitrile (T1); 1H 500 MHz, 13C, HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC 13C axis moved +0.30 ppm by the app and still reads about 0.2 to 0.3 ppm above the 1D 13C lines; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Rilpivirine."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "Rilpivirine",
+   "M11": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+   "M12": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M13": "Rilpivirine",
+   "M14": "Rilpivirine",
+   "M15": "Rilpivirine",
+   "M16": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+   "M17": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+   "M18": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M19": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M2": "residue",
+   "M20": "Rilpivirine",
+   "M21": "Rilpivirine",
+   "M22": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+   "M23": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M24": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M25": "Rilpivirine",
+   "M26": "Rilpivirine",
+   "M27": "Rilpivirine",
+   "M28": "P-aminobenzonitrile (present as its anilinium salt)",
+   "M29": "P-aminobenzonitrile (present as its anilinium salt)",
+   "M3": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M30": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+   "M31": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+   "M32": "Rilpivirine",
+   "M33": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+   "M4": "artifact",
+   "M5": "Starting material 1 (N-Boc 2-chloropyrimidine)",
+   "M6": "Rilpivirine",
+   "M7": "Rilpivirine",
+   "M8": "Boc removal product (2-chloro-4-anilinopyrimidine)",
+   "M9": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the acid-mediated coupling of the N-Boc 2-chloropyrimidine with 4-aminobenzonitrile (T1); 1H 500 MHz, 13C, HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly rilpivirine, with three other compounds of the same skeleton and leftover 4-aminobenzonitrile; the reaction is incomplete and part of the product has its aromatic nitrile hydrated.\nMain compound: rilpivirine, 1 (the unit; about 59 % of the pyrimidine-containing material).\nMinor: rilpivirine primary amide 0.31; Boc removal product (2-chloro, NH) 0.25; starting material 0.13; 4-aminobenzonitrile as its anilinium salt about 0.12; all in moles per mole of rilpivirine. No internal standard was added, so no absolute yield can be given.\nWhere the material went: of the starting material found (1.69 per rilpivirine), 59 % is rilpivirine, 18 % the amide of rilpivirine, 15 % has lost Boc but kept chlorine, 8 % is unchanged. Boc removal and chloride displacement are both shown; both are incomplete. Acetic acid and tert-butyl alcohol are not seen (the singlet at 2.19 is an aryl methyl and the singlet at 1.56 is the Boc tert-butyl, by HSQC and HMBC).\nDo the integrals add up? The sharp signals do: each compound's own signals agree within about 15 % in hydrogens. Broad humps at 5.74 (about 2 H of the amide, read as CONH2) and 6.33 to 6.39 (about 1 H of rilpivirine, read as NH) carry the exchangeable hydrogens; the other NH hydrogens lie under broad humps near 7.2 and 7.6 and are not counted.\nStill unexplained: whether the bases are present as hydrochlorides (pyrimidine and anilinium shifts suggest protonation; NMR in fast exchange cannot count the acid). The formula of the amide and the chlorine of the Boc removal product rest on NMR alone; LC-MS would settle both (M+H 385, 285/287). The 4-cyanophenyl ring at 7.75/7.68 is read as protonated 4-aminobenzonitrile; an N-acylated form is not excluded and a spike with authentic amine after a base wash would settle it.\nNot assigned: quaternary carbons of the three minor skeleton compounds and of 4-aminobenzonitrile have no 13C line above the noise (seen only through HMBC); the methyl HSQC and HMBC peaks of the amide are merged with those of rilpivirine; the alkene CH next to the ring and the aryl CH of the Boc removal product are merged in the HSQC with those of the amide; one NH of rilpivirine and the NH of the other compounds are not located.",
+  "unexplained": [],
+  "unit": "Rilpivirine",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.13 (0.12 to 0.15)",
+    "candidate_id": "86273ff2-d4d9-4142-ad9d-91e325247da6",
+    "name": "Starting material 1 (C20H21ClN4O2)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "7d0bd0c9-f794-4770-9baa-17d45dfdae63",
+    "name": "Conjugate acid of the base (C22H19N6+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "No second tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "candidate_id": "c5d61a23-55b2-4d4b-bad4-6e5c372549c5",
+    "name": "Friedel-Crafts tert-butylation (C24H29ClN4O2)",
+    "verdict": "absent"
+   },
+   "C12": {
+    "basis": "No C-tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "candidate_id": "88e289b0-83de-47d2-85fe-5b30c755d3e5",
+    "name": "Friedel-Crafts tert-butylation (C26H26N6), isomer 1",
+    "verdict": "absent"
+   },
+   "C13": {
+    "basis": "No C-tert-butyl singlet between 1.2 and 1.5 above five times the noise.",
+    "candidate_id": "9be794e4-9a8b-47b4-b3f7-f114f3d5d25b",
+    "name": "Friedel-Crafts tert-butylation (C26H26N6), isomer 2",
+    "verdict": "absent"
+   },
+   "C14": {
+    "basis": "recorded by the report: certain, 0.25 (0.22 to 0.28)",
+    "candidate_id": "31b77725-1a54-475e-aa4a-cbe03a658d1d",
+    "name": "Boc removal product",
+    "verdict": "present"
+   },
+   "C15": {
+    "basis": "No singlet at 1.2 to 1.35 above five times the noise; lost on evaporation if formed.",
+    "candidate_id": "a95976ac-8b24-486a-8d79-2411cef6bda2",
+    "name": "Tert-butyl alcohol",
+    "verdict": "absent"
+   },
+   "C16": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "9807d67b-a03b-4d87-ba0b-5ad6e59bf988",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C17": {
+    "basis": "recorded by the report: certain, 0.014",
+    "candidate_id": "e781d675-a5a8-4439-aaac-abecd0334c58",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "6e22b9c8-103f-4bf6-8c86-d1133497d831",
+    "name": "Rilpivirine",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "d795531a-ac3f-42b8-b3f3-d6337517fd92",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C4": {
+    "basis": "recorded by the report: certain, 0.12 (0.08 to 0.13)",
+    "candidate_id": "44ccf8fe-ff63-4c92-a660-f28278240150",
+    "name": "P-aminobenzonitrile",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a6f0536a-3a71-4c4e-847e-ad765d9263a7",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "No singlet near 2.10 above five times the noise; the 2.189 singlet is an aryl methyl (HSQC 19.1, HMBC to 137.8 and 127.9).",
+    "candidate_id": "b81f9d36-0719-4662-89e9-7d8c7acecb18",
+    "name": "Acetic acid",
+    "verdict": "absent"
+   },
+   "C62": {
+    "basis": "recorded by the report: certain, 0.31 (0.28 to 0.36)",
+    "candidate_id": "f4a01b76-19f8-4142-a90c-5f42697450a9",
+    "name": "Rilpivirine primary amide (aryl nitrile hydrated to CONH2)",
+    "verdict": "present"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "bb985280-f7ca-4858-915d-e0f40041bcfb",
+    "name": "Conjugate acid of the base (C20H22ClN4O2+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "5b4ea0bc-680b-475b-ad14-b874e46bbc52",
+    "name": "Conjugate acid of the base (C20H22ClN4O2+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "6cd2b230-9d0e-4e4f-9797-5653d46dedb1",
+    "name": "Conjugate acid of the base (C22H19N6+), isomer 1",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 3.3584590000000003,
+  "turns": 8,
+  "input_tokens": 18,
+  "output_tokens": 47058,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

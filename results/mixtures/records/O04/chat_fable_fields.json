@@ -1,0 +1,1598 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O04",
+ "seconds": 2610.6,
+ "dollars": 13.4469,
+ "dollars_exact": false,
+ "cut": null,
+ "dropped": [
+  "ReadError after 751 s"
+ ],
+ "code_steps": 53,
+ "tokens_detail": {
+  "input": 110,
+  "output": 153919,
+  "cache_write": 562155,
+  "cache_read": 8338159
+ },
+ "calls": [
+  {
+   "seconds": 1508.3,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    111945,
+    516944,
+    7194049
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 348.5,
+   "stop": "end_turn",
+   "tokens": [
+    8,
+    41974,
+    45211,
+    1144110
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude is about 54 mol% dexrazoxane; the rest is unreacted tetraacid, three partly cyclised amide-acid intermediates and one unidentified by-product. I processed the raw FIDs myself (1H, 13C, edited HSQC, HMBC, COSY), and the amounts come from line-fitted 1H areas (relaxation delay 10 s).\n\n| Species (product = 1.00) | Amount | Share of backbone species | Key 1H signals (ppm) |\n|---|---|---|---|\n| Dexrazoxane (product) | 1.00 | 54% | 1.262 d, 3.42 m, 3.235 d, 3.687 s and 3.793 s (4H each), NH 8.50 / 8.22 |\n| Mono-imide amide-acid, ring on the CH2-side N | 0.28 | 15% | 1.232 d, 3.624 m, 3.364 d, 3.853 s (2H), ring about 3.70 |\n| Mono-imide amide-acid, ring on the CH-side N | 0.19 | 10% | 1.212 d, 3.564 m, 3.208 d, 3.761 s (4H), 3.549 s (2H) |\n| Bis(amide-acid), no ring closed | 0.16 | 9% | 1.308 d, 2H singlets 3.7285 / 3.7251 / 3.7121 |\n| Tetraacid starting material | 0.15 | 8% | 1.187 d, 3.889 s and 3.804 s (4H each), CO2H about 11.8 |\n| Unknown U1 | 0.066 | 3.6% | 1.281 d, 4.00 m, 3.10 d, 4.288 s (2H), 8.42 d and 8.05 d (J = 1.6 Hz) |\n\n- **Also present / absent:** water is about 0.18 equiv; toluene is absent (<0.002) and free formamide is not detected (<0.05).\n- **Amide-acids are not in your scheme.** They are identified from the NMR alone, so I rate them probable. They are the expected intermediates but equally the ring-opening hydrolysis products, and the NMR cannot say which route produced them.\n- **Which mono-imide is which** rests on 13C shifts matching the corresponding ring of the product, plus HMBC at coarse F1 resolution. The N-CH2 proton shifts point the other way, so the 0.28 / 0.19 split could be swapped; the 0.47 total is solid.\n- **U1 is not identified.** The best-fitting structure is a pyrimidine fused onto the CH-side ring (a dihydropteridinone); LC-MS ([M+H]+ 305.136 for that candidate) would settle it.\n- **Balance closes:** the CONH2, CO2H and NH integrals each match the expected proton count to within a few percent.\n- **Atom numbers:** RDKit was not installed in the sandbox, so they were checked with a SMILES tokenizer (heavy-atom order) rather than RDKit.\n- **Arm assignments:** within each amide-acid, the acid-versus-amide arm labels and the four CH2 singlets of the bis(amide-acid) are best guesses.\n\nA formatted copy of the JSON is saved as `O04_nmr_report.json`.\n\n```json\n{\"unit\":\"dexrazoxane (product) = 1.0\",\"mass_balance\":\"Product = 1.00. Conversion is incomplete: of all propane-1,2-diamine-backbone species (sum 1.85 relative to product) dexrazoxane is 54 mol%, the two half-cyclised mono-imide amide-acids together 25 mol% (0.28 ring on CH2-side N + 0.19 ring on CH-side N), the uncyclised bis(amide-acid) 9 mol% (0.16), unreacted tetraacid 8 mol% (0.15) and one unknown pyrimidine-fused by-product U1 3.6 mol% (0.066). Integral cross-checks close the balance: CONH2 bands 7.2 H-units found vs 7.1 expected, CO2H bands 6.2 vs 6.2, imide/lactam NH 12.0 vs 11.8, and the 3.65-3.92 CH2 envelope within 1%. Each species has its own linewidth, which was used to group lines. Water 0.18 equiv (1.56); no toluene (<0.002), no free formamide (<0.05). CHCl3 7.260 and TMS 0.000 are solvent/reference. The amide-acids are the expected intermediates (and equally the ring-opening hydrolysis products), so the NMR cannot say whether they are unreacted intermediates or formed on aqueous work-up. Regiochemistry of the two mono-imides rests on ring CH2/C=O shifts matching the corresponding ring of the product and on HMBC (CH to 53.3 ring CH2 in one, N-CH2 to 57.1 ring CH2 in the other) at 1.8 ppm F1 resolution: probable, not certain. Only 1H, 13C, HSQC, HMBC and COSY were recorded (no 19F, 31P or chromatography). Atom numbers follow SMILES heavy-atom order (the order RDKit keeps); RDKit was not installed in the sandbox, so they were checked with a SMILES tokenizer instead.\\nNot assigned: (1) 13C of the open-arm carbonyls (CO2H/CONH2) of tetraacid, bis(amide-acid) and both mono-imide amide-acids - below the noise in the 256-scan 13C (seen only via HMBC at 171.9, 172.7, 175.7); tetraacid C2 (HSQC 55.2 only) and all arm CH2 carbons of the bis(amide-acid) - not resolved/S/N < 4. (2) The four N-CH2-CO singlets of the bis(amide-acid) (3.7285, 3.7251, 3.7121, 3.697) and the acid-vs-amide arm within each amide-acid are not individually assignable (atom numbers given are a best guess); the two imide NH of the product are interchangeable; minor-species NH/NH2/CO2H are placed by integral balance in shared broad bands. (3) Overlap: bis(amide-acid) H-2 and one 2H arm of the CH2-side-ring amide-acid lie under the product 3.687 singlet; the 3.70 cluster holds a 4H ring singlet and two 2H singlets (positions from deconvolution only), so their HSQC/HMBC cross-peaks, the bis(amide-acid) N-CH2/arm HSQC and HMBC, tetraacid N-CH2/CH HMBC and the N-CH2 HSQC of the CH-side-ring amide-acid (shoulder at 3.21/58.1) were left out; HMBC C=O of the tetraacid 3.804 singlet is hidden by the product 169.75 peak. (4) COSY N-CH2/CH peaks of bis(amide-acid) and some reverse-side peaks are merged with the diagonal/t1 ridges (F1 resolution 0.1 ppm). (5) U1: CH3 13C, quaternary carbons and NH not located.\",\"compounds\":[{\"name\":\"Dexrazoxane (product, bis-imide)\",\"smiles\":\"C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"1H: CH3 doublet 1.262 (area 13.56 = 3H); cross-checked by the 3.793 singlet (18.08 = 4H) and NCH2 doublet 3.235 (9.05 = 2H); d1 = 10 s, line-fitted areas\",\"confidence\":\"certain\",\"reason\":\"Complete spin system CH3(1.262 d)-CH(3.42)-CH2(3.235 d) by COSY; two 4H ring singlets (3.793/54.4, 3.687/58.1) each with HMBC to an imide C=O (169.9, 171.2); CH3 at 12.6; two imide NH (8.50, 8.22, 1H each); all seven 13C lines found with 2C intensities for ring CH2/C=O.\",\"forms_by\":\"Formamide-mediated double amidation/cyclodehydration of the tetraacid (each N(CH2CO2H)2 -> 3,5-dioxopiperazine).\",\"assignments\":[{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.262 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH (C2-H)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.421 (m, sextet-like, 1H)\"},{\"atoms\":\"N-CH2 (C3-H2)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.235 (d, J = 7.0 Hz, 2H)\"},{\"atoms\":\"ring CH2 x2 of the dioxopiperazine on the CH2-side N\",\"atom_numbers\":[5,11],\"nucleus\":\"1H\",\"shift\":\"3.687 (s, 4H)\"},{\"atoms\":\"ring CH2 x2 of the dioxopiperazine on the CH-side N\",\"atom_numbers\":[13,19],\"nucleus\":\"1H\",\"shift\":\"3.793 (s, 4H)\"},{\"atoms\":\"imide NH (ring on CH-side N; the two NH are interchangeable)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"8.50 (br s, 1H)\"},{\"atoms\":\"imide NH (ring on CH2-side N; interchangeable with 8.50)\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"8.22 (br s, 1H)\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"12.62\"},{\"atoms\":\"CH\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"54.20\"},{\"atoms\":\"N-CH2\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"57.63\"},{\"atoms\":\"ring CH2 (CH2-side ring)\",\"atom_numbers\":[5,11],\"nucleus\":\"13C\",\"shift\":\"58.07\"},{\"atoms\":\"imide C=O (CH2-side ring)\",\"atom_numbers\":[6,9],\"nucleus\":\"13C\",\"shift\":\"171.20\"},{\"atoms\":\"ring CH2 (CH-side ring)\",\"atom_numbers\":[13,19],\"nucleus\":\"13C\",\"shift\":\"54.44\"},{\"atoms\":\"imide C=O (CH-side ring)\",\"atom_numbers\":[14,17],\"nucleus\":\"13C\",\"shift\":\"169.95\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"1.262, 12.62\"},{\"atoms\":\"CH\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.420, 54.19\"},{\"atoms\":\"N-CH2\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"3.236, 57.65\"},{\"atoms\":\"ring CH2 (CH2-side ring)\",\"atom_numbers\":[5,5,11,11],\"nucleus\":\"HSQC\",\"shift\":\"3.689, 57.98\"},{\"atoms\":\"ring CH2 (CH-side ring)\",\"atom_numbers\":[13,13,19,19],\"nucleus\":\"HSQC\",\"shift\":\"3.793, 54.42\"},{\"atoms\":\"CH3 -> CH\",\"atom_numbers\":[1,2],\"nucleus\":\"HMBC\",\"shift\":\"1.262, 53.90\"},{\"atoms\":\"CH3 -> N-CH2\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"1.263, 57.44\"},{\"atoms\":\"CH -> CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"HMBC\",\"shift\":\"3.420, 12.41\"},{\"atoms\":\"CH -> N-CH2\",\"atom_numbers\":[2,3],\"nucleus\":\"HMBC\",\"shift\":\"3.424, 57.71\"},{\"atoms\":\"CH -> ring CH2 on its N\",\"atom_numbers\":[2,13,2,19],\"nucleus\":\"HMBC\",\"shift\":\"3.420, 54.25\"},{\"atoms\":\"N-CH2 -> CH3\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"3.236, 12.40\"},{\"atoms\":\"N-CH2 -> CH\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"3.236, 53.64\"},{\"atoms\":\"N-CH2 -> ring CH2 on its N\",\"atom_numbers\":[3,5,3,11],\"nucleus\":\"HMBC\",\"shift\":\"3.236, 57.89\"},{\"atoms\":\"ring CH2 -> imide C=O (CH-side ring)\",\"atom_numbers\":[13,14,19,17],\"nucleus\":\"HMBC\",\"shift\":\"3.794, 169.75\"},{\"atoms\":\"ring CH2 -> other ring CH2 across N (CH-side ring; CH C2 unresolved from it)\",\"atom_numbers\":[13,19,19,13],\"nucleus\":\"HMBC\",\"shift\":\"3.794, 53.96\"},{\"atoms\":\"ring CH2 -> imide C=O (CH2-side ring)\",\"atom_numbers\":[5,6,11,9],\"nucleus\":\"HMBC\",\"shift\":\"3.688, 170.97\"},{\"atoms\":\"ring CH2 -> other ring CH2 across N (CH2-side ring; C3 unresolved from it)\",\"atom_numbers\":[5,11,11,5],\"nucleus\":\"HMBC\",\"shift\":\"3.685, 57.81\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.262, 3.415\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"3.420, 1.256\"},{\"atoms\":\"CH / N-CH2\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"3.421, 3.229\"},{\"atoms\":\"N-CH2 / CH\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"3.236, 3.435\"}]},{\"name\":\"Mono-imide amide-acid, ring on the CH2-side N: N-(2-amino-2-oxoethyl)-N-[(2S)-1-(3,5-dioxopiperazin-1-yl)propan-2-yl]glycine\",\"smiles\":\"C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(N)=O\",\"role\":\"intermediate (half-cyclised; also the mono ring-opened hydrolysis product of dexrazoxane)\",\"amount\":0.28,\"amount_basis\":\"1H: CH3 doublet 1.232 (area 3.79 vs 13.56 for product); cross-check 3.853 singlet (2.52 = 2H -> 0.279) and CH multiplet 3.624 (1.23 = 1H -> 0.27)\",\"confidence\":\"probable\",\"reason\":\"Own CH3-CH-CH2 spin system (1.232/3.624/3.364, COSY) with its own linewidth (1.45 Hz, shared by the 3.853 singlet). One 4H ring unit (CH2 13C 57.00 with 2C intensity, imide C=O 171.36, i.e. the pattern of the product's CH2-side ring 58.07/171.20) and two inequivalent 2H arms (3.853/56.72 with HMBC C=O 172.7; second arm 56.21, 1H under the product 3.687 singlet); one CONH2 (2H in the 6.19 band), one imide NH, one COOH by integral balance. Regiochemistry: N-CH2 (3.364) shows HMBC to 57.1 (ring CH2), CH (3.62) to 56.6 (open arms). Not listed in the scheme.\",\"forms_by\":\"Formamide converts an acid arm to CH2CONH2; the amide closes onto the neighbouring CH2CO2H to give the imide. Here the CH2-side N has closed, the CH-side N is still at the amide-acid stage (or the CH-side ring of the product was hydrolysed during aqueous work-up).\",\"assignments\":[{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.232 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.624 (m, 1H)\"},{\"atoms\":\"N-CH2 (C3-H2)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.364 (d, J = 7.0 Hz, 2H; overlaps the N-CH2 doublet of the bis(amide-acid))\"},{\"atoms\":\"ring CH2 x2 (dioxopiperazine)\",\"atom_numbers\":[5,11],\"nucleus\":\"1H\",\"shift\":\"3.700 (s, 4H; main part of the 3.70 cluster, position from deconvolution)\"},{\"atoms\":\"CH2CO2H arm (acid/amide arm labels tentative)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"3.853 (s, 2H)\"},{\"atoms\":\"CH2CONH2 arm (hidden under the product singlet; from the 2.5-unit excess area at 3.687)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"3.687 (s, 2H)\"},{\"atoms\":\"CONH2\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"6.19 (br s, 2H; band shared with one CONH2 of the bis(amide-acid))\"},{\"atoms\":\"imide NH\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"8.76 (br, 1H)\"},{\"atoms\":\"CO2H\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"11.05 (very br, 1H; band shared with the CO2H of the other amide-acids)\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"14.36\"},{\"atoms\":\"CH\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"54.68\"},{\"atoms\":\"N-CH2\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"57.73\"},{\"atoms\":\"ring CH2\",\"atom_numbers\":[5,11],\"nucleus\":\"13C\",\"shift\":\"57.00\"},{\"atoms\":\"imide C=O\",\"atom_numbers\":[6,9],\"nucleus\":\"13C\",\"shift\":\"171.36\"},{\"atoms\":\"CH2 of the 3.853 arm\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"56.72\"},{\"atoms\":\"CH2 of the second arm (tentative; via HMBC from 3.853 and from CH)\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"56.21\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"1.231, 14.32\"},{\"atoms\":\"CH\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.623, 54.67\"},{\"atoms\":\"N-CH2 (merged with the N-CH2 of the bis(amide-acid))\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"3.367, 57.83\"},{\"atoms\":\"CH2 of the 3.853 arm\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"3.854, 56.74\"},{\"atoms\":\"CH3 -> N-CH2\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"1.225, 57.36\"},{\"atoms\":\"CH -> CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"HMBC\",\"shift\":\"3.622, 14.08\"},{\"atoms\":\"CH -> arm CH2 on its N\",\"atom_numbers\":[2,13,2,17],\"nucleus\":\"HMBC\",\"shift\":\"3.618, 56.63\"},{\"atoms\":\"N-CH2 -> ring CH2 on its N\",\"atom_numbers\":[3,5,3,11],\"nucleus\":\"HMBC\",\"shift\":\"3.365, 57.14\"},{\"atoms\":\"N-CH2 -> CH\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"3.370, 54.36\"},{\"atoms\":\"N-CH2 -> CH3\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"3.362, 14.09\"},{\"atoms\":\"arm CH2 (3.853) -> other arm CH2 across N\",\"atom_numbers\":[13,17],\"nucleus\":\"HMBC\",\"shift\":\"3.850, 56.34\"},{\"atoms\":\"arm CH2 (3.853) -> its C=O\",\"atom_numbers\":[13,14],\"nucleus\":\"HMBC\",\"shift\":\"3.856, 172.67\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.231, 3.606\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"3.623, 1.226\"},{\"atoms\":\"CH / N-CH2\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"3.622, 3.358\"},{\"atoms\":\"N-CH2 / CH\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"3.368, 3.635\"}]},{\"name\":\"Mono-imide amide-acid, ring on the CH-side N: N-(2-amino-2-oxoethyl)-N-[(2S)-2-(3,5-dioxopiperazin-1-yl)propyl]glycine\",\"smiles\":\"C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)NC(=O)C1\",\"role\":\"intermediate (half-cyclised; also a mono ring-opened hydrolysis product of dexrazoxane)\",\"amount\":0.19,\"amount_basis\":\"1H: CH3 doublet 1.212 (area 2.58 vs 13.56); cross-checks: 3.761 singlet (3.445 = 4H -> 0.191), 3.549 singlet (1.72 = 2H -> 0.191), N-CH2 doublet 3.208 (1.72 = 2H -> 0.190)\",\"confidence\":\"probable\",\"reason\":\"Own CH3-CH-CH2 spin system (1.212/3.564/3.208, COSY), linewidth 1.15 Hz shared with the 3.761 and 3.549 singlets. 4H ring singlet 3.761 with CH2 13C 53.5 (2C) and HMBC to imide C=O 169.4 (13C 169.50) - the pattern of the product's CH-side ring (54.4/169.95); CH (3.56) shows HMBC to 53.3 (ring CH2). Two inequivalent 2H arms (3.549/58.1 with C=O 175.7, second in the 3.70 cluster), one CONH2 (6.44, 2H), one imide NH (8.55). N-CH2 (3.20) shows HMBC to 57.8 (open arms). Not listed in the scheme.\",\"forms_by\":\"Same amide-acid -> imide sequence as the product; here the CH-side N has closed and the CH2-side N is still at the CH2CO2H/CH2CONH2 stage (or the CH2-side ring of the product was hydrolysed on work-up).\",\"assignments\":[{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.212 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.564 (m, 1H)\"},{\"atoms\":\"N-CH2 (C3-H2)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.208 (d, J = 7.0 Hz, 2H)\"},{\"atoms\":\"ring CH2 x2 (dioxopiperazine)\",\"atom_numbers\":[14,20],\"nucleus\":\"1H\",\"shift\":\"3.761 (s, 4H)\"},{\"atoms\":\"CH2CONH2 arm (acid/amide arm labels tentative)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"3.549 (s, 2H)\"},{\"atoms\":\"CH2CO2H arm (in the 3.70 cluster, position from deconvolution)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.699 (s, 2H)\"},{\"atoms\":\"CONH2\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"6.44 (br s, 2H)\"},{\"atoms\":\"imide NH\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"8.55 (br, 1H)\"},{\"atoms\":\"CO2H\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"11.05 (very br, 1H; shared band)\"},{\"atoms\":\"CH3 (line shared with the bis(amide-acid) CH3)\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"14.27\"},{\"atoms\":\"CH (S/N 3)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"53.79\"},{\"atoms\":\"N-CH2 (tentative, interchangeable with 58.50)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"58.59\"},{\"atoms\":\"ring CH2\",\"atom_numbers\":[14,20],\"nucleus\":\"13C\",\"shift\":\"53.48\"},{\"atoms\":\"imide C=O\",\"atom_numbers\":[15,18],\"nucleus\":\"13C\",\"shift\":\"169.50\"},{\"atoms\":\"CH2 of the 3.549 arm\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"58.15\"},{\"atoms\":\"CH2 of the second arm (tentative, interchangeable with 58.59)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"58.50\"},{\"atoms\":\"CH3 (shoulder on the 1.231/14.32 peak, read from the F1 trace at 1.212)\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"1.212, 14.27\"},{\"atoms\":\"CH\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.565, 53.79\"},{\"atoms\":\"ring CH2\",\"atom_numbers\":[14,14,20,20],\"nucleus\":\"HSQC\",\"shift\":\"3.763, 53.68\"},{\"atoms\":\"CH2 of the 3.549 arm\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"3.549, 58.09\"},{\"atoms\":\"CH3 -> CH\",\"atom_numbers\":[1,2],\"nucleus\":\"HMBC\",\"shift\":\"1.210, 53.83\"},{\"atoms\":\"CH -> ring CH2 on its N\",\"atom_numbers\":[2,14,2,20],\"nucleus\":\"HMBC\",\"shift\":\"3.563, 53.31\"},{\"atoms\":\"N-CH2 -> CH\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"3.204, 53.54\"},{\"atoms\":\"N-CH2 -> arm CH2 on its N\",\"atom_numbers\":[3,5,3,9],\"nucleus\":\"HMBC\",\"shift\":\"3.203, 57.76\"},{\"atoms\":\"ring CH2 -> other ring CH2 across N (CH C2 unresolved from it)\",\"atom_numbers\":[14,20,20,14],\"nucleus\":\"HMBC\",\"shift\":\"3.758, 53.41\"},{\"atoms\":\"ring CH2 -> imide C=O\",\"atom_numbers\":[14,15,20,18],\"nucleus\":\"HMBC\",\"shift\":\"3.756, 169.40\"},{\"atoms\":\"arm CH2 (3.549) -> its C=O\",\"atom_numbers\":[9,10],\"nucleus\":\"HMBC\",\"shift\":\"3.550, 175.74\"},{\"atoms\":\"arm CH2 (3.549) -> other arm CH2 across N (C3 unresolved from it)\",\"atom_numbers\":[9,5],\"nucleus\":\"HMBC\",\"shift\":\"3.550, 57.47\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.214, 3.574\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"3.563, 1.205\"},{\"atoms\":\"CH / N-CH2\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"3.563, 3.206\"}]},{\"name\":\"Bis(amide-acid): N,N'-[(2S)-propane-1,2-diyl]bis[N-(2-amino-2-oxoethyl)glycine]\",\"smiles\":\"C[C@@H](CN(CC(=O)O)CC(N)=O)N(CC(=O)O)CC(N)=O\",\"role\":\"intermediate (uncyclised diamide-diacid; also the doubly ring-opened hydrolysis product of dexrazoxane)\",\"amount\":0.16,\"amount_basis\":\"1H: CH3 doublet 1.308 (area 2.18 vs 13.56); cross-check: three resolved 2H singlets 3.7285/3.7251/3.7121 (1.44, 1.45, 1.43 -> 0.160, 0.160, 0.158)\",\"confidence\":\"probable\",\"reason\":\"Own CH3 doublet (1.308, 13C 14.2, HMBC to CH 55.1 and N-CH2 57.8) with linewidth 1.12 Hz, shared by three sharp 2H singlets (3.7285, 3.7251, 3.7121); the fourth 2H is in the 3.70 cluster. Four inequivalent 2H N-CH2-CO groups and no 4H ring singlet means one acid and one amide arm on each N; two CONH2 bands (5.74 2H; 6.19 shared) and 2H of CO2H fit the integral balance. Not listed in the scheme.\",\"forms_by\":\"Formamide amidation of one acid arm on each nitrogen without ring closure (direct precursor of both imide rings), or hydrolytic opening of both rings.\",\"assignments\":[{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.308 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH (centre under the product 3.687 singlet; outer lines 3.681/3.667 and COSY)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.688 (m, 1H)\"},{\"atoms\":\"N-CH2 (C3-H2; overlaps the N-CH2 doublet of the CH2-side-ring amide-acid)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.378 (d, J = 7 Hz, 2H)\"},{\"atoms\":\"N-CH2-CO arm (the four arm singlets are not individually assignable; atom choice arbitrary)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"3.7285 (s, 2H)\"},{\"atoms\":\"N-CH2-CO arm (not individually assignable)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.7251 (s, 2H)\"},{\"atoms\":\"N-CH2-CO arm (not individually assignable)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"3.7121 (s, 2H)\"},{\"atoms\":\"N-CH2-CO arm (in the 3.70 cluster, from deconvolution; not individually assignable)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"3.697 (s, 2H)\"},{\"atoms\":\"CONH2 (interchangeable with the other CONH2)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"5.74 (br s, 2H)\"},{\"atoms\":\"CONH2 (band shared with the CONH2 of the CH2-side-ring amide-acid)\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"6.19 (br s, 2H)\"},{\"atoms\":\"CO2H x2\",\"atom_numbers\":[8,17],\"nucleus\":\"1H\",\"shift\":\"11.05 (very br, 2H; shared band)\"},{\"atoms\":\"CH3 (shoulder 14.20 on the 14.27 line; HSQC 14.17)\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"14.20\"},{\"atoms\":\"CH (S/N 4.7)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"55.64\"},{\"atoms\":\"N-CH2 (tentative, S/N 4.8)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"58.02\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"1.307, 14.17\"},{\"atoms\":\"CH3 -> CH\",\"atom_numbers\":[1,2],\"nucleus\":\"HMBC\",\"shift\":\"1.307, 55.10\"},{\"atoms\":\"CH3 -> N-CH2\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"1.313, 57.80\"},{\"atoms\":\"N-CH2 -> CH3\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"3.382, 13.66\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.307, 3.681\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"3.688, 1.286\"}]},{\"name\":\"(S)-1,2-Diaminopropane-N,N,N',N'-tetraacetic acid (starting material)\",\"smiles\":\"C[C@@H](CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O\",\"role\":\"starting material (unreacted)\",\"amount\":0.15,\"amount_basis\":\"1H: CH3 doublet 1.187 (area 2.00 vs 13.56 -> 0.147); cross-check: 4H singlets 3.889 (2.66 -> 0.147) and 3.804 (2.69 -> 0.149)\",\"confidence\":\"probable\",\"reason\":\"Own CH3-CH-CH2 spin system (1.187/3.715/3.435, COSY; N-CH2 13C 59.6) with linewidth 1.36 Hz shared by two 4H singlets (3.889/56.8 and 3.804/58.8): two symmetric N(CH2CO)2 units that are not rings (CH2 13C and HMBC C=O 171.9 differ from the imide values) and no CONH2; the 11.8 CO2H band integrates for 4H of this species.\",\"forms_by\":\"Unreacted starting material carried through work-up.\",\"assignments\":[{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.187 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.715 (m, 1H; weak lines 3.736/3.722/3.708 beside the 3.70-3.73 singlets)\"},{\"atoms\":\"N-CH2 (C3-H2)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.435 (d, J = 7.0 Hz, 2H; under the product CH multiplet)\"},{\"atoms\":\"N(CH2CO2H)2 on the CH2-side N\",\"atom_numbers\":[5,9],\"nucleus\":\"1H\",\"shift\":\"3.804 (s, 4H)\"},{\"atoms\":\"N(CH2CO2H)2 on the CH-side N\",\"atom_numbers\":[14,18],\"nucleus\":\"1H\",\"shift\":\"3.889 (s, 4H)\"},{\"atoms\":\"CO2H x4\",\"atom_numbers\":[8,12,17,21],\"nucleus\":\"1H\",\"shift\":\"11.8 (very br, 4H)\"},{\"atoms\":\"CH3 (line shared with the CH2-side-ring amide-acid)\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"14.36\"},{\"atoms\":\"N-CH2 (S/N 3.6)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"59.64\"},{\"atoms\":\"CH2CO2H x2 (CH2-side N)\",\"atom_numbers\":[5,9],\"nucleus\":\"13C\",\"shift\":\"58.85\"},{\"atoms\":\"CH2CO2H x2 (CH-side N)\",\"atom_numbers\":[14,18],\"nucleus\":\"13C\",\"shift\":\"56.81\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"1.189, 14.36\"},{\"atoms\":\"CH\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.716, 55.23\"},{\"atoms\":\"N-CH2\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"3.436, 59.60\"},{\"atoms\":\"CH2CO2H (CH2-side N)\",\"atom_numbers\":[5,5,9,9],\"nucleus\":\"HSQC\",\"shift\":\"3.804, 58.82\"},{\"atoms\":\"CH2CO2H (CH-side N)\",\"atom_numbers\":[14,14,18,18],\"nucleus\":\"HSQC\",\"shift\":\"3.889, 56.80\"},{\"atoms\":\"CH3 -> CH\",\"atom_numbers\":[1,2],\"nucleus\":\"HMBC\",\"shift\":\"1.191, 54.96\"},{\"atoms\":\"CH3 -> N-CH2\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"1.189, 59.22\"},{\"atoms\":\"CH2CO2H -> CO2H (CH-side N)\",\"atom_numbers\":[14,15,18,19],\"nucleus\":\"HMBC\",\"shift\":\"3.890, 171.87\"},{\"atoms\":\"CH2CO2H -> other CH2 across N (CH-side N)\",\"atom_numbers\":[14,18,18,14],\"nucleus\":\"HMBC\",\"shift\":\"3.890, 56.69\"},{\"atoms\":\"CH2CO2H -> other CH2 across N (CH2-side N)\",\"atom_numbers\":[5,9,9,5],\"nucleus\":\"HMBC\",\"shift\":\"3.805, 58.82\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.188, 3.697\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"3.713, 1.190\"},{\"atoms\":\"N-CH2 / CH\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"3.435, 3.714\"}]},{\"name\":\"Water\",\"smiles\":\"O\",\"role\":\"adventitious (wet CDCl3 / work-up)\",\"amount\":0.18,\"amount_basis\":\"1H: broad singlet 1.56 (area 1.65 = 2H) vs product CH3\",\"confidence\":\"probable\",\"reason\":\"Broad singlet (4 Hz) at 1.56 ppm with no HSQC/COSY partner, the usual H2O position in CDCl3.\",\"forms_by\":\"Not a reaction product.\",\"assignments\":[{\"atoms\":\"H2O\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.56 (br s, 2H)\"}]}],\"sets\":[],\"unknowns\":[{\"name\":\"Unknown U1: propylene-backbone by-product carrying a 4,5-fused pyrimidine (two aromatic CH)\",\"amount\":\"0.066 (relative to product = 1.0), i.e. about 3.6 mol% of all backbone species\",\"amount_basis\":\"1H: CH3 doublet 1.281 (area 0.91 = 3H -> 0.067); cross-checks, all 0.065: singlet 4.288 (0.585 = 2H), N-CH2 doublet 3.099 (0.587 = 2H), aromatic doublets 8.42 and 8.05 (0.296 and 0.294 = 1H each). All these lines share one linewidth (about 1.27 Hz), so they are one species.\",\"tried\":\"Scheme species and their obvious relatives (tetraacid, amide-acids, mono-/bis-imide, N-formyl derivatives, free formamide, toluene) do not fit: there are two aromatic CH (8.42/151.1 and 8.05/145.6, mutual J = 1.6 Hz), a quaternary sp2 C near 125.5 seen (weakly, 4-6 sigma) by HMBC from H 8.05, from the CH at 4.00 and from the CH2 singlet at 4.288, and that CH2 (13C 49.0) also correlates to a lactam-type C=O at 166.4 and to the CH carbon (51.5). The CH (4.00/51.5) is deshielded relative to all other species, i.e. its N is attached to the sp2 carbon; N-CH2 (3.10/56.5) resembles the dioxopiperazine-substituted CH2 of the product, and the integral balance of the 3.70 cluster leaves about 4H for a hidden ring singlet. Fragment found: CH3-CH(N<)-CH2-N; >N-CH2-C(=O)-; N-C(q,125.5)=...CH(145.6)...N=CH(151.1)-N. Formyl carbons (160-165) and a second set of rotamer signals were looked for and not found; the remaining C (C=O, C8a) and NH signals are below the noise.\",\"candidates\":[{\"smiles\":\"C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)Nc2ncncc21\",\"settles\":\"Best fit: Bredereck-type annulation of formamide onto the CH-side dioxopiperazine ring (5-substituted 5,6-dihydropteridin-7(8H)-one, C13H16N6O3). LC-MS [M+H]+ 305.136; a longer HMBC/13C to find C8a (about 152) and C4a (125.5) and the 15N HMBC from H2/H4 would confirm.\"},{\"smiles\":\"C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)Nc2ncncc21\",\"settles\":\"Same fused pyrimidine but the CH2-side N still open (amide-acid): would need two extra 2H singlets instead of one 4H ring singlet; LC-MS [M+H]+ 323.146 distinguishes.\"},{\"smiles\":\"C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(N)=O)c1cnc[nH]c1=O\",\"settles\":\"Non-fused 5-aminopyrimidin-4(3H)-one alternative: the CH2 would correlate to an amide C=O near 172-175 rather than 166.4; LC-MS [M+H]+ 323.146 and the C=O shift decide.\"}],\"assignments\":[{\"atoms\":\"CH3 (atom numbers refer to the first candidate)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.281 (d, J = 7.0 Hz, 3H)\"},{\"atoms\":\"CH on the pyrimidine-bound N\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"4.002 (m, 1H)\"},{\"atoms\":\"N-CH2 (C3-H2)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"3.099 (d, J = 7.0 Hz, 2H)\"},{\"atoms\":\"N-CH2-C(=O) of the fused lactam ring\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"4.288 (s, 2H)\"},{\"atoms\":\"pyrimidine H-2 (N=CH-N)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"8.42 (d, J = 1.6 Hz, 1H)\"},{\"atoms\":\"pyrimidine H-4\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"8.05 (d, J = 1.6 Hz, 1H)\"},{\"atoms\":\"N-CH2-C(=O)\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"4.288, 49.02\"},{\"atoms\":\"CH\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"4.003, 51.47\"},{\"atoms\":\"N-CH2\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"3.101, 56.54\"},{\"atoms\":\"pyrimidine C2-H\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"8.420, 151.14\"},{\"atoms\":\"pyrimidine C4-H\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"8.046, 145.63\"},{\"atoms\":\"N-CH2-C(=O) -> lactam C=O\",\"atom_numbers\":[13,14],\"nucleus\":\"HMBC\",\"shift\":\"4.289, 166.40\"},{\"atoms\":\"N-CH2-C(=O) -> CH across N\",\"atom_numbers\":[13,2],\"nucleus\":\"HMBC\",\"shift\":\"4.290, 51.57\"},{\"atoms\":\"H-4 -> C4a (weak, 4-6 sigma, exponential-window processing)\",\"atom_numbers\":[21,22],\"nucleus\":\"HMBC\",\"shift\":\"8.05, 125.4\"},{\"atoms\":\"H-4 -> C2/C8a (weak)\",\"atom_numbers\":[21,19],\"nucleus\":\"HMBC\",\"shift\":\"8.05, 151.3\"},{\"atoms\":\"CH / CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"4.003, 1.274\"},{\"atoms\":\"CH3 / CH\",\"atom_numbers\":[1,2],\"nucleus\":\"COSY\",\"shift\":\"1.280, 3.997\"},{\"atoms\":\"CH / N-CH2\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"4.002, 3.094\"},{\"atoms\":\"N-CH2 / CH\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"3.099, 3.995\"}]}],\"absent\":[{\"name\":\"Toluene (reaction solvent)\",\"smiles\":\"Cc1ccccc1\",\"at_most\":0.002,\"amount_basis\":\"1H: nothing above 3 sigma at 2.36 (CH3) or 7.1-7.3 (ArH) apart from CHCl3 at 7.260; 3-sigma singlet corresponds to <0.001 equiv\"},{\"name\":\"Formamide (reagent)\",\"smiles\":\"NC=O\",\"at_most\":0.05,\"amount_basis\":\"No sharp formyl CH near 8.0-8.3 other than the U1 doublets and no HSQC CH at 8.2/160-167 (a 0.065-equiv CH is detected at 7 sigma); the broad 8.22, NH2 (5.7-6.5) and NH bands are fully accounted for by product and amide-acid protons (excess < 0.25 H-units)\"},{\"name\":\"Mono-imide diacid, ring on CH-side N (no amide)\",\"smiles\":\"C[C@@H](CN(CC(=O)O)CC(=O)O)N1CC(=O)NC(=O)C1\",\"at_most\":0.02,\"amount_basis\":\"No seventh CH3 doublet (>0.005 equiv would be seen) and the open arms of both mono-imides are two inequivalent 2H singlets with one CONH2 each, not a 4H diacid singlet\"},{\"name\":\"Mono-imide diacid, ring on CH2-side N (no amide)\",\"smiles\":\"C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(=O)O\",\"at_most\":0.02,\"amount_basis\":\"As above: no additional CH3 doublet; CONH2/CO2H integral balance leaves no room\"}]}\n```",
+ "report": {
+  "unit": "dexrazoxane (product) = 1.0",
+  "mass_balance": "Product = 1.00. Conversion is incomplete: of all propane-1,2-diamine-backbone species (sum 1.85 relative to product) dexrazoxane is 54 mol%, the two half-cyclised mono-imide amide-acids together 25 mol% (0.28 ring on CH2-side N + 0.19 ring on CH-side N), the uncyclised bis(amide-acid) 9 mol% (0.16), unreacted tetraacid 8 mol% (0.15) and one unknown pyrimidine-fused by-product U1 3.6 mol% (0.066). Integral cross-checks close the balance: CONH2 bands 7.2 H-units found vs 7.1 expected, CO2H bands 6.2 vs 6.2, imide/lactam NH 12.0 vs 11.8, and the 3.65-3.92 CH2 envelope within 1%. Each species has its own linewidth, which was used to group lines. Water 0.18 equiv (1.56); no toluene (<0.002), no free formamide (<0.05). CHCl3 7.260 and TMS 0.000 are solvent/reference. The amide-acids are the expected intermediates (and equally the ring-opening hydrolysis products), so the NMR cannot say whether they are unreacted intermediates or formed on aqueous work-up. Regiochemistry of the two mono-imides rests on ring CH2/C=O shifts matching the corresponding ring of the product and on HMBC (CH to 53.3 ring CH2 in one, N-CH2 to 57.1 ring CH2 in the other) at 1.8 ppm F1 resolution: probable, not certain. Only 1H, 13C, HSQC, HMBC and COSY were recorded (no 19F, 31P or chromatography). Atom numbers follow SMILES heavy-atom order (the order RDKit keeps); RDKit was not installed in the sandbox, so they were checked with a SMILES tokenizer instead.\nNot assigned: (1) 13C of the open-arm carbonyls (CO2H/CONH2) of tetraacid, bis(amide-acid) and both mono-imide amide-acids - below the noise in the 256-scan 13C (seen only via HMBC at 171.9, 172.7, 175.7); tetraacid C2 (HSQC 55.2 only) and all arm CH2 carbons of the bis(amide-acid) - not resolved/S/N < 4. (2) The four N-CH2-CO singlets of the bis(amide-acid) (3.7285, 3.7251, 3.7121, 3.697) and the acid-vs-amide arm within each amide-acid are not individually assignable (atom numbers given are a best guess); the two imide NH of the product are interchangeable; minor-species NH/NH2/CO2H are placed by integral balance in shared broad bands. (3) Overlap: bis(amide-acid) H-2 and one 2H arm of the CH2-side-ring amide-acid lie under the product 3.687 singlet; the 3.70 cluster holds a 4H ring singlet and two 2H singlets (positions from deconvolution only), so their HSQC/HMBC cross-peaks, the bis(amide-acid) N-CH2/arm HSQC and HMBC, tetraacid N-CH2/CH HMBC and the N-CH2 HSQC of the CH-side-ring amide-acid (shoulder at 3.21/58.1) were left out; HMBC C=O of the tetraacid 3.804 singlet is hidden by the product 169.75 peak. (4) COSY N-CH2/CH peaks of bis(amide-acid) and some reverse-side peaks are merged with the diagonal/t1 ridges (F1 resolution 0.1 ppm). (5) U1: CH3 13C, quaternary carbons and NH not located.",
+  "compounds": [
+   {
+    "name": "Dexrazoxane (product, bis-imide)",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "1H: CH3 doublet 1.262 (area 13.56 = 3H); cross-checked by the 3.793 singlet (18.08 = 4H) and NCH2 doublet 3.235 (9.05 = 2H); d1 = 10 s, line-fitted areas",
+    "confidence": "certain",
+    "reason": "Complete spin system CH3(1.262 d)-CH(3.42)-CH2(3.235 d) by COSY; two 4H ring singlets (3.793/54.4, 3.687/58.1) each with HMBC to an imide C=O (169.9, 171.2); CH3 at 12.6; two imide NH (8.50, 8.22, 1H each); all seven 13C lines found with 2C intensities for ring CH2/C=O.",
+    "forms_by": "Formamide-mediated double amidation/cyclodehydration of the tetraacid (each N(CH2CO2H)2 -> 3,5-dioxopiperazine).",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.262 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH (C2-H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.421 (m, sextet-like, 1H)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.235 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2 x2 of the dioxopiperazine on the CH2-side N",
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.687 (s, 4H)"
+     },
+     {
+      "atoms": "ring CH2 x2 of the dioxopiperazine on the CH-side N",
+      "atom_numbers": [
+       13,
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "3.793 (s, 4H)"
+     },
+     {
+      "atoms": "imide NH (ring on CH-side N; the two NH are interchangeable)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "8.50 (br s, 1H)"
+     },
+     {
+      "atoms": "imide NH (ring on CH2-side N; interchangeable with 8.50)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "8.22 (br s, 1H)"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "12.62"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "54.20"
+     },
+     {
+      "atoms": "N-CH2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.63"
+     },
+     {
+      "atoms": "ring CH2 (CH2-side ring)",
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "58.07"
+     },
+     {
+      "atoms": "imide C=O (CH2-side ring)",
+      "atom_numbers": [
+       6,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "171.20"
+     },
+     {
+      "atoms": "ring CH2 (CH-side ring)",
+      "atom_numbers": [
+       13,
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "54.44"
+     },
+     {
+      "atoms": "imide C=O (CH-side ring)",
+      "atom_numbers": [
+       14,
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "169.95"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.262, 12.62"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.420, 54.19"
+     },
+     {
+      "atoms": "N-CH2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.236, 57.65"
+     },
+     {
+      "atoms": "ring CH2 (CH2-side ring)",
+      "atom_numbers": [
+       5,
+       5,
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.689, 57.98"
+     },
+     {
+      "atoms": "ring CH2 (CH-side ring)",
+      "atom_numbers": [
+       13,
+       13,
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.793, 54.42"
+     },
+     {
+      "atoms": "CH3 -> CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.262, 53.90"
+     },
+     {
+      "atoms": "CH3 -> N-CH2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.263, 57.44"
+     },
+     {
+      "atoms": "CH -> CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.420, 12.41"
+     },
+     {
+      "atoms": "CH -> N-CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.424, 57.71"
+     },
+     {
+      "atoms": "CH -> ring CH2 on its N",
+      "atom_numbers": [
+       2,
+       13,
+       2,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.420, 54.25"
+     },
+     {
+      "atoms": "N-CH2 -> CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.236, 12.40"
+     },
+     {
+      "atoms": "N-CH2 -> CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.236, 53.64"
+     },
+     {
+      "atoms": "N-CH2 -> ring CH2 on its N",
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.236, 57.89"
+     },
+     {
+      "atoms": "ring CH2 -> imide C=O (CH-side ring)",
+      "atom_numbers": [
+       13,
+       14,
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.794, 169.75"
+     },
+     {
+      "atoms": "ring CH2 -> other ring CH2 across N (CH-side ring; CH C2 unresolved from it)",
+      "atom_numbers": [
+       13,
+       19,
+       19,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.794, 53.96"
+     },
+     {
+      "atoms": "ring CH2 -> imide C=O (CH2-side ring)",
+      "atom_numbers": [
+       5,
+       6,
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.688, 170.97"
+     },
+     {
+      "atoms": "ring CH2 -> other ring CH2 across N (CH2-side ring; C3 unresolved from it)",
+      "atom_numbers": [
+       5,
+       11,
+       11,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.685, 57.81"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.262, 3.415"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "3.420, 1.256"
+     },
+     {
+      "atoms": "CH / N-CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.421, 3.229"
+     },
+     {
+      "atoms": "N-CH2 / CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.236, 3.435"
+     }
+    ]
+   },
+   {
+    "name": "Mono-imide amide-acid, ring on the CH2-side N: N-(2-amino-2-oxoethyl)-N-[(2S)-1-(3,5-dioxopiperazin-1-yl)propan-2-yl]glycine",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(N)=O",
+    "role": "intermediate (half-cyclised; also the mono ring-opened hydrolysis product of dexrazoxane)",
+    "amount": 0.28,
+    "amount_basis": "1H: CH3 doublet 1.232 (area 3.79 vs 13.56 for product); cross-check 3.853 singlet (2.52 = 2H -> 0.279) and CH multiplet 3.624 (1.23 = 1H -> 0.27)",
+    "confidence": "probable",
+    "reason": "Own CH3-CH-CH2 spin system (1.232/3.624/3.364, COSY) with its own linewidth (1.45 Hz, shared by the 3.853 singlet). One 4H ring unit (CH2 13C 57.00 with 2C intensity, imide C=O 171.36, i.e. the pattern of the product's CH2-side ring 58.07/171.20) and two inequivalent 2H arms (3.853/56.72 with HMBC C=O 172.7; second arm 56.21, 1H under the product 3.687 singlet); one CONH2 (2H in the 6.19 band), one imide NH, one COOH by integral balance. Regiochemistry: N-CH2 (3.364) shows HMBC to 57.1 (ring CH2), CH (3.62) to 56.6 (open arms). Not listed in the scheme.",
+    "forms_by": "Formamide converts an acid arm to CH2CONH2; the amide closes onto the neighbouring CH2CO2H to give the imide. Here the CH2-side N has closed, the CH-side N is still at the amide-acid stage (or the CH-side ring of the product was hydrolysed during aqueous work-up).",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.232 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.624 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.364 (d, J = 7.0 Hz, 2H; overlaps the N-CH2 doublet of the bis(amide-acid))"
+     },
+     {
+      "atoms": "ring CH2 x2 (dioxopiperazine)",
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.700 (s, 4H; main part of the 3.70 cluster, position from deconvolution)"
+     },
+     {
+      "atoms": "CH2CO2H arm (acid/amide arm labels tentative)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "3.853 (s, 2H)"
+     },
+     {
+      "atoms": "CH2CONH2 arm (hidden under the product singlet; from the 2.5-unit excess area at 3.687)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "3.687 (s, 2H)"
+     },
+     {
+      "atoms": "CONH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "6.19 (br s, 2H; band shared with one CONH2 of the bis(amide-acid))"
+     },
+     {
+      "atoms": "imide NH",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "8.76 (br, 1H)"
+     },
+     {
+      "atoms": "CO2H",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "11.05 (very br, 1H; band shared with the CO2H of the other amide-acids)"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "14.36"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "54.68"
+     },
+     {
+      "atoms": "N-CH2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.73"
+     },
+     {
+      "atoms": "ring CH2",
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "57.00"
+     },
+     {
+      "atoms": "imide C=O",
+      "atom_numbers": [
+       6,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "171.36"
+     },
+     {
+      "atoms": "CH2 of the 3.853 arm",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "56.72"
+     },
+     {
+      "atoms": "CH2 of the second arm (tentative; via HMBC from 3.853 and from CH)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "56.21"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.231, 14.32"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.623, 54.67"
+     },
+     {
+      "atoms": "N-CH2 (merged with the N-CH2 of the bis(amide-acid))",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.367, 57.83"
+     },
+     {
+      "atoms": "CH2 of the 3.853 arm",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.854, 56.74"
+     },
+     {
+      "atoms": "CH3 -> N-CH2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.225, 57.36"
+     },
+     {
+      "atoms": "CH -> CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.622, 14.08"
+     },
+     {
+      "atoms": "CH -> arm CH2 on its N",
+      "atom_numbers": [
+       2,
+       13,
+       2,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.618, 56.63"
+     },
+     {
+      "atoms": "N-CH2 -> ring CH2 on its N",
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.365, 57.14"
+     },
+     {
+      "atoms": "N-CH2 -> CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.370, 54.36"
+     },
+     {
+      "atoms": "N-CH2 -> CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.362, 14.09"
+     },
+     {
+      "atoms": "arm CH2 (3.853) -> other arm CH2 across N",
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.850, 56.34"
+     },
+     {
+      "atoms": "arm CH2 (3.853) -> its C=O",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.856, 172.67"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.231, 3.606"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "3.623, 1.226"
+     },
+     {
+      "atoms": "CH / N-CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.622, 3.358"
+     },
+     {
+      "atoms": "N-CH2 / CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.368, 3.635"
+     }
+    ]
+   },
+   {
+    "name": "Mono-imide amide-acid, ring on the CH-side N: N-(2-amino-2-oxoethyl)-N-[(2S)-2-(3,5-dioxopiperazin-1-yl)propyl]glycine",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)NC(=O)C1",
+    "role": "intermediate (half-cyclised; also a mono ring-opened hydrolysis product of dexrazoxane)",
+    "amount": 0.19,
+    "amount_basis": "1H: CH3 doublet 1.212 (area 2.58 vs 13.56); cross-checks: 3.761 singlet (3.445 = 4H -> 0.191), 3.549 singlet (1.72 = 2H -> 0.191), N-CH2 doublet 3.208 (1.72 = 2H -> 0.190)",
+    "confidence": "probable",
+    "reason": "Own CH3-CH-CH2 spin system (1.212/3.564/3.208, COSY), linewidth 1.15 Hz shared with the 3.761 and 3.549 singlets. 4H ring singlet 3.761 with CH2 13C 53.5 (2C) and HMBC to imide C=O 169.4 (13C 169.50) - the pattern of the product's CH-side ring (54.4/169.95); CH (3.56) shows HMBC to 53.3 (ring CH2). Two inequivalent 2H arms (3.549/58.1 with C=O 175.7, second in the 3.70 cluster), one CONH2 (6.44, 2H), one imide NH (8.55). N-CH2 (3.20) shows HMBC to 57.8 (open arms). Not listed in the scheme.",
+    "forms_by": "Same amide-acid -> imide sequence as the product; here the CH-side N has closed and the CH2-side N is still at the CH2CO2H/CH2CONH2 stage (or the CH2-side ring of the product was hydrolysed on work-up).",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.212 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.564 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.208 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2 x2 (dioxopiperazine)",
+      "atom_numbers": [
+       14,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "3.761 (s, 4H)"
+     },
+     {
+      "atoms": "CH2CONH2 arm (acid/amide arm labels tentative)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.549 (s, 2H)"
+     },
+     {
+      "atoms": "CH2CO2H arm (in the 3.70 cluster, position from deconvolution)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.699 (s, 2H)"
+     },
+     {
+      "atoms": "CONH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.44 (br s, 2H)"
+     },
+     {
+      "atoms": "imide NH",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "8.55 (br, 1H)"
+     },
+     {
+      "atoms": "CO2H",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "11.05 (very br, 1H; shared band)"
+     },
+     {
+      "atoms": "CH3 (line shared with the bis(amide-acid) CH3)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "14.27"
+     },
+     {
+      "atoms": "CH (S/N 3)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "53.79"
+     },
+     {
+      "atoms": "N-CH2 (tentative, interchangeable with 58.50)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "58.59"
+     },
+     {
+      "atoms": "ring CH2",
+      "atom_numbers": [
+       14,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "53.48"
+     },
+     {
+      "atoms": "imide C=O",
+      "atom_numbers": [
+       15,
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "169.50"
+     },
+     {
+      "atoms": "CH2 of the 3.549 arm",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "58.15"
+     },
+     {
+      "atoms": "CH2 of the second arm (tentative, interchangeable with 58.59)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "58.50"
+     },
+     {
+      "atoms": "CH3 (shoulder on the 1.231/14.32 peak, read from the F1 trace at 1.212)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.212, 14.27"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.565, 53.79"
+     },
+     {
+      "atoms": "ring CH2",
+      "atom_numbers": [
+       14,
+       14,
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.763, 53.68"
+     },
+     {
+      "atoms": "CH2 of the 3.549 arm",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.549, 58.09"
+     },
+     {
+      "atoms": "CH3 -> CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.210, 53.83"
+     },
+     {
+      "atoms": "CH -> ring CH2 on its N",
+      "atom_numbers": [
+       2,
+       14,
+       2,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.563, 53.31"
+     },
+     {
+      "atoms": "N-CH2 -> CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.204, 53.54"
+     },
+     {
+      "atoms": "N-CH2 -> arm CH2 on its N",
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.203, 57.76"
+     },
+     {
+      "atoms": "ring CH2 -> other ring CH2 across N (CH C2 unresolved from it)",
+      "atom_numbers": [
+       14,
+       20,
+       20,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.758, 53.41"
+     },
+     {
+      "atoms": "ring CH2 -> imide C=O",
+      "atom_numbers": [
+       14,
+       15,
+       20,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.756, 169.40"
+     },
+     {
+      "atoms": "arm CH2 (3.549) -> its C=O",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.550, 175.74"
+     },
+     {
+      "atoms": "arm CH2 (3.549) -> other arm CH2 across N (C3 unresolved from it)",
+      "atom_numbers": [
+       9,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.550, 57.47"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.214, 3.574"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "3.563, 1.205"
+     },
+     {
+      "atoms": "CH / N-CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.563, 3.206"
+     }
+    ]
+   },
+   {
+    "name": "Bis(amide-acid): N,N'-[(2S)-propane-1,2-diyl]bis[N-(2-amino-2-oxoethyl)glycine]",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(N)=O)N(CC(=O)O)CC(N)=O",
+    "role": "intermediate (uncyclised diamide-diacid; also the doubly ring-opened hydrolysis product of dexrazoxane)",
+    "amount": 0.16,
+    "amount_basis": "1H: CH3 doublet 1.308 (area 2.18 vs 13.56); cross-check: three resolved 2H singlets 3.7285/3.7251/3.7121 (1.44, 1.45, 1.43 -> 0.160, 0.160, 0.158)",
+    "confidence": "probable",
+    "reason": "Own CH3 doublet (1.308, 13C 14.2, HMBC to CH 55.1 and N-CH2 57.8) with linewidth 1.12 Hz, shared by three sharp 2H singlets (3.7285, 3.7251, 3.7121); the fourth 2H is in the 3.70 cluster. Four inequivalent 2H N-CH2-CO groups and no 4H ring singlet means one acid and one amide arm on each N; two CONH2 bands (5.74 2H; 6.19 shared) and 2H of CO2H fit the integral balance. Not listed in the scheme.",
+    "forms_by": "Formamide amidation of one acid arm on each nitrogen without ring closure (direct precursor of both imide rings), or hydrolytic opening of both rings.",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.308 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH (centre under the product 3.687 singlet; outer lines 3.681/3.667 and COSY)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.688 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2; overlaps the N-CH2 doublet of the CH2-side-ring amide-acid)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.378 (d, J = 7 Hz, 2H)"
+     },
+     {
+      "atoms": "N-CH2-CO arm (the four arm singlets are not individually assignable; atom choice arbitrary)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "3.7285 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH2-CO arm (not individually assignable)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.7251 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH2-CO arm (not individually assignable)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.7121 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH2-CO arm (in the 3.70 cluster, from deconvolution; not individually assignable)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.697 (s, 2H)"
+     },
+     {
+      "atoms": "CONH2 (interchangeable with the other CONH2)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "5.74 (br s, 2H)"
+     },
+     {
+      "atoms": "CONH2 (band shared with the CONH2 of the CH2-side-ring amide-acid)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.19 (br s, 2H)"
+     },
+     {
+      "atoms": "CO2H x2",
+      "atom_numbers": [
+       8,
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "11.05 (very br, 2H; shared band)"
+     },
+     {
+      "atoms": "CH3 (shoulder 14.20 on the 14.27 line; HSQC 14.17)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "14.20"
+     },
+     {
+      "atoms": "CH (S/N 4.7)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "55.64"
+     },
+     {
+      "atoms": "N-CH2 (tentative, S/N 4.8)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "58.02"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.307, 14.17"
+     },
+     {
+      "atoms": "CH3 -> CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.307, 55.10"
+     },
+     {
+      "atoms": "CH3 -> N-CH2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.313, 57.80"
+     },
+     {
+      "atoms": "N-CH2 -> CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.382, 13.66"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.307, 3.681"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "3.688, 1.286"
+     }
+    ]
+   },
+   {
+    "name": "(S)-1,2-Diaminopropane-N,N,N',N'-tetraacetic acid (starting material)",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "role": "starting material (unreacted)",
+    "amount": 0.15,
+    "amount_basis": "1H: CH3 doublet 1.187 (area 2.00 vs 13.56 -> 0.147); cross-check: 4H singlets 3.889 (2.66 -> 0.147) and 3.804 (2.69 -> 0.149)",
+    "confidence": "probable",
+    "reason": "Own CH3-CH-CH2 spin system (1.187/3.715/3.435, COSY; N-CH2 13C 59.6) with linewidth 1.36 Hz shared by two 4H singlets (3.889/56.8 and 3.804/58.8): two symmetric N(CH2CO)2 units that are not rings (CH2 13C and HMBC C=O 171.9 differ from the imide values) and no CONH2; the 11.8 CO2H band integrates for 4H of this species.",
+    "forms_by": "Unreacted starting material carried through work-up.",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.187 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.715 (m, 1H; weak lines 3.736/3.722/3.708 beside the 3.70-3.73 singlets)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.435 (d, J = 7.0 Hz, 2H; under the product CH multiplet)"
+     },
+     {
+      "atoms": "N(CH2CO2H)2 on the CH2-side N",
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.804 (s, 4H)"
+     },
+     {
+      "atoms": "N(CH2CO2H)2 on the CH-side N",
+      "atom_numbers": [
+       14,
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.889 (s, 4H)"
+     },
+     {
+      "atoms": "CO2H x4",
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "11.8 (very br, 4H)"
+     },
+     {
+      "atoms": "CH3 (line shared with the CH2-side-ring amide-acid)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "14.36"
+     },
+     {
+      "atoms": "N-CH2 (S/N 3.6)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "59.64"
+     },
+     {
+      "atoms": "CH2CO2H x2 (CH2-side N)",
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "58.85"
+     },
+     {
+      "atoms": "CH2CO2H x2 (CH-side N)",
+      "atom_numbers": [
+       14,
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "56.81"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.189, 14.36"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.716, 55.23"
+     },
+     {
+      "atoms": "N-CH2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.436, 59.60"
+     },
+     {
+      "atoms": "CH2CO2H (CH2-side N)",
+      "atom_numbers": [
+       5,
+       5,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.804, 58.82"
+     },
+     {
+      "atoms": "CH2CO2H (CH-side N)",
+      "atom_numbers": [
+       14,
+       14,
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.889, 56.80"
+     },
+     {
+      "atoms": "CH3 -> CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.191, 54.96"
+     },
+     {
+      "atoms": "CH3 -> N-CH2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.189, 59.22"
+     },
+     {
+      "atoms": "CH2CO2H -> CO2H (CH-side N)",
+      "atom_numbers": [
+       14,
+       15,
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.890, 171.87"
+     },
+     {
+      "atoms": "CH2CO2H -> other CH2 across N (CH-side N)",
+      "atom_numbers": [
+       14,
+       18,
+       18,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.890, 56.69"
+     },
+     {
+      "atoms": "CH2CO2H -> other CH2 across N (CH2-side N)",
+      "atom_numbers": [
+       5,
+       9,
+       9,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.805, 58.82"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.188, 3.697"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "3.713, 1.190"
+     },
+     {
+      "atoms": "N-CH2 / CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.435, 3.714"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "role": "adventitious (wet CDCl3 / work-up)",
+    "amount": 0.18,
+    "amount_basis": "1H: broad singlet 1.56 (area 1.65 = 2H) vs product CH3",
+    "confidence": "probable",
+    "reason": "Broad singlet (4 Hz) at 1.56 ppm with no HSQC/COSY partner, the usual H2O position in CDCl3.",
+    "forms_by": "Not a reaction product.",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.56 (br s, 2H)"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "Unknown U1: propylene-backbone by-product carrying a 4,5-fused pyrimidine (two aromatic CH)",
+    "amount": "0.066 (relative to product = 1.0), i.e. about 3.6 mol% of all backbone species",
+    "amount_basis": "1H: CH3 doublet 1.281 (area 0.91 = 3H -> 0.067); cross-checks, all 0.065: singlet 4.288 (0.585 = 2H), N-CH2 doublet 3.099 (0.587 = 2H), aromatic doublets 8.42 and 8.05 (0.296 and 0.294 = 1H each). All these lines share one linewidth (about 1.27 Hz), so they are one species.",
+    "tried": "Scheme species and their obvious relatives (tetraacid, amide-acids, mono-/bis-imide, N-formyl derivatives, free formamide, toluene) do not fit: there are two aromatic CH (8.42/151.1 and 8.05/145.6, mutual J = 1.6 Hz), a quaternary sp2 C near 125.5 seen (weakly, 4-6 sigma) by HMBC from H 8.05, from the CH at 4.00 and from the CH2 singlet at 4.288, and that CH2 (13C 49.0) also correlates to a lactam-type C=O at 166.4 and to the CH carbon (51.5). The CH (4.00/51.5) is deshielded relative to all other species, i.e. its N is attached to the sp2 carbon; N-CH2 (3.10/56.5) resembles the dioxopiperazine-substituted CH2 of the product, and the integral balance of the 3.70 cluster leaves about 4H for a hidden ring singlet. Fragment found: CH3-CH(N<)-CH2-N; >N-CH2-C(=O)-; N-C(q,125.5)=...CH(145.6)...N=CH(151.1)-N. Formyl carbons (160-165) and a second set of rotamer signals were looked for and not found; the remaining C (C=O, C8a) and NH signals are below the noise.",
+    "candidates": [
+     {
+      "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)Nc2ncncc21",
+      "settles": "Best fit: Bredereck-type annulation of formamide onto the CH-side dioxopiperazine ring (5-substituted 5,6-dihydropteridin-7(8H)-one, C13H16N6O3). LC-MS [M+H]+ 305.136; a longer HMBC/13C to find C8a (about 152) and C4a (125.5) and the 15N HMBC from H2/H4 would confirm."
+     },
+     {
+      "smiles": "C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)Nc2ncncc21",
+      "settles": "Same fused pyrimidine but the CH2-side N still open (amide-acid): would need two extra 2H singlets instead of one 4H ring singlet; LC-MS [M+H]+ 323.146 distinguishes."
+     },
+     {
+      "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(N)=O)c1cnc[nH]c1=O",
+      "settles": "Non-fused 5-aminopyrimidin-4(3H)-one alternative: the CH2 would correlate to an amide C=O near 172-175 rather than 166.4; LC-MS [M+H]+ 323.146 and the C=O shift decide."
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "CH3 (atom numbers refer to the first candidate)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.281 (d, J = 7.0 Hz, 3H)"
+     },
+     {
+      "atoms": "CH on the pyrimidine-bound N",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "4.002 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH2 (C3-H2)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.099 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "N-CH2-C(=O) of the fused lactam ring",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "4.288 (s, 2H)"
+     },
+     {
+      "atoms": "pyrimidine H-2 (N=CH-N)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "8.42 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-4",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "8.05 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "N-CH2-C(=O)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.288, 49.02"
+     },
+     {
+      "atoms": "CH",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.003, 51.47"
+     },
+     {
+      "atoms": "N-CH2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.101, 56.54"
+     },
+     {
+      "atoms": "pyrimidine C2-H",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.420, 151.14"
+     },
+     {
+      "atoms": "pyrimidine C4-H",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.046, 145.63"
+     },
+     {
+      "atoms": "N-CH2-C(=O) -> lactam C=O",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.289, 166.40"
+     },
+     {
+      "atoms": "N-CH2-C(=O) -> CH across N",
+      "atom_numbers": [
+       13,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.290, 51.57"
+     },
+     {
+      "atoms": "H-4 -> C4a (weak, 4-6 sigma, exponential-window processing)",
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.05, 125.4"
+     },
+     {
+      "atoms": "H-4 -> C2/C8a (weak)",
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.05, 151.3"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "4.003, 1.274"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.280, 3.997"
+     },
+     {
+      "atoms": "CH / N-CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "4.002, 3.094"
+     },
+     {
+      "atoms": "N-CH2 / CH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.099, 3.995"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "Toluene (reaction solvent)",
+    "smiles": "Cc1ccccc1",
+    "at_most": 0.002,
+    "amount_basis": "1H: nothing above 3 sigma at 2.36 (CH3) or 7.1-7.3 (ArH) apart from CHCl3 at 7.260; 3-sigma singlet corresponds to <0.001 equiv"
+   },
+   {
+    "name": "Formamide (reagent)",
+    "smiles": "NC=O",
+    "at_most": 0.05,
+    "amount_basis": "No sharp formyl CH near 8.0-8.3 other than the U1 doublets and no HSQC CH at 8.2/160-167 (a 0.065-equiv CH is detected at 7 sigma); the broad 8.22, NH2 (5.7-6.5) and NH bands are fully accounted for by product and amide-acid protons (excess < 0.25 H-units)"
+   },
+   {
+    "name": "Mono-imide diacid, ring on CH-side N (no amide)",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(=O)O)N1CC(=O)NC(=O)C1",
+    "at_most": 0.02,
+    "amount_basis": "No seventh CH3 doublet (>0.005 equiv would be seen) and the open arms of both mono-imides are two inequivalent 2H singlets with one CONH2 each, not a 4H diacid singlet"
+   },
+   {
+    "name": "Mono-imide diacid, ring on CH2-side N (no amide)",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(=O)O",
+    "at_most": 0.02,
+    "amount_basis": "As above: no additional CH3 doublet; CONH2/CO2H integral balance leaves no room"
+   }
+  ]
+ }
+}

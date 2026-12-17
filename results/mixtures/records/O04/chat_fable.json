@@ -1,0 +1,471 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O04",
+ "seconds": 2122.9,
+ "dollars": 11.7467,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 61,
+ "tokens_detail": {
+  "input": 126,
+  "output": 198371,
+  "cache_write": 259358,
+  "cache_read": 6086348
+ },
+ "calls": [
+  {
+   "seconds": 1104.1,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    100238,
+    158510,
+    3555401
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 1017.1,
+   "stop": "end_turn",
+   "tokens": [
+    24,
+    98133,
+    100848,
+    2530947
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.78,
+ "reply": "**Summary.** The crude is mainly dexrazoxane, with five minor propylenediamine-derived species (about 0.84 mol per mol product in total). No toluene and no formamide are detectable (below roughly 0.02 eq). I processed the raw FIDs myself; amounts come from deconvolved \u00b9H integrals (D1 = 10 s) and are normalised to dexrazoxane = 1.00.\n\n| # | Compound | Amount | Confidence | Key evidence |\n|---|---|---|---|---|\n| 1 | Dexrazoxane (product) | 1.00 | certain | Full \u00b9H/\u00b9\u00b3C/HSQC/HMBC/COSY set |\n| 2 | One-ring-opened intermediate: imide ring on the CH\u2082-side N, acid + amide arms on the CH-side N | 0.28 | probable | 4H singlet at 3.700 and two 2H singlets at 3.889/3.853; the CH correlates to the arm carbons in HMBC |\n| 3 | One-ring-opened intermediate: imide ring on the CH-side N, acid + amide arms on the CH\u2082-side N | 0.19 | probable | 4H singlet at 3.761 with imide C=O at 169.5; two 2H arm singlets at 3.549 and ~3.699 |\n| 4 | Both-rings-open diacid-diamide (ADR-925 type) | 0.16 | probable | Four separate 2H singlets; two CONH\u2082 groups |\n| 5 | Starting tetra-acid (PDTA) | 0.15 | probable | Two 4H singlets, no NH\u2082 |\n| 6 | Unidentified minor species, tentatively a pyrimidine-fused lactam | 0.06 | possible | Two sp\u00b2 CH (8.42/151.3, 8.05/145.9), NCH\u2082 at 4.29 with C=O at 166.7 |\n\nPoints you should know before relying on this:\n\n- **Acid/amide arms.** The broad NH\u2082 signals at 6.44, 6.19 and 5.74 integrate to about 1.6 H in total. That matches two CONH\u2082 in compound 4, one each in compounds 2 and 3, and none in compound 5. Which individual arm is the acid and which the amide is not determined.\n- **Compound 5 could instead be the mono-imide diacid** (ring on the CH\u2082-side N, diacid on the CH-side N). The imide NH integrals cannot separate the two options. I chose PDTA because it is the listed starting material and fits the two symmetric 4H groups with no NH\u2082. One of those 4H singlets is hidden under the product peak at 3.687 and is inferred from excess area and an HSQC component at 56.2.\n- **Compound 6 is a tentative structure.** The data require a ring with two mutually correlated sp\u00b2 CH groups, a quaternary carbon near 125 seen from H 8.05 and the CH at 4.00, and an NCH\u2082\u2013C(=O) at 166.7. A formamide-annulated ring (dihydropteridinone type) fits, but several of those correlations are weak and I could not confirm the rest of the molecule.\n- **2D resolution is limited** (about 7 Hz in F2, 1.6\u20131.8 ppm per point in F1). The singlets clustered at 3.69\u20133.70 were separated only in the 1D spectrum, so some \u00b9\u00b3C values for minor species are approximate (marked ~).\n\nAlso present but not counted: CHCl\u2083 (7.26), water (1.56), TMS (0.00).\n\n```json\n{\n  \"unit\": \"dexrazoxane (product) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Dexrazoxane (product, bis-imide)\",\n      \"smiles\": \"C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.262 (d, J=7.05 Hz, 3H)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"12.62\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.235 (d, J=7.05 Hz, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"57.63\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"3.421 (sextet, 1H)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"54.19\"},\n        {\"atoms\": \"ring CH2 x2, imide on CH2-side N\", \"nucleus\": \"1H\", \"shift\": \"3.687 (s, 4H)\"},\n        {\"atoms\": \"ring CH2 x2, imide on CH2-side N\", \"nucleus\": \"13C\", \"shift\": \"58.07\"},\n        {\"atoms\": \"C=O x2, imide on CH2-side N\", \"nucleus\": \"13C\", \"shift\": \"171.20\"},\n        {\"atoms\": \"ring CH2 x2, imide on CH-side N\", \"nucleus\": \"1H\", \"shift\": \"3.793 (s, 4H)\"},\n        {\"atoms\": \"ring CH2 x2, imide on CH-side N\", \"nucleus\": \"13C\", \"shift\": \"54.43\"},\n        {\"atoms\": \"C=O x2, imide on CH-side N\", \"nucleus\": \"13C\", \"shift\": \"169.95\"},\n        {\"atoms\": \"imide NH x2\", \"nucleus\": \"1H\", \"shift\": \"8.50 and 8.21 (br s, 1H each)\"}\n      ]\n    },\n    {\n      \"name\": \"One-ring-opened intermediate: imide on CH2-side N, CH-side N bears CH2COOH + CH2CONH2\",\n      \"smiles\": \"C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(N)=O\",\n      \"amount\": 0.28,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.232 (d, 3H)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"~14.3\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"3.623 (m, 1H)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"54.68\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.365 (d, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"57.73\"},\n        {\"atoms\": \"imide ring CH2 x2\", \"nucleus\": \"1H\", \"shift\": \"3.700 (s, 4H)\"},\n        {\"atoms\": \"imide ring CH2 x2\", \"nucleus\": \"13C\", \"shift\": \"57.00\"},\n        {\"atoms\": \"imide C=O x2\", \"nucleus\": \"13C\", \"shift\": \"171.36\"},\n        {\"atoms\": \"NCH2C(=O) arm A (acid/amide not distinguished)\", \"nucleus\": \"1H\", \"shift\": \"3.889 (s, 2H)\"},\n        {\"atoms\": \"NCH2C(=O) arm A\", \"nucleus\": \"13C\", \"shift\": \"56.81; C=O 172.2 (HMBC)\"},\n        {\"atoms\": \"NCH2C(=O) arm B (acid/amide not distinguished)\", \"nucleus\": \"1H\", \"shift\": \"3.853 (s, 2H)\"},\n        {\"atoms\": \"NCH2C(=O) arm B\", \"nucleus\": \"13C\", \"shift\": \"56.72; C=O 172.9 (HMBC)\"},\n        {\"atoms\": \"CONH2\", \"nucleus\": \"1H\", \"shift\": \"~6.19 (br, shared peak)\"},\n        {\"atoms\": \"imide NH\", \"nucleus\": \"1H\", \"shift\": \"~8.76 (br, tentative)\"}\n      ]\n    },\n    {\n      \"name\": \"One-ring-opened intermediate: imide on CH-side N, CH2-side N bears CH2COOH + CH2CONH2\",\n      \"smiles\": \"C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)NC(=O)C1\",\n      \"amount\": 0.19,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.212 (d, 3H)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"~14.3\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"3.565 (m, 1H)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"~53.8\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.209 (d, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"~58.1\"},\n        {\"atoms\": \"imide ring CH2 x2\", \"nucleus\": \"1H\", \"shift\": \"3.761 (s, 4H)\"},\n        {\"atoms\": \"imide ring CH2 x2\", \"nucleus\": \"13C\", \"shift\": \"53.48\"},\n        {\"atoms\": \"imide C=O x2\", \"nucleus\": \"13C\", \"shift\": \"169.50\"},\n        {\"atoms\": \"NCH2C(=O) arm A (acid/amide not distinguished)\", \"nucleus\": \"1H\", \"shift\": \"3.549 (s, 2H)\"},\n        {\"atoms\": \"NCH2C(=O) arm A\", \"nucleus\": \"13C\", \"shift\": \"~58.0; C=O 176.0 (HMBC)\"},\n        {\"atoms\": \"NCH2C(=O) arm B\", \"nucleus\": \"1H\", \"shift\": \"~3.699 (s, 2H, overlapped)\"},\n        {\"atoms\": \"CONH2\", \"nucleus\": \"1H\", \"shift\": \"~6.44 (br)\"},\n        {\"atoms\": \"imide NH\", \"nucleus\": \"1H\", \"shift\": \"~8.56 (br, tentative)\"}\n      ]\n    },\n    {\n      \"name\": \"Both-rings-open diacid-diamide (ADR-925 type)\",\n      \"smiles\": \"C[C@@H](CN(CC(=O)O)CC(N)=O)N(CC(=O)O)CC(N)=O\",\n      \"amount\": 0.16,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.307 (d, 3H)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"~14.3\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"~3.688 (m, 1H, overlapped)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"~55.6\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.377 (d, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"~57.8\"},\n        {\"atoms\": \"four NCH2C(=O) arms (not individually assigned)\", \"nucleus\": \"1H\", \"shift\": \"3.729, 3.725, 3.712, 3.701 (s, 2H each)\"},\n        {\"atoms\": \"four NCH2C(=O) arms\", \"nucleus\": \"13C\", \"shift\": \"~58.0-58.6 (58.59, 58.50); C=O ~173.0-173.1 (HMBC)\"},\n        {\"atoms\": \"CONH2 x2\", \"nucleus\": \"1H\", \"shift\": \"~6.19 and ~5.74 (br)\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material, (S)-propylenediaminetetraacetic acid (alternative: mono-imide diacid)\",\n      \"smiles\": \"C[C@@H](CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O\",\n      \"amount\": 0.15,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.187 (d, 3H)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"~14.4\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"~3.715 (m, 1H, overlapped)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"~55.6\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.435 (d, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"~59.6\"},\n        {\"atoms\": \"N(CH2COOH)2 on CH2-side N\", \"nucleus\": \"1H\", \"shift\": \"3.804 (s, 4H)\"},\n        {\"atoms\": \"N(CH2COOH)2 on CH2-side N\", \"nucleus\": \"13C\", \"shift\": \"58.85; C=O ~171.7 (HMBC)\"},\n        {\"atoms\": \"N(CH2COOH)2 on CH-side N\", \"nucleus\": \"1H\", \"shift\": \"~3.687 (s, 4H, hidden under product)\"},\n        {\"atoms\": \"N(CH2COOH)2 on CH-side N\", \"nucleus\": \"13C\", \"shift\": \"56.21; C=O ~174.0 (HMBC)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"1H\", \"shift\": \"10.8-11.4 (very br, not assigned to individual species)\"}\n      ]\n    },\n    {\n      \"name\": \"Unidentified minor by-product; tentative pyrimidine-fused lactam (5-substituted 5,6-dihydropteridin-7(8H)-one type, from formamide annulation of the CH-side ring)\",\n      \"smiles\": \"C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)Nc2ncncc21\",\n      \"amount\": 0.06,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"pyrimidine CH (N=CH-N)\", \"nucleus\": \"1H\", \"shift\": \"8.422 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"pyrimidine CH (N=CH-N)\", \"nucleus\": \"13C\", \"shift\": \"~151.3 (HSQC)\"},\n        {\"atoms\": \"pyrimidine CH\", \"nucleus\": \"1H\", \"shift\": \"8.047 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"pyrimidine CH\", \"nucleus\": \"13C\", \"shift\": \"~145.9 (HSQC)\"},\n        {\"atoms\": \"quaternary sp2 C attached to N\", \"nucleus\": \"13C\", \"shift\": \"~125.4 (weak HMBC from 8.05 and 4.00)\"},\n        {\"atoms\": \"N-CH2-C(=O) (lactam ring)\", \"nucleus\": \"1H\", \"shift\": \"4.288 (s, 2H)\"},\n        {\"atoms\": \"N-CH2-C(=O) (lactam ring)\", \"nucleus\": \"13C\", \"shift\": \"~49.0; C=O 166.7 (HMBC)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"1H\", \"shift\": \"4.003 (m, 1H)\"},\n        {\"atoms\": \"CH\", \"nucleus\": \"13C\", \"shift\": \"~51.5\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"1H\", \"shift\": \"3.099 (d, 2H)\"},\n        {\"atoms\": \"N-CH2 (chain)\", \"nucleus\": \"13C\", \"shift\": \"~56.5\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"1.281 (d, 3H)\"},\n        {\"atoms\": \"remaining N(CH2C=O)2\", \"nucleus\": \"1H\", \"shift\": \"~3.697 (s, 4H, tentative)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "dexrazoxane (product) = 1.0",
+  "compounds": [
+   {
+    "name": "Dexrazoxane (product, bis-imide)",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.262 (d, J=7.05 Hz, 3H)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "12.62"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.235 (d, J=7.05 Hz, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "57.63"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "3.421 (sextet, 1H)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "54.19"
+     },
+     {
+      "atoms": "ring CH2 x2, imide on CH2-side N",
+      "nucleus": "1H",
+      "shift": "3.687 (s, 4H)"
+     },
+     {
+      "atoms": "ring CH2 x2, imide on CH2-side N",
+      "nucleus": "13C",
+      "shift": "58.07"
+     },
+     {
+      "atoms": "C=O x2, imide on CH2-side N",
+      "nucleus": "13C",
+      "shift": "171.20"
+     },
+     {
+      "atoms": "ring CH2 x2, imide on CH-side N",
+      "nucleus": "1H",
+      "shift": "3.793 (s, 4H)"
+     },
+     {
+      "atoms": "ring CH2 x2, imide on CH-side N",
+      "nucleus": "13C",
+      "shift": "54.43"
+     },
+     {
+      "atoms": "C=O x2, imide on CH-side N",
+      "nucleus": "13C",
+      "shift": "169.95"
+     },
+     {
+      "atoms": "imide NH x2",
+      "nucleus": "1H",
+      "shift": "8.50 and 8.21 (br s, 1H each)"
+     }
+    ]
+   },
+   {
+    "name": "One-ring-opened intermediate: imide on CH2-side N, CH-side N bears CH2COOH + CH2CONH2",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N(CC(=O)O)CC(N)=O",
+    "amount": 0.28,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.232 (d, 3H)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "~14.3"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "3.623 (m, 1H)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "54.68"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.365 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "57.73"
+     },
+     {
+      "atoms": "imide ring CH2 x2",
+      "nucleus": "1H",
+      "shift": "3.700 (s, 4H)"
+     },
+     {
+      "atoms": "imide ring CH2 x2",
+      "nucleus": "13C",
+      "shift": "57.00"
+     },
+     {
+      "atoms": "imide C=O x2",
+      "nucleus": "13C",
+      "shift": "171.36"
+     },
+     {
+      "atoms": "NCH2C(=O) arm A (acid/amide not distinguished)",
+      "nucleus": "1H",
+      "shift": "3.889 (s, 2H)"
+     },
+     {
+      "atoms": "NCH2C(=O) arm A",
+      "nucleus": "13C",
+      "shift": "56.81; C=O 172.2 (HMBC)"
+     },
+     {
+      "atoms": "NCH2C(=O) arm B (acid/amide not distinguished)",
+      "nucleus": "1H",
+      "shift": "3.853 (s, 2H)"
+     },
+     {
+      "atoms": "NCH2C(=O) arm B",
+      "nucleus": "13C",
+      "shift": "56.72; C=O 172.9 (HMBC)"
+     },
+     {
+      "atoms": "CONH2",
+      "nucleus": "1H",
+      "shift": "~6.19 (br, shared peak)"
+     },
+     {
+      "atoms": "imide NH",
+      "nucleus": "1H",
+      "shift": "~8.76 (br, tentative)"
+     }
+    ]
+   },
+   {
+    "name": "One-ring-opened intermediate: imide on CH-side N, CH2-side N bears CH2COOH + CH2CONH2",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(N)=O)N1CC(=O)NC(=O)C1",
+    "amount": 0.19,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.212 (d, 3H)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "~14.3"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "3.565 (m, 1H)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "~53.8"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.209 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "~58.1"
+     },
+     {
+      "atoms": "imide ring CH2 x2",
+      "nucleus": "1H",
+      "shift": "3.761 (s, 4H)"
+     },
+     {
+      "atoms": "imide ring CH2 x2",
+      "nucleus": "13C",
+      "shift": "53.48"
+     },
+     {
+      "atoms": "imide C=O x2",
+      "nucleus": "13C",
+      "shift": "169.50"
+     },
+     {
+      "atoms": "NCH2C(=O) arm A (acid/amide not distinguished)",
+      "nucleus": "1H",
+      "shift": "3.549 (s, 2H)"
+     },
+     {
+      "atoms": "NCH2C(=O) arm A",
+      "nucleus": "13C",
+      "shift": "~58.0; C=O 176.0 (HMBC)"
+     },
+     {
+      "atoms": "NCH2C(=O) arm B",
+      "nucleus": "1H",
+      "shift": "~3.699 (s, 2H, overlapped)"
+     },
+     {
+      "atoms": "CONH2",
+      "nucleus": "1H",
+      "shift": "~6.44 (br)"
+     },
+     {
+      "atoms": "imide NH",
+      "nucleus": "1H",
+      "shift": "~8.56 (br, tentative)"
+     }
+    ]
+   },
+   {
+    "name": "Both-rings-open diacid-diamide (ADR-925 type)",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(N)=O)N(CC(=O)O)CC(N)=O",
+    "amount": 0.16,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.307 (d, 3H)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "~14.3"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "~3.688 (m, 1H, overlapped)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "~55.6"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.377 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "~57.8"
+     },
+     {
+      "atoms": "four NCH2C(=O) arms (not individually assigned)",
+      "nucleus": "1H",
+      "shift": "3.729, 3.725, 3.712, 3.701 (s, 2H each)"
+     },
+     {
+      "atoms": "four NCH2C(=O) arms",
+      "nucleus": "13C",
+      "shift": "~58.0-58.6 (58.59, 58.50); C=O ~173.0-173.1 (HMBC)"
+     },
+     {
+      "atoms": "CONH2 x2",
+      "nucleus": "1H",
+      "shift": "~6.19 and ~5.74 (br)"
+     }
+    ]
+   },
+   {
+    "name": "Starting material, (S)-propylenediaminetetraacetic acid (alternative: mono-imide diacid)",
+    "smiles": "C[C@@H](CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "amount": 0.15,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.187 (d, 3H)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "~14.4"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "~3.715 (m, 1H, overlapped)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "~55.6"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.435 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "~59.6"
+     },
+     {
+      "atoms": "N(CH2COOH)2 on CH2-side N",
+      "nucleus": "1H",
+      "shift": "3.804 (s, 4H)"
+     },
+     {
+      "atoms": "N(CH2COOH)2 on CH2-side N",
+      "nucleus": "13C",
+      "shift": "58.85; C=O ~171.7 (HMBC)"
+     },
+     {
+      "atoms": "N(CH2COOH)2 on CH-side N",
+      "nucleus": "1H",
+      "shift": "~3.687 (s, 4H, hidden under product)"
+     },
+     {
+      "atoms": "N(CH2COOH)2 on CH-side N",
+      "nucleus": "13C",
+      "shift": "56.21; C=O ~174.0 (HMBC)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "1H",
+      "shift": "10.8-11.4 (very br, not assigned to individual species)"
+     }
+    ]
+   },
+   {
+    "name": "Unidentified minor by-product; tentative pyrimidine-fused lactam (5-substituted 5,6-dihydropteridin-7(8H)-one type, from formamide annulation of the CH-side ring)",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)Nc2ncncc21",
+    "amount": 0.06,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "pyrimidine CH (N=CH-N)",
+      "nucleus": "1H",
+      "shift": "8.422 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine CH (N=CH-N)",
+      "nucleus": "13C",
+      "shift": "~151.3 (HSQC)"
+     },
+     {
+      "atoms": "pyrimidine CH",
+      "nucleus": "1H",
+      "shift": "8.047 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine CH",
+      "nucleus": "13C",
+      "shift": "~145.9 (HSQC)"
+     },
+     {
+      "atoms": "quaternary sp2 C attached to N",
+      "nucleus": "13C",
+      "shift": "~125.4 (weak HMBC from 8.05 and 4.00)"
+     },
+     {
+      "atoms": "N-CH2-C(=O) (lactam ring)",
+      "nucleus": "1H",
+      "shift": "4.288 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH2-C(=O) (lactam ring)",
+      "nucleus": "13C",
+      "shift": "~49.0; C=O 166.7 (HMBC)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "4.003 (m, 1H)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "~51.5"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.099 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH2 (chain)",
+      "nucleus": "13C",
+      "shift": "~56.5"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "1.281 (d, 3H)"
+     },
+     {
+      "atoms": "remaining N(CH2C=O)2",
+      "nucleus": "1H",
+      "shift": "~3.697 (s, 4H, tentative)"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+
+O01 (OPRD-1_2, paper 1): 5 key species, product 0.592, 3 by-products at 0.04, 0.16, 0.36 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.29  129 | conf    | 1 / 1 of 3       | 1 of 5, 1 of 3      | 0/0, 0/1                     | 0.356     | 3 of 5 
+   Quick (Shift Happens)                    |    0.35  142 | conf    | 1 / 1 of 3       | 2 of 5, 1 of 3      | 0/0, 0/1                     | 0.081     | 2 of 5 
+
+O02 (OPRD-2_3, paper 2): 4 key species, product 0.607, 2 by-products at 0.08, 0.36 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.18   56 | conf    | 1 / 1 of 2       | 2 of 4, 1 of 2      | 0/0, 0/0                     | 0.043     | 3 of 4 
+   Quick (Shift Happens)                    |    0.23   86 | conf    | 1 / 1 of 2       | 3 of 4, 1 of 2      | 0/0, 0/0                     | 0.006     | 3 of 4 
+
+O03 (OPRD-4_3, paper 4): 5 key species, product 0.558, 3 by-products at 0.28, 0.19, 0.06 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.26   90 | conf    | 0 / 2 of 3       | 1 of 5, 0 of 3      | 0/0, 0/0                     | 0.015     | 4 of 5 
+   Quick (Shift Happens)                    |    0.41  168 | conf    | 2 / 2 of 3       | 4 of 5, 2 of 3      | 0/0, 0/0                     | 0.014     | 4 of 5 
+
+O04 (OPRD-5_1, paper 5): 6 key species, product 0.542, 4 by-products at 0.07, 0.28, 0.16, 0.19 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   71 | conf    | 0 / 0 of 4       | 0 of 6, 0 of 4      | 0/0, 0/1                     | -         | 1 of 6 
+   Quick (Shift Happens)                    |    0.28  110 | no      | 0 / 0 of 4       | 0 of 6, 0 of 4      | 0/1, 0/1                     | -         | 1 of 6 
+
+O05 (OPRD-9_2, paper 9): 6 key species, product 0.510, 4 by-products at 0.27, 0.34, 0.03, 0.17 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   73 | conf    | 1 / 3 of 4       | 2 of 6, 1 of 4      | 0/0, 0/0                     | 0.052     | 4 of 6 
+   Quick (Shift Happens)                    |    0.42  169 | conf    | 3 / 3 of 4       | 4 of 6, 3 of 4      | 0/0, 0/0                     | 0.031     | 4 of 6 
+
+O06 (OPRD-11_1, paper 11): 6 key species, product 0.524, 4 by-products at 0.27, 0.08, 0.28, 0.12 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.35  131 | conf    | 1 / 1 of 4       | 2 of 6, 1 of 4      | 1/1, 0/1                     | 0.023     | 3 of 6 
+   Quick (Shift Happens)                    |    0.39  154 | conf    | 0 / 1 of 4       | 1 of 6, 0 of 4      | 1/1, 1/3                     | 0.027     | 3 of 6 
+
+O07 (OPRD-12_4, paper 12): 5 key species, product 0.557, 3 by-products at 0.34, 0.19, 0.12 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   71 | conf    | 0 / 0 of 3       | 2 of 5, 0 of 3      | 0/2, 0/0                     | 0.035     | 2 of 5 
+   Quick (Shift Happens)                    |    0.42  152 | conf    | 0 / 0 of 3       | 1 of 5, 0 of 3      | 0/0, 0/0                     | 0.065     | 2 of 5 
+
+O08 (OPRD-14_1, paper 14): 3 key species, product 0.722, 1 by-products at 0.27 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.18   54 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.018     | 3 of 3 
+   Quick (Shift Happens)                    |    0.35  131 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.006     | 3 of 3 
+
+O09 (OPRD-15_6, paper 15): 5 key species, product 0.571, 3 by-products at 0.33, 0.13, 0.14 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.18   58 | conf    | 0 / 1 of 3       | 1 of 5, 0 of 3      | 0/0, 0/1                     | 0.083     | 2 of 5 
+   Quick (Shift Happens)                    |    0.40  165 | conf    | 1 / 2 of 3       | 2 of 5, 1 of 3      | 0/0, 1/2                     | 0.109     | 4 of 5 
+
+O10 (OPRD-16_2, paper 16): 3 key species, product 0.669, 1 by-products at 0.37 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   74 | conf    | 0 / 1 of 1       | 2 of 3, 0 of 1      | 0/0, 0/0                     | 0.006     | 3 of 3 
+   Quick (Shift Happens)                    |    0.25   95 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.011     | 3 of 3 
+
+O11 (OPRD-17_3, paper 17): 3 key species, product 0.782, 1 by-products at 0.15 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.22   79 | conf    | 0 / 1 of 1       | 1 of 3, 0 of 1      | 0/0, 0/0                     | 0.004     | 3 of 3 
+   Quick (Shift Happens)                    |    0.28  106 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.016     | 3 of 3 
+
+O12 (OPRD-18_1, paper 18): 5 key species, product 0.587, 3 by-products at 0.24, 0.06, 0.27 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.29  111 | conf    | 1 / 1 of 3       | 2 of 5, 1 of 3      | 0/0, 0/0                     | 0.026     | 3 of 5 
+   Quick (Shift Happens)                    |    0.34  124 | conf    | 1 / 2 of 3       | 3 of 5, 1 of 3      | 0/0, 0/1                     | 0.062     | 4 of 5 
+
+O13 (OPRD-19_1, paper 19): 5 key species, product 0.596, 3 by-products at 0.22, 0.27, 0.05 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.18   55 | conf    | 1 / 1 of 3       | 2 of 5, 1 of 3      | 1/1, 0/0                     | 0.004     | 2 of 5 
+   Quick (Shift Happens)                    |    0.31  110 | conf    | 1 / 1 of 3       | 2 of 5, 1 of 3      | 1/1, 0/0                     | 0.077     | 2 of 5 
+
+O14 (OPRD-21_2, paper 21): 6 key species, product 0.521, 4 by-products at 0.12, 0.24, 0.36, 0.05 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.19   62 | conf    | 1 / 3 of 4       | 2 of 6, 1 of 4      | 0/0, 0/0                     | 0.028     | 5 of 6 
+   Quick (Shift Happens)                    |    0.49  215 | conf    | 3 / 3 of 4       | 5 of 6, 3 of 4      | 0/0, 0/0                     | 0.026     | 5 of 6 
+
+O15 (OPRD-24_3, paper 24): 4 key species, product 0.620, 2 by-products at 0.13, 0.35 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.25   94 | conf    | 0 / 1 of 2       | 2 of 4, 0 of 2      | 0/0, 0/1                     | 0.059     | 3 of 4 
+   Quick (Shift Happens)                    |    0.53  213 | conf    | 0 / 1 of 2       | 2 of 4, 0 of 2      | 0/0, 1/1                     | 0.015     | 3 of 4 
+
+O16 (OPRD-27_5, paper 27): 7 key species, product 0.301, 4 by-products at 0.09, 0.21, 0.41, 0.12 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.22   79 | conf    | 0 / 0 of 4       | 3 of 7, 0 of 4      | 0/0, 0/0                     | 0.131     | 3 of 7 
+   Quick (Shift Happens)                    |    0.43  222 | conf    | 2 / 2 of 4       | 5 of 7, 2 of 4      | 0/0, 0/1                     | 0.014     | 5 of 7 
+
+O17 (OPRD-29_3, paper 29): 5 key species, product 0.567, 3 by-products at 0.23, 0.34, 0.05 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   77 | any     | 1 / 1 of 3       | 0 of 5, 0 of 3      | 0/0, 0/1                     | 0.398     | 3 of 5 
+   Quick (Shift Happens)                    |    0.35  164 | conf    | 1 / 1 of 3       | 0 of 5, 0 of 3      | 0/0, 1/3                     | 0.323     | 3 of 5 
+
+O18 (OPRD-32_3, paper 32): 3 key species, product 0.651, 1 by-products at 0.03 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.19   67 | conf    | 0 / 0 of 1       | 2 of 3, 0 of 1      | 0/0, 0/0                     | 0.034     | 2 of 3 
+   Quick (Shift Happens)                    |    0.38  164 | conf    | 0 / 0 of 1       | 2 of 3, 0 of 1      | 0/0, 0/0                     | 0.015     | 2 of 3 
+
+O19 (OPRD-33_1, paper 33): 6 key species, product 0.511, 4 by-products at 0.03, 0.37, 0.25, 0.14 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   76 | conf    | 0 / 0 of 4       | 1 of 6, 0 of 4      | 0/0, 1/1                     | 0.042     | 2 of 6 
+   Quick (Shift Happens)                    |    0.36  193 | conf    | 2 / 2 of 4       | 4 of 6, 2 of 4      | 0/0, 0/0                     | 0.076     | 4 of 6 
+
+O20 (OPRD-37_2, paper 37): 4 key species, product 0.629, 2 by-products at 0.41, 0.05 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.29  109 | conf    | 1 / 1 of 2       | 3 of 4, 1 of 2      | 0/0, 0/0                     | 0.017     | 3 of 4 
+   Quick (Shift Happens)                    |    0.44  204 | conf    | 2 / 2 of 2       | 4 of 4, 2 of 2      | 0/0, 0/0                     | 0.025     | 4 of 4 
+
+O21 (OPRD-41_14, paper 41): 3 key species, product 0.604, 1 by-products at 0.17 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.16   48 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.016     | 3 of 3 
+   Quick (Shift Happens)                    |    0.25  110 | conf    | 1 / 1 of 1       | 3 of 3, 1 of 1      | 0/0, 0/0                     | 0.004     | 3 of 3 
+
+O22 (OPRD-42_1, paper 42): 3 key species, product 0.659, 1 by-products at 0.04 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.21   70 | conf    | 0 / 1 of 1       | 2 of 3, 0 of 1      | 0/0, 0/0                     | 0.033     | 3 of 3 
+   Quick (Shift Happens)                    |    0.29  106 | conf    | 0 / 1 of 1       | 2 of 3, 0 of 1      | 0/0, 0/0                     | 0.008     | 3 of 3 
+
+O23 (OPRD-49_3, paper 49): 4 key species, product 0.611, 2 by-products at 0.34, 0.17 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.24   84 | conf    | 1 / 2 of 2       | 3 of 4, 1 of 2      | 0/0, 0/0                     | 0.012     | 4 of 4 
+   Quick (Shift Happens)                    |    0.29  111 | conf    | 2 / 2 of 2       | 4 of 4, 2 of 2      | 0/0, 0/0                     | 0.003     | 4 of 4 
+
+O24 (OPRD-50_2, paper 50): 4 key species, product 0.653, 2 by-products at 0.27, 0.14 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.17   54 | conf    | 0 / 0 of 2       | 1 of 4, 0 of 2      | 1/1, 0/0                     | 0.122     | 2 of 4 
+   Quick (Shift Happens)                    |    0.53  213 | conf    | 1 / 2 of 2       | 3 of 4, 1 of 2      | 0/0, 0/0                     | 0.048     | 4 of 4 
+
+O25 (OPRD-59_3, paper 59): 4 key species, product 0.714, 2 by-products at 0.05, 0.24 of the product
+   arm                                    | dollars  sec | product | by-prod conf/any | verified: all, by-prod | not in tube: scheme, other (conf/any) | share err | amounts
+   Opus chat, pictures                    |    0.15   42 | conf    | 0 / 0 of 2       | 1 of 4, 0 of 2      | 1/1, 0/0                     | 0.006     | 2 of 4 
+   Quick (Shift Happens)                    |    0.26   97 | conf    | 1 / 1 of 2       | 3 of 4, 1 of 2      | 0/0, 0/0                     | 0.027     | 3 of 4 
+
+Totals over tubes. arm | tubes | verified key species (primary) | by-products verified / confident / any / present | product confident | not in tube, others: confident / any | scheme: confident | share error, median | amounts | dollars, total (median) | seconds, median
+   Opus chat, pictures                    | 25 | 44 of 114 | 11 / 12 / 24 / 63 | 24 | 1 / 7 | 4 | 0.031 | 71 of 114 | $5.46 ($0.21) | 73
+   Quick (Shift Happens)                    | 25 | 68 of 114 | 27 / 28 / 34 / 63 | 24 | 4 / 13 | 2 | 0.026 | 81 of 114 | $9.02 ($0.35) | 152
+
+Side-product recall by Shift Happens app_tier (verified / confident / any):
+   arm                                    | ticked checklist (n=6) | wider checklist (n=23) | pool (1,000 cap) (n=12) | out of pool (n=22)
+   Opus chat, pictures                    |         1/2/2          |         8/8/13         |          0/0/2          |       2/2/7       
+   Quick (Shift Happens)                    |         2/3/5          |        13/13/16        |          2/2/2          |      10/10/11     

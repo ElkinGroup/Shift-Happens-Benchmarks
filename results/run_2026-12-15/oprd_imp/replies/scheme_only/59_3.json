@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: O=C(c1ccccc1Cl)C1(Br)CCCC1\nReagents: CN . O=C([O-])[O-].[K+].[K+] . O=S(=O)([O-])[O-].[Na+].[Na+] . CCOC(C)=O.Cl\nIntended product: C/N=C(/c1ccccc1Cl)C1(O)CCCC1.Cl\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"O=C(c1ccccc1Cl)C1(O)CCCC1\",\"O=C(c1ccccc1Cl)C1=CCCC1\",\"CNC1(C(=O)c2ccccc2Cl)CCCC1\",\"CNC1(c2ccccc2Cl)CCCCC1=O\",\"C/N=C(\\\\c1ccccc1Cl)C1(O)CCCC1\",\"CNC(=O)C1(c2ccccc2Cl)CCCC1\",\"CNC1(c2ccccc2Cl)OC12CCCC2\",\"CN.Cl\",\"CNC(C)=O\",\"O=C(c1ccccc1Cl)C1CCCC1\",\"O=C1CCCCC1(O)c1ccccc1Cl\",\"CNC1CCCC1C(=O)c1ccccc1Cl\"]",
+ "input_tokens": 225,
+ "output_tokens": 845
+}

@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C\nReagents: Cn1cc(N)cn1 . Cl\nIntended product: Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C\", \"Cc1cc(-c2ccnc(Cl)n2)ccc1CN\", \"Cc1cc(-c2ccnc(O)n2)ccc1CN\", \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1\", \"Cc1cc(-c2ccnc(Cl)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1\", \"Cc1cc(-c2ccnc(O)n2)ccc1CNC(=O)OC(C)(C)C\", \"CC(C)(C)Cl\", \"CC(C)=C\", \"CC(C)(C)O\", \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(C)(C)C\"]",
+ "input_tokens": 201,
+ "output_tokens": 930
+}

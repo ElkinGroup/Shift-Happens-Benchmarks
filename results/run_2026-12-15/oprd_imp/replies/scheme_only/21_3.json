@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1\nReagents: COC(=O)C1CCNCC1 . CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+] . Cl . CC(C)O\nIntended product: CC[C@H]1CC[C@@H](Oc2ccc3cc(C[NH+]4CCC(C(=O)OC)CC4)ccc3c2)CC1.[Cl-]\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CO)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CN4CCC(C(=O)OC(C)C)CC4)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CN4CCC(C(=O)O)CC4)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(C(=O)O)ccc3c2)CC1\",\"CC(=O)N1CCC(C(=O)OC)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(COC(C)=O)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(C(OC(C)C)OC(C)C)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CN4CCC(C(=O)N5CCC(C(=O)OC)CC5)CC4)ccc3c2)CC1\",\"CC[C@H]1CC[C@H](Oc2ccc3cc(CN4CCC(C(=O)OC)CC4)ccc3c2)CC1\",\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CCl)ccc3c2)CC1\"]",
+ "input_tokens": 273,
+ "output_tokens": 501
+}

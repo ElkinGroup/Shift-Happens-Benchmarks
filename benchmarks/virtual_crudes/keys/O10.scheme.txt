@@ -1,0 +1,10 @@
+name: O10
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)OC(C)(C)C
+product: CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1
+reagent: O=C([O-])[O-].[K+].[K+]
+reagent: CC#CCBr
+reagent: O
+reagent: [F-].[K+]
+reagent: CN(C)C=O
+timepoint: crude (reaction): crude

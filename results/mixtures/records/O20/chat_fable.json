@@ -1,0 +1,474 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O20",
+ "seconds": 508.7,
+ "dollars": 2.6438,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 26,
+ "tokens_detail": {
+  "input": 56,
+  "output": 44756,
+  "cache_write": 67797,
+  "cache_read": 875545
+ },
+ "calls": [
+  {
+   "seconds": 507.6,
+   "stop": "end_turn",
+   "tokens": [
+    56,
+    44756,
+    67797,
+    875545
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.76,
+ "reply": "**Result:** the crude contains four species: the 2,2'\u2011anhydro product (major), a 5'\u2011O\u2011carbamate of the product formed by DBU ring\u2011opening, residual starting material, and a little free N\u2011(3\u2011aminopropyl)caprolactam. No free DBU and no acetonitrile are detectable.\n\n| Compound | Amount (product = 1.0) | Mol % | Confidence |\n|---|---|---|---|\n| 2,2'\u2011Anhydro product | 1.00 | 63 | certain |\n| Product 5'\u2011O\u2011carbamate with ring\u2011opened DBU | 0.41 | 26 | probable |\n| Starting material (2',3'\u2011cyclic carbonate) | 0.13 | 8 | certain |\n| 1\u2011(3\u2011Aminopropyl)azepan\u20112\u2011one (DBU hydrolysis product) | 0.05 | 3 | possible |\n| DBU (free), MeCN | not detected | \u2013 | \u2013 |\n\nAmounts come from Lorentzian line fits of the \u00b9H spectrum (10 s relaxation delay). Per\u2011proton areas agree within about 1\u20132 % across the resolved signals of each major species; the aminolactam figure is good to roughly \u00b110 %.\n\n**How the identities were established**\n\n- **Product:** it has no NH, two broad OH signals of 1H each, and C2/C4 at 160.7/170.2, the anhydro (isourea) pattern. H1' and H6 both show HMBC to C2, and the CH3 shows HMBC to C1', C2' and C3'.\n- **5'\u2011O\u2011carbamate:** the core matches the product, but H5' moves to 4.32 and C5' to 64.5, so O5' is acylated. H5' and the 3.10 CH2 both show HMBC to the same carbonyl at 155.9, which makes it a carbamate.\n- **Why the \"DBU\u2011like\" signals are not free DBU:** the 16 CH2 protons (3.22, 3.10, 2.32, 1.72\u20131.55) correlate to a carbonyl at 173.4, a lactam rather than an amidine (about 161). They are 1.00 : 1 with the carbamate nucleoside core, and a 1H broad NH sits at 4.61. This is the known DBU acyl\u2011transfer and ring\u2011opening pathway.\n- **Starting material:** it retains the uracil NH (11.08) and C4 at about 162; H3' is at 4.95 (carbonate ester) and the 5'\u2011CH2OH is free (3.72 / 60.7).\n- **Aminolactam:** COSY shows a 3.27\u20131.91\u20132.79 propylene chain and a 2.35\u20131.59 link, with HMBC from 3.27 to a carbonyl near 174.2. Its carbons are too weak to see reliably in the 1D \u00b9\u00b3C, so this identification is tentative.\n\n**Caveats**\n\n- H5\u2013H6 couplings measure 5.0 Hz in all three nucleosides; sugar couplings are 7.0 Hz.\n- The two product OH signals (2.94, 2.04) cannot be assigned individually.\n- The broad hump near 2.24 is assigned to the carbamate's 3'\u2011OH but probably also contains the starting\u2011material 5'\u2011OH and the amine NH2.\n- TMS and residual CHCl3 are present and not counted.\n\n```json\n{\n  \"unit\": \"2,2'-anhydro product = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"2,2'-Anhydro-1-(2-C-methyl-beta-D-arabinofuranosyl)uracil (product)\",\n      \"smiles\": \"C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"7.758 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H1'\", \"nucleus\": \"1H\", \"shift\": \"6.142 (s, 1H)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"5.745 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H3'\", \"nucleus\": \"1H\", \"shift\": \"4.208 (d, J=7.0 Hz, 1H)\"},\n        {\"atoms\": \"H4'\", \"nucleus\": \"1H\", \"shift\": \"4.104 (q-like, J=7.0 Hz, 1H)\"},\n        {\"atoms\": \"H5'a/b\", \"nucleus\": \"1H\", \"shift\": \"3.503 (d, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"1H\", \"shift\": \"1.574 (s, 3H)\"},\n        {\"atoms\": \"3'-OH and 5'-OH (not individually assigned)\", \"nucleus\": \"1H\", \"shift\": \"2.94 (br s, 1H) and 2.04 (br s, 1H)\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"170.23\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"160.72\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"140.06\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"104.19\"},\n        {\"atoms\": \"C1'\", \"nucleus\": \"13C\", \"shift\": \"94.97\"},\n        {\"atoms\": \"C2'\", \"nucleus\": \"13C\", \"shift\": \"90.79\"},\n        {\"atoms\": \"C4'\", \"nucleus\": \"13C\", \"shift\": \"85.03\"},\n        {\"atoms\": \"C3'\", \"nucleus\": \"13C\", \"shift\": \"74.98\"},\n        {\"atoms\": \"C5'\", \"nucleus\": \"13C\", \"shift\": \"61.75\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.70\"}\n      ]\n    },\n    {\n      \"name\": \"2,2'-Anhydro product 5'-O-[N-(3-(2-oxoazepan-1-yl)propyl)carbamate] (DBU ring-opened carbamate adduct)\",\n      \"smiles\": \"C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN4CCCCCC4=O)[C@H]2O\",\n      \"amount\": 0.41,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"7.861 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H1'\", \"nucleus\": \"1H\", \"shift\": \"6.152 (s, 1H)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"5.940 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"carbamate NH\", \"nucleus\": \"1H\", \"shift\": \"4.61 (br s, 1H)\"},\n        {\"atoms\": \"H3'\", \"nucleus\": \"1H\", \"shift\": \"4.40 (m, 1H)\"},\n        {\"atoms\": \"H4' and H5'a/b\", \"nucleus\": \"1H\", \"shift\": \"4.31-4.32 (m, 3H)\"},\n        {\"atoms\": \"lactam N-CH2 (propyl chain) and ring N-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.216 (2 overlapping t, J=7.0 Hz, 4H)\"},\n        {\"atoms\": \"CH2-NH-C(=O)O\", \"nucleus\": \"1H\", \"shift\": \"3.100 (t, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"ring CH2-C(=O)\", \"nucleus\": \"1H\", \"shift\": \"2.317 (t, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"3'-OH (tentative)\", \"nucleus\": \"1H\", \"shift\": \"~2.24 (br, 1H)\"},\n        {\"atoms\": \"propyl central CH2\", \"nucleus\": \"1H\", \"shift\": \"1.720 (quint, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"ring CH2 beta to C=O\", \"nucleus\": \"1H\", \"shift\": \"1.663 (m, 2H)\"},\n        {\"atoms\": \"ring CH2 next to N-CH2\", \"nucleus\": \"1H\", \"shift\": \"1.611 (m, 2H)\"},\n        {\"atoms\": \"ring central CH2\", \"nucleus\": \"1H\", \"shift\": \"1.549 (m, 2H)\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"1H\", \"shift\": \"1.521 (s, 3H)\"},\n        {\"atoms\": \"lactam C=O\", \"nucleus\": \"13C\", \"shift\": \"173.42\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"169.23\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"160.94\"},\n        {\"atoms\": \"carbamate C=O\", \"nucleus\": \"13C\", \"shift\": \"155.93\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"140.80\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"104.45\"},\n        {\"atoms\": \"C1'\", \"nucleus\": \"13C\", \"shift\": \"95.29\"},\n        {\"atoms\": \"C2'\", \"nucleus\": \"13C\", \"shift\": \"90.96\"},\n        {\"atoms\": \"C4'\", \"nucleus\": \"13C\", \"shift\": \"81.45\"},\n        {\"atoms\": \"C3'\", \"nucleus\": \"13C\", \"shift\": \"75.62\"},\n        {\"atoms\": \"C5'\", \"nucleus\": \"13C\", \"shift\": \"64.45\"},\n        {\"atoms\": \"ring N-CH2\", \"nucleus\": \"13C\", \"shift\": \"48.59\"},\n        {\"atoms\": \"lactam N-CH2 (propyl chain)\", \"nucleus\": \"13C\", \"shift\": \"43.78\"},\n        {\"atoms\": \"CH2-NH-C(=O)O\", \"nucleus\": \"13C\", \"shift\": \"39.23\"},\n        {\"atoms\": \"ring CH2-C(=O)\", \"nucleus\": \"13C\", \"shift\": \"33.34\"},\n        {\"atoms\": \"ring CH2 next to N-CH2\", \"nucleus\": \"13C\", \"shift\": \"28.55\"},\n        {\"atoms\": \"ring central CH2\", \"nucleus\": \"13C\", \"shift\": \"26.31\"},\n        {\"atoms\": \"propyl central CH2\", \"nucleus\": \"13C\", \"shift\": \"25.84\"},\n        {\"atoms\": \"ring CH2 beta to C=O\", \"nucleus\": \"13C\", \"shift\": \"24.82\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"13C\", \"shift\": \"17.78\"}\n      ]\n    },\n    {\n      \"name\": \"2'-C-Methyluridine 2',3'-cyclic carbonate (starting material)\",\n      \"smiles\": \"C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O\",\n      \"amount\": 0.13,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"N3-H\", \"nucleus\": \"1H\", \"shift\": \"11.08 (br s, 1H)\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"7.677 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H1'\", \"nucleus\": \"1H\", \"shift\": \"5.940 (s, 1H)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"5.655 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"H3'\", \"nucleus\": \"1H\", \"shift\": \"4.947 (d, J=7.0 Hz, 1H)\"},\n        {\"atoms\": \"H4'\", \"nucleus\": \"1H\", \"shift\": \"4.475 (q-like, J=7.0 Hz, 1H)\"},\n        {\"atoms\": \"H5'a/b\", \"nucleus\": \"1H\", \"shift\": \"3.716 (d, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"1H\", \"shift\": \"1.541 (s, 3H)\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"~162.3 (HMBC from H6 only)\"},\n        {\"atoms\": \"carbonate C=O (tentative)\", \"nucleus\": \"13C\", \"shift\": \"~156.2 (weak HMBC from H3' only)\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"140.61\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"101.18\"},\n        {\"atoms\": \"C1'\", \"nucleus\": \"13C\", \"shift\": \"90.49\"},\n        {\"atoms\": \"C4'\", \"nucleus\": \"13C\", \"shift\": \"81.55\"},\n        {\"atoms\": \"C3'\", \"nucleus\": \"13C\", \"shift\": \"81.37\"},\n        {\"atoms\": \"C5'\", \"nucleus\": \"13C\", \"shift\": \"60.68\"},\n        {\"atoms\": \"2'-CH3\", \"nucleus\": \"13C\", \"shift\": \"20.65\"}\n      ]\n    },\n    {\n      \"name\": \"1-(3-Aminopropyl)azepan-2-one (DBU hydrolysis product)\",\n      \"smiles\": \"NCCCN1CCCCCC1=O\",\n      \"amount\": 0.05,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"lactam N-CH2 (propyl chain)\", \"nucleus\": \"1H\", \"shift\": \"3.271 (t, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"ring N-CH2 (tentative, under carbamate signal)\", \"nucleus\": \"1H\", \"shift\": \"~3.21 (t, 2H)\"},\n        {\"atoms\": \"CH2-NH2\", \"nucleus\": \"1H\", \"shift\": \"2.785 (t, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"ring CH2-C(=O)\", \"nucleus\": \"1H\", \"shift\": \"2.352 (t, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"propyl central CH2\", \"nucleus\": \"1H\", \"shift\": \"1.908 (quint, J=7.0 Hz, 2H)\"},\n        {\"atoms\": \"ring CH2 x3 (overlapped)\", \"nucleus\": \"1H\", \"shift\": \"~1.55-1.64 (m, 6H)\"},\n        {\"atoms\": \"lactam C=O\", \"nucleus\": \"13C\", \"shift\": \"~174.2 (HMBC only)\"},\n        {\"atoms\": \"lactam N-CH2 (propyl chain)\", \"nucleus\": \"13C\", \"shift\": \"~43.6 (HSQC)\"},\n        {\"atoms\": \"CH2-NH2\", \"nucleus\": \"13C\", \"shift\": \"~39.4 (HSQC)\"},\n        {\"atoms\": \"propyl central CH2\", \"nucleus\": \"13C\", \"shift\": \"~31.0 (HSQC)\"},\n        {\"atoms\": \"ring CH2 beta to C=O\", \"nucleus\": \"13C\", \"shift\": \"~24.5 (HSQC)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "2,2'-anhydro product = 1.0",
+  "compounds": [
+   {
+    "name": "2,2'-Anhydro-1-(2-C-methyl-beta-D-arabinofuranosyl)uracil (product)",
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "7.758 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H1'",
+      "nucleus": "1H",
+      "shift": "6.142 (s, 1H)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "5.745 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H3'",
+      "nucleus": "1H",
+      "shift": "4.208 (d, J=7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H4'",
+      "nucleus": "1H",
+      "shift": "4.104 (q-like, J=7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H5'a/b",
+      "nucleus": "1H",
+      "shift": "3.503 (d, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "1H",
+      "shift": "1.574 (s, 3H)"
+     },
+     {
+      "atoms": "3'-OH and 5'-OH (not individually assigned)",
+      "nucleus": "1H",
+      "shift": "2.94 (br s, 1H) and 2.04 (br s, 1H)"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "170.23"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "160.72"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "140.06"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "104.19"
+     },
+     {
+      "atoms": "C1'",
+      "nucleus": "13C",
+      "shift": "94.97"
+     },
+     {
+      "atoms": "C2'",
+      "nucleus": "13C",
+      "shift": "90.79"
+     },
+     {
+      "atoms": "C4'",
+      "nucleus": "13C",
+      "shift": "85.03"
+     },
+     {
+      "atoms": "C3'",
+      "nucleus": "13C",
+      "shift": "74.98"
+     },
+     {
+      "atoms": "C5'",
+      "nucleus": "13C",
+      "shift": "61.75"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "13C",
+      "shift": "18.70"
+     }
+    ]
+   },
+   {
+    "name": "2,2'-Anhydro product 5'-O-[N-(3-(2-oxoazepan-1-yl)propyl)carbamate] (DBU ring-opened carbamate adduct)",
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN4CCCCCC4=O)[C@H]2O",
+    "amount": 0.41,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "7.861 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H1'",
+      "nucleus": "1H",
+      "shift": "6.152 (s, 1H)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "5.940 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "carbamate NH",
+      "nucleus": "1H",
+      "shift": "4.61 (br s, 1H)"
+     },
+     {
+      "atoms": "H3'",
+      "nucleus": "1H",
+      "shift": "4.40 (m, 1H)"
+     },
+     {
+      "atoms": "H4' and H5'a/b",
+      "nucleus": "1H",
+      "shift": "4.31-4.32 (m, 3H)"
+     },
+     {
+      "atoms": "lactam N-CH2 (propyl chain) and ring N-CH2",
+      "nucleus": "1H",
+      "shift": "3.216 (2 overlapping t, J=7.0 Hz, 4H)"
+     },
+     {
+      "atoms": "CH2-NH-C(=O)O",
+      "nucleus": "1H",
+      "shift": "3.100 (t, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2-C(=O)",
+      "nucleus": "1H",
+      "shift": "2.317 (t, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "3'-OH (tentative)",
+      "nucleus": "1H",
+      "shift": "~2.24 (br, 1H)"
+     },
+     {
+      "atoms": "propyl central CH2",
+      "nucleus": "1H",
+      "shift": "1.720 (quint, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2 beta to C=O",
+      "nucleus": "1H",
+      "shift": "1.663 (m, 2H)"
+     },
+     {
+      "atoms": "ring CH2 next to N-CH2",
+      "nucleus": "1H",
+      "shift": "1.611 (m, 2H)"
+     },
+     {
+      "atoms": "ring central CH2",
+      "nucleus": "1H",
+      "shift": "1.549 (m, 2H)"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "1H",
+      "shift": "1.521 (s, 3H)"
+     },
+     {
+      "atoms": "lactam C=O",
+      "nucleus": "13C",
+      "shift": "173.42"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "169.23"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "160.94"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "nucleus": "13C",
+      "shift": "155.93"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "140.80"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "104.45"
+     },
+     {
+      "atoms": "C1'",
+      "nucleus": "13C",
+      "shift": "95.29"
+     },
+     {
+      "atoms": "C2'",
+      "nucleus": "13C",
+      "shift": "90.96"
+     },
+     {
+      "atoms": "C4'",
+      "nucleus": "13C",
+      "shift": "81.45"
+     },
+     {
+      "atoms": "C3'",
+      "nucleus": "13C",
+      "shift": "75.62"
+     },
+     {
+      "atoms": "C5'",
+      "nucleus": "13C",
+      "shift": "64.45"
+     },
+     {
+      "atoms": "ring N-CH2",
+      "nucleus": "13C",
+      "shift": "48.59"
+     },
+     {
+      "atoms": "lactam N-CH2 (propyl chain)",
+      "nucleus": "13C",
+      "shift": "43.78"
+     },
+     {
+      "atoms": "CH2-NH-C(=O)O",
+      "nucleus": "13C",
+      "shift": "39.23"
+     },
+     {
+      "atoms": "ring CH2-C(=O)",
+      "nucleus": "13C",
+      "shift": "33.34"
+     },
+     {
+      "atoms": "ring CH2 next to N-CH2",
+      "nucleus": "13C",
+      "shift": "28.55"
+     },
+     {
+      "atoms": "ring central CH2",
+      "nucleus": "13C",
+      "shift": "26.31"
+     },
+     {
+      "atoms": "propyl central CH2",
+      "nucleus": "13C",
+      "shift": "25.84"
+     },
+     {
+      "atoms": "ring CH2 beta to C=O",
+      "nucleus": "13C",
+      "shift": "24.82"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "13C",
+      "shift": "17.78"
+     }
+    ]
+   },
+   {
+    "name": "2'-C-Methyluridine 2',3'-cyclic carbonate (starting material)",
+    "smiles": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+    "amount": 0.13,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N3-H",
+      "nucleus": "1H",
+      "shift": "11.08 (br s, 1H)"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "7.677 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H1'",
+      "nucleus": "1H",
+      "shift": "5.940 (s, 1H)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "5.655 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H3'",
+      "nucleus": "1H",
+      "shift": "4.947 (d, J=7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H4'",
+      "nucleus": "1H",
+      "shift": "4.475 (q-like, J=7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H5'a/b",
+      "nucleus": "1H",
+      "shift": "3.716 (d, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "1H",
+      "shift": "1.541 (s, 3H)"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "~162.3 (HMBC from H6 only)"
+     },
+     {
+      "atoms": "carbonate C=O (tentative)",
+      "nucleus": "13C",
+      "shift": "~156.2 (weak HMBC from H3' only)"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "140.61"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "101.18"
+     },
+     {
+      "atoms": "C1'",
+      "nucleus": "13C",
+      "shift": "90.49"
+     },
+     {
+      "atoms": "C4'",
+      "nucleus": "13C",
+      "shift": "81.55"
+     },
+     {
+      "atoms": "C3'",
+      "nucleus": "13C",
+      "shift": "81.37"
+     },
+     {
+      "atoms": "C5'",
+      "nucleus": "13C",
+      "shift": "60.68"
+     },
+     {
+      "atoms": "2'-CH3",
+      "nucleus": "13C",
+      "shift": "20.65"
+     }
+    ]
+   },
+   {
+    "name": "1-(3-Aminopropyl)azepan-2-one (DBU hydrolysis product)",
+    "smiles": "NCCCN1CCCCCC1=O",
+    "amount": 0.05,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "lactam N-CH2 (propyl chain)",
+      "nucleus": "1H",
+      "shift": "3.271 (t, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring N-CH2 (tentative, under carbamate signal)",
+      "nucleus": "1H",
+      "shift": "~3.21 (t, 2H)"
+     },
+     {
+      "atoms": "CH2-NH2",
+      "nucleus": "1H",
+      "shift": "2.785 (t, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2-C(=O)",
+      "nucleus": "1H",
+      "shift": "2.352 (t, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "propyl central CH2",
+      "nucleus": "1H",
+      "shift": "1.908 (quint, J=7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ring CH2 x3 (overlapped)",
+      "nucleus": "1H",
+      "shift": "~1.55-1.64 (m, 6H)"
+     },
+     {
+      "atoms": "lactam C=O",
+      "nucleus": "13C",
+      "shift": "~174.2 (HMBC only)"
+     },
+     {
+      "atoms": "lactam N-CH2 (propyl chain)",
+      "nucleus": "13C",
+      "shift": "~43.6 (HSQC)"
+     },
+     {
+      "atoms": "CH2-NH2",
+      "nucleus": "13C",
+      "shift": "~39.4 (HSQC)"
+     },
+     {
+      "atoms": "propyl central CH2",
+      "nucleus": "13C",
+      "shift": "~31.0 (HSQC)"
+     },
+     {
+      "atoms": "ring CH2 beta to C=O",
+      "nucleus": "13C",
+      "shift": "~24.5 (HSQC)"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O13",
+ "seconds": 601.9,
+ "dollars": 3.8033,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 20,
+ "tokens_detail": {
+  "input": 44,
+  "output": 56767,
+  "cache_write": 133621,
+  "cache_read": 980278
+ },
+ "calls": [
+  {
+   "seconds": 600.7,
+   "stop": "end_turn",
+   "tokens": [
+    44,
+    56767,
+    133621,
+    980278
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.8,
+ "reply": "**Summary.** The crude contains five purine species: the N9 product (major), its N7 regioisomer, an N2-alkylated purine, unreacted 2-amino-6-chloropurine, and a trace bis-alkylated product. No free chloromethylpyridine and no DMAc are detectable. I processed the raw FIDs myself (\u00b9H, \u00b9\u00b3C, edited HSQC, HMBC; the COSY shows no cross-peaks because every signal is a singlet).\n\n**Quantification.** Amounts come from Lorentzian fits of the \u00b9H spectrum (d1 = 10 s, 30\u00b0 pulse), averaged over the clean signals of each species and normalised per proton.\n\n| # | Compound | Signals used (ppm) | Area per H | Mol vs product | Mol % |\n|---|---|---|---|---|---|\n| P | N9 product | 8.244, 5.429, 3.781, 2.475 | 97.6 | 1.00 | 59.6 |\n| B | N7 regioisomer | 8.451, 5.490, 3.793, 2.462 | 26.9 | 0.28 | 16.4 |\n| C | N2-(pyridylmethyl)-2-amino-6-chloropurine | 8.393, 8.014, 4.621, 3.770 | 21.3 | 0.22 | 13.0 |\n| SM | 2-amino-6-chloropurine | 8.731, 11.26, 4.80 | 13.0 | 0.13 | 7.9 |\n| D | N2,N9-bis-alkylated purine | 7.992, 7.979, 5.359, 4.655, 3.702, 3.684 | 4.85 | 0.05 | 3.0 |\n\nAlso present but not reaction components: water (1.56 ppm, about 0.17 eq), TMS (0.00), residual CHCl3 (7.26).\n\n**How each structure was assigned**\n\n- **P (N9 product):** HMBC links the CH2 (5.43) to purine C8 (141.5) and pyridine C3 (122.3), and H8 (8.24) to C4, C5 and the CH2 carbon. The broad NH2 at 4.40 integrates to 2H.\n- **B (N7 isomer):** It has the same proton inventory as P, with a broad NH2 at 5.46. Its CH2 (5.49, \u00b9\u00b3C 49.6) and H8 (8.45, \u00b9\u00b3C 145.6) are both downfield of P. HMBC from both CH2 and H8 goes to a shielded purine C5 at 113.4, which is the N7 signature. Its pyridine H6 sits under P's at 8.075; that peak integrates to 130, against 97.6 + 26.9 expected.\n- **SM:** One CH (8.73, \u00b9\u00b3C 143.55) with broad NH (11.26) and NH2 (4.80) in a 1:1:2 ratio and no alkyl signals.\n- **C (N2-alkyl):** This is the least obvious call. The 8.39 purine CH, the 8.01 pyridine H6, the 4.62 CH2, the OMe and the methyls all integrate to the same value (21.4\u201321.6 per H) and share the same linewidth, so they are one molecule. It has two separate one-proton exchangeable signals (10.36 ring NH and 4.70 NH) rather than an NH2. Its CH2 (4.62, \u00b9\u00b3C 44.2) is far from the ring-N-CH2 values (5.4\u20135.5, 46\u201350), and its C8 (143.3) matches the free-NH purine of SM rather than P. I did not see the HMBC from CH2 to purine C2 that would prove it, so I rate it \"probable\". The alternative, free chloromethylpyridine plus a second unalkylated purine in exactly equal amounts, does not fit the exchangeable-proton count.\n- **D (bis-alkyl):** Two inequivalent pyridylmethyl groups in a 1:1 ratio. One CH2 is ring-N type (5.36) and one is exocyclic-N type (4.66). The H8 appears as a shoulder at 8.256 on P's H8, on a C8 near 141.6 as in P. Its \u00b9\u00b3C shifts come only from HSQC and are approximate; the NH is too broad and weak to see. I rate it \"possible\" to \"probable\".\n\nWithin B and C, a few quaternary \u00b9\u00b3C assignments are tentative and marked as such in the JSON. The 3-Me signals of B and C overlap at 2.425\u20132.427, and C's 5-Me is hidden under P's 2.413 (that peak carries about 60 units of excess area).\n\n```json\n{\"unit\": \"product (N9-alkylated, BIIB021-type) = 1.0\", \"compounds\": [\n{\"name\": \"Product: 6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N9)\", \"smiles\": \"COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C\", \"amount\": 1.0, \"confidence\": \"certain\", \"assignments\": [\n{\"atoms\": \"purine H8\", \"nucleus\": \"1H\", \"shift\": \"8.244 (s, 1H)\"},\n{\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.075 (s, 1H)\"},\n{\"atoms\": \"N9-CH2\", \"nucleus\": \"1H\", \"shift\": \"5.429 (s, 2H)\"},\n{\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"4.40 (br s, 2H)\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"1H\", \"shift\": \"3.781 (s, 3H)\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.475 (s, 3H)\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.413 (s, 3H)\"},\n{\"atoms\": \"pyridine C4 (C-OMe)\", \"nucleus\": \"13C\", \"shift\": \"163.31\"},\n{\"atoms\": \"purine C2\", \"nucleus\": \"13C\", \"shift\": \"158.03\"},\n{\"atoms\": \"pyridine C2\", \"nucleus\": \"13C\", \"shift\": \"154.75\"},\n{\"atoms\": \"purine C4\", \"nucleus\": \"13C\", \"shift\": \"152.76\"},\n{\"atoms\": \"purine C6\", \"nucleus\": \"13C\", \"shift\": \"150.69\"},\n{\"atoms\": \"pyridine C6 (CH)\", \"nucleus\": \"13C\", \"shift\": \"149.15\"},\n{\"atoms\": \"purine C8 (CH)\", \"nucleus\": \"13C\", \"shift\": \"141.47\"},\n{\"atoms\": \"purine C5\", \"nucleus\": \"13C\", \"shift\": \"123.81\"},\n{\"atoms\": \"pyridine C5\", \"nucleus\": \"13C\", \"shift\": \"123.40\"},\n{\"atoms\": \"pyridine C3\", \"nucleus\": \"13C\", \"shift\": \"122.25\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"59.08\"},\n{\"atoms\": \"N9-CH2\", \"nucleus\": \"13C\", \"shift\": \"46.32\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"13C\", \"shift\": \"13.18\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"13C\", \"shift\": \"11.07\"}]},\n{\"name\": \"N7 regioisomer: 6-chloro-7-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-7H-purin-2-amine\", \"smiles\": \"COc1c(C)cnc(Cn2cnc3nc(N)nc(Cl)c32)c1C\", \"amount\": 0.28, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"purine H8\", \"nucleus\": \"1H\", \"shift\": \"8.451 (s, 1H)\"},\n{\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.075 (s, 1H, overlapped with product H6)\"},\n{\"atoms\": \"N7-CH2\", \"nucleus\": \"1H\", \"shift\": \"5.490 (s, 2H)\"},\n{\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"5.46 (br s, 2H)\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"1H\", \"shift\": \"3.793 (s, 3H)\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.462 (s, 3H)\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.426 (s, 3H, overlapped)\"},\n{\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"162.99\"},\n{\"atoms\": \"purine C2 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"159.94\"},\n{\"atoms\": \"pyridine C2\", \"nucleus\": \"13C\", \"shift\": \"153.77\"},\n{\"atoms\": \"purine C6 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"153.37\"},\n{\"atoms\": \"purine C4\", \"nucleus\": \"13C\", \"shift\": \"151.91\"},\n{\"atoms\": \"pyridine C6 (CH)\", \"nucleus\": \"13C\", \"shift\": \"149.20\"},\n{\"atoms\": \"purine C8 (CH)\", \"nucleus\": \"13C\", \"shift\": \"145.61\"},\n{\"atoms\": \"pyridine C5 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"124.05\"},\n{\"atoms\": \"pyridine C3\", \"nucleus\": \"13C\", \"shift\": \"122.13\"},\n{\"atoms\": \"purine C5\", \"nucleus\": \"13C\", \"shift\": \"113.40\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"59.20\"},\n{\"atoms\": \"N7-CH2\", \"nucleus\": \"13C\", \"shift\": \"49.58\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"13C\", \"shift\": \"12.99\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"13C\", \"shift\": \"10.67\"}]},\n{\"name\": \"N2-alkylated by-product: 6-chloro-N-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine\", \"smiles\": \"COc1c(C)cnc(CNc2nc(Cl)c3nc[nH]c3n2)c1C\", \"amount\": 0.22, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"purine N9-H\", \"nucleus\": \"1H\", \"shift\": \"10.36 (br s, 1H)\"},\n{\"atoms\": \"purine H8\", \"nucleus\": \"1H\", \"shift\": \"8.393 (s, 1H)\"},\n{\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.014 (s, 1H)\"},\n{\"atoms\": \"exocyclic N2-H\", \"nucleus\": \"1H\", \"shift\": \"4.70 (br s, 1H)\"},\n{\"atoms\": \"N2-CH2\", \"nucleus\": \"1H\", \"shift\": \"4.621 (s, 2H)\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"1H\", \"shift\": \"3.770 (s, 3H)\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.425 (s, 3H, overlapped)\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.413 (s, 3H, hidden under product 5-CH3)\"},\n{\"atoms\": \"pyridine C4 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~163.4\"},\n{\"atoms\": \"pyridine C2\", \"nucleus\": \"13C\", \"shift\": \"154.65\"},\n{\"atoms\": \"purine C4 (from HMBC, tentative)\", \"nucleus\": \"13C\", \"shift\": \"~150.8\"},\n{\"atoms\": \"pyridine C6 (CH)\", \"nucleus\": \"13C\", \"shift\": \"147.88\"},\n{\"atoms\": \"purine C8 (CH)\", \"nucleus\": \"13C\", \"shift\": \"143.31\"},\n{\"atoms\": \"pyridine C5 (from HMBC, tentative)\", \"nucleus\": \"13C\", \"shift\": \"~124.5\"},\n{\"atoms\": \"pyridine C3 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~122.5\"},\n{\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"59.24\"},\n{\"atoms\": \"N2-CH2\", \"nucleus\": \"13C\", \"shift\": \"44.19\"},\n{\"atoms\": \"pyridine 5-CH3\", \"nucleus\": \"13C\", \"shift\": \"13.42\"},\n{\"atoms\": \"pyridine 3-CH3\", \"nucleus\": \"13C\", \"shift\": \"10.08\"}]},\n{\"name\": \"Starting material: 2-amino-6-chloropurine\", \"smiles\": \"Nc1nc(Cl)c2nc[nH]c2n1\", \"amount\": 0.13, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"N9-H\", \"nucleus\": \"1H\", \"shift\": \"11.26 (br s, 1H)\"},\n{\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"8.731 (s, 1H)\"},\n{\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"4.80 (br s, 2H)\"},\n{\"atoms\": \"C4 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~152.6\"},\n{\"atoms\": \"C8 (CH)\", \"nucleus\": \"13C\", \"shift\": \"143.55\"},\n{\"atoms\": \"C5 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~121.2\"}]},\n{\"name\": \"Bis-alkylated by-product: 6-chloro-N,9-bis[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2,N9)\", \"smiles\": \"COc1c(C)cnc(CNc2nc(Cl)c3ncn(Cc4ncc(C)c(OC)c4C)c3n2)c1C\", \"amount\": 0.05, \"confidence\": \"possible\", \"assignments\": [\n{\"atoms\": \"purine H8\", \"nucleus\": \"1H\", \"shift\": \"8.256 (s, 1H, shoulder on product H8)\"},\n{\"atoms\": \"pyridine H6 (two rings)\", \"nucleus\": \"1H\", \"shift\": \"7.992 (s, 1H), 7.979 (s, 1H)\"},\n{\"atoms\": \"N9-CH2\", \"nucleus\": \"1H\", \"shift\": \"5.359 (s, 2H)\"},\n{\"atoms\": \"N2-CH2\", \"nucleus\": \"1H\", \"shift\": \"4.655 (s, 2H)\"},\n{\"atoms\": \"OCH3 (two)\", \"nucleus\": \"1H\", \"shift\": \"3.702 (s, 3H), 3.684 (s, 3H)\"},\n{\"atoms\": \"pyridine CH3 (four)\", \"nucleus\": \"1H\", \"shift\": \"2.418 (3H), 2.367 (6H), 2.362 (3H)\"},\n{\"atoms\": \"pyridine C6 (two CH)\", \"nucleus\": \"13C\", \"shift\": \"149.27\"},\n{\"atoms\": \"purine C8 (CH, from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~141.6\"},\n{\"atoms\": \"OCH3 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~59.4\"},\n{\"atoms\": \"N9-CH2 and N2-CH2 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~45.6, ~45.9\"},\n{\"atoms\": \"pyridine 5-CH3 / 3-CH3 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~13.4 / ~11.0\"}]}\n]}\n```",
+ "report": {
+  "unit": "product (N9-alkylated, BIIB021-type) = 1.0",
+  "compounds": [
+   {
+    "name": "Product: 6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N9)",
+    "smiles": "COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "nucleus": "1H",
+      "shift": "8.244 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.075 (s, 1H)"
+     },
+     {
+      "atoms": "N9-CH2",
+      "nucleus": "1H",
+      "shift": "5.429 (s, 2H)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "4.40 (br s, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "1H",
+      "shift": "3.781 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "1H",
+      "shift": "2.475 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "1H",
+      "shift": "2.413 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine C4 (C-OMe)",
+      "nucleus": "13C",
+      "shift": "163.31"
+     },
+     {
+      "atoms": "purine C2",
+      "nucleus": "13C",
+      "shift": "158.03"
+     },
+     {
+      "atoms": "pyridine C2",
+      "nucleus": "13C",
+      "shift": "154.75"
+     },
+     {
+      "atoms": "purine C4",
+      "nucleus": "13C",
+      "shift": "152.76"
+     },
+     {
+      "atoms": "purine C6",
+      "nucleus": "13C",
+      "shift": "150.69"
+     },
+     {
+      "atoms": "pyridine C6 (CH)",
+      "nucleus": "13C",
+      "shift": "149.15"
+     },
+     {
+      "atoms": "purine C8 (CH)",
+      "nucleus": "13C",
+      "shift": "141.47"
+     },
+     {
+      "atoms": "purine C5",
+      "nucleus": "13C",
+      "shift": "123.81"
+     },
+     {
+      "atoms": "pyridine C5",
+      "nucleus": "13C",
+      "shift": "123.40"
+     },
+     {
+      "atoms": "pyridine C3",
+      "nucleus": "13C",
+      "shift": "122.25"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "59.08"
+     },
+     {
+      "atoms": "N9-CH2",
+      "nucleus": "13C",
+      "shift": "46.32"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "13C",
+      "shift": "13.18"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "13C",
+      "shift": "11.07"
+     }
+    ]
+   },
+   {
+    "name": "N7 regioisomer: 6-chloro-7-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-7H-purin-2-amine",
+    "smiles": "COc1c(C)cnc(Cn2cnc3nc(N)nc(Cl)c32)c1C",
+    "amount": 0.28,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "nucleus": "1H",
+      "shift": "8.451 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.075 (s, 1H, overlapped with product H6)"
+     },
+     {
+      "atoms": "N7-CH2",
+      "nucleus": "1H",
+      "shift": "5.490 (s, 2H)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "5.46 (br s, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "1H",
+      "shift": "3.793 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "1H",
+      "shift": "2.462 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "1H",
+      "shift": "2.426 (s, 3H, overlapped)"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "162.99"
+     },
+     {
+      "atoms": "purine C2 (tentative)",
+      "nucleus": "13C",
+      "shift": "159.94"
+     },
+     {
+      "atoms": "pyridine C2",
+      "nucleus": "13C",
+      "shift": "153.77"
+     },
+     {
+      "atoms": "purine C6 (tentative)",
+      "nucleus": "13C",
+      "shift": "153.37"
+     },
+     {
+      "atoms": "purine C4",
+      "nucleus": "13C",
+      "shift": "151.91"
+     },
+     {
+      "atoms": "pyridine C6 (CH)",
+      "nucleus": "13C",
+      "shift": "149.20"
+     },
+     {
+      "atoms": "purine C8 (CH)",
+      "nucleus": "13C",
+      "shift": "145.61"
+     },
+     {
+      "atoms": "pyridine C5 (tentative)",
+      "nucleus": "13C",
+      "shift": "124.05"
+     },
+     {
+      "atoms": "pyridine C3",
+      "nucleus": "13C",
+      "shift": "122.13"
+     },
+     {
+      "atoms": "purine C5",
+      "nucleus": "13C",
+      "shift": "113.40"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "59.20"
+     },
+     {
+      "atoms": "N7-CH2",
+      "nucleus": "13C",
+      "shift": "49.58"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "13C",
+      "shift": "12.99"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "13C",
+      "shift": "10.67"
+     }
+    ]
+   },
+   {
+    "name": "N2-alkylated by-product: 6-chloro-N-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine",
+    "smiles": "COc1c(C)cnc(CNc2nc(Cl)c3nc[nH]c3n2)c1C",
+    "amount": 0.22,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "purine N9-H",
+      "nucleus": "1H",
+      "shift": "10.36 (br s, 1H)"
+     },
+     {
+      "atoms": "purine H8",
+      "nucleus": "1H",
+      "shift": "8.393 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.014 (s, 1H)"
+     },
+     {
+      "atoms": "exocyclic N2-H",
+      "nucleus": "1H",
+      "shift": "4.70 (br s, 1H)"
+     },
+     {
+      "atoms": "N2-CH2",
+      "nucleus": "1H",
+      "shift": "4.621 (s, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "1H",
+      "shift": "3.770 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "1H",
+      "shift": "2.425 (s, 3H, overlapped)"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "1H",
+      "shift": "2.413 (s, 3H, hidden under product 5-CH3)"
+     },
+     {
+      "atoms": "pyridine C4 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~163.4"
+     },
+     {
+      "atoms": "pyridine C2",
+      "nucleus": "13C",
+      "shift": "154.65"
+     },
+     {
+      "atoms": "purine C4 (from HMBC, tentative)",
+      "nucleus": "13C",
+      "shift": "~150.8"
+     },
+     {
+      "atoms": "pyridine C6 (CH)",
+      "nucleus": "13C",
+      "shift": "147.88"
+     },
+     {
+      "atoms": "purine C8 (CH)",
+      "nucleus": "13C",
+      "shift": "143.31"
+     },
+     {
+      "atoms": "pyridine C5 (from HMBC, tentative)",
+      "nucleus": "13C",
+      "shift": "~124.5"
+     },
+     {
+      "atoms": "pyridine C3 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~122.5"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "59.24"
+     },
+     {
+      "atoms": "N2-CH2",
+      "nucleus": "13C",
+      "shift": "44.19"
+     },
+     {
+      "atoms": "pyridine 5-CH3",
+      "nucleus": "13C",
+      "shift": "13.42"
+     },
+     {
+      "atoms": "pyridine 3-CH3",
+      "nucleus": "13C",
+      "shift": "10.08"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: 2-amino-6-chloropurine",
+    "smiles": "Nc1nc(Cl)c2nc[nH]c2n1",
+    "amount": 0.13,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "N9-H",
+      "nucleus": "1H",
+      "shift": "11.26 (br s, 1H)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "8.731 (s, 1H)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "4.80 (br s, 2H)"
+     },
+     {
+      "atoms": "C4 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~152.6"
+     },
+     {
+      "atoms": "C8 (CH)",
+      "nucleus": "13C",
+      "shift": "143.55"
+     },
+     {
+      "atoms": "C5 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~121.2"
+     }
+    ]
+   },
+   {
+    "name": "Bis-alkylated by-product: 6-chloro-N,9-bis[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2,N9)",
+    "smiles": "COc1c(C)cnc(CNc2nc(Cl)c3ncn(Cc4ncc(C)c(OC)c4C)c3n2)c1C",
+    "amount": 0.05,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "nucleus": "1H",
+      "shift": "8.256 (s, 1H, shoulder on product H8)"
+     },
+     {
+      "atoms": "pyridine H6 (two rings)",
+      "nucleus": "1H",
+      "shift": "7.992 (s, 1H), 7.979 (s, 1H)"
+     },
+     {
+      "atoms": "N9-CH2",
+      "nucleus": "1H",
+      "shift": "5.359 (s, 2H)"
+     },
+     {
+      "atoms": "N2-CH2",
+      "nucleus": "1H",
+      "shift": "4.655 (s, 2H)"
+     },
+     {
+      "atoms": "OCH3 (two)",
+      "nucleus": "1H",
+      "shift": "3.702 (s, 3H), 3.684 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine CH3 (four)",
+      "nucleus": "1H",
+      "shift": "2.418 (3H), 2.367 (6H), 2.362 (3H)"
+     },
+     {
+      "atoms": "pyridine C6 (two CH)",
+      "nucleus": "13C",
+      "shift": "149.27"
+     },
+     {
+      "atoms": "purine C8 (CH, from HSQC)",
+      "nucleus": "13C",
+      "shift": "~141.6"
+     },
+     {
+      "atoms": "OCH3 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "~59.4"
+     },
+     {
+      "atoms": "N9-CH2 and N2-CH2 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "~45.6, ~45.9"
+     },
+     {
+      "atoms": "pyridine 5-CH3 / 3-CH3 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "~13.4 / ~11.0"
+     }
+    ]
+   }
+  ]
+ }
+}

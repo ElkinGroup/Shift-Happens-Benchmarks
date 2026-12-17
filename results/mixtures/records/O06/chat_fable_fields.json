@@ -1,0 +1,2749 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O06",
+ "seconds": 2167.4,
+ "dollars": 12.9976,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 57,
+ "tokens_detail": {
+  "input": 118,
+  "output": 217568,
+  "cache_write": 299084,
+  "cache_read": 6515284
+ },
+ "calls": [
+  {
+   "seconds": 1653.0,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    156925,
+    227772,
+    4551187
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 510.9,
+   "stop": "end_turn",
+   "tokens": [
+    16,
+    60643,
+    71312,
+    1964097
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "Six quinoline species are present: the product, unreacted starting material and four over-alkylated side products. Three are firmly identified; the hydroxybutoxy lactim ether and the two bromo/chloro lactim ethers are less secure. No free 1-bromo-4-chlorobutane or DMF is needed to explain the spectra.\n\n| Compound | Amount (product = 1.00) | mol % of quinolines | Confidence |\n|---|---|---|---|\n| 7-(4-Chlorobutoxy)quinolin-2(1H)-one (product) | 1.000 | 52.5 | certain |\n| 4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol | 0.278 | 14.6 | probable |\n| 1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one | 0.274 | 14.4 | probable |\n| 7-Hydroxyquinolin-2(1H)-one (starting material) | 0.153 | 8.0 | certain |\n| 7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline | 0.119 | 6.2 | probable |\n| 2-(4-Bromobutoxy)-7-(4-chlorobutoxy)quinoline | 0.081 | 4.3 | possible |\n| Water | 0.19 | \u2013 | probable |\n\n- **Conversion:** about 92 % of the starting material has reacted, and about 39 % of all quinoline material is over-alkylated (14 % at N1, 25 % at the lactam oxygen).\n- **Hydroxybutoxy chain placement:** a 4-hydroxybutoxy chain (CH2OH 3.571/62.23, OH 2.59) is clearly present at the 0.28 level. I placed it on the lactim ether rather than the N-alkylated ring because the 3.994 chlorobutoxy OCH2 correlates in HMBC with the N-alkylated ring's C7 (160.72), not the lactim ether's C7 (160.87). If that is wrong, the lactim ether is 2,7-bis(4-chlorobutoxy)quinoline and the alcohol sits on the N-alkylated compound.\n- **Bromide position:** which chain carries Br in the two minor lactim ethers rests on weak HMBC data; the 0.081 compound is tentative.\n- **No free reagent:** O/N\u2013CH2 chain starts (2.55) match CH2Cl/CH2Br/CH2OH chain ends (2.53), so every chain is attached to a ring.\n- **Atom numbers:** RDKit was not installed in the sandbox, so I checked atom numbers with my own SMILES atom-order parser (heavy atoms in SMILES order), not with RDKit itself.\n- **Not recorded:** no chromatogram, 19F or 31P data were in the zip.\n\nThe JSON is also exported as `answer.json`.\n\n```json\n{\"unit\":\"7-(4-chlorobutoxy)quinolin-2(1H)-one (product) = 1.0\",\"mass_balance\":\"Product = 1.00. Quinoline-containing species sum to 1.905: product 52.5 mol%, lactim ether with a 4-hydroxybutoxy chain 14.6 % (0.278), N,O-bis(chlorobutyl) compound 14.4 % (0.274), unreacted starting material 8.0 % (0.153), bromo/chloro lactim ethers 6.2 % (0.119) and 4.3 % (0.081, tentative structure). Conversion of starting material is about 92 %; about 39 % of all quinoline material (43 % of what was converted) is over-alkylated: 14 % at N1 and 25 % at the lactam oxygen. Chain book-keeping closes: 2.55 O/N-CH2 chain starts per product against 2.53 chain ends (CH2Cl 2.01, CH2Br 0.22, CH2OH 0.30) and 2.50 expected from the structures, so no free 1-bromo-4-chlorobutane is needed and none is claimed. DMF is absent. Water 0.19. Also present but not reaction components: TMS (0.000 ppm, 0.016) and CHCl3 (7.260; CDCl3 77.16). All exchangeable protons are placed (11.63 product NH, 12.05 and 4.71 starting material NH/OH, 2.59 chain OH); no 1H signal above 0.2 % of the base peak is left unexplained. Caveats: the 4-hydroxybutoxy chain is put on the lactim ether rather than on the N-alkylated ring on the strength of HMBC C7 matching (160.72 vs 160.87); the Br position in the two minor lactim ethers rests on weak HMBC data. Atom numbers were checked with a SMILES atom-order parser because RDKit was not installed in the sandbox.\\nNot assigned: no chromatogram was supplied, so no chromatographic peaks; no 19F/31P spectra. Product: COSY H-6/H-8 and OCH2CH2/CH2CH2Cl too close to the diagonal (F1 resolution 0.1 ppm). Starting material: C7 and C8a are ~3 sigma lines; COSY H-6/H-8 not resolved. N,O-dialkyl compound: HSQC of both CH2Cl groups (3.505/44.74, 3.532/44.87) buried under the product CH2Cl peak; HMBC from OCH2CH2, OCH2CH2CH2 and the O-chain CH2Cl lost in product/lactim ridges; HMBC H-4 -> C2 not seen. Hydroxybutoxy lactim ether: ArOCH2 (4.04) 1H, HSQC, COSY and HMBC peaks coincide with the product OCH2; HSQC/COSY of CH2CH2Cl (1.869) not resolved from the product CH2 at 1.839; C2 and C7 13C lines are weak shoulders. 7-Bromobutoxy lactim ether: quaternary 13C (C2, C7, C8a, C4a) below the 1D noise (C2, C8a, C4a seen only by HMBC), C5 under 129.44/129.53; ArOCH2CH2 and CH2CH2Cl protons (about 1.93-1.95) and the HSQC peaks of ArOCH2, CH2Cl, 2-OCH2CH2, CH2CH2Cl and ArOCH2CH2 not resolved; H-5 HSQC under the 7.535/129.7 composite. The tentative 2-bromobutoxy isomer is reported with anchor signals only.\",\"compounds\":[{\"name\":\"7-(4-chlorobutoxy)quinolin-2(1H)-one (product)\",\"smiles\":\"O=c1ccc2ccc(OCCCCCl)cc2[nH]1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"reference; 1H line-fit areas of H-4 (7.582), H-5 (7.328) and H-3 (6.432) doublets each 1.00; CH2Cl triplet 3.510 = 2.07 H\",\"confidence\":\"certain\",\"reason\":\"Largest spin system. NH-quinolinone core (NH 11.63; C2 157.85 hit from H-3/H-4 in HMBC; C8a 140.91), OCH2 4.039/66.68 shows HMBC to C7 160.90, and COSY/HMBC walk OCH2-CH2(1.787/26.88)-CH2(1.839/29.14)-CH2Cl(3.510/44.82). No N-CH2 on this core.\",\"forms_by\":\"O-alkylation of the 7-phenoxide (K2CO3) by 1-bromo-4-chlorobutane at the C-Br end\",\"assignments\":[{\"atoms\":\"N1-H\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"11.63 (br s, 1H)\"},{\"atoms\":\"H-4\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"7.582 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-5\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"7.328 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"6.876 (d, J=1.6 Hz, 1H)\"},{\"atoms\":\"H-6\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"6.812 (dd, J=7.8, 1.6 Hz, 1H)\"},{\"atoms\":\"H-3\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"6.432 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"OCH2\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"4.039 (t, J=6.8 Hz, 2H)\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"3.510 (t, J=6.8 Hz, 2H)\"},{\"atoms\":\"CH2CH2Cl\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"1.839 (m, 2H)\"},{\"atoms\":\"OCH2CH2\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"1.787 (m, 2H)\"},{\"atoms\":\"C7\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"160.90\"},{\"atoms\":\"C2 (C=O)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"157.85\"},{\"atoms\":\"C8a\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"140.91\"},{\"atoms\":\"C4\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"136.33\"},{\"atoms\":\"C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"129.53\"},{\"atoms\":\"C3\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"115.85\"},{\"atoms\":\"C4a\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"115.08\"},{\"atoms\":\"C6\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"113.93\"},{\"atoms\":\"C8\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"98.66\"},{\"atoms\":\"OCH2\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"66.68\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"44.82\"},{\"atoms\":\"CH2CH2Cl\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"29.14\"},{\"atoms\":\"OCH2CH2\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"26.88\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"7.582, 136.32\"},{\"atoms\":\"H/C5 one-bond\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"7.328, 129.53\"},{\"atoms\":\"H/C8 one-bond\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"6.876, 98.66\"},{\"atoms\":\"H/C6 one-bond\",\"atom_numbers\":[7,7],\"nucleus\":\"HSQC\",\"shift\":\"6.812, 113.93\"},{\"atoms\":\"H/C3 one-bond\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"6.433, 115.85\"},{\"atoms\":\"H/OCH2 one-bond (F1 maximum pulled up by hidden OCH2 67.49/67.25 of the lactim ethers)\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"4.040, 66.83\"},{\"atoms\":\"H/CH2Cl one-bond\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"3.509, 44.80\"},{\"atoms\":\"H/OCH2CH2 one-bond\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"1.787, 26.87\"},{\"atoms\":\"H/CH2CH2Cl one-bond\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"1.839, 29.09\"},{\"atoms\":\"H on C4 -> C2\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"7.581, 157.87\"},{\"atoms\":\"H on C4 -> C8a\",\"atom_numbers\":[4,16],\"nucleus\":\"HMBC\",\"shift\":\"7.581, 140.91\"},{\"atoms\":\"H on C4 -> C5\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"7.582, 129.54\"},{\"atoms\":\"H on C4 -> C4a (unresolved from the 2J peak to C3 115.85)\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"7.581, 115.48\"},{\"atoms\":\"H on C5 -> C7\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"7.328, 160.91\"},{\"atoms\":\"H on C5 -> C8a\",\"atom_numbers\":[6,16],\"nucleus\":\"HMBC\",\"shift\":\"7.328, 140.92\"},{\"atoms\":\"H on C5 -> C4\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"7.327, 136.33\"},{\"atoms\":\"H on C5 -> C6 (unresolved C6/C4a pair)\",\"atom_numbers\":[6,7],\"nucleus\":\"HMBC\",\"shift\":\"7.328, 114.38\"},{\"atoms\":\"H on C8 -> C7\",\"atom_numbers\":[15,8],\"nucleus\":\"HMBC\",\"shift\":\"6.874, 160.91\"},{\"atoms\":\"H on C8 -> C8a\",\"atom_numbers\":[15,16],\"nucleus\":\"HMBC\",\"shift\":\"6.876, 140.78\"},{\"atoms\":\"H on C8 -> C4a\",\"atom_numbers\":[15,5],\"nucleus\":\"HMBC\",\"shift\":\"6.876, 115.00\"},{\"atoms\":\"H on C6 -> C7\",\"atom_numbers\":[7,8],\"nucleus\":\"HMBC\",\"shift\":\"6.812, 160.92\"},{\"atoms\":\"H on C6 -> C5\",\"atom_numbers\":[7,6],\"nucleus\":\"HMBC\",\"shift\":\"6.812, 129.54\"},{\"atoms\":\"H on C6 -> C4a\",\"atom_numbers\":[7,5],\"nucleus\":\"HMBC\",\"shift\":\"6.812, 115.07\"},{\"atoms\":\"H on C6 -> C8\",\"atom_numbers\":[7,15],\"nucleus\":\"HMBC\",\"shift\":\"6.812, 98.61\"},{\"atoms\":\"H on C3 -> C2\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"6.433, 157.87\"},{\"atoms\":\"H on C3 -> C4a\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"6.433, 115.08\"},{\"atoms\":\"H on OCH2 -> C7\",\"atom_numbers\":[10,8],\"nucleus\":\"HMBC\",\"shift\":\"4.041, 160.91\"},{\"atoms\":\"H on OCH2 -> CH2CH2Cl\",\"atom_numbers\":[10,12],\"nucleus\":\"HMBC\",\"shift\":\"4.038, 29.65\"},{\"atoms\":\"H on OCH2 -> OCH2CH2\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"4.039, 26.70\"},{\"atoms\":\"H on CH2Cl -> CH2CH2Cl\",\"atom_numbers\":[13,12],\"nucleus\":\"HMBC\",\"shift\":\"3.510, 29.06\"},{\"atoms\":\"H on CH2Cl -> OCH2CH2\",\"atom_numbers\":[13,11],\"nucleus\":\"HMBC\",\"shift\":\"3.513, 26.54\"},{\"atoms\":\"H on CH2CH2Cl -> OCH2CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"1.839, 26.89\"},{\"atoms\":\"H on CH2CH2Cl -> CH2Cl\",\"atom_numbers\":[12,13],\"nucleus\":\"HMBC\",\"shift\":\"1.839, 44.71\"},{\"atoms\":\"H on CH2CH2Cl -> OCH2\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"1.840, 66.74\"},{\"atoms\":\"H on OCH2CH2 -> CH2CH2Cl\",\"atom_numbers\":[11,12],\"nucleus\":\"HMBC\",\"shift\":\"1.786, 29.11\"},{\"atoms\":\"H on OCH2CH2 -> CH2Cl\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"1.786, 44.84\"},{\"atoms\":\"H on OCH2CH2 -> OCH2\",\"atom_numbers\":[11,10],\"nucleus\":\"HMBC\",\"shift\":\"1.785, 66.66\"},{\"atoms\":\"H on C4 / H on C3\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"7.581, 6.43\"},{\"atoms\":\"H on C5 / H on C6\",\"atom_numbers\":[6,7],\"nucleus\":\"COSY\",\"shift\":\"7.328, 6.81\"},{\"atoms\":\"H on OCH2 / H on OCH2CH2\",\"atom_numbers\":[10,11],\"nucleus\":\"COSY\",\"shift\":\"4.039, 1.79\"},{\"atoms\":\"H on CH2Cl / H on CH2CH2Cl\",\"atom_numbers\":[13,12],\"nucleus\":\"COSY\",\"shift\":\"3.509, 1.84\"}]},{\"name\":\"7-hydroxyquinolin-2(1H)-one (starting material)\",\"smiles\":\"O=c1ccc2ccc(O)cc2[nH]1\",\"role\":\"starting material (unreacted)\",\"amount\":0.153,\"amount_basis\":\"mean of five resolved aromatic 1H multiplets (0.152-0.156 H each, line fits) vs product H-4 = 1.000\",\"confidence\":\"certain\",\"reason\":\"Second NH-quinolinone set (C2 158.65, C8a ~141.1, own NH 12.05 and OH 4.71 at the same 0.15-0.17 H level) with characteristically narrow lines (0.8 Hz). No O-CH2 or N-CH2 at this intensity; C8 101.60 / C6 112.21 are those of the free 7-OH ring (cf. 98.66 / 113.93 in the ether).\",\"forms_by\":\"unreacted starting material (about 8 mol% of quinoline species)\",\"assignments\":[{\"atoms\":\"N1-H\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"12.05 (br s, 1H)\"},{\"atoms\":\"H-4\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"7.698 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-5\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"7.427 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"6.785 (d, J=1.6 Hz, 1H; under product H-6)\"},{\"atoms\":\"H-6\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"6.639 (dd, J=7.8, 1.6 Hz, 1H)\"},{\"atoms\":\"H-3\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"6.170 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"7-OH\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"4.71 (br s, 1H)\"},{\"atoms\":\"C7\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"160.7 (weak, coincident with 160.72; HMBC 160.5-160.6)\"},{\"atoms\":\"C2 (C=O)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"158.65\"},{\"atoms\":\"C8a\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"141.09 (weak, ~3 sigma; HMBC 141.0-141.2)\"},{\"atoms\":\"C4\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"137.04\"},{\"atoms\":\"C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"131.06\"},{\"atoms\":\"C4a\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"114.46\"},{\"atoms\":\"C3\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"114.41\"},{\"atoms\":\"C6\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"112.21\"},{\"atoms\":\"C8\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"101.60\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"7.698, 136.94\"},{\"atoms\":\"H/C5 one-bond\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"7.428, 131.01\"},{\"atoms\":\"H/C8 one-bond\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"6.784, 101.59\"},{\"atoms\":\"H/C6 one-bond\",\"atom_numbers\":[7,7],\"nucleus\":\"HSQC\",\"shift\":\"6.640, 112.19\"},{\"atoms\":\"H/C3 one-bond\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"6.170, 114.42\"},{\"atoms\":\"H on C4 -> C2\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"7.698, 158.70\"},{\"atoms\":\"H on C4 -> C8a\",\"atom_numbers\":[4,11],\"nucleus\":\"HMBC\",\"shift\":\"7.697, 141.23\"},{\"atoms\":\"H on C4 -> C5\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"7.698, 131.06\"},{\"atoms\":\"H on C4 -> C4a\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"7.697, 114.46\"},{\"atoms\":\"H on C5 -> C7\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"7.425, 160.50\"},{\"atoms\":\"H on C5 -> C8a\",\"atom_numbers\":[6,11],\"nucleus\":\"HMBC\",\"shift\":\"7.429, 141.22\"},{\"atoms\":\"H on C5 -> C4\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"7.428, 136.90\"},{\"atoms\":\"H on C5 -> C4a\",\"atom_numbers\":[6,5],\"nucleus\":\"HMBC\",\"shift\":\"7.428, 114.73\"},{\"atoms\":\"H on C5 -> C6\",\"atom_numbers\":[6,7],\"nucleus\":\"HMBC\",\"shift\":\"7.427, 111.77\"},{\"atoms\":\"H on C8 -> C8a\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"6.784, 141.03\"},{\"atoms\":\"H on C8 -> C6\",\"atom_numbers\":[10,7],\"nucleus\":\"HMBC\",\"shift\":\"6.785, 111.91\"},{\"atoms\":\"H on C6 -> C7\",\"atom_numbers\":[7,8],\"nucleus\":\"HMBC\",\"shift\":\"6.635, 160.56\"},{\"atoms\":\"H on C6 -> C5\",\"atom_numbers\":[7,6],\"nucleus\":\"HMBC\",\"shift\":\"6.642, 131.17\"},{\"atoms\":\"H on C6 -> C4a\",\"atom_numbers\":[7,5],\"nucleus\":\"HMBC\",\"shift\":\"6.640, 114.54\"},{\"atoms\":\"H on C6 -> C8\",\"atom_numbers\":[7,10],\"nucleus\":\"HMBC\",\"shift\":\"6.638, 101.68\"},{\"atoms\":\"H on C3 -> C2\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"6.169, 158.64\"},{\"atoms\":\"H on C3 -> C4\",\"atom_numbers\":[3,4],\"nucleus\":\"HMBC\",\"shift\":\"6.170, 137.12\"},{\"atoms\":\"H on C3 -> C4a\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"6.168, 114.48\"},{\"atoms\":\"H on C4 / H on C3\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"7.698, 6.17\"},{\"atoms\":\"H on C5 / H on C6\",\"atom_numbers\":[6,7],\"nucleus\":\"COSY\",\"shift\":\"7.427, 6.64\"}]},{\"name\":\"1-(4-chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)\",\"smiles\":\"O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl\",\"role\":\"side product (over-alkylation at N1)\",\"amount\":0.274,\"amount_basis\":\"mean of H-4 (0.275), H-3 (0.276), H-8 (0.270) doublets; NCH2 triplet 4.242 = 0.557 H (0.278)\",\"confidence\":\"probable\",\"reason\":\"NCH2 4.242/42.37 shows HMBC to C2 161.64 and C8a 142.21, the same carbons hit by H-3 6.588 and H-4 7.737 of this ring; no NH. N-chain walked by COSY/HMBC: 4.242-1.915(24.94)-2.034(30.60)-3.505(44.74). The ArOCH2 at 3.994/66.88 (HMBC to 26.73, 28.85 and to C7 160.72) sits on this ring: H-8 7.026 and H-6 6.928 hit the same 160.72 carbon (t1 fit 160.69-160.74, not 160.90). Narrow lines (1.1 Hz) shared by ring and N-chain signals. Terminal CH2Cl 3.532/44.87 assigned by elimination and COSY to 1.908.\",\"forms_by\":\"second alkylation of the product at the lactam nitrogen\",\"assignments\":[{\"atoms\":\"H-4\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"7.737 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-5\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"7.540 (d, J=7.8 Hz, 1H; in the 7.52-7.55 cluster)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"7.026 (d, J=1.6 Hz, 1H)\"},{\"atoms\":\"H-6\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"6.928 (dd, J=7.8, 1.6 Hz, 1H)\"},{\"atoms\":\"H-3\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"6.588 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"NCH2\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"4.242 (t, J=6.9 Hz, 2H)\"},{\"atoms\":\"ArOCH2\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"3.994 (t, J=6.8 Hz, 2H)\"},{\"atoms\":\"O-chain CH2Cl\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"3.532 (t, J=6.8 Hz, 2H; lines 3.518/3.532/3.545)\"},{\"atoms\":\"N-chain CH2Cl\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"3.505 (t, J=6.9 Hz, 2H; lines 3.491/3.505/3.518)\"},{\"atoms\":\"NCH2CH2CH2\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"2.034 (quint, J=7 Hz, 2H)\"},{\"atoms\":\"NCH2CH2\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"1.915 (m, 2H; overlapped)\"},{\"atoms\":\"OCH2CH2CH2\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"1.908 (m, 2H; overlapped)\"},{\"atoms\":\"OCH2CH2\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"1.818 (m, 2H; overlapped)\"},{\"atoms\":\"C2 (C=O)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"161.64\"},{\"atoms\":\"C7\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"160.72\"},{\"atoms\":\"C8a\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"142.21\"},{\"atoms\":\"C4\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"136.00\"},{\"atoms\":\"C5\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"130.28\"},{\"atoms\":\"C4a\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"116.88\"},{\"atoms\":\"C3\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"115.13\"},{\"atoms\":\"C6\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"114.59\"},{\"atoms\":\"C8\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"98.27\"},{\"atoms\":\"ArOCH2\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"66.88\"},{\"atoms\":\"O-chain CH2Cl\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"44.87\"},{\"atoms\":\"N-chain CH2Cl\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"44.74\"},{\"atoms\":\"NCH2\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"42.37\"},{\"atoms\":\"NCH2CH2CH2\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"30.60\"},{\"atoms\":\"OCH2CH2CH2\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"28.85\"},{\"atoms\":\"OCH2CH2\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"26.73\"},{\"atoms\":\"NCH2CH2\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"24.94\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"7.737, 136.01\"},{\"atoms\":\"H/C5 one-bond (composite maximum with the lactim-ether H-5/C5 129.44)\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"7.535, 129.71\"},{\"atoms\":\"H/C8 one-bond\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.027, 98.27\"},{\"atoms\":\"H/C6 one-bond\",\"atom_numbers\":[7,7],\"nucleus\":\"HSQC\",\"shift\":\"6.928, 114.58\"},{\"atoms\":\"H/C3 one-bond\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"6.588, 115.12\"},{\"atoms\":\"H/NCH2 one-bond\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"4.242, 42.36\"},{\"atoms\":\"H/NCH2CH2 one-bond (composite maximum with 1.926/25.92 of the lactim ether)\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"1.917, 25.71\"},{\"atoms\":\"H/NCH2CH2CH2 one-bond\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"2.034, 30.58\"},{\"atoms\":\"H/OCH2 one-bond\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"3.996, 66.86\"},{\"atoms\":\"H/OCH2CH2 one-bond (composite maximum with 1.818/25.56 of the lactim ether)\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"1.817, 26.42\"},{\"atoms\":\"H/OCH2CH2CH2 one-bond\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"1.912, 28.92\"},{\"atoms\":\"H on C4 -> C8a\",\"atom_numbers\":[4,16],\"nucleus\":\"HMBC\",\"shift\":\"7.736, 142.15\"},{\"atoms\":\"H on C4 -> C5\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"7.738, 130.17\"},{\"atoms\":\"H on C4 -> C3\",\"atom_numbers\":[4,3],\"nucleus\":\"HMBC\",\"shift\":\"7.740, 115.13\"},{\"atoms\":\"H on C5 -> C8a\",\"atom_numbers\":[6,16],\"nucleus\":\"HMBC\",\"shift\":\"7.545, 141.94\"},{\"atoms\":\"H on C5 -> C4\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"7.539, 135.90\"},{\"atoms\":\"H on C8 -> C7\",\"atom_numbers\":[15,8],\"nucleus\":\"HMBC\",\"shift\":\"7.031, 160.73\"},{\"atoms\":\"H on C8 -> C4a\",\"atom_numbers\":[15,5],\"nucleus\":\"HMBC\",\"shift\":\"7.026, 116.87\"},{\"atoms\":\"H on C6 -> C5\",\"atom_numbers\":[7,6],\"nucleus\":\"HMBC\",\"shift\":\"6.930, 130.26\"},{\"atoms\":\"H on C6 -> C4a\",\"atom_numbers\":[7,5],\"nucleus\":\"HMBC\",\"shift\":\"6.927, 116.54\"},{\"atoms\":\"H on C3 -> C2\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"6.587, 161.77\"},{\"atoms\":\"H on C3 -> C4\",\"atom_numbers\":[3,4],\"nucleus\":\"HMBC\",\"shift\":\"6.587, 135.90\"},{\"atoms\":\"H on NCH2 -> C2\",\"atom_numbers\":[18,2],\"nucleus\":\"HMBC\",\"shift\":\"4.243, 161.68\"},{\"atoms\":\"H on NCH2 -> C8a\",\"atom_numbers\":[18,16],\"nucleus\":\"HMBC\",\"shift\":\"4.241, 142.22\"},{\"atoms\":\"H on NCH2 -> NCH2CH2CH2\",\"atom_numbers\":[18,20],\"nucleus\":\"HMBC\",\"shift\":\"4.245, 30.58\"},{\"atoms\":\"H on NCH2CH2CH2 -> N-chain CH2Cl\",\"atom_numbers\":[20,21],\"nucleus\":\"HMBC\",\"shift\":\"2.035, 44.86\"},{\"atoms\":\"H on NCH2CH2CH2 -> NCH2\",\"atom_numbers\":[20,18],\"nucleus\":\"HMBC\",\"shift\":\"2.034, 41.91\"},{\"atoms\":\"H on NCH2CH2 -> NCH2\",\"atom_numbers\":[19,18],\"nucleus\":\"HMBC\",\"shift\":\"1.913, 42.05\"},{\"atoms\":\"H on NCH2CH2 -> N-chain CH2Cl (overlaps the lactim-ether 1.926 -> 44.48 peak)\",\"atom_numbers\":[19,21],\"nucleus\":\"HMBC\",\"shift\":\"1.916, 45.03\"},{\"atoms\":\"H on N-chain CH2Cl -> NCH2CH2 (F1 position distorted by the product ridge)\",\"atom_numbers\":[21,19],\"nucleus\":\"HMBC\",\"shift\":\"3.505, 24.21\"},{\"atoms\":\"H on N-chain CH2Cl -> NCH2CH2CH2 (F1 position distorted by the product ridge)\",\"atom_numbers\":[21,20],\"nucleus\":\"HMBC\",\"shift\":\"3.506, 31.91\"},{\"atoms\":\"H on OCH2 -> C7\",\"atom_numbers\":[10,8],\"nucleus\":\"HMBC\",\"shift\":\"3.993, 160.72\"},{\"atoms\":\"H on OCH2 -> OCH2CH2CH2\",\"atom_numbers\":[10,12],\"nucleus\":\"HMBC\",\"shift\":\"3.990, 29.27\"},{\"atoms\":\"H on OCH2 -> OCH2CH2\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"3.991, 26.32\"},{\"atoms\":\"H on C4 / H on C3\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"7.736, 6.59\"},{\"atoms\":\"H on C6 / H on C5\",\"atom_numbers\":[7,6],\"nucleus\":\"COSY\",\"shift\":\"6.928, 7.54\"},{\"atoms\":\"H on NCH2 / H on NCH2CH2\",\"atom_numbers\":[18,19],\"nucleus\":\"COSY\",\"shift\":\"4.241, 1.91\"},{\"atoms\":\"H on NCH2CH2CH2 / H on NCH2CH2\",\"atom_numbers\":[20,19],\"nucleus\":\"COSY\",\"shift\":\"2.035, 1.87\"},{\"atoms\":\"H on NCH2CH2CH2 / H on N-chain CH2Cl\",\"atom_numbers\":[20,21],\"nucleus\":\"COSY\",\"shift\":\"2.034, 3.50\"},{\"atoms\":\"H on OCH2 / H on OCH2CH2\",\"atom_numbers\":[10,11],\"nucleus\":\"COSY\",\"shift\":\"3.996, 1.82\"},{\"atoms\":\"H on OCH2CH2CH2 / H on O-chain CH2Cl\",\"atom_numbers\":[12,13],\"nucleus\":\"COSY\",\"shift\":\"1.910, 3.55\"}]},{\"name\":\"4-{[2-(4-chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (O2-alkylated lactim ether carrying a 4-hydroxybutoxy group at C7)\",\"smiles\":\"OCCCCOc1ccc2ccc(OCCCCCl)nc2c1\",\"role\":\"side product (lactim O-alkylation; hydroxyl-terminated C7 chain)\",\"amount\":0.278,\"amount_basis\":\"mean of H-4 (0.282), H-8 (0.280), H-3 (0.272) doublets; CH2CH2OH quintet 1.657 = 0.61 H (0.30)\",\"confidence\":\"probable\",\"reason\":\"2-alkoxyquinoline core: H-4 7.941/C4 138.29, H-3 6.893/C3 111.61, C8a 148.70, C4a 120.20, no NH; lactim OCH2 4.274/66.04 gives HMBC to C2 161.0 and walks to CH2Cl 3.568/44.48. Only four chains exist at the 0.28 level (16 aliphatic 13C lines); three are on other positions, the fourth is O-CH2(67.49)-CH2(25.56)-CH2(1.657/29.82)-CH2OH(3.571/62.23) with OH 2.59 (0.3 H): HMBC 1.657 -> 67.5/25.6, 1.816 -> 62.1, COSY 1.657-3.57. Its OCH2 lies under the product triplet at 4.04 (the 4.01-4.07 region holds 1.0 H more than the product needs; those protons correlate only with ~160.9). This ring's C7 is 160.87 (H-8 -> 160.87 by t1 fit), not the 160.72 that carries the 3.994 chlorobutoxy chain, so the hydroxybutoxy chain is placed here. Alternative considered: hydroxy chain on the N-alkylated ring and this compound = 2,7-bis(4-chlorobutoxy)quinoline - disfavoured by the HMBC C7 match.\",\"forms_by\":\"alkylation of the lactam oxygen (lactim ether) plus a C7 chain whose halide end was hydrolysed (water/carbonate) or that was introduced by 4-halobutan-1-ol formed from the reagent and water\",\"assignments\":[{\"atoms\":\"H-4\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.941 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-5\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.533 (d, J=7.8 Hz, 1H; in the 7.52-7.55 cluster)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"7.200 (d, J=1.6 Hz, 1H)\"},{\"atoms\":\"H-6\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"7.009 (dd, J=7.8, 1.6 Hz, 1H)\"},{\"atoms\":\"H-3\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"6.893 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"2-OCH2\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"4.274 (t, J=6.9 Hz, 2H)\"},{\"atoms\":\"ArOCH2 (C7 chain)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"4.04 (t, 2H; hidden under the product OCH2 triplet)\"},{\"atoms\":\"CH2OH\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.571 (t, J=7 Hz, 2H; overlapped with 3.568)\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"3.568 (t, J=7 Hz, 2H; overlapped with 3.571)\"},{\"atoms\":\"OH\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.59 (br s, 1H)\"},{\"atoms\":\"2-OCH2CH2\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"1.926 (m, 2H; overlapped)\"},{\"atoms\":\"CH2CH2Cl\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"1.869 (m, 2H; overlapped)\"},{\"atoms\":\"ArOCH2CH2\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"1.818 (m, 2H; overlapped)\"},{\"atoms\":\"CH2CH2OH\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.657 (quint, J=7 Hz, 2H)\"},{\"atoms\":\"C2\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"161.04 (weak; HMBC 161.0-161.1)\"},{\"atoms\":\"C7\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"160.87 (shoulder of 160.90; HMBC 160.87)\"},{\"atoms\":\"C8a\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"148.70\"},{\"atoms\":\"C4\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"138.29\"},{\"atoms\":\"C5\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"129.44\"},{\"atoms\":\"C4a\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"120.20\"},{\"atoms\":\"C6\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"116.46\"},{\"atoms\":\"C3\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"111.61\"},{\"atoms\":\"C8\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"104.40\"},{\"atoms\":\"ArOCH2\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"67.49\"},{\"atoms\":\"2-OCH2\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"66.04\"},{\"atoms\":\"CH2OH\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"62.23\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"44.48\"},{\"atoms\":\"CH2CH2OH\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"29.82\"},{\"atoms\":\"CH2CH2Cl\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"29.54\"},{\"atoms\":\"2-OCH2CH2\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"25.92\"},{\"atoms\":\"ArOCH2CH2\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"25.56\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.942, 138.26\"},{\"atoms\":\"H/C5 one-bond (composite maximum with H-5/C5 130.28 of the N,O-dialkyl compound)\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.535, 129.71\"},{\"atoms\":\"H/C8 one-bond\",\"atom_numbers\":[22,22],\"nucleus\":\"HSQC\",\"shift\":\"7.200, 104.36\"},{\"atoms\":\"H/C6 one-bond\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"7.010, 116.47\"},{\"atoms\":\"H/C3 one-bond\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"6.893, 111.62\"},{\"atoms\":\"H/2-OCH2 one-bond\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"4.275, 65.97\"},{\"atoms\":\"H/2-OCH2CH2 one-bond (composite maximum with 1.915/24.94 of the N-chain)\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"1.917, 25.71\"},{\"atoms\":\"H/CH2Cl one-bond (includes the 44.61 CH2Cl of the bromo/chloro lactim ether)\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"3.566, 44.55\"},{\"atoms\":\"H/ArOCH2CH2 one-bond (composite maximum with 1.818/26.73 of the N,O-dialkyl compound)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"1.817, 26.42\"},{\"atoms\":\"H/CH2CH2OH one-bond\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.657, 29.82\"},{\"atoms\":\"H/CH2OH one-bond\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.571, 62.23\"},{\"atoms\":\"H on C4 -> C2\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.941, 161.07\"},{\"atoms\":\"H on C4 -> C8a\",\"atom_numbers\":[11,21],\"nucleus\":\"HMBC\",\"shift\":\"7.942, 148.76\"},{\"atoms\":\"H on C4 -> C5\",\"atom_numbers\":[11,9],\"nucleus\":\"HMBC\",\"shift\":\"7.943, 129.41\"},{\"atoms\":\"H on C4 -> C4a\",\"atom_numbers\":[11,10],\"nucleus\":\"HMBC\",\"shift\":\"7.940, 120.22\"},{\"atoms\":\"H on C4 -> C3\",\"atom_numbers\":[11,12],\"nucleus\":\"HMBC\",\"shift\":\"7.942, 111.63\"},{\"atoms\":\"H on C5 -> C7\",\"atom_numbers\":[9,7],\"nucleus\":\"HMBC\",\"shift\":\"7.533, 160.90\"},{\"atoms\":\"H on C5 -> C4a\",\"atom_numbers\":[9,10],\"nucleus\":\"HMBC\",\"shift\":\"7.530, 120.05\"},{\"atoms\":\"H on C8 -> C7\",\"atom_numbers\":[22,7],\"nucleus\":\"HMBC\",\"shift\":\"7.200, 160.89\"},{\"atoms\":\"H on C8 -> C8a\",\"atom_numbers\":[22,21],\"nucleus\":\"HMBC\",\"shift\":\"7.195, 148.81\"},{\"atoms\":\"H on C8 -> C4a\",\"atom_numbers\":[22,10],\"nucleus\":\"HMBC\",\"shift\":\"7.199, 120.46\"},{\"atoms\":\"H on C8 -> C6\",\"atom_numbers\":[22,8],\"nucleus\":\"HMBC\",\"shift\":\"7.201, 116.29\"},{\"atoms\":\"H on C6 -> C5\",\"atom_numbers\":[8,9],\"nucleus\":\"HMBC\",\"shift\":\"7.009, 129.39\"},{\"atoms\":\"H on C6 -> C4a\",\"atom_numbers\":[8,10],\"nucleus\":\"HMBC\",\"shift\":\"7.010, 120.24\"},{\"atoms\":\"H on C6 -> C8\",\"atom_numbers\":[8,22],\"nucleus\":\"HMBC\",\"shift\":\"7.011, 104.56\"},{\"atoms\":\"H on C3 -> C4\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"6.890, 138.95\"},{\"atoms\":\"H on C3 -> C4a\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"6.890, 120.27\"},{\"atoms\":\"H on 2-OCH2 -> C2\",\"atom_numbers\":[15,13],\"nucleus\":\"HMBC\",\"shift\":\"4.272, 160.95\"},{\"atoms\":\"H on 2-OCH2 -> CH2CH2Cl\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"4.270, 29.68\"},{\"atoms\":\"H on 2-OCH2CH2 -> 2-OCH2\",\"atom_numbers\":[16,15],\"nucleus\":\"HMBC\",\"shift\":\"1.919, 65.78\"},{\"atoms\":\"H on 2-OCH2CH2 -> CH2CH2Cl\",\"atom_numbers\":[16,17],\"nucleus\":\"HMBC\",\"shift\":\"1.922, 29.44\"},{\"atoms\":\"H on CH2Cl -> CH2CH2Cl (overlaps CH2OH -> 29.82)\",\"atom_numbers\":[18,17],\"nucleus\":\"HMBC\",\"shift\":\"3.569, 29.43\"},{\"atoms\":\"H on CH2CH2OH -> ArOCH2\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"1.658, 67.51\"},{\"atoms\":\"H on CH2CH2OH -> ArOCH2CH2\",\"atom_numbers\":[3,4],\"nucleus\":\"HMBC\",\"shift\":\"1.658, 25.58\"},{\"atoms\":\"H on ArOCH2CH2 -> CH2OH\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"1.816, 62.13\"},{\"atoms\":\"H on C4 / H on C3\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"7.941, 6.89\"},{\"atoms\":\"H on C6 / H on C5\",\"atom_numbers\":[8,9],\"nucleus\":\"COSY\",\"shift\":\"7.010, 7.54\"},{\"atoms\":\"H on 2-OCH2 / H on 2-OCH2CH2\",\"atom_numbers\":[15,16],\"nucleus\":\"COSY\",\"shift\":\"4.277, 1.93\"},{\"atoms\":\"H on CH2CH2OH / H on CH2OH\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"1.658, 3.57\"},{\"atoms\":\"H on CH2CH2OH / H on ArOCH2CH2 (F1 digital resolution 0.1 ppm; partner is 1.818)\",\"atom_numbers\":[3,4],\"nucleus\":\"COSY\",\"shift\":\"1.655, 1.84\"}]},{\"name\":\"7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline\",\"smiles\":\"BrCCCCOc1ccc2ccc(OCCCCCl)nc2c1\",\"role\":\"side product (lactim O-alkylation; bromide-terminated C7 chain)\",\"amount\":0.119,\"amount_basis\":\"mean of H-4 (0.120), H-3 (0.122), H-8 (0.117), H-6 (0.116); 2-OCH2 triplet 4.173 = 0.25 H; CH2Br triplet 3.457 = 0.25 H\",\"confidence\":\"probable\",\"reason\":\"Second 2-alkoxyquinoline ring (H-4 7.857/138.60, H-3 6.848/111.93, H-8 7.226/104.20, HMBC H-4 -> 161.9, 148.8, 119.9). Lactim OCH2 4.173/65.23 gives HMBC to 26.16 and 29.04 (chlorobutyl-type carbons; CH2Cl 44.61 under 3.568). A CH2Br chain of the same molar amount (3.457/32.50, COSY to 1.971/29.22, HMBC 1.97 -> 67.0 = ArOCH2 67.25, third carbon 28.96) is the C7 ether. Chain book-keeping leaves no room for free BrCH2(CH2)3Cl. Which chain carries Br rests on the single HMBC 1.97 -> 67 and on the carbon pattern.\",\"forms_by\":\"lactim O-alkylation plus C7-O-alkylation through the C-Cl end of 1-bromo-4-chlorobutane, or Cl/Br exchange on a chlorobutyl ether by the bromide liberated in the reaction\",\"assignments\":[{\"atoms\":\"H-4\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.857 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-5\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.526 (d, J=7.8 Hz, 1H; lines 7.519/7.534, in the 7.52-7.55 cluster)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"7.226 (d, J=1.6 Hz, 1H)\"},{\"atoms\":\"H-6\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"6.972 (dd, J=7.8, 1.6 Hz, 1H)\"},{\"atoms\":\"H-3\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"6.848 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"2-OCH2\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"4.173 (t, J=6.7 Hz, 2H)\"},{\"atoms\":\"ArOCH2\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"4.049 (t, 2H; only the outer line 4.063 is clear of the product triplet)\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"3.568 (t, 2H; under the 3.57 multiplet)\"},{\"atoms\":\"CH2Br\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"3.457 (t, J=6.9 Hz, 2H)\"},{\"atoms\":\"CH2CH2Br\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.971 (m, 2H)\"},{\"atoms\":\"2-OCH2CH2\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"1.90 (m, 2H; from COSY, overlapped)\"},{\"atoms\":\"C4\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"138.60\"},{\"atoms\":\"C6\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"116.60\"},{\"atoms\":\"C3\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"111.93\"},{\"atoms\":\"C8\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"104.20\"},{\"atoms\":\"ArOCH2\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"67.25\"},{\"atoms\":\"2-OCH2\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"65.23\"},{\"atoms\":\"CH2Cl\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"44.61\"},{\"atoms\":\"CH2Br\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"32.50\"},{\"atoms\":\"CH2CH2Br\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"29.22\"},{\"atoms\":\"CH2CH2Cl\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"29.04\"},{\"atoms\":\"ArOCH2CH2\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"28.96\"},{\"atoms\":\"2-OCH2CH2\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"26.16\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.857, 138.60\"},{\"atoms\":\"H/C8 one-bond\",\"atom_numbers\":[22,22],\"nucleus\":\"HSQC\",\"shift\":\"7.224, 104.17\"},{\"atoms\":\"H/C6 one-bond\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"6.974, 116.58\"},{\"atoms\":\"H/C3 one-bond\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"6.849, 111.91\"},{\"atoms\":\"H/2-OCH2 one-bond\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"4.173, 65.28\"},{\"atoms\":\"H/CH2Br one-bond\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"3.456, 32.49\"},{\"atoms\":\"H/CH2CH2Br one-bond\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.967, 29.24\"},{\"atoms\":\"H on C4 -> C2\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.857, 161.88\"},{\"atoms\":\"H on C4 -> C8a\",\"atom_numbers\":[11,21],\"nucleus\":\"HMBC\",\"shift\":\"7.858, 148.79\"},{\"atoms\":\"H on C4 -> C4a\",\"atom_numbers\":[11,10],\"nucleus\":\"HMBC\",\"shift\":\"7.857, 119.94\"},{\"atoms\":\"H on C8 -> C8a\",\"atom_numbers\":[22,21],\"nucleus\":\"HMBC\",\"shift\":\"7.229, 148.96\"},{\"atoms\":\"H on C6 -> C8\",\"atom_numbers\":[8,22],\"nucleus\":\"HMBC\",\"shift\":\"6.971, 104.12\"},{\"atoms\":\"H on 2-OCH2 -> 2-OCH2CH2\",\"atom_numbers\":[15,16],\"nucleus\":\"HMBC\",\"shift\":\"4.171, 26.31\"},{\"atoms\":\"H on 2-OCH2 -> CH2CH2Cl\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"4.173, 29.03\"},{\"atoms\":\"H on CH2Br -> CH2CH2Br (unresolved 29.22/28.96 pair)\",\"atom_numbers\":[2,3],\"nucleus\":\"HMBC\",\"shift\":\"3.456, 29.05\"},{\"atoms\":\"H on CH2CH2Br -> ArOCH2CH2\",\"atom_numbers\":[3,4],\"nucleus\":\"HMBC\",\"shift\":\"1.972, 28.73\"},{\"atoms\":\"H on CH2CH2Br -> ArOCH2\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"1.974, 66.95\"},{\"atoms\":\"H on C4 / H on C3\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"7.855, 6.85\"},{\"atoms\":\"H on 2-OCH2 / H on 2-OCH2CH2\",\"atom_numbers\":[15,16],\"nucleus\":\"COSY\",\"shift\":\"4.171, 1.90\"},{\"atoms\":\"H on CH2Br / H on CH2CH2Br (F1 digital resolution 0.1 ppm; partner is 1.971)\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"3.458, 1.94\"}]},{\"name\":\"2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline (tentative; a third 2-alkoxyquinoline with one CH2Br chain)\",\"smiles\":\"ClCCCCOc1ccc2ccc(OCCCCBr)nc2c1\",\"role\":\"side product (minor lactim ether)\",\"amount\":0.081,\"amount_basis\":\"H-4 doublet 7.904 (0.081) and H-8 doublet 7.249 (0.080); CH2Br triplet 3.430 = 0.19 H\",\"confidence\":\"possible\",\"reason\":\"A further 2-alkoxyquinoline spin system (H-4 7.904/138.35, H-8 7.249, H-3 ~6.917/111.11, lactim OCH2 4.287) with its own CH2Br triplet (3.430/32.56) at matching intensity. The 4.04 region and the chain balance require a second chain on C7. Br is put on the lactim chain because the other regioisomer is already assigned; the data do not prove this.\",\"forms_by\":\"as for the 7-bromobutoxy isomer, with the bromide-terminated chain on the lactim oxygen\",\"assignments\":[{\"atoms\":\"H-4\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"7.904 (d, J=7.8 Hz, 1H)\"},{\"atoms\":\"H-8\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"7.249 (d, J=1.6 Hz, 1H)\"},{\"atoms\":\"2-OCH2\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"4.287 (t, J=6.7 Hz, 2H; outer line 4.300 resolved)\"},{\"atoms\":\"CH2Br\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"3.430 (t, J=6.9 Hz, 2H)\"},{\"atoms\":\"CH2Br\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"32.56\"},{\"atoms\":\"C3\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"111.11\"},{\"atoms\":\"H/C4 one-bond\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.905, 138.35\"},{\"atoms\":\"H/CH2Br one-bond\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"3.432, 32.53\"},{\"atoms\":\"H on CH2Br / H on CH2CH2Br (F1 digital resolution 0.1 ppm)\",\"atom_numbers\":[18,17],\"nucleus\":\"COSY\",\"shift\":\"3.432, 1.91\"}]},{\"name\":\"water\",\"smiles\":\"O\",\"role\":\"reagent / residual water\",\"amount\":0.19,\"amount_basis\":\"singlet at 1.560, 0.36-0.42 H (integration / Lorentzian fit) divided by 2\",\"confidence\":\"probable\",\"reason\":\"Sharp exchangeable singlet at the usual position of H2O in CDCl3 with no HSQC, COSY or HMBC partner; water is in the scheme.\",\"forms_by\":\"reagent / work-up residue\",\"assignments\":[{\"atoms\":\"H2O\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.560 (s)\"}]}],\"sets\":[],\"unknowns\":[],\"absent\":[{\"name\":\"N,N-dimethylformamide\",\"smiles\":\"CN(C)C=O\",\"at_most\":0.002,\"amount_basis\":\"no singlet above 0.17 % of the base peak (5 sigma) at 8.02, 2.96 or 2.88 ppm\"},{\"name\":\"1-bromo-4-chlorobutane (free reagent)\",\"smiles\":\"ClCCCCBr\",\"at_most\":0.04,\"amount_basis\":\"its CH2Br/CH2Cl triplets would coincide with 3.43-3.46 and 3.57; bound comes from the chain balance: O/N-CH2 chain starts (2.55) equal CH2X chain ends (2.53) within about 0.04, so no chain with two free ends fits\"},{\"name\":\"1-(4-chlorobutyl)-7-hydroxyquinolin-2(1H)-one (N-alkyl only)\",\"smiles\":\"O=c1ccc2ccc(O)cc2n1CCCCCl\",\"at_most\":0.005,\"amount_basis\":\"no unassigned aromatic doublet above 0.2 % of the base peak; the single NCH2 triplet (4.242) is fully used by the N,O-dialkyl compound whose ring is 7-alkoxy (C8 98.27, C7 tied to OCH2 3.994)\"},{\"name\":\"2-(4-chlorobutoxy)quinolin-7-ol (lactim O-alkyl only)\",\"smiles\":\"Oc1ccc2ccc(OCCCCCl)nc2c1\",\"at_most\":0.005,\"amount_basis\":\"no unassigned aromatic spin system above 0.2 % of the base peak; all three lactim-type rings need a C7 chain to close the OCH2 count at 4.04\"},{\"name\":\"7-(4-hydroxybutoxy)quinolin-2(1H)-one\",\"smiles\":\"O=c1ccc2ccc(OCCCCO)cc2[nH]1\",\"at_most\":0.03,\"amount_basis\":\"its ring would hide under the product ring; product ring (1.000) and product CH2Cl triplet (2.07 H) agree within 3.5 %, so no NH-quinolinone with a non-chloride chain above this level\"},{\"name\":\"7-(4-bromobutoxy)quinolin-2(1H)-one\",\"smiles\":\"O=c1ccc2ccc(OCCCCBr)cc2[nH]1\",\"at_most\":0.03,\"amount_basis\":\"same argument: product ring and product CH2Cl integrals agree within 3.5 %; both CH2Br triplets are matched by lactim-ether rings\"},{\"name\":\"7-(but-3-en-1-yloxy)quinolin-2(1H)-one (elimination)\",\"smiles\":\"O=c1ccc2ccc(OCCC=C)cc2[nH]1\",\"at_most\":0.005,\"amount_basis\":\"no vinyl signals between 4.85 and 6.05 ppm above 0.12 % of the base peak\"}]}\n```",
+ "report": {
+  "unit": "7-(4-chlorobutoxy)quinolin-2(1H)-one (product) = 1.0",
+  "mass_balance": "Product = 1.00. Quinoline-containing species sum to 1.905: product 52.5 mol%, lactim ether with a 4-hydroxybutoxy chain 14.6 % (0.278), N,O-bis(chlorobutyl) compound 14.4 % (0.274), unreacted starting material 8.0 % (0.153), bromo/chloro lactim ethers 6.2 % (0.119) and 4.3 % (0.081, tentative structure). Conversion of starting material is about 92 %; about 39 % of all quinoline material (43 % of what was converted) is over-alkylated: 14 % at N1 and 25 % at the lactam oxygen. Chain book-keeping closes: 2.55 O/N-CH2 chain starts per product against 2.53 chain ends (CH2Cl 2.01, CH2Br 0.22, CH2OH 0.30) and 2.50 expected from the structures, so no free 1-bromo-4-chlorobutane is needed and none is claimed. DMF is absent. Water 0.19. Also present but not reaction components: TMS (0.000 ppm, 0.016) and CHCl3 (7.260; CDCl3 77.16). All exchangeable protons are placed (11.63 product NH, 12.05 and 4.71 starting material NH/OH, 2.59 chain OH); no 1H signal above 0.2 % of the base peak is left unexplained. Caveats: the 4-hydroxybutoxy chain is put on the lactim ether rather than on the N-alkylated ring on the strength of HMBC C7 matching (160.72 vs 160.87); the Br position in the two minor lactim ethers rests on weak HMBC data. Atom numbers were checked with a SMILES atom-order parser because RDKit was not installed in the sandbox.\nNot assigned: no chromatogram was supplied, so no chromatographic peaks; no 19F/31P spectra. Product: COSY H-6/H-8 and OCH2CH2/CH2CH2Cl too close to the diagonal (F1 resolution 0.1 ppm). Starting material: C7 and C8a are ~3 sigma lines; COSY H-6/H-8 not resolved. N,O-dialkyl compound: HSQC of both CH2Cl groups (3.505/44.74, 3.532/44.87) buried under the product CH2Cl peak; HMBC from OCH2CH2, OCH2CH2CH2 and the O-chain CH2Cl lost in product/lactim ridges; HMBC H-4 -> C2 not seen. Hydroxybutoxy lactim ether: ArOCH2 (4.04) 1H, HSQC, COSY and HMBC peaks coincide with the product OCH2; HSQC/COSY of CH2CH2Cl (1.869) not resolved from the product CH2 at 1.839; C2 and C7 13C lines are weak shoulders. 7-Bromobutoxy lactim ether: quaternary 13C (C2, C7, C8a, C4a) below the 1D noise (C2, C8a, C4a seen only by HMBC), C5 under 129.44/129.53; ArOCH2CH2 and CH2CH2Cl protons (about 1.93-1.95) and the HSQC peaks of ArOCH2, CH2Cl, 2-OCH2CH2, CH2CH2Cl and ArOCH2CH2 not resolved; H-5 HSQC under the 7.535/129.7 composite. The tentative 2-bromobutoxy isomer is reported with anchor signals only.",
+  "compounds": [
+   {
+    "name": "7-(4-chlorobutoxy)quinolin-2(1H)-one (product)",
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; 1H line-fit areas of H-4 (7.582), H-5 (7.328) and H-3 (6.432) doublets each 1.00; CH2Cl triplet 3.510 = 2.07 H",
+    "confidence": "certain",
+    "reason": "Largest spin system. NH-quinolinone core (NH 11.63; C2 157.85 hit from H-3/H-4 in HMBC; C8a 140.91), OCH2 4.039/66.68 shows HMBC to C7 160.90, and COSY/HMBC walk OCH2-CH2(1.787/26.88)-CH2(1.839/29.14)-CH2Cl(3.510/44.82). No N-CH2 on this core.",
+    "forms_by": "O-alkylation of the 7-phenoxide (K2CO3) by 1-bromo-4-chlorobutane at the C-Br end",
+    "assignments": [
+     {
+      "atoms": "N1-H",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "11.63 (br s, 1H)"
+     },
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.582 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.328 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "6.876 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "6.812 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "6.432 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "4.039 (t, J=6.8 Hz, 2H)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "3.510 (t, J=6.8 Hz, 2H)"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.839 (m, 2H)"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "1.787 (m, 2H)"
+     },
+     {
+      "atoms": "C7",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "160.90"
+     },
+     {
+      "atoms": "C2 (C=O)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "157.85"
+     },
+     {
+      "atoms": "C8a",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "140.91"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "136.33"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "129.53"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "115.85"
+     },
+     {
+      "atoms": "C4a",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "115.08"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "113.93"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "98.66"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "66.68"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "44.82"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "29.14"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "26.88"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.582, 136.32"
+     },
+     {
+      "atoms": "H/C5 one-bond",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.328, 129.53"
+     },
+     {
+      "atoms": "H/C8 one-bond",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.876, 98.66"
+     },
+     {
+      "atoms": "H/C6 one-bond",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.812, 113.93"
+     },
+     {
+      "atoms": "H/C3 one-bond",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.433, 115.85"
+     },
+     {
+      "atoms": "H/OCH2 one-bond (F1 maximum pulled up by hidden OCH2 67.49/67.25 of the lactim ethers)",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.040, 66.83"
+     },
+     {
+      "atoms": "H/CH2Cl one-bond",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.509, 44.80"
+     },
+     {
+      "atoms": "H/OCH2CH2 one-bond",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.787, 26.87"
+     },
+     {
+      "atoms": "H/CH2CH2Cl one-bond",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.839, 29.09"
+     },
+     {
+      "atoms": "H on C4 -> C2",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.581, 157.87"
+     },
+     {
+      "atoms": "H on C4 -> C8a",
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.581, 140.91"
+     },
+     {
+      "atoms": "H on C4 -> C5",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.582, 129.54"
+     },
+     {
+      "atoms": "H on C4 -> C4a (unresolved from the 2J peak to C3 115.85)",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.581, 115.48"
+     },
+     {
+      "atoms": "H on C5 -> C7",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.328, 160.91"
+     },
+     {
+      "atoms": "H on C5 -> C8a",
+      "atom_numbers": [
+       6,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.328, 140.92"
+     },
+     {
+      "atoms": "H on C5 -> C4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.327, 136.33"
+     },
+     {
+      "atoms": "H on C5 -> C6 (unresolved C6/C4a pair)",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.328, 114.38"
+     },
+     {
+      "atoms": "H on C8 -> C7",
+      "atom_numbers": [
+       15,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.874, 160.91"
+     },
+     {
+      "atoms": "H on C8 -> C8a",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.876, 140.78"
+     },
+     {
+      "atoms": "H on C8 -> C4a",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.876, 115.00"
+     },
+     {
+      "atoms": "H on C6 -> C7",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.812, 160.92"
+     },
+     {
+      "atoms": "H on C6 -> C5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.812, 129.54"
+     },
+     {
+      "atoms": "H on C6 -> C4a",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.812, 115.07"
+     },
+     {
+      "atoms": "H on C6 -> C8",
+      "atom_numbers": [
+       7,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.812, 98.61"
+     },
+     {
+      "atoms": "H on C3 -> C2",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.433, 157.87"
+     },
+     {
+      "atoms": "H on C3 -> C4a",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.433, 115.08"
+     },
+     {
+      "atoms": "H on OCH2 -> C7",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.041, 160.91"
+     },
+     {
+      "atoms": "H on OCH2 -> CH2CH2Cl",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.038, 29.65"
+     },
+     {
+      "atoms": "H on OCH2 -> OCH2CH2",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.039, 26.70"
+     },
+     {
+      "atoms": "H on CH2Cl -> CH2CH2Cl",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.510, 29.06"
+     },
+     {
+      "atoms": "H on CH2Cl -> OCH2CH2",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.513, 26.54"
+     },
+     {
+      "atoms": "H on CH2CH2Cl -> OCH2CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.839, 26.89"
+     },
+     {
+      "atoms": "H on CH2CH2Cl -> CH2Cl",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.839, 44.71"
+     },
+     {
+      "atoms": "H on CH2CH2Cl -> OCH2",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.840, 66.74"
+     },
+     {
+      "atoms": "H on OCH2CH2 -> CH2CH2Cl",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.786, 29.11"
+     },
+     {
+      "atoms": "H on OCH2CH2 -> CH2Cl",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.786, 44.84"
+     },
+     {
+      "atoms": "H on OCH2CH2 -> OCH2",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.785, 66.66"
+     },
+     {
+      "atoms": "H on C4 / H on C3",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "7.581, 6.43"
+     },
+     {
+      "atoms": "H on C5 / H on C6",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "7.328, 6.81"
+     },
+     {
+      "atoms": "H on OCH2 / H on OCH2CH2",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "4.039, 1.79"
+     },
+     {
+      "atoms": "H on CH2Cl / H on CH2CH2Cl",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.509, 1.84"
+     }
+    ]
+   },
+   {
+    "name": "7-hydroxyquinolin-2(1H)-one (starting material)",
+    "smiles": "O=c1ccc2ccc(O)cc2[nH]1",
+    "role": "starting material (unreacted)",
+    "amount": 0.153,
+    "amount_basis": "mean of five resolved aromatic 1H multiplets (0.152-0.156 H each, line fits) vs product H-4 = 1.000",
+    "confidence": "certain",
+    "reason": "Second NH-quinolinone set (C2 158.65, C8a ~141.1, own NH 12.05 and OH 4.71 at the same 0.15-0.17 H level) with characteristically narrow lines (0.8 Hz). No O-CH2 or N-CH2 at this intensity; C8 101.60 / C6 112.21 are those of the free 7-OH ring (cf. 98.66 / 113.93 in the ether).",
+    "forms_by": "unreacted starting material (about 8 mol% of quinoline species)",
+    "assignments": [
+     {
+      "atoms": "N1-H",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "12.05 (br s, 1H)"
+     },
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.698 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.427 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "6.785 (d, J=1.6 Hz, 1H; under product H-6)"
+     },
+     {
+      "atoms": "H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "6.639 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "6.170 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "7-OH",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.71 (br s, 1H)"
+     },
+     {
+      "atoms": "C7",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "160.7 (weak, coincident with 160.72; HMBC 160.5-160.6)"
+     },
+     {
+      "atoms": "C2 (C=O)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "158.65"
+     },
+     {
+      "atoms": "C8a",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "141.09 (weak, ~3 sigma; HMBC 141.0-141.2)"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "137.04"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "131.06"
+     },
+     {
+      "atoms": "C4a",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "114.46"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "114.41"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "112.21"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "101.60"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.698, 136.94"
+     },
+     {
+      "atoms": "H/C5 one-bond",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.428, 131.01"
+     },
+     {
+      "atoms": "H/C8 one-bond",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.784, 101.59"
+     },
+     {
+      "atoms": "H/C6 one-bond",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.640, 112.19"
+     },
+     {
+      "atoms": "H/C3 one-bond",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.170, 114.42"
+     },
+     {
+      "atoms": "H on C4 -> C2",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.698, 158.70"
+     },
+     {
+      "atoms": "H on C4 -> C8a",
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.697, 141.23"
+     },
+     {
+      "atoms": "H on C4 -> C5",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.698, 131.06"
+     },
+     {
+      "atoms": "H on C4 -> C4a",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.697, 114.46"
+     },
+     {
+      "atoms": "H on C5 -> C7",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.425, 160.50"
+     },
+     {
+      "atoms": "H on C5 -> C8a",
+      "atom_numbers": [
+       6,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.429, 141.22"
+     },
+     {
+      "atoms": "H on C5 -> C4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.428, 136.90"
+     },
+     {
+      "atoms": "H on C5 -> C4a",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.428, 114.73"
+     },
+     {
+      "atoms": "H on C5 -> C6",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.427, 111.77"
+     },
+     {
+      "atoms": "H on C8 -> C8a",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.784, 141.03"
+     },
+     {
+      "atoms": "H on C8 -> C6",
+      "atom_numbers": [
+       10,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.785, 111.91"
+     },
+     {
+      "atoms": "H on C6 -> C7",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.635, 160.56"
+     },
+     {
+      "atoms": "H on C6 -> C5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.642, 131.17"
+     },
+     {
+      "atoms": "H on C6 -> C4a",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.640, 114.54"
+     },
+     {
+      "atoms": "H on C6 -> C8",
+      "atom_numbers": [
+       7,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.638, 101.68"
+     },
+     {
+      "atoms": "H on C3 -> C2",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.169, 158.64"
+     },
+     {
+      "atoms": "H on C3 -> C4",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.170, 137.12"
+     },
+     {
+      "atoms": "H on C3 -> C4a",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.168, 114.48"
+     },
+     {
+      "atoms": "H on C4 / H on C3",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "7.698, 6.17"
+     },
+     {
+      "atoms": "H on C5 / H on C6",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "7.427, 6.64"
+     }
+    ]
+   },
+   {
+    "name": "1-(4-chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+    "role": "side product (over-alkylation at N1)",
+    "amount": 0.274,
+    "amount_basis": "mean of H-4 (0.275), H-3 (0.276), H-8 (0.270) doublets; NCH2 triplet 4.242 = 0.557 H (0.278)",
+    "confidence": "probable",
+    "reason": "NCH2 4.242/42.37 shows HMBC to C2 161.64 and C8a 142.21, the same carbons hit by H-3 6.588 and H-4 7.737 of this ring; no NH. N-chain walked by COSY/HMBC: 4.242-1.915(24.94)-2.034(30.60)-3.505(44.74). The ArOCH2 at 3.994/66.88 (HMBC to 26.73, 28.85 and to C7 160.72) sits on this ring: H-8 7.026 and H-6 6.928 hit the same 160.72 carbon (t1 fit 160.69-160.74, not 160.90). Narrow lines (1.1 Hz) shared by ring and N-chain signals. Terminal CH2Cl 3.532/44.87 assigned by elimination and COSY to 1.908.",
+    "forms_by": "second alkylation of the product at the lactam nitrogen",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.737 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.540 (d, J=7.8 Hz, 1H; in the 7.52-7.55 cluster)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.026 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "6.928 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "6.588 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "4.242 (t, J=6.9 Hz, 2H)"
+     },
+     {
+      "atoms": "ArOCH2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "3.994 (t, J=6.8 Hz, 2H)"
+     },
+     {
+      "atoms": "O-chain CH2Cl",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "3.532 (t, J=6.8 Hz, 2H; lines 3.518/3.532/3.545)"
+     },
+     {
+      "atoms": "N-chain CH2Cl",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "3.505 (t, J=6.9 Hz, 2H; lines 3.491/3.505/3.518)"
+     },
+     {
+      "atoms": "NCH2CH2CH2",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "2.034 (quint, J=7 Hz, 2H)"
+     },
+     {
+      "atoms": "NCH2CH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "1.915 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "OCH2CH2CH2",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.908 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "1.818 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "C2 (C=O)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "161.64"
+     },
+     {
+      "atoms": "C7",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "160.72"
+     },
+     {
+      "atoms": "C8a",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "142.21"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "136.00"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "130.28"
+     },
+     {
+      "atoms": "C4a",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "116.88"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "115.13"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "114.59"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "98.27"
+     },
+     {
+      "atoms": "ArOCH2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "66.88"
+     },
+     {
+      "atoms": "O-chain CH2Cl",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "44.87"
+     },
+     {
+      "atoms": "N-chain CH2Cl",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "44.74"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "42.37"
+     },
+     {
+      "atoms": "NCH2CH2CH2",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "30.60"
+     },
+     {
+      "atoms": "OCH2CH2CH2",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "28.85"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "26.73"
+     },
+     {
+      "atoms": "NCH2CH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "24.94"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.737, 136.01"
+     },
+     {
+      "atoms": "H/C5 one-bond (composite maximum with the lactim-ether H-5/C5 129.44)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.535, 129.71"
+     },
+     {
+      "atoms": "H/C8 one-bond",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.027, 98.27"
+     },
+     {
+      "atoms": "H/C6 one-bond",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.928, 114.58"
+     },
+     {
+      "atoms": "H/C3 one-bond",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.588, 115.12"
+     },
+     {
+      "atoms": "H/NCH2 one-bond",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.242, 42.36"
+     },
+     {
+      "atoms": "H/NCH2CH2 one-bond (composite maximum with 1.926/25.92 of the lactim ether)",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.917, 25.71"
+     },
+     {
+      "atoms": "H/NCH2CH2CH2 one-bond",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.034, 30.58"
+     },
+     {
+      "atoms": "H/OCH2 one-bond",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.996, 66.86"
+     },
+     {
+      "atoms": "H/OCH2CH2 one-bond (composite maximum with 1.818/25.56 of the lactim ether)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.817, 26.42"
+     },
+     {
+      "atoms": "H/OCH2CH2CH2 one-bond",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.912, 28.92"
+     },
+     {
+      "atoms": "H on C4 -> C8a",
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.736, 142.15"
+     },
+     {
+      "atoms": "H on C4 -> C5",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.738, 130.17"
+     },
+     {
+      "atoms": "H on C4 -> C3",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.740, 115.13"
+     },
+     {
+      "atoms": "H on C5 -> C8a",
+      "atom_numbers": [
+       6,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.545, 141.94"
+     },
+     {
+      "atoms": "H on C5 -> C4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.539, 135.90"
+     },
+     {
+      "atoms": "H on C8 -> C7",
+      "atom_numbers": [
+       15,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.031, 160.73"
+     },
+     {
+      "atoms": "H on C8 -> C4a",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.026, 116.87"
+     },
+     {
+      "atoms": "H on C6 -> C5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.930, 130.26"
+     },
+     {
+      "atoms": "H on C6 -> C4a",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.927, 116.54"
+     },
+     {
+      "atoms": "H on C3 -> C2",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.587, 161.77"
+     },
+     {
+      "atoms": "H on C3 -> C4",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.587, 135.90"
+     },
+     {
+      "atoms": "H on NCH2 -> C2",
+      "atom_numbers": [
+       18,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.243, 161.68"
+     },
+     {
+      "atoms": "H on NCH2 -> C8a",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.241, 142.22"
+     },
+     {
+      "atoms": "H on NCH2 -> NCH2CH2CH2",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.245, 30.58"
+     },
+     {
+      "atoms": "H on NCH2CH2CH2 -> N-chain CH2Cl",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.035, 44.86"
+     },
+     {
+      "atoms": "H on NCH2CH2CH2 -> NCH2",
+      "atom_numbers": [
+       20,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.034, 41.91"
+     },
+     {
+      "atoms": "H on NCH2CH2 -> NCH2",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.913, 42.05"
+     },
+     {
+      "atoms": "H on NCH2CH2 -> N-chain CH2Cl (overlaps the lactim-ether 1.926 -> 44.48 peak)",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.916, 45.03"
+     },
+     {
+      "atoms": "H on N-chain CH2Cl -> NCH2CH2 (F1 position distorted by the product ridge)",
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.505, 24.21"
+     },
+     {
+      "atoms": "H on N-chain CH2Cl -> NCH2CH2CH2 (F1 position distorted by the product ridge)",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.506, 31.91"
+     },
+     {
+      "atoms": "H on OCH2 -> C7",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.993, 160.72"
+     },
+     {
+      "atoms": "H on OCH2 -> OCH2CH2CH2",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.990, 29.27"
+     },
+     {
+      "atoms": "H on OCH2 -> OCH2CH2",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.991, 26.32"
+     },
+     {
+      "atoms": "H on C4 / H on C3",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "7.736, 6.59"
+     },
+     {
+      "atoms": "H on C6 / H on C5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "6.928, 7.54"
+     },
+     {
+      "atoms": "H on NCH2 / H on NCH2CH2",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "4.241, 1.91"
+     },
+     {
+      "atoms": "H on NCH2CH2CH2 / H on NCH2CH2",
+      "atom_numbers": [
+       20,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "2.035, 1.87"
+     },
+     {
+      "atoms": "H on NCH2CH2CH2 / H on N-chain CH2Cl",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "2.034, 3.50"
+     },
+     {
+      "atoms": "H on OCH2 / H on OCH2CH2",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "3.996, 1.82"
+     },
+     {
+      "atoms": "H on OCH2CH2CH2 / H on O-chain CH2Cl",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "1.910, 3.55"
+     }
+    ]
+   },
+   {
+    "name": "4-{[2-(4-chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (O2-alkylated lactim ether carrying a 4-hydroxybutoxy group at C7)",
+    "smiles": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+    "role": "side product (lactim O-alkylation; hydroxyl-terminated C7 chain)",
+    "amount": 0.278,
+    "amount_basis": "mean of H-4 (0.282), H-8 (0.280), H-3 (0.272) doublets; CH2CH2OH quintet 1.657 = 0.61 H (0.30)",
+    "confidence": "probable",
+    "reason": "2-alkoxyquinoline core: H-4 7.941/C4 138.29, H-3 6.893/C3 111.61, C8a 148.70, C4a 120.20, no NH; lactim OCH2 4.274/66.04 gives HMBC to C2 161.0 and walks to CH2Cl 3.568/44.48. Only four chains exist at the 0.28 level (16 aliphatic 13C lines); three are on other positions, the fourth is O-CH2(67.49)-CH2(25.56)-CH2(1.657/29.82)-CH2OH(3.571/62.23) with OH 2.59 (0.3 H): HMBC 1.657 -> 67.5/25.6, 1.816 -> 62.1, COSY 1.657-3.57. Its OCH2 lies under the product triplet at 4.04 (the 4.01-4.07 region holds 1.0 H more than the product needs; those protons correlate only with ~160.9). This ring's C7 is 160.87 (H-8 -> 160.87 by t1 fit), not the 160.72 that carries the 3.994 chlorobutoxy chain, so the hydroxybutoxy chain is placed here. Alternative considered: hydroxy chain on the N-alkylated ring and this compound = 2,7-bis(4-chlorobutoxy)quinoline - disfavoured by the HMBC C7 match.",
+    "forms_by": "alkylation of the lactam oxygen (lactim ether) plus a C7 chain whose halide end was hydrolysed (water/carbonate) or that was introduced by 4-halobutan-1-ol formed from the reagent and water",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.941 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.533 (d, J=7.8 Hz, 1H; in the 7.52-7.55 cluster)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.200 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "7.009 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "6.893 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "4.274 (t, J=6.9 Hz, 2H)"
+     },
+     {
+      "atoms": "ArOCH2 (C7 chain)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "4.04 (t, 2H; hidden under the product OCH2 triplet)"
+     },
+     {
+      "atoms": "CH2OH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.571 (t, J=7 Hz, 2H; overlapped with 3.568)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.568 (t, J=7 Hz, 2H; overlapped with 3.571)"
+     },
+     {
+      "atoms": "OH",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.59 (br s, 1H)"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "1.926 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "1.869 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "ArOCH2CH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.818 (m, 2H; overlapped)"
+     },
+     {
+      "atoms": "CH2CH2OH",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.657 (quint, J=7 Hz, 2H)"
+     },
+     {
+      "atoms": "C2",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "161.04 (weak; HMBC 161.0-161.1)"
+     },
+     {
+      "atoms": "C7",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "160.87 (shoulder of 160.90; HMBC 160.87)"
+     },
+     {
+      "atoms": "C8a",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "148.70"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "138.29"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "129.44"
+     },
+     {
+      "atoms": "C4a",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "120.20"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "116.46"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "111.61"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "104.40"
+     },
+     {
+      "atoms": "ArOCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "67.49"
+     },
+     {
+      "atoms": "2-OCH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "66.04"
+     },
+     {
+      "atoms": "CH2OH",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "62.23"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "44.48"
+     },
+     {
+      "atoms": "CH2CH2OH",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "29.82"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "29.54"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "25.92"
+     },
+     {
+      "atoms": "ArOCH2CH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "25.56"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.942, 138.26"
+     },
+     {
+      "atoms": "H/C5 one-bond (composite maximum with H-5/C5 130.28 of the N,O-dialkyl compound)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.535, 129.71"
+     },
+     {
+      "atoms": "H/C8 one-bond",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.200, 104.36"
+     },
+     {
+      "atoms": "H/C6 one-bond",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.010, 116.47"
+     },
+     {
+      "atoms": "H/C3 one-bond",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.893, 111.62"
+     },
+     {
+      "atoms": "H/2-OCH2 one-bond",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.275, 65.97"
+     },
+     {
+      "atoms": "H/2-OCH2CH2 one-bond (composite maximum with 1.915/24.94 of the N-chain)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.917, 25.71"
+     },
+     {
+      "atoms": "H/CH2Cl one-bond (includes the 44.61 CH2Cl of the bromo/chloro lactim ether)",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.566, 44.55"
+     },
+     {
+      "atoms": "H/ArOCH2CH2 one-bond (composite maximum with 1.818/26.73 of the N,O-dialkyl compound)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.817, 26.42"
+     },
+     {
+      "atoms": "H/CH2CH2OH one-bond",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.657, 29.82"
+     },
+     {
+      "atoms": "H/CH2OH one-bond",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.571, 62.23"
+     },
+     {
+      "atoms": "H on C4 -> C2",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.941, 161.07"
+     },
+     {
+      "atoms": "H on C4 -> C8a",
+      "atom_numbers": [
+       11,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.942, 148.76"
+     },
+     {
+      "atoms": "H on C4 -> C5",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.943, 129.41"
+     },
+     {
+      "atoms": "H on C4 -> C4a",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.940, 120.22"
+     },
+     {
+      "atoms": "H on C4 -> C3",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.942, 111.63"
+     },
+     {
+      "atoms": "H on C5 -> C7",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.533, 160.90"
+     },
+     {
+      "atoms": "H on C5 -> C4a",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.530, 120.05"
+     },
+     {
+      "atoms": "H on C8 -> C7",
+      "atom_numbers": [
+       22,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.200, 160.89"
+     },
+     {
+      "atoms": "H on C8 -> C8a",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.195, 148.81"
+     },
+     {
+      "atoms": "H on C8 -> C4a",
+      "atom_numbers": [
+       22,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.199, 120.46"
+     },
+     {
+      "atoms": "H on C8 -> C6",
+      "atom_numbers": [
+       22,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.201, 116.29"
+     },
+     {
+      "atoms": "H on C6 -> C5",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.009, 129.39"
+     },
+     {
+      "atoms": "H on C6 -> C4a",
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.010, 120.24"
+     },
+     {
+      "atoms": "H on C6 -> C8",
+      "atom_numbers": [
+       8,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.011, 104.56"
+     },
+     {
+      "atoms": "H on C3 -> C4",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.890, 138.95"
+     },
+     {
+      "atoms": "H on C3 -> C4a",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.890, 120.27"
+     },
+     {
+      "atoms": "H on 2-OCH2 -> C2",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.272, 160.95"
+     },
+     {
+      "atoms": "H on 2-OCH2 -> CH2CH2Cl",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.270, 29.68"
+     },
+     {
+      "atoms": "H on 2-OCH2CH2 -> 2-OCH2",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.919, 65.78"
+     },
+     {
+      "atoms": "H on 2-OCH2CH2 -> CH2CH2Cl",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.922, 29.44"
+     },
+     {
+      "atoms": "H on CH2Cl -> CH2CH2Cl (overlaps CH2OH -> 29.82)",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.569, 29.43"
+     },
+     {
+      "atoms": "H on CH2CH2OH -> ArOCH2",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.658, 67.51"
+     },
+     {
+      "atoms": "H on CH2CH2OH -> ArOCH2CH2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.658, 25.58"
+     },
+     {
+      "atoms": "H on ArOCH2CH2 -> CH2OH",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.816, 62.13"
+     },
+     {
+      "atoms": "H on C4 / H on C3",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.941, 6.89"
+     },
+     {
+      "atoms": "H on C6 / H on C5",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.010, 7.54"
+     },
+     {
+      "atoms": "H on 2-OCH2 / H on 2-OCH2CH2",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "4.277, 1.93"
+     },
+     {
+      "atoms": "H on CH2CH2OH / H on CH2OH",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.658, 3.57"
+     },
+     {
+      "atoms": "H on CH2CH2OH / H on ArOCH2CH2 (F1 digital resolution 0.1 ppm; partner is 1.818)",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.655, 1.84"
+     }
+    ]
+   },
+   {
+    "name": "7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline",
+    "smiles": "BrCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+    "role": "side product (lactim O-alkylation; bromide-terminated C7 chain)",
+    "amount": 0.119,
+    "amount_basis": "mean of H-4 (0.120), H-3 (0.122), H-8 (0.117), H-6 (0.116); 2-OCH2 triplet 4.173 = 0.25 H; CH2Br triplet 3.457 = 0.25 H",
+    "confidence": "probable",
+    "reason": "Second 2-alkoxyquinoline ring (H-4 7.857/138.60, H-3 6.848/111.93, H-8 7.226/104.20, HMBC H-4 -> 161.9, 148.8, 119.9). Lactim OCH2 4.173/65.23 gives HMBC to 26.16 and 29.04 (chlorobutyl-type carbons; CH2Cl 44.61 under 3.568). A CH2Br chain of the same molar amount (3.457/32.50, COSY to 1.971/29.22, HMBC 1.97 -> 67.0 = ArOCH2 67.25, third carbon 28.96) is the C7 ether. Chain book-keeping leaves no room for free BrCH2(CH2)3Cl. Which chain carries Br rests on the single HMBC 1.97 -> 67 and on the carbon pattern.",
+    "forms_by": "lactim O-alkylation plus C7-O-alkylation through the C-Cl end of 1-bromo-4-chlorobutane, or Cl/Br exchange on a chlorobutyl ether by the bromide liberated in the reaction",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.857 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.526 (d, J=7.8 Hz, 1H; lines 7.519/7.534, in the 7.52-7.55 cluster)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.226 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-6",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "6.972 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "6.848 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "4.173 (t, J=6.7 Hz, 2H)"
+     },
+     {
+      "atoms": "ArOCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "4.049 (t, 2H; only the outer line 4.063 is clear of the product triplet)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.568 (t, 2H; under the 3.57 multiplet)"
+     },
+     {
+      "atoms": "CH2Br",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "3.457 (t, J=6.9 Hz, 2H)"
+     },
+     {
+      "atoms": "CH2CH2Br",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.971 (m, 2H)"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "1.90 (m, 2H; from COSY, overlapped)"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "138.60"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "116.60"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "111.93"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "104.20"
+     },
+     {
+      "atoms": "ArOCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "67.25"
+     },
+     {
+      "atoms": "2-OCH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "65.23"
+     },
+     {
+      "atoms": "CH2Cl",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "44.61"
+     },
+     {
+      "atoms": "CH2Br",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "32.50"
+     },
+     {
+      "atoms": "CH2CH2Br",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "29.22"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "29.04"
+     },
+     {
+      "atoms": "ArOCH2CH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.96"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "26.16"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.857, 138.60"
+     },
+     {
+      "atoms": "H/C8 one-bond",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.224, 104.17"
+     },
+     {
+      "atoms": "H/C6 one-bond",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.974, 116.58"
+     },
+     {
+      "atoms": "H/C3 one-bond",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.849, 111.91"
+     },
+     {
+      "atoms": "H/2-OCH2 one-bond",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.173, 65.28"
+     },
+     {
+      "atoms": "H/CH2Br one-bond",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.456, 32.49"
+     },
+     {
+      "atoms": "H/CH2CH2Br one-bond",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.967, 29.24"
+     },
+     {
+      "atoms": "H on C4 -> C2",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.857, 161.88"
+     },
+     {
+      "atoms": "H on C4 -> C8a",
+      "atom_numbers": [
+       11,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.858, 148.79"
+     },
+     {
+      "atoms": "H on C4 -> C4a",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.857, 119.94"
+     },
+     {
+      "atoms": "H on C8 -> C8a",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.229, 148.96"
+     },
+     {
+      "atoms": "H on C6 -> C8",
+      "atom_numbers": [
+       8,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.971, 104.12"
+     },
+     {
+      "atoms": "H on 2-OCH2 -> 2-OCH2CH2",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.171, 26.31"
+     },
+     {
+      "atoms": "H on 2-OCH2 -> CH2CH2Cl",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.173, 29.03"
+     },
+     {
+      "atoms": "H on CH2Br -> CH2CH2Br (unresolved 29.22/28.96 pair)",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.456, 29.05"
+     },
+     {
+      "atoms": "H on CH2CH2Br -> ArOCH2CH2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.972, 28.73"
+     },
+     {
+      "atoms": "H on CH2CH2Br -> ArOCH2",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.974, 66.95"
+     },
+     {
+      "atoms": "H on C4 / H on C3",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.855, 6.85"
+     },
+     {
+      "atoms": "H on 2-OCH2 / H on 2-OCH2CH2",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "4.171, 1.90"
+     },
+     {
+      "atoms": "H on CH2Br / H on CH2CH2Br (F1 digital resolution 0.1 ppm; partner is 1.971)",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.458, 1.94"
+     }
+    ]
+   },
+   {
+    "name": "2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline (tentative; a third 2-alkoxyquinoline with one CH2Br chain)",
+    "smiles": "ClCCCCOc1ccc2ccc(OCCCCBr)nc2c1",
+    "role": "side product (minor lactim ether)",
+    "amount": 0.081,
+    "amount_basis": "H-4 doublet 7.904 (0.081) and H-8 doublet 7.249 (0.080); CH2Br triplet 3.430 = 0.19 H",
+    "confidence": "possible",
+    "reason": "A further 2-alkoxyquinoline spin system (H-4 7.904/138.35, H-8 7.249, H-3 ~6.917/111.11, lactim OCH2 4.287) with its own CH2Br triplet (3.430/32.56) at matching intensity. The 4.04 region and the chain balance require a second chain on C7. Br is put on the lactim chain because the other regioisomer is already assigned; the data do not prove this.",
+    "forms_by": "as for the 7-bromobutoxy isomer, with the bromide-terminated chain on the lactim oxygen",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.904 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "H-8",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.249 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "4.287 (t, J=6.7 Hz, 2H; outer line 4.300 resolved)"
+     },
+     {
+      "atoms": "CH2Br",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.430 (t, J=6.9 Hz, 2H)"
+     },
+     {
+      "atoms": "CH2Br",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "32.56"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "111.11"
+     },
+     {
+      "atoms": "H/C4 one-bond",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.905, 138.35"
+     },
+     {
+      "atoms": "H/CH2Br one-bond",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.432, 32.53"
+     },
+     {
+      "atoms": "H on CH2Br / H on CH2CH2Br (F1 digital resolution 0.1 ppm)",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "3.432, 1.91"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "reagent / residual water",
+    "amount": 0.19,
+    "amount_basis": "singlet at 1.560, 0.36-0.42 H (integration / Lorentzian fit) divided by 2",
+    "confidence": "probable",
+    "reason": "Sharp exchangeable singlet at the usual position of H2O in CDCl3 with no HSQC, COSY or HMBC partner; water is in the scheme.",
+    "forms_by": "reagent / work-up residue",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560 (s)"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "N,N-dimethylformamide",
+    "smiles": "CN(C)C=O",
+    "at_most": 0.002,
+    "amount_basis": "no singlet above 0.17 % of the base peak (5 sigma) at 8.02, 2.96 or 2.88 ppm"
+   },
+   {
+    "name": "1-bromo-4-chlorobutane (free reagent)",
+    "smiles": "ClCCCCBr",
+    "at_most": 0.04,
+    "amount_basis": "its CH2Br/CH2Cl triplets would coincide with 3.43-3.46 and 3.57; bound comes from the chain balance: O/N-CH2 chain starts (2.55) equal CH2X chain ends (2.53) within about 0.04, so no chain with two free ends fits"
+   },
+   {
+    "name": "1-(4-chlorobutyl)-7-hydroxyquinolin-2(1H)-one (N-alkyl only)",
+    "smiles": "O=c1ccc2ccc(O)cc2n1CCCCCl",
+    "at_most": 0.005,
+    "amount_basis": "no unassigned aromatic doublet above 0.2 % of the base peak; the single NCH2 triplet (4.242) is fully used by the N,O-dialkyl compound whose ring is 7-alkoxy (C8 98.27, C7 tied to OCH2 3.994)"
+   },
+   {
+    "name": "2-(4-chlorobutoxy)quinolin-7-ol (lactim O-alkyl only)",
+    "smiles": "Oc1ccc2ccc(OCCCCCl)nc2c1",
+    "at_most": 0.005,
+    "amount_basis": "no unassigned aromatic spin system above 0.2 % of the base peak; all three lactim-type rings need a C7 chain to close the OCH2 count at 4.04"
+   },
+   {
+    "name": "7-(4-hydroxybutoxy)quinolin-2(1H)-one",
+    "smiles": "O=c1ccc2ccc(OCCCCO)cc2[nH]1",
+    "at_most": 0.03,
+    "amount_basis": "its ring would hide under the product ring; product ring (1.000) and product CH2Cl triplet (2.07 H) agree within 3.5 %, so no NH-quinolinone with a non-chloride chain above this level"
+   },
+   {
+    "name": "7-(4-bromobutoxy)quinolin-2(1H)-one",
+    "smiles": "O=c1ccc2ccc(OCCCCBr)cc2[nH]1",
+    "at_most": 0.03,
+    "amount_basis": "same argument: product ring and product CH2Cl integrals agree within 3.5 %; both CH2Br triplets are matched by lactim-ether rings"
+   },
+   {
+    "name": "7-(but-3-en-1-yloxy)quinolin-2(1H)-one (elimination)",
+    "smiles": "O=c1ccc2ccc(OCCC=C)cc2[nH]1",
+    "at_most": 0.005,
+    "amount_basis": "no vinyl signals between 4.85 and 6.05 ppm above 0.12 % of the base peak"
+   }
+  ]
+ }
+}

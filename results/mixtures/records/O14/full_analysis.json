@@ -1,0 +1,3333 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O14",
+ "seconds": 402.1,
+ "dollars": 2.7929,
+ "turns": 11,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 24,
+  "output": 40356,
+  "cache_write": 102163,
+  "cache_read": 784115
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 11 turns, ran its own code 11 times and made 2 other data requests in 7 min, about $2.79. Its report is kept.",
+  "error": null,
+  "dollars": 2.792885,
+  "turns": 11,
+  "seconds": 401.4430152999994,
+  "record_id": "afa9ab74-eb00-4b02-9ac2-0ed85b9e7f2c",
+  "compounds": 9,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No H-1 singlet at 8.45-8.75 (highest point 8 times the noise on a sloping baseline) and no acid carbon at 165-175 in the 13C spectrum; the broad rise at 13.0 sits at the edge of the spectrum like the one at -1.0 and is baseline.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Aldehyde oxidation product",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCC1CCC(Oc2ccc3cc(C(=O)O)ccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No N-methyl singlets at 2.88/2.96: nothing above 3 times the noise.",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Dimethylformamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)C=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 2.2-2.4: nothing above 3.4 times the noise (12 H would stand there).",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N,N,N',N'-tetramethylethylenediamine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CCN(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No N-methyl signal at 2.5-2.9: nothing above 3 times the noise.",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Conjugate acid of the base",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CC[NH+](C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No methyl singlet at 2.36: nothing above 3 times the noise.",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Toluene",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Its lines at 0.88 and 1.26 would lie under the ethyl and ring signals; no 13C lines at 14.1, 22.7 or 31.6 beyond those assigned, and the 0.80-0.93 integral (6.2 H) leaves at most 0.3 H beyond the six aryl ethers.",
+    "at_most": 0.05,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-hexane",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCCCCC",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH(OH) triplet at 4.6-4.75: nothing above 3 times the noise.",
+    "at_most": 0.003,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1-[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]pentan-1-ol (butyllithium adduct of the aldehyde)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCCCC(O)c1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (CHCl3 at 7.260); 13C on CDCl3 at 77.16; HSQC 13C axis moved +0.31 by the app; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "The unit: CHO singlet at 10.144 (1 H); H-1 at 8.320 reads 1.03 H and H-4 at 7.891 reads 1.01 H against it.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "The OCH multiplet is about 28 Hz wide, as an axial hydrogen (trans ring) would give, but its line pattern is not a resolved tt and no NOE map was run; the ring configuration is taken from the starting material, not shown by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "10.144 s, 1 H",
+      "shows": "CHO",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.320 br s, 1 H",
+      "shows": "H-1",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.965 d, J 7.8, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.891 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.831 dd, J 7.8/1.5, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.239 d, J ca. 1.5, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.215 dd, J 7.8/2, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.458 m (quintet-like, 7.0 Hz spacing), 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.867 m, 2 H",
+      "shows": "ring CH2 next to OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.825 m, 2 H",
+      "shows": "ring CH2 next to OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.812 m",
+      "shows": "ring CH2 next to OCH (second entry of the same multiplet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.573 m, 4 H (on water)",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.330 quint, J 7.2, 2 H",
+      "shows": "ethyl CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.223 m, 1 H",
+      "shows": "ring CH (ethyl-bearing)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "0.886 t, J 7.1, 3 H",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "192.30",
+      "shows": "CHO",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "158.21",
+      "shows": "C-6 (C-O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "139.85",
+      "shows": "C-4a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "132.57",
+      "shows": "C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "129.87",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "127.46",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "126.15",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "123.66",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "110.60",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "76.45",
+      "shows": "OCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "38.31",
+      "shows": "ring CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "31.59 and 30.79",
+      "shows": "ring CH2 next to OCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "29.12 and 28.44",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "27.97",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "11.57",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "10.147, 192.6",
+      "shows": "CHO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 132.7",
+      "shows": "H-1/C-1",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 130.3",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.887, 127.8",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.836, 126.6",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.239, 111.0",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.214, 124.1",
+      "shows": "H-7/C-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.459, 76.9",
+      "shows": "OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       20,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.856, 31.8",
+      "shows": "ring CH2 next to OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       20,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.831, 31.0",
+      "shows": "ring CH2 next to OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       21,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.577, 29.3",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.336, 28.1",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.222, 38.8",
+      "shows": "ring CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "0.879, 11.7",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "10.147, 126.1",
+      "shows": "CHO to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "10.147, 132.9",
+      "shows": "CHO to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 192.2",
+      "shows": "H-1 to CHO",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 130.2",
+      "shows": "H-1 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 125.2",
+      "shows": "H-1 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 139.6",
+      "shows": "H-1 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 158.0",
+      "shows": "H-8 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 140.0",
+      "shows": "H-8 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 132.4",
+      "shows": "H-8 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 123.4",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.887, 110.4",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.887, 139.6",
+      "shows": "H-4 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.887, 125.7",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.836, 192.2",
+      "shows": "H-3 to CHO",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.836, 140.0",
+      "shows": "H-3 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.239, 127.5",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.239, 123.4",
+      "shows": "H-5 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.239, 140.0",
+      "shows": "H-5 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.214, 158.0",
+      "shows": "H-7 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.459, 158.0",
+      "shows": "OCH to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5,
+       6,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.459, 31.3",
+      "shows": "OCH to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4,
+       6,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.459, 28.2",
+      "shows": "OCH to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "0.892, 38.5",
+      "shows": "CH3 to ring CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "0.892, 28.2",
+      "shows": "CH3 to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.336, 11.6",
+      "shows": "ethyl CH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.336, 38.1",
+      "shows": "ethyl CH2 to ring CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "8.318, 7.836",
+      "shows": "H-1/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "7.963, 7.201",
+      "shows": "H-8/H-7",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5,
+       6,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "4.459, 1.844",
+      "shows": "OCH/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4,
+       20,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.856, 1.564",
+      "shows": "ring CH2/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4,
+       3,
+       21
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.222, 1.564",
+      "shows": "ring CH/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+      "observed": "1.336, 0.879",
+      "shows": "ethyl CH2/CH3",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "Bromine-lithium exchange with n-BuLi/TMEDA, then formylation of the aryllithium with DMF and hydrolysis.",
+    "name": "Product 1 (C19H22O2)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M56",
+     "M54",
+     "M53",
+     "M51",
+     "M50",
+     "M43",
+     "M42",
+     "M36",
+     "M26",
+     "M25",
+     "M24",
+     "M20",
+     "M13",
+     "M9",
+     "M5"
+    ],
+    "smiles": "CCC1CCC(Oc2ccc3cc(C=O)ccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.43",
+    "amount_basis": "H-7 at 7.408 (1 H, 0.44), H-6 at 7.320 (1 H, 0.42) and H-1 at 7.202 (1 H, line fit 0.42), per mole of the aldehyde.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No signal resolves the ring configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.773 d, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760 d, 1 H (same multiplet)",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.732 d, J 7.8, 1 H (same multiplet)",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.408 td, J 7.8/1.5, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.320 td, J 7.8/1.5, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.202 d, J 1.4, 1 H",
+      "shows": "H-1",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.040 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "4.173 m, 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.77-1.90 m, 4 H",
+      "shows": "ring CH2 next to OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.893 m (part)",
+      "shows": "ring CH2 next to OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.478 m, about 4 H",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.387 m, 2 H",
+      "shows": "ethyl CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.199 m, 1 H",
+      "shows": "ring CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "0.871 t, 3 H",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "155.62",
+      "shows": "C-2 (C-O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "134.73",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "128.68",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "127.84",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "127.69",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "126.40",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "123.86",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "119.87",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "107.85",
+      "shows": "C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "76.31",
+      "shows": "OCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "36.31",
+      "shows": "ring CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "30.46",
+      "shows": "ring CH2 next to OCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "28.88",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "27.81",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "11.35",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.773, 127.0",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760, 127.8",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.734, 128.6",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.404, 127.0",
+      "shows": "H-7/C-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.315, 124.1",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.036, 120.4",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.214, 108.1",
+      "shows": "H-1/C-1",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "4.180, 76.9",
+      "shows": "OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       18,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.793, 31.0",
+      "shows": "ring CH2 next to OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       19,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.476, 28.9",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.374, 28.1",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.196, 36.7",
+      "shows": "ring CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.734, 155.3",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.734, 134.7",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.734, 128.8",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760, 128.8",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760, 134.2",
+      "shows": "H-5 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760, 123.9",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.404, 134.7",
+      "shows": "H-7 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.315, 127.9",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.734, 7.023",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.760, 7.328",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.773, 7.430",
+      "shows": "H-8/H-7",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5,
+       6,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "4.167, 1.768",
+      "shows": "OCH/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.374, 0.879",
+      "shows": "ethyl CH2/CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.214, on the aldehyde H-7 multiplet",
+      "shows": "H-1 (HSQC cross-peak column)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "7.779",
+      "shows": "H-8 (outer line)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "4.145",
+      "shows": "OCH (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.630 m",
+      "shows": "ring CH2 next to CH-ethyl (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.396",
+      "shows": "ethyl CH2 (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.192",
+      "shows": "ring CH (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.162",
+      "shows": "ring CH (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.153",
+      "shows": "ring CH (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       18
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+      "observed": "1.706",
+      "shows": "ring CH2 next to OCH (outer line)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "The aryllithium was protonated (moisture, or the quench reached it before DMF did).",
+    "name": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M45",
+     "M44",
+     "M41",
+     "M30",
+     "M49",
+     "M39",
+     "M23",
+     "M27",
+     "M17",
+     "M14",
+     "M8",
+     "M4",
+     "M42",
+     "M31",
+     "M22",
+     "M15",
+     "M7"
+    ],
+    "smiles": "CCC1CCC(Oc2ccc3ccccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.2 to 0.25",
+    "amount_basis": "OCH region 4.13-4.205 (0.68 H) minus the debrominated arene (0.43); the extra doublet at 7.024 gives 0.21 after the bromide is taken off.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No signal resolves the ring configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "7.816 d, J 7.8, 1 H (under the aldehyde H-3)",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "7.024 d, J 7.8, 1 H (in the 7.03 multiplet)",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "4.192 m, 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "6.15 br, about 0.2 H",
+      "shows": "OH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "7.811, 128.6",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "7.811, 150.8",
+      "shows": "H-4 to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "4.192, 154.0",
+      "shows": "OCH to C-OR",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "7.811, 7.023",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5,
+       6,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "4.192, 1.793",
+      "shows": "OCH/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "0.834 t",
+      "shows": "CH3 (minor aryl ethers together, not told apart)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "0.828",
+      "shows": "CH3 (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "0.841",
+      "shows": "CH3 (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "0.814",
+      "shows": "CH3 (outer lines)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "1.277-1.304 m",
+      "shows": "ethyl CH2 (minor aryl ethers together)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "1.287",
+      "shows": "ethyl CH2 (minor aryl ethers together)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "1.508-1.522 m",
+      "shows": "ring CH2 next to CH-ethyl (minor aryl ethers together)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+      "observed": "1.508",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "Oxidation of the aryllithium by air (oxygen) gives the naphthol after work-up.",
+    "name": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "reason": "",
+    "rests_on": [
+     "hsqc",
+     "hmbc_or_cosy",
+     "own_1h_multiplets"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M32",
+     "M38",
+     "M3",
+     "M11",
+     "M10",
+     "M18"
+    ],
+    "smiles": "CCC1CCC(Oc2ccc3cc(O)ccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.13",
+    "amount_basis": "H-8 at 7.620 (1 H, 0.12), H-7 at 7.514 (1 H, 0.14) and OCH at 4.259 (1 H, 0.145), per mole of the aldehyde.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No signal resolves the ring configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.919 d, J 1.4, 1 H",
+      "shows": "H-5 (next to Br)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.620 d, J 7.8, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.514 dd, J 7.8/1.5, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "4.259 m, 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "118.63",
+      "shows": "C-Br",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "131.13",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "75.42",
+      "shows": "OCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.925, 130.3",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.620, 128.6",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.519, 131.1",
+      "shows": "H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "4.256, 75.7",
+      "shows": "OCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.506, 118.0",
+      "shows": "H-7 to C-Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.620, 118.0",
+      "shows": "H-8 to C-Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "7.620, 133.3",
+      "shows": "H-8 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5,
+       6,
+       19
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "4.256, 1.742",
+      "shows": "OCH/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "1.444-1.452 m",
+      "shows": "ring CH2 next to CH-ethyl (minor aryl ethers together)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "1.452",
+      "shows": "ring CH2 next to CH-ethyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "1.306",
+      "shows": "ethyl CH2 (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "1.410",
+      "shows": "ring CH2 next to CH-ethyl (outer lines, minor aryl ethers together)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+      "observed": "1.424",
+      "shows": "ring CH2 next to CH-ethyl (outer lines, minor aryl ethers together)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (C18H21BrO)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M52",
+     "M48",
+     "M46",
+     "M34",
+     "M16",
+     "M12"
+    ],
+    "smiles": "CCC1CCC(Oc2ccc3cc(Br)ccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.11",
+    "amount_basis": "ArCH2 at 2.634 (2 H, 0.106), butyl CH3 at 0.975 (3 H, 0.11), H-5 at 7.565 (1 H, 0.107) and H-1 at 7.152 (1 H, 0.106).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No signal resolves the ring configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.634 t, J 7.0, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "0.975 t, J 7.0, 3 H",
+      "shows": "butyl CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "1.59 m, 2 H (under larger signals)",
+      "shows": "ArCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.565 d, J 1.5, 1 H",
+      "shows": "H-5 (next to butyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.152 d, J 1.5, 1 H",
+      "shows": "H-1 (next to O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "4.225 m, 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.692 d, J 7.8, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.669 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "6.99 dd, J 7.8/1.5, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.27 dd, 1 H (beside CHCl3)",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "35.54",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "33.01",
+      "shows": "ArCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "22.14",
+      "shows": "CH2CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "13.89",
+      "shows": "butyl CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "122.36",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "129.72",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 35.9",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "1.590, 33.4",
+      "shows": "ArCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "1.323, 22.4",
+      "shows": "CH2CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "0.980, 14.2",
+      "shows": "butyl CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.569, 126.6",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.671, 128.6",
+      "shows": "H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.265, 129.8",
+      "shows": "H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.150, 109.3",
+      "shows": "H-1",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "6.985, 122.5",
+      "shows": "H-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 139.1",
+      "shows": "ArCH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 129.7",
+      "shows": "ArCH2 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       23
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 126.1",
+      "shows": "ArCH2 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 33.1",
+      "shows": "ArCH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 22.3",
+      "shows": "ArCH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       4
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.569, 35.4",
+      "shows": "H-5 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.265, 35.4",
+      "shows": "H-7 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "0.980, 21.9",
+      "shows": "CH3 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "0.980, 33.1",
+      "shows": "CH3 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       20
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.150, 122.5",
+      "shows": "H-1 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.150, 154.9",
+      "shows": "H-1 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       10
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "6.985, 154.9",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "2.631, 1.590",
+      "shows": "ArCH2/CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.671, 6.973",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "7.696, 7.252",
+      "shows": "H-8/H-7",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "126.26",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+      "observed": "109.03 (weak, 4 times the noise)",
+      "shows": "C-1",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "The aryllithium was alkylated by the 1-bromobutane that the bromine-lithium exchange itself makes.",
+    "name": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M29",
+     "M6",
+     "M47",
+     "M40",
+     "M33",
+     "M21"
+    ],
+    "smiles": "CCCCc1ccc2cc(OC3CCC(CC)CC3)ccc2c1",
+    "source": "report"
+   },
+   {
+    "amount": "0.05",
+    "amount_basis": "ArCH2O singlet at 4.755 counted as 2 H (0.054); the OCH at 4.287 gives 0.046.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No signal resolves the ring configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+      "observed": "4.755 s, 2 H",
+      "shows": "ArCH2O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+      "observed": "4.287 m, 1 H",
+      "shows": "OCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+      "observed": "4.751, 66.3",
+      "shows": "ArCH2O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+      "observed": "4.751, 136.9",
+      "shows": "ArCH2O to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+      "observed": "4.751, 127.9",
+      "shows": "ArCH2O to C-1 or C-3",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "Reduction of the aldehyde (hydride transfer from an alkyllithium or alkoxide, or a Cannizzaro reaction in the basic work-up).",
+    "name": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+    "reason": "",
+    "rests_on": [
+     "hsqc",
+     "hmbc_or_cosy",
+     "own_1h_multiplets"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M37",
+     "M35"
+    ],
+    "smiles": "CCC1CCC(Oc2ccc3cc(CO)ccc3c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M57",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.9955,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M56",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 10.1436,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M55",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 8.3307,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M54",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.32,
+    "size": "27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M53",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.9648,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M52",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.9191,
+    "size": "6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M51",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.8915,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M50",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.8235,
+    "size": "34 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M49",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.7444,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M48",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.6202,
+    "size": "3.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "id": "M47",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.5649,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M46",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.5136,
+    "size": "3.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M45",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.4083,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M44",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3197,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2467,
+    "size": "49 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.2149,
+    "size": "41 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.2023,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.1525,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.0281,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.1477,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.7551,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.4578,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.2873,
+    "size": "1.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.2593,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.2363,
+    "size": "3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.192,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.1744,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.1727,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.6336,
+    "size": "6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M28",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 2.4575,
+    "size": "1.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.8925,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.8674,
+    "size": "60 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.8251,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.8116,
+    "size": "86 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.7664,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.6297,
+    "size": "9.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.5969,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.5726,
+    "size": "51 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (water: water)",
+    "id": "M19",
+    "note": "owned by the report",
+    "pattern": "q",
+    "ppm": 1.5722,
+    "size": "60 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.5218,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.4775,
+    "size": "37 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.4445,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.3958,
+    "size": "0.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.387,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.3304,
+    "size": "88 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C18H21BrO)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.3059,
+    "size": "0.02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 1.3037,
+    "size": "79 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.2771,
+    "size": "0.81 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.2232,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.1989,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.1923,
+    "size": "9.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M6",
+    "note": "owned by the report",
+    "pattern": "t",
+    "ppm": 0.9753,
+    "size": "9.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C19H22O2)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 0.8857,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 0.8714,
+    "size": "51 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 0.8342,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9894,
+    "size": "15 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended 6-(4-ethylcyclohexyloxy)-2-naphthaldehyde, about half of the naphthyl material, with five other aryl ethers that share its 4-ethylcyclohexyl group. The bromine-lithium exchange ran to about 93 %, but nearly half of the aryllithium was lost to protonation, oxidation and butylation instead of formylation.\nMain compound: the aldehyde, 1 (the unit; no internal standard was charged, so every amount is moles per mole of aldehyde and no yield can be given).\nMinor: debrominated arene 0.43; the naphthol (probable) 0.2 to 0.25; unreacted bromide 0.13; butylated arene 0.11; the benzylic alcohol (probable) 0.05. Together the six are about 1.95; the aldehyde is about 52 mol % of them.\nWhere the material went: of the bromide charged, about 7 % is left, 52 % is the aldehyde, 22 % was protonated to the debrominated arene, about 11 % was oxidised to the naphthol, 6 % was butylated and 3 % ended as the alcohol. DMF, TMEDA, its salt and toluene are gone (each below 0.002); hexane cannot be seen under the alkyl signals (at most 0.05). No carboxylic acid.\nDo the integrals add up? Aromatic region 6.95-8.40: 12.5 H found, 12.0 H expected from the six compounds. OCH region 4.13-4.50: 2.03 H found, 1.95 expected. Alkyl region 0.8-2.0: 29.6 H found, 27.9 H expected plus water at 1.56. The CH3 region 0.80-0.93 holds 6.2 H against 5.9 expected.\nStill unexplained: the naphthol rests on one resolved doublet (7.816), its COSY partner and two HMBC peaks to oxygen-bearing carbons at 150.8 and 154.0; an LC-MS run (expected M 270.16) would confirm it or name another 2,6-dioxygenated naphthalene. The broad signal at 6.15 (0.17 H) is given to its OH tentatively. Broad rises at 13.0 and -1.0 at the two ends of the spectrum are baseline, not compounds. The trans ring configuration is assumed from the starting material; the data do not show it.\nNot assigned: for the aldehyde, the quaternary C-2 and C-8a have no separate 13C line (HMBC places them near 132.9 and 127.5-128.8, under CH lines). For the bromide, H-1, H-3, H-4 and the ring and ethyl hydrogens lie under larger signals. For the debrominated arene, C-4a has no resolved line. For the butylated arene, the ring and ethyl hydrogens and most aromatic carbons are below or under the major lines. For the naphthol and the alcohol only the listed signals are resolved; their other aromatic and alkyl hydrogens overlap the major compounds. The alkyl 13C lines of the minor ethers are assigned to the most abundant of them only.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended 6-(4-ethylcyclohexyloxy)-2-naphthaldehyde, about half of the naphthyl material, with five other aryl ethers that share its 4-ethylcyclohexyl group. The bromine-lithium exchange ran to about 93 %, but nearly half of the aryllithium was lost to protonation, oxidation and butylation instead of formylation.\nMain compound: the aldehyde, 1 (the unit; no internal standard was charged, so every amount is moles per mole of aldehyde and no yield can be given).\nMinor: debrominated arene 0.43; the naphthol (probable) 0.2 to 0.25; unreacted bromide 0.13; butylated arene 0.11; the benzylic alcohol (probable) 0.05. Together the six are about 1.95; the aldehyde is about 52 mol % of them.\nWhere the material went: of the bromide charged, about 7 % is left, 52 % is the aldehyde, 22 % was protonated to the debrominated arene, about 11 % was oxidised to the naphthol, 6 % was butylated and 3 % ended as the alcohol. DMF, TMEDA, its salt and toluene are gone (each below 0.002); hexane cannot be seen under the alkyl signals (at most 0.05). No carboxylic acid.\nDo the integrals add up? Aromatic region 6.95-8.40: 12.5 H found, 12.0 H expected from the six compounds. OCH region 4.13-4.50: 2.03 H found, 1.95 expected. Alkyl region 0.8-2.0: 29.6 H found, 27.9 H expected plus water at 1.56. The CH3 region 0.80-0.93 holds 6.2 H against 5.9 expected.\nStill unexplained: the naphthol rests on one resolved doublet (7.816), its COSY partner and two HMBC peaks to oxygen-bearing carbons at 150.8 and 154.0; an LC-MS run (expected M 270.16) would confirm it or name another 2,6-dioxygenated naphthalene. The broad signal at 6.15 (0.17 H) is given to its OH tentatively. Broad rises at 13.0 and -1.0 at the two ends of the spectrum are baseline, not compounds. The trans ring configuration is assumed from the starting material; the data do not show it.\nNot assigned: for the aldehyde, the quaternary C-2 and C-8a have no separate 13C line (HMBC places them near 132.9 and 127.5-128.8, under CH lines). For the bromide, H-1, H-3, H-4 and the ring and ethyl hydrogens lie under larger signals. For the debrominated arene, C-4a has no resolved line. For the butylated arene, the ring and ethyl hydrogens and most aromatic carbons are below or under the major lines. For the naphthol and the alcohol only the listed signals are resolved; their other aromatic and alkyl hydrogens overlap the major compounds. The alkyl 13C lines of the minor ethers are assigned to the most abundant of them only."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+ and UV 254 nm): Confirms the naphthol (M 270), the benzylic alcohol (M 284) and the butylated arene (M 310) by mass and gives an independent ratio of the six aryl ethers."
+    },
+    {
+     "settle_by": "",
+     "text": "1H NMR with a weighed internal standard (for example 1,3,5-trimethoxybenzene): Turns the mole ratios into an absolute yield of the aldehyde and shows whether material was lost in work-up."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or a resolution-enhanced 1H of the purified aldehyde: Shows whether the OCH hydrogen is axial (trans ring) from its couplings and NOE contacts."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the n-BuLi/TMEDA bromine-lithium exchange and DMF formylation of 2-bromo-6-(4-ethylcyclohexyloxy)naphthalene; 1H (500 MHz), 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (CHCl3 at 7.260); 13C on CDCl3 at 77.16; HSQC 13C axis moved +0.31 by the app; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (C19H22O2)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M11": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M12": "Starting material 1 (C18H21BrO)",
+   "M13": "Product 1 (C19H22O2)",
+   "M14": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M15": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M16": "Starting material 1 (C18H21BrO)",
+   "M17": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M18": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M19": "solvent",
+   "M2": "solvent",
+   "M20": "Product 1 (C19H22O2)",
+   "M21": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+   "M22": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M23": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M24": "Product 1 (C19H22O2)",
+   "M25": "Product 1 (C19H22O2)",
+   "M26": "Product 1 (C19H22O2)",
+   "M27": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M28": "artifact",
+   "M29": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+   "M3": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M30": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M31": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M32": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M33": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+   "M34": "Starting material 1 (C18H21BrO)",
+   "M35": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+   "M36": "Product 1 (C19H22O2)",
+   "M37": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+   "M38": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+   "M39": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M4": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M40": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+   "M41": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M42": "Product 1 (C19H22O2)",
+   "M43": "Product 1 (C19H22O2)",
+   "M44": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M45": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M46": "Starting material 1 (C18H21BrO)",
+   "M47": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+   "M48": "Starting material 1 (C18H21BrO)",
+   "M49": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M5": "Product 1 (C19H22O2)",
+   "M50": "Product 1 (C19H22O2)",
+   "M51": "Product 1 (C19H22O2)",
+   "M52": "Starting material 1 (C18H21BrO)",
+   "M53": "Product 1 (C19H22O2)",
+   "M54": "Product 1 (C19H22O2)",
+   "M55": "artifact",
+   "M56": "Product 1 (C19H22O2)",
+   "M57": "artifact",
+   "M6": "artifact",
+   "M7": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M8": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+   "M9": "Product 1 (C19H22O2)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the n-BuLi/TMEDA bromine-lithium exchange and DMF formylation of 2-bromo-6-(4-ethylcyclohexyloxy)naphthalene; 1H (500 MHz), 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended 6-(4-ethylcyclohexyloxy)-2-naphthaldehyde, about half of the naphthyl material, with five other aryl ethers that share its 4-ethylcyclohexyl group. The bromine-lithium exchange ran to about 93 %, but nearly half of the aryllithium was lost to protonation, oxidation and butylation instead of formylation.\nMain compound: the aldehyde, 1 (the unit; no internal standard was charged, so every amount is moles per mole of aldehyde and no yield can be given).\nMinor: debrominated arene 0.43; the naphthol (probable) 0.2 to 0.25; unreacted bromide 0.13; butylated arene 0.11; the benzylic alcohol (probable) 0.05. Together the six are about 1.95; the aldehyde is about 52 mol % of them.\nWhere the material went: of the bromide charged, about 7 % is left, 52 % is the aldehyde, 22 % was protonated to the debrominated arene, about 11 % was oxidised to the naphthol, 6 % was butylated and 3 % ended as the alcohol. DMF, TMEDA, its salt and toluene are gone (each below 0.002); hexane cannot be seen under the alkyl signals (at most 0.05). No carboxylic acid.\nDo the integrals add up? Aromatic region 6.95-8.40: 12.5 H found, 12.0 H expected from the six compounds. OCH region 4.13-4.50: 2.03 H found, 1.95 expected. Alkyl region 0.8-2.0: 29.6 H found, 27.9 H expected plus water at 1.56. The CH3 region 0.80-0.93 holds 6.2 H against 5.9 expected.\nStill unexplained: the naphthol rests on one resolved doublet (7.816), its COSY partner and two HMBC peaks to oxygen-bearing carbons at 150.8 and 154.0; an LC-MS run (expected M 270.16) would confirm it or name another 2,6-dioxygenated naphthalene. The broad signal at 6.15 (0.17 H) is given to its OH tentatively. Broad rises at 13.0 and -1.0 at the two ends of the spectrum are baseline, not compounds. The trans ring configuration is assumed from the starting material; the data do not show it.\nNot assigned: for the aldehyde, the quaternary C-2 and C-8a have no separate 13C line (HMBC places them near 132.9 and 127.5-128.8, under CH lines). For the bromide, H-1, H-3, H-4 and the ring and ethyl hydrogens lie under larger signals. For the debrominated arene, C-4a has no resolved line. For the butylated arene, the ring and ethyl hydrogens and most aromatic carbons are below or under the major lines. For the naphthol and the alcohol only the listed signals are resolved; their other aromatic and alkyl hydrogens overlap the major compounds. The alkyl 13C lines of the minor ethers are assigned to the most abundant of them only.",
+  "unexplained": [],
+  "unit": "Product 1 (C19H22O2)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.13",
+    "candidate_id": "038383f7-1504-4e37-8c7e-41cb3d82aa76",
+    "name": "Starting material 1 (C18H21BrO)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "No H-1 singlet at 8.45-8.75 (highest point 8 times the noise on a sloping baseline) and no acid carbon at 165-175 in the 13C spectrum; the broad rise at 13.0 sits at the edge of the spectrum like the one at -1.0 and is baseline.",
+    "candidate_id": "f8fc1ae7-d6f9-424e-900c-1cd0c9d4bb2c",
+    "name": "Aldehyde oxidation product",
+    "verdict": "absent"
+   },
+   "C11": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "00b638ac-5a6d-4cf7-9fbe-64656b418761",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C12": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "678315e7-7fcd-4392-a6a3-f8c89d45d860",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C13": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "cf46a7d1-609c-4c68-a2f1-77f99f096fc2",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "recorded by the report: certain, 0.43",
+    "candidate_id": "42a13484-a76b-415b-b885-3b0605f32373",
+    "name": "2-(4-Ethylcyclohexyloxy)naphthalene (debrominated arene)",
+    "verdict": "present"
+   },
+   "C19": {
+    "basis": "recorded by the report: certain, 0.2 to 0.25",
+    "candidate_id": "68cc7eac-b76b-4681-a2b2-66e1a038b584",
+    "name": "6-(4-Ethylcyclohexyloxy)naphthalen-2-ol (phenol from oxidation of the aryllithium)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "eb30fa60-e7e0-436a-9cfa-493bdd67e008",
+    "name": "Product 1 (C19H22O2)",
+    "verdict": "present"
+   },
+   "C20": {
+    "basis": "recorded by the report: certain, 0.11",
+    "candidate_id": "93415faa-3544-4e81-b65f-7f73ea9525ad",
+    "name": "2-Butyl-6-(4-ethylcyclohexyloxy)naphthalene (butylated arene)",
+    "verdict": "present"
+   },
+   "C21": {
+    "basis": "recorded by the report: certain, 0.05",
+    "candidate_id": "2f53bf16-9fd6-49f7-85fc-228fe8f3193a",
+    "name": "[6-(4-Ethylcyclohexyloxy)naphthalen-2-yl]methanol (reduced aldehyde)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No N-methyl singlets at 2.88/2.96: nothing above 3 times the noise.",
+    "candidate_id": "6db3ab3e-41ca-4fcc-bcfd-c7b91021a040",
+    "name": "Dimethylformamide",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "Its lines at 0.88 and 1.26 would lie under the ethyl and ring signals; no 13C lines at 14.1, 22.7 or 31.6 beyond those assigned, and the 0.80-0.93 integral (6.2 H) leaves at most 0.3 H beyond the six aryl ethers.",
+    "candidate_id": "3d2211a3-473c-4fb4-875b-d33e77fa9281",
+    "name": "N-hexane",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "No methyl singlet at 2.36: nothing above 3 times the noise.",
+    "candidate_id": "0a3e6996-3b1d-4928-acfe-5ec1bee8591b",
+    "name": "Toluene",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "No singlet at 2.2-2.4: nothing above 3.4 times the noise (12 H would stand there).",
+    "candidate_id": "00a24435-ee2f-409c-8eaa-62e02a4342ef",
+    "name": "N,N,N',N'-tetramethylethylenediamine",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "8d1a1f7a-82f1-4fd2-b62a-6087188d4568",
+    "name": "C4H9",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "7d16bd58-0eec-494d-a436-668b827dcc6c",
+    "name": "Lithium",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "No N-methyl signal at 2.5-2.9: nothing above 3 times the noise.",
+    "candidate_id": "1173582b-34dc-41a5-bf51-6895f1058e3a",
+    "name": "Conjugate acid of the base",
+    "verdict": "absent"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 2.792885,
+  "turns": 11,
+  "input_tokens": 24,
+  "output_tokens": 40356,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

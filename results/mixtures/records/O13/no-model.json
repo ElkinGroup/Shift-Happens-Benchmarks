@@ -1,0 +1,184 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O13-tb",
+ "when": "2026-12-15 10:45:29",
+ "analysis_seconds": 547.8,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/1 1H: The spectrum's chemical-shift scale appears offset: the 28 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -0.06 ppm (\u00b9H).",
+  "17 of 18 compounds predicted; 17 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6093 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.257 ppm 13C); phase fine; tallest point 210 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (+0.052 ppm 1H, +0.035 ppm 13C); signs usable; tallest point 761 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 464 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4992 times the noise.",
+  "2 structures are suggested for what the list leaves unexplained.",
+  "55 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C5H4ClN5)",
+   "smiles": "Nc1nc(Cl)c2nc[nH]c2n1",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C14H15ClN6O)",
+   "smiles": "COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C",
+   "word": "Possibly",
+   "amount": 0.14614340487428001,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Dimethylacetamide",
+   "smiles": "CC(=O)N(C)C",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "C9H12ClNO",
+   "smiles": "COc1c(C)cnc(CCl)c1C",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen chloride",
+   "smiles": "Cl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Alcohol from the alkyl halide",
+   "smiles": "COc1c(C)cnc(CO)c1C",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C9H13ClNO+)",
+   "smiles": "COc1c(C)c[nH+]c(CCl)c1C",
+   "word": "Found",
+   "amount": 0.3306501390297292,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C5H5ClN5+), isomer 1",
+   "smiles": "Nc1nc2[nH]cnc2c(Cl)[nH+]1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C5H5ClN5+), isomer 2",
+   "smiles": "Nc1nc(Cl)c2[nH+]c[nH]c2n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C5H5ClN5+), isomer 3",
+   "smiles": "Nc1nc(Cl)c2nc[nH]c2[nH+]1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C14H16ClN6O+), isomer 1",
+   "smiles": "COc1c(C)c[nH+]c(Cn2cnc3c(Cl)nc(N)nc32)c1C",
+   "word": "Possibly",
+   "amount": 0.029459787057042084,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C14H16ClN6O+), isomer 2",
+   "smiles": "COc1c(C)cnc(Cn2c[nH+]c3c(Cl)nc(N)nc32)c1C",
+   "word": "Found",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C14H16ClN6O+), isomer 3",
+   "smiles": "COc1c(C)cnc(Cn2cnc3c(Cl)[nH+]c(N)nc32)c1C",
+   "word": "Possibly",
+   "amount": 0.8443706231907665,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C14H16ClN6O+), isomer 4",
+   "smiles": "COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)[nH+]c32)c1C",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Dimethylamine substitution from amide solvent (C7H10N6)",
+   "smiles": "CN(C)c1nc(N)nc2[nH]cnc12",
+   "word": "Not found",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Dimethylamine substitution from amide solvent (C16H21N7O)",
+   "smiles": "COc1c(C)cnc(Cn2cnc3c(N(C)C)nc(N)nc32)c1C",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": 0.18145831793785028,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

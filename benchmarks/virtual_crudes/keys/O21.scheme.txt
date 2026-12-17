@@ -1,0 +1,7 @@
+name: O21
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: O=C(O)C[C@H](NC(=O)OCc1ccccc1)c1ccccc1
+product: O=C(N[C@@H](CCO)c1ccccc1)OCc1ccccc1
+reagent: B
+reagent: C1CCOC1
+timepoint: crude (reaction): crude

@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CN(C)/C=C/c1occc(=O)c1OCc1ccccc1\nReagents: [Na+].[O-][I+3]([O-])([O-])[O-]\nIntended product: O=Cc1occc(=O)c1OCc1ccccc1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"CN(C)C=O\", \"[Na+].[O-]I(=O)=O\", \"O=C(O)c1occc(=O)c1OCc1ccccc1\", \"O=CCc1occc(=O)c1OCc1ccccc1\", \"OC(O)c1occc(=O)c1OCc1ccccc1\", \"CNC\", \"O=CO\", \"CN(C)C(=O)C(=O)c1occc(=O)c1OCc1ccccc1\", \"Cc1occc(=O)c1OCc1ccccc1\", \"CN(C)/C=C\\\\c1occc(=O)c1OCc1ccccc1\"]",
+ "input_tokens": 182,
+ "output_tokens": 670
+}

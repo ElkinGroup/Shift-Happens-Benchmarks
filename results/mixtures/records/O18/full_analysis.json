@@ -1,0 +1,2718 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O18",
+ "seconds": 188.8,
+ "dollars": 1.4221,
+ "turns": 6,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 14,
+  "output": 18872,
+  "cache_write": 61867,
+  "cache_read": 242032
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 6 turns, ran its own code 6 times and made 1 other data request in 3 min, about $1.42. Its report is kept.",
+  "error": null,
+  "dollars": 1.4220684000000003,
+  "turns": 6,
+  "seconds": 188.23891450001975,
+  "record_id": "c965cd1a-3300-46c1-b9b7-58dd95c04b64",
+  "compounds": 5,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "no singlet at 2.17 ppm above the noise; 6 H",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetone",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "the only singlet near 2.5-2.9 ppm is 2.48 ppm (0.09 H per product H), and its HMBC peak to 56.9 ppm marks it as an NCH3; no singlet at 2.7-3.0 ppm",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanesulfonic acid / mesylate",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CS(=O)(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "NCH3 at 2.35 ppm/38.4 ppm and NCH at 3.16 ppm are free-base values and no mesylate CH3 is seen; a small exchanging fraction cannot be bounded",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Protonated product (mesylate salt)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[NH+]1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC 13C axis reads about 0.3 ppm high against the 1D 13C lines; shifts as recorded",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "the unit: indole H-2 singlet at 7.00 ppm counted as 1 H (area 1.60e6); indole-CH2 3.05 ppm reads 2.07 H and the CH2CH2SO2 multiplet 3.36-3.45 ppm 4.26 H on that scale",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOE or chiral measurement; the pyrrolidine stereocentre is carried from the starting material and is not shown by these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "8.25 br s, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.75 m, 2 H",
+      "shows": "SO2Ph H-ortho",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.57 m, 1 H",
+      "shows": "SO2Ph H-para",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.53-7.55 m, 3 H",
+      "shows": "SO2Ph H-meta and indole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.34 d 8.0, 1 H",
+      "shows": "indole H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.25 m, 1 H (under CHCl3)",
+      "shows": "indole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.00 s, 1 H",
+      "shows": "indole H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.38-3.43 m, 4 H",
+      "shows": "ArCH2CH2SO2 (both CH2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.16 m, 1 H",
+      "shows": "pyrrolidine NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.05 d 7.0, 2 H",
+      "shows": "indole-CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.67 m, 2 H",
+      "shows": "pyrrolidine NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.35 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.79 m, 2 H",
+      "shows": "pyrrolidine H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.58 m, 2 H (water under it)",
+      "shows": "pyrrolidine H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "139.16",
+      "shows": "SO2Ph C-ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "135.22",
+      "shows": "C-7a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "132.90",
+      "shows": "SO2Ph C-para",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "129.03",
+      "shows": "SO2Ph C-meta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "128.46",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "127.10",
+      "shows": "SO2Ph C-ortho",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "126.93",
+      "shows": "C-3a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "123.14",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "122.55",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "118.44",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "110.81",
+      "shows": "C-7 and C-3 (two lines 110.81/110.82)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "67.61",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "57.23",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "55.67",
+      "shows": "CH2SO2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "38.39",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "30.95",
+      "shows": "ArCH2 of the sulfonylethyl chain",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "30.02",
+      "shows": "pyrrolidine C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "27.30",
+      "shows": "indole-CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "22.05",
+      "shows": "pyrrolidine C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21,
+       25,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.747, 127.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.569, 133.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22,
+       24,
+       24
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.544, 129.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.531, 118.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.341, 111.0",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.252, 123.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "6.998, 122.9",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.418, 31.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.393, 56.0",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 67.9",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 27.7",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.669, 57.6",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.352, 38.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.793, 22.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.577, 30.2",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20,
+       25,
+       20
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.747, 139.1",
+      "shows": "H-ortho to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       20,
+       24,
+       20
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.544, 139.6",
+      "shows": "H-meta to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.531, 123.0",
+      "shows": "H-4 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.531, 30.9",
+      "shows": "H-4 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.531, 110.8",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.341, 135.6",
+      "shows": "H-7 to C-7a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.341, 127.9",
+      "shows": "H-7 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.252, 135.1",
+      "shows": "H-6 to C-7a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.252, 118.5",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.252, 30.9",
+      "shows": "H-6 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "6.998, 27.3",
+      "shows": "H-2 to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "6.998, 110.8",
+      "shows": "H-2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       27
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "6.998, 127.0",
+      "shows": "H-2 to C-3a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.418, 123.0",
+      "shows": "ArCH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.418, 128.4",
+      "shows": "ArCH2 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.418, 118.5",
+      "shows": "ArCH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.418, 55.6",
+      "shows": "ArCH2 to CH2SO2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       20
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.393, 139.1",
+      "shows": "CH2SO2 to phenyl C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.393, 30.9",
+      "shows": "CH2SO2 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 38.5",
+      "shows": "NCH to NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 30.0",
+      "shows": "NCH to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 110.8",
+      "shows": "NCH to indole C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 57.4",
+      "shows": "NCH to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 27.3",
+      "shows": "NCH to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 122.5",
+      "shows": "indole-CH2 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 67.7",
+      "shows": "indole-CH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       27
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 127.0",
+      "shows": "indole-CH2 to C-3a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 30.0",
+      "shows": "indole-CH2 to pyrrolidine C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.050, 110.8",
+      "shows": "indole-CH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.656, 67.7",
+      "shows": "NCH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.656, 21.9",
+      "shows": "NCH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.669, 30.4",
+      "shows": "NCH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.352, 57.4",
+      "shows": "NCH3 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.339, 67.7",
+      "shows": "NCH3 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.793, 67.7",
+      "shows": "H-4 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.793, 57.4",
+      "shows": "H-4 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.793, 30.4",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.577, 21.9",
+      "shows": "H-3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.577, 27.3",
+      "shows": "H-3 to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.577, 67.7",
+      "shows": "H-3 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 1.590",
+      "shows": "NCH / H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.793, 1.590",
+      "shows": "H-4 / H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.694, 1.793",
+      "shows": "NCH2 / H-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.164, 3.012",
+      "shows": "NCH / indole-CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       26,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.531, 7.227",
+      "shows": "H-4 / H-6 (meta)",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.341, 7.201",
+      "shows": "H-7 / H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21,
+       24,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.544, 7.785",
+      "shows": "H-meta / H-ortho",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "Hydrogenation of the vinyl sulfone C=C of the starting material over Pd/C.",
+    "name": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M26",
+     "M22",
+     "M21",
+     "M23",
+     "M18",
+     "M16",
+     "M13",
+     "M10",
+     "M39",
+     "M36",
+     "M38",
+     "M35",
+     "M32",
+     "M31",
+     "M15",
+     "M11",
+     "M8",
+     "M5"
+    ],
+    "smiles": "CN1CCCC1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+    "source": "report"
+   },
+   {
+    "amount": "0.45 to 0.49",
+    "amount_basis": "per mole of product: indole H-2 singlet 7.13 ppm (1 H) 0.49, H-6 7.40 ppm (1 H) 0.46, NCH 3.24 ppm (1 H) 0.47, indole-CH2 3.12 ppm (2 H) 0.43",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "The vinyl doublets at 7.61 and 7.07 ppm share J = 16.0 Hz, so the double bond is E; the pyrrolidine stereocentre is left undrawn because these spectra do not show it.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "8.56 br s, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       25,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.80 m, 3 H",
+      "shows": "SO2Ph H-ortho and indole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.61 d 16.0, 1 H",
+      "shows": "ArCH=",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24,
+       23
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.54-7.58 m, 3 H",
+      "shows": "SO2Ph H-meta and H-para",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.40 m, 1 H",
+      "shows": "indole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.34 m, 1 H",
+      "shows": "indole H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.13 s, 1 H",
+      "shows": "indole H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.07 d 16.0, 1 H",
+      "shows": "=CHSO2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.24 m, 1 H",
+      "shows": "pyrrolidine NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.12 d 7.0, 2 H",
+      "shows": "indole-CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.69 m, 2 H",
+      "shows": "pyrrolidine NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.36 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.84 m, 2 H (under the product 1.79 multiplet)",
+      "shows": "pyrrolidine H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.67 m, 2 H",
+      "shows": "pyrrolidine H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "142.57",
+      "shows": "ArCH=",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "133.27",
+      "shows": "SO2Ph C-para",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "129.48",
+      "shows": "SO2Ph C-meta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "126.77",
+      "shows": "SO2Ph C-ortho",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "126.14",
+      "shows": "=CHSO2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "123.68",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "123.55",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "119.31",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "110.10",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "67.18",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "57.56",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "40.36",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "31.72",
+      "shows": "pyrrolidine C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "28.92",
+      "shows": "indole-CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "22.84",
+      "shows": "pyrrolidine C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21,
+       25,
+       25
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.798, 127.0",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.798, 119.6",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.608, 143.0",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.404, 124.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.125, 123.7",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.074, 126.5",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 67.5",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 29.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.364, 40.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 32.2",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20,
+       25,
+       20
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.798, 140.0",
+      "shows": "H-ortho to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.798, 113.5",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.798, 143.2",
+      "shows": "H-4 to ArCH=",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.608, 119.4",
+      "shows": "ArCH= to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.608, 123.4",
+      "shows": "ArCH= to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.608, 126.1",
+      "shows": "ArCH= to =CHSO2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.404, 142.7",
+      "shows": "H-6 to ArCH=",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.404, 119.4",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.404, 125.2",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.125, 113.5",
+      "shows": "H-2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.125, 29.1",
+      "shows": "H-2 to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.125, 137.3",
+      "shows": "H-2 to C-7a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       27
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.125, 127.0",
+      "shows": "H-2 to C-3a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.074, 142.7",
+      "shows": "=CHSO2 to ArCH=",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.074, 125.2",
+      "shows": "=CHSO2 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 57.4",
+      "shows": "NCH to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 31.8",
+      "shows": "NCH to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 22.8",
+      "shows": "NCH to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 29.1",
+      "shows": "NCH to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 40.3",
+      "shows": "NCH to NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       27
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 127.5",
+      "shows": "indole-CH2 to C-3a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 31.8",
+      "shows": "indole-CH2 to pyrrolidine C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 67.3",
+      "shows": "indole-CH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 123.4",
+      "shows": "indole-CH2 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.126, 113.5",
+      "shows": "indole-CH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.694, 31.8",
+      "shows": "NCH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.694, 40.3",
+      "shows": "NCH2 to NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.694, 22.8",
+      "shows": "NCH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.694, 67.3",
+      "shows": "NCH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "2.364, 67.3",
+      "shows": "NCH3 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 57.4",
+      "shows": "H-3 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 67.3",
+      "shows": "H-3 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 29.1",
+      "shows": "H-3 to indole-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 22.8",
+      "shows": "H-3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.608, 7.074",
+      "shows": "ArCH= / =CHSO2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 1.666",
+      "shows": "NCH / H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "3.240, 3.088",
+      "shows": "NCH / indole-CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "1.666, 1.844",
+      "shows": "H-3 / H-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+      "observed": "7.252, 7.404",
+      "shows": "H-7 / H-6",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 ((E)-vinyl sulfone)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M29",
+     "M30",
+     "M27",
+     "M28",
+     "M37",
+     "M34",
+     "M20",
+     "M17",
+     "M6",
+     "M7",
+     "M40",
+     "M33",
+     "M38",
+     "M35",
+     "M15",
+     "M11",
+     "M8"
+    ],
+    "smiles": "CN1CCCC1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+    "source": "report"
+   },
+   {
+    "amount": "0.03",
+    "amount_basis": "per mole of product: ethyl CH3 triplet 1.25 ppm (3 H) 0.032; NCH3 singlet 2.48 ppm (3 H) 0.030; H-6 6.89 ppm (1 H) about 0.026",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not shown by these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "1.25 t 7.0, 3 H",
+      "shows": "CH2CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.66 q, 2 H (under the NCH2 multiplets; placed by COSY and HSQC)",
+      "shows": "CH2CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.48 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "3.19 d 6.7, 2 H",
+      "shows": "indole-CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "1.89 m, 2 H",
+      "shows": "pyrrolidine H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "6.89 dd 7.8, 1.4, 1 H",
+      "shows": "indole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "6.97 s, 1 H",
+      "shows": "indole H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "1.247, 15.4",
+      "shows": "one-bond C-H, CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.656, 28.5",
+      "shows": "one-bond C-H, ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.479, 39.6",
+      "shows": "one-bond C-H, NCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "3.190, 29.3",
+      "shows": "one-bond C-H, indole-CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "1.882, 22.4",
+      "shows": "one-bond C-H, C-4 of pyrrolidine",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "6.897, 121.6",
+      "shows": "one-bond C-H, C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "7.239, 111.0",
+      "shows": "one-bond C-H, C-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "7.316, 117.5",
+      "shows": "one-bond C-H, C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.656, 15.1",
+      "shows": "ArCH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "2.479, 56.9",
+      "shows": "NCH3 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "1.247, 2.656",
+      "shows": "CH3 / ArCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+      "observed": "7.239, 6.846",
+      "shows": "H-7 / H-6",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "Hydrogenolysis of the C-S bond of the sulfone over Pd/C, leaving an aryl ethyl group.",
+    "name": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M4",
+     "M12",
+     "M24",
+     "M25",
+     "M9",
+     "M19",
+     "M14"
+    ],
+    "smiles": "CCc1ccc2[nH]cc(CC3CCCN3C)c2c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "reference singlet at 0.000 ppm, 12 H; not quantified",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M2"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M41",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.973,
+    "size": "6.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.5557,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.252,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.7653,
+    "size": "62 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.6206,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5527,
+    "size": "31 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.5508,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.4054,
+    "size": "8.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.3397,
+    "size": "0.24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3367,
+    "size": "25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2497,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.1348,
+    "size": "7.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.1311,
+    "size": "7.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.0931,
+    "size": "0.07 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.074,
+    "size": "7.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.0022,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 6.9666,
+    "size": "0.16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 6.8941,
+    "size": "0.04 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.4262,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.4053,
+    "size": "62 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.3827,
+    "size": "5.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 3.2441,
+    "size": "7.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.194,
+    "size": "0.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 3.1689,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.1208,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.0496,
+    "size": "33 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 2.6763,
+    "size": "52 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.6449,
+    "size": "3.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.6447,
+    "size": "27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.4821,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.3534,
+    "size": "72 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.3426,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.8877,
+    "size": "0.01 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "sext",
+    "ppm": 1.7962,
+    "size": "50 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.7067,
+    "size": "0.82 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 ((E)-vinyl sulfone)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.6684,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.5805,
+    "size": "39 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.2511,
+    "size": "1.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "2.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0041,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.957,
+    "size": "6.3 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is the hydrogenated product (the sulfonylethyl indole, as free base) with about one third of the material still the (E)-vinyl sulfone starting material. The hydrogenation was done but is incomplete; the acid was removed in work-up.\nMain compound: Product 1, 1 (the unit; no internal standard was charged, so no absolute yield).\nMinor: Starting material 1, 0.45 to 0.49 mol per mol product (conversion about 67 %). A 5-ethyl indole by-product that has lost the phenylsulfonyl group, about 0.03 mol per mol product (probable).\nWhere the material went: of the indole skeleton seen, about 67 % is product, 31 % starting material and 2 % the ethyl by-product. Acetone, methanesulfonic acid and mesylate are not seen; the amines are free bases (NCH3 at 2.35 and 2.36 ppm).\nDo the integrals add up? Yes within about 10 %. On the scale product H-2 = 1 H: 7.71-7.82 ppm holds 3.7 H (3.4 H expected from product ortho H, starting material ortho H and H-4, the rest NH hump); 7.50-7.60 ppm 6.05 H (5.4 H expected); 3.36-3.45 ppm 4.26 H (4 H); 2.62-2.72 ppm 3.3 H (2.9 H); NCH3 2.33-2.37 ppm 4.7 H (4.4 H); 1.75-1.84 ppm 3.1 H (2.9 H). The 1.58 ppm multiplet (2.3 H) holds 2 H of product and water.\nStill unexplained: a broad foot near 8.04 ppm (about 0.15 % of the 1H area) between the aromatic multiplets and the NH hump is taken as the wing of the NH signals. broad rises at 12.97 ppm and -0.96 ppm at the two edges of the 1H spectrum are taken as baseline roll; if the 12.97 ppm hump is real it is an N-H+ of a small salt fraction (a 1H spectrum after a D2O shake would tell). The ethyl by-product rests on weak signals only; LC-MS (expected [M+H]+ 243) would confirm it. The configuration at the pyrrolidine carbon is not shown by NMR.\nNot assigned: quaternary carbons of the starting material (C-ipso, C-7a, C-5, C-3a, C-3) have no 13C line above 5 times the noise and are placed only by HMBC (140.0, 137.3, 125.2, 127.5, 113.5 ppm). For the ethyl by-product only the ethyl, NCH3, indole-CH2, pyrrolidine H-4 and three aromatic CH are seen; the rest lies under the two main compounds and no 13C line is above the noise.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is the hydrogenated product (the sulfonylethyl indole, as free base) with about one third of the material still the (E)-vinyl sulfone starting material. The hydrogenation was done but is incomplete; the acid was removed in work-up.\nMain compound: Product 1, 1 (the unit; no internal standard was charged, so no absolute yield).\nMinor: Starting material 1, 0.45 to 0.49 mol per mol product (conversion about 67 %). A 5-ethyl indole by-product that has lost the phenylsulfonyl group, about 0.03 mol per mol product (probable).\nWhere the material went: of the indole skeleton seen, about 67 % is product, 31 % starting material and 2 % the ethyl by-product. Acetone, methanesulfonic acid and mesylate are not seen; the amines are free bases (NCH3 at 2.35 and 2.36 ppm).\nDo the integrals add up? Yes within about 10 %. On the scale product H-2 = 1 H: 7.71-7.82 ppm holds 3.7 H (3.4 H expected from product ortho H, starting material ortho H and H-4, the rest NH hump); 7.50-7.60 ppm 6.05 H (5.4 H expected); 3.36-3.45 ppm 4.26 H (4 H); 2.62-2.72 ppm 3.3 H (2.9 H); NCH3 2.33-2.37 ppm 4.7 H (4.4 H); 1.75-1.84 ppm 3.1 H (2.9 H). The 1.58 ppm multiplet (2.3 H) holds 2 H of product and water.\nStill unexplained: a broad foot near 8.04 ppm (about 0.15 % of the 1H area) between the aromatic multiplets and the NH hump is taken as the wing of the NH signals. broad rises at 12.97 ppm and -0.96 ppm at the two edges of the 1H spectrum are taken as baseline roll; if the 12.97 ppm hump is real it is an N-H+ of a small salt fraction (a 1H spectrum after a D2O shake would tell). The ethyl by-product rests on weak signals only; LC-MS (expected [M+H]+ 243) would confirm it. The configuration at the pyrrolidine carbon is not shown by NMR.\nNot assigned: quaternary carbons of the starting material (C-ipso, C-7a, C-5, C-3a, C-3) have no 13C line above 5 times the noise and are placed only by HMBC (140.0, 137.3, 125.2, 127.5, 113.5 ppm). For the ethyl by-product only the ethyl, NCH3, indole-CH2, pyrrolidine H-4 and three aromatic CH are seen; the rest lies under the two main compounds and no 13C line is above the noise."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the ethyl by-product ([M+H]+ 243) against product (383) and starting material (381), and gives an independent conversion."
+    },
+    {
+     "settle_by": "",
+     "text": "1H after a D2O shake: Whether the broad 12.97 ppm rise is an exchangeable N-H+ or baseline roll."
+    },
+    {
+     "settle_by": "",
+     "text": "Chiral HPLC against the (R) reference: The configuration and enantiomeric purity at the pyrrolidine carbon."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Pd/C hydrogenation of the vinyl sulfone (MsOH, acetone/water), crude after work-up, T1; 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS"
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; HSQC 13C axis reads about 0.3 ppm high against the 1D 13C lines; shifts as recorded"
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (sulfonylethyl indole, eletriptan free base)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M11": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M12": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M13": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M14": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M15": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M16": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M17": "Starting material 1 ((E)-vinyl sulfone)",
+   "M18": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M19": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "Starting material 1 ((E)-vinyl sulfone)",
+   "M21": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M22": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M23": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M24": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M25": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M26": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M27": "Starting material 1 ((E)-vinyl sulfone)",
+   "M28": "Starting material 1 ((E)-vinyl sulfone)",
+   "M29": "Starting material 1 ((E)-vinyl sulfone)",
+   "M3": "Tetramethylsilane (TMS)",
+   "M30": "Starting material 1 ((E)-vinyl sulfone)",
+   "M31": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M32": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M33": "Starting material 1 ((E)-vinyl sulfone)",
+   "M34": "Starting material 1 ((E)-vinyl sulfone)",
+   "M35": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M36": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M37": "Starting material 1 ((E)-vinyl sulfone)",
+   "M38": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M39": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M4": "5-Ethyl indole by-product (sulfonyl group lost)",
+   "M40": "Starting material 1 ((E)-vinyl sulfone)",
+   "M41": "artifact",
+   "M5": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M6": "Starting material 1 ((E)-vinyl sulfone)",
+   "M7": "Starting material 1 ((E)-vinyl sulfone)",
+   "M8": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+   "M9": "5-Ethyl indole by-product (sulfonyl group lost)"
+  },
+  "retracted": [],
+  "sample": "Pd/C hydrogenation of the vinyl sulfone (MsOH, acetone/water), crude after work-up, T1; 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS",
+  "sets": [],
+  "summary": "The crude is the hydrogenated product (the sulfonylethyl indole, as free base) with about one third of the material still the (E)-vinyl sulfone starting material. The hydrogenation was done but is incomplete; the acid was removed in work-up.\nMain compound: Product 1, 1 (the unit; no internal standard was charged, so no absolute yield).\nMinor: Starting material 1, 0.45 to 0.49 mol per mol product (conversion about 67 %). A 5-ethyl indole by-product that has lost the phenylsulfonyl group, about 0.03 mol per mol product (probable).\nWhere the material went: of the indole skeleton seen, about 67 % is product, 31 % starting material and 2 % the ethyl by-product. Acetone, methanesulfonic acid and mesylate are not seen; the amines are free bases (NCH3 at 2.35 and 2.36 ppm).\nDo the integrals add up? Yes within about 10 %. On the scale product H-2 = 1 H: 7.71-7.82 ppm holds 3.7 H (3.4 H expected from product ortho H, starting material ortho H and H-4, the rest NH hump); 7.50-7.60 ppm 6.05 H (5.4 H expected); 3.36-3.45 ppm 4.26 H (4 H); 2.62-2.72 ppm 3.3 H (2.9 H); NCH3 2.33-2.37 ppm 4.7 H (4.4 H); 1.75-1.84 ppm 3.1 H (2.9 H). The 1.58 ppm multiplet (2.3 H) holds 2 H of product and water.\nStill unexplained: a broad foot near 8.04 ppm (about 0.15 % of the 1H area) between the aromatic multiplets and the NH hump is taken as the wing of the NH signals. broad rises at 12.97 ppm and -0.96 ppm at the two edges of the 1H spectrum are taken as baseline roll; if the 12.97 ppm hump is real it is an N-H+ of a small salt fraction (a 1H spectrum after a D2O shake would tell). The ethyl by-product rests on weak signals only; LC-MS (expected [M+H]+ 243) would confirm it. The configuration at the pyrrolidine carbon is not shown by NMR.\nNot assigned: quaternary carbons of the starting material (C-ipso, C-7a, C-5, C-3a, C-3) have no 13C line above 5 times the noise and are placed only by HMBC (140.0, 137.3, 125.2, 127.5, 113.5 ppm). For the ethyl by-product only the ethyl, NCH3, indole-CH2, pyrrolidine H-4 and three aromatic CH are seen; the rest lies under the two main compounds and no 13C line is above the noise.",
+  "unexplained": [],
+  "unit": "Product 1 (sulfonylethyl indole, eletriptan free base)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.45 to 0.49",
+    "candidate_id": "dd5595a9-1789-4c32-b967-7711f23c26d8",
+    "name": "Starting material 1 (C22H24N2O2S)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "43dc5227-896b-42d4-a106-7a1d8964ae13",
+    "name": "Conjugate acid of the base (C22H25N2O2S+), trans",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "NCH3 at 2.35 ppm/38.4 ppm and NCH at 3.16 ppm are free-base values and no mesylate CH3 is seen; a small exchanging fraction cannot be bounded",
+    "candidate_id": "bb04670e-46ff-4023-8806-673e8b525787",
+    "name": "Conjugate acid of the base (C22H27N2O2S+), cis",
+    "verdict": "absent"
+   },
+   "C12": {
+    "basis": "NCH3 at 2.35 ppm/38.4 ppm and NCH at 3.16 ppm are free-base values and no mesylate CH3 is seen; a small exchanging fraction cannot be bounded",
+    "candidate_id": "dc0d9862-ef21-44ca-9490-b81ef8bc8db9",
+    "name": "Conjugate acid of the base (C22H27N2O2S+), trans",
+    "verdict": "absent"
+   },
+   "C13": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "284c7df3-e82f-4a02-8298-9feb3d471090",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C14": {
+    "basis": "recorded by the report: certain",
+    "candidate_id": "413c7b69-cf3c-4c5c-9288-0c263199ffd4",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "73c2e5f4-5fec-4fbe-bf49-742c20327cc2",
+    "name": "Product 1 (C22H26N2O2S)",
+    "verdict": "present"
+   },
+   "C25": {
+    "basis": "recorded by the report: certain, 0.03",
+    "candidate_id": "0cdd647b-eb97-4534-8c6e-7055c6ddebae",
+    "name": "5-Ethyl indole by-product (sulfonyl group lost)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "no singlet at 2.17 ppm above the noise; 6 H",
+    "candidate_id": "65d26890-3881-46cb-a68c-75a2fea06252",
+    "name": "Acetone",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "98c50fe7-2584-4a5f-a837-1ae5d09d03e1",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C5": {
+    "basis": "the only singlet near 2.5-2.9 ppm is 2.48 ppm (0.09 H per product H), and its HMBC peak to 56.9 ppm marks it as an NCH3; no singlet at 2.7-3.0 ppm",
+    "candidate_id": "c2285575-185c-4188-9739-4d8777ad5cf3",
+    "name": "Methanesulfonic acid",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "ac058aaa-81bb-495f-aba8-8cd2d1dfa622",
+    "name": "Atomic carbon",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "8a5f4ca3-a6ec-48c1-b280-281047b26201",
+    "name": "Palladium",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "62243a2f-1099-43de-bf1e-c76dc56a8066",
+    "name": "Hydrogen",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "b7687c89-8924-409c-b4fa-33e4380fa6e2",
+    "name": "Conjugate acid of the base (C22H25N2O2S+), cis",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.4220684000000003,
+  "turns": 6,
+  "input_tokens": 14,
+  "output_tokens": 18872,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

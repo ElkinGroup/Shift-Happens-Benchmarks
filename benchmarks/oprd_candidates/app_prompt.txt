@@ -1,0 +1,23 @@
+A chemist is identifying the compounds in a crude reaction mixture from its NMR and LC-MS data. Below are the reaction as drawn, the compounds already listed, and the measured signals. A signal followed by "-> C2" is already assigned to that listed compound; every other signal is unassigned.
+
+Propose compounds that could be present and are not listed yet: side products, intermediates, isomers of the intended product, products of the reagents with each other or with the solvent, products of the work-up. Most likely first, at most {most}.
+The compounds drawn in the scheme contain only these elements: {elements}. A compound that holds any other element is unlikely, because nothing in the flask is known to contain it. Propose one only when a measurement below demands it, such as a mass with that element's isotope pattern or a shift that nothing else explains; then name that measurement in its explains, and say in scheme_differs which starting material or reagent must then differ from the one drawn.
+
+Reply with JSON and nothing else, in exactly this form:
+{"scheme_differs": "", "structures": [{"smiles": "...", "name": "...", "explains": "...", "forms_by": "...", "confirm_by": "..."}]}
+- scheme_differs: leave it empty unless the measured signals fit a different starting material or reagent than the one drawn; then say which, in one sentence (for example "the data fit a different starting material: the aldehyde carries a bromine on its ring").
+- smiles: one neutral molecule as valid SMILES.
+- name: a short name, at most six words.
+- explains: the measured signals or masses below that this compound would account for, as one short phrase (for example "1H 5.82 dd and 13C 128.4; m/z 301.1").
+- forms_by: how it could form in this reaction or its work-up, as one short phrase (for example "hydrolysis of the ester during the aqueous work-up").
+- confirm_by: the one measurement that would confirm it or rule it out, as one short phrase (for example "HSQC cross-peak near 4.3 / 68" or "LC-MS, [M+H]+ 181.1").
+Do not write out your reasoning or any text outside the JSON. If no further compound fits, reply {"scheme_differs": "", "structures": []}.
+
+REACTION
+Starting materials: {reactants}
+Reagents: {reagents}
+Intended products: {products}
+Conditions: not given
+
+LISTED COMPOUNDS
+{listed}

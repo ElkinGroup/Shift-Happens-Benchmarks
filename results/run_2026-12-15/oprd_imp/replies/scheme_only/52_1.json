@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CCOC(=O)c1cn(-c2nc(N)c(F)cc2F)c2cc(N3CC(OC(=O)C(C)C)C3)c(F)cc2c1=O\nReagents: O=C1CCC(=O)N1Cl . O=S(=O)(O)O\nIntended product: CCOC(=O)c1cn(-c2nc(N)c(F)cc2F)c2c(Cl)c(N3CC(OC(=O)C(C)C)C3)c(F)cc2c1=O\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"O=C1CCC(=O)N1\",\"CCOC(=O)c1cn(-c2nc(N)c(F)c(Cl)c2F)c2c(Cl)c(N3CC(OC(=O)C(C)C)C3)c(F)cc2c1=O\",\"CCOC(=O)c1cn(-c2nc(N)c(F)cc2F)c2c(Cl)c(N3CC(O)C3)c(F)cc2c1=O\",\"CCOC(=O)c1cn(-c2nc(N)c(F)cc2F)c2c(Cl)c(NCC(CCl)OC(=O)C(C)C)c(F)cc2c1=O\",\"CC(C)C(=O)OC1CN(c2c(F)cc3c(=O)c(C(=O)O)cn(-c4nc(N)c(F)cc4F)c3c2Cl)C1\",\"CCOC(=O)c1cn(-c2nc(N)c(F)c(Cl)c2F)c2cc(N3CC(OC(=O)C(C)C)C3)c(F)cc2c1=O\",\"CCOC(=O)c1cn(-c2nc(NCl)c(F)cc2F)c2c(Cl)c(N3CC(OC(=O)C(C)C)C3)c(F)cc2c1=O\",\"CCOC(=O)c1cn(-c2nc(N)c(F)cc2F)c2cc(N3CC(OC(=O)C(C)C)C3)c(F)c(Cl)c2c1=O\"]",
+ "input_tokens": 270,
+ "output_tokens": 1463
+}

@@ -1,0 +1,111 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O06-tb",
+ "when": "2026-12-15 10:34:58",
+ "analysis_seconds": 1145.8,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "8 of 10 compounds predicted; 8 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5972 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.247 ppm 13C); phase fine; tallest point 205 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.034 ppm 13C); signs usable; tallest point 836 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 388 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4018 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "40 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C9H7NO2)",
+   "smiles": "O=c1ccc2ccc(O)cc2[nH]1",
+   "word": "Possibly",
+   "amount": 0.5280418809767059,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H14ClNO2)",
+   "smiles": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Dimethylformamide",
+   "smiles": "CN(C)C=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "1-Bromo-4-chlorobutane",
+   "smiles": "ClCCCCBr",
+   "word": "Found",
+   "amount": 0.039429115378203025,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Alcohol from the alkyl halide (C4H9BrO)",
+   "smiles": "OCCCCBr",
+   "word": "Possibly",
+   "amount": 0.6391179519918398,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Alcohol from the alkyl halide (C4H9ClO)",
+   "smiles": "OCCCCCl",
+   "word": "Found",
+   "amount": 0.12445968259917502,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

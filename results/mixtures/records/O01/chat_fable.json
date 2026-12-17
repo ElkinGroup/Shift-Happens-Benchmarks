@@ -1,0 +1,460 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O01",
+ "seconds": 656.1,
+ "dollars": 3.6289,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 27,
+ "tokens_detail": {
+  "input": 58,
+  "output": 60989,
+  "cache_write": 96566,
+  "cache_read": 1116319
+ },
+ "calls": [
+  {
+   "seconds": 654.3,
+   "stop": "end_turn",
+   "tokens": [
+    58,
+    60989,
+    96566,
+    1116319
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.82,
+ "reply": "**Result:** the crude is mainly the desired Boc amide, with four other reaction-derived species; two of them (B and E below) are not in your scheme and are structures I deduced from the data. I processed the raw FIDs myself (1H, 13C, edited HSQC, HMBC, COSY) and quantified from the 1H spectrum (10 s relaxation delay) by line fitting. Amounts are mole ratios with product = 1.00.\n\n| # | Compound | Mol ratio | Mol % of the five | Confidence |\n|---|---|---|---|---|\n| A | Product, Boc-Ser(Me)-NHBn | 1.00 | 59 | certain |\n| B | Isobutyl-carbamate analogue of the product (iBuOCO in place of Boc) | 0.35 | 21 | probable |\n| D | Isobutyl N-benzylcarbamate (urethane from the mixed anhydride) | 0.16 | 9.5 | probable |\n| C | Unreacted Boc-Ser(Me)-OH | 0.135 | 8 | probable |\n| E | Benzyl-urea analogue of the product | 0.04 | 2 | possible |\n\nAlso present: water (1.56 ppm, about 0.17), CHCl3 (7.26 / 77.16) and TMS (0.00). N-methylmorpholine, benzylamine, DCM, isobutanol and isobutyl chloroformate are not detectable.\n\n**How each identification holds up**\n\n- **A (product):** All five 1H signals integrate to the same value within 0.5%. HMBC ties the benzyl CH2 (4.01) and the \u03b1-H (4.23) to the same amide C=O at 170.0, and the \u03b1-H to the Boc C=O at 155.2. The benzyl CH2 at 4.01 is unusually high-field for a benzyl amide, but HSQC (C 44.4) and HMBC confirm it.\n- **B:** One set of signals at 0.35 contains a benzyl amide, an O-methylserine unit and an isobutyl group, but no tert-butyl signal in 1H or 13C. HMBC puts the benzyl CH2 and \u03b1-H on the same amide C=O (about 169.1) and the \u03b1-H on a carbamate C=O (about 156.0). The link from the isobutyl OCH2 to that carbamate carbon is not directly observed, so this is \"probable\". It is chemically odd for this reaction (the Boc group would have to be replaced), so it is worth checking by LC-MS.\n- **D:** Benzyl CH2 (C 45.7) and an isobutyl group in 1:1 ratio; the isobutyl OCH2 shows HMBC to a carbamate C=O at about 156.5.\n- **C:** A second Boc / OMe / CH2 / \u03b1-H set at equal intensity with no benzyl or isobutyl partner. No COOH proton is visible, so the free acid is the most likely reading rather than a proven one.\n- **E:** A weak O-methylserine set (OMe shoulder at 3.230, \u03b1-H triplet at 4.424 with COSY to 3.74) plus two extra 2H N-benzyl singlets, with no Boc or isobutyl. The total aromatic integral is consistent with two extra phenyls. The urea is my best fit to those fragments; no HMBC is detectable at this level.\n\n**Quantification notes**\n\n- B, D and C agree within about 2\u20133% across their independent signals.\n- E is \u00b120%, because all its signals are partly overlapped.\n- 13C shifts marked \"about\" come from the 2D spectra (coarse F1 digitisation), not the 1D 13C, which is too weak for the minor species.\n- NH signals are broad; the minor-component NH assignments are tentative.\n\n```json\n{\n  \"unit\": \"product tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (Boc-D-Ser(Me)-NHBn)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"C(CH3)3 (Boc, 9H, s)\", \"nucleus\": \"1H\", \"shift\": \"1.38\"},\n        {\"atoms\": \"OCH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"3.26\"},\n        {\"atoms\": \"CH2OMe (2H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"3.71\"},\n        {\"atoms\": \"NCH2Ph (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"4.01\"},\n        {\"atoms\": \"alpha-CH (1H, t, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"4.23\"},\n        {\"atoms\": \"carbamate NH (1H, br)\", \"nucleus\": \"1H\", \"shift\": \"4.74\"},\n        {\"atoms\": \"amide NH (1H, br)\", \"nucleus\": \"1H\", \"shift\": \"6.60\"},\n        {\"atoms\": \"aromatic para-H (1H, m)\", \"nucleus\": \"1H\", \"shift\": \"7.20-7.24\"},\n        {\"atoms\": \"aromatic ortho/meta-H (4H, m)\", \"nucleus\": \"1H\", \"shift\": \"7.27-7.30\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.25\"},\n        {\"atoms\": \"NCH2Ph\", \"nucleus\": \"13C\", \"shift\": \"44.44\"},\n        {\"atoms\": \"alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"54.85\"},\n        {\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"58.69\"},\n        {\"atoms\": \"CH2OMe\", \"nucleus\": \"13C\", \"shift\": \"71.42\"},\n        {\"atoms\": \"C(CH3)3 quaternary\", \"nucleus\": \"13C\", \"shift\": \"79.79\"},\n        {\"atoms\": \"aromatic para-CH\", \"nucleus\": \"13C\", \"shift\": \"126.75\"},\n        {\"atoms\": \"aromatic ortho/meta-CH (2 x 2C)\", \"nucleus\": \"13C\", \"shift\": \"127.37, 128.41\"},\n        {\"atoms\": \"aromatic ipso-C\", \"nucleus\": \"13C\", \"shift\": \"138.13\"},\n        {\"atoms\": \"carbamate C=O\", \"nucleus\": \"13C\", \"shift\": \"155.17\"},\n        {\"atoms\": \"amide C=O\", \"nucleus\": \"13C\", \"shift\": \"170.00\"}\n      ]\n    },\n    {\n      \"name\": \"Isobutyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (isobutoxycarbonyl analogue of the product, no Boc)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OCC(C)C)C(=O)NCc1ccccc1\",\n      \"amount\": 0.35,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH(CH3)2 (6H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"0.91\"},\n        {\"atoms\": \"CH(CH3)2 (1H, nonet)\", \"nucleus\": \"1H\", \"shift\": \"1.86\"},\n        {\"atoms\": \"OCH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"3.227\"},\n        {\"atoms\": \"CH2OMe (2H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"3.74\"},\n        {\"atoms\": \"isobutyl OCH2 (2H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"3.88\"},\n        {\"atoms\": \"alpha-CH (1H, t, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"4.35\"},\n        {\"atoms\": \"NCH2Ph (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"4.635\"},\n        {\"atoms\": \"carbamate NH (1H, br)\", \"nucleus\": \"1H\", \"shift\": \"4.71\"},\n        {\"atoms\": \"amide NH (1H, br)\", \"nucleus\": \"1H\", \"shift\": \"6.11\"},\n        {\"atoms\": \"aromatic H (5H, m)\", \"nucleus\": \"1H\", \"shift\": \"7.29-7.36\"},\n        {\"atoms\": \"CH(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"18.85\"},\n        {\"atoms\": \"CH(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"26.99\"},\n        {\"atoms\": \"NCH2Ph\", \"nucleus\": \"13C\", \"shift\": \"44.35\"},\n        {\"atoms\": \"alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"54.94\"},\n        {\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"58.50\"},\n        {\"atoms\": \"CH2OMe\", \"nucleus\": \"13C\", \"shift\": \"about 72.1\"},\n        {\"atoms\": \"isobutyl OCH2\", \"nucleus\": \"13C\", \"shift\": \"72.96\"},\n        {\"atoms\": \"aromatic CH\", \"nucleus\": \"13C\", \"shift\": \"127.15, 127.63, 128.54\"},\n        {\"atoms\": \"aromatic ipso-C (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 137.6\"},\n        {\"atoms\": \"carbamate C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 156.0\"},\n        {\"atoms\": \"amide C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 169.1\"}\n      ]\n    },\n    {\n      \"name\": \"Isobutyl N-benzylcarbamate (urethane by-product)\",\n      \"smiles\": \"CC(C)COC(=O)NCc1ccccc1\",\n      \"amount\": 0.16,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"CH(CH3)2 (6H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"0.91\"},\n        {\"atoms\": \"CH(CH3)2 (1H, nonet)\", \"nucleus\": \"1H\", \"shift\": \"1.97\"},\n        {\"atoms\": \"OCH2 (2H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"3.84\"},\n        {\"atoms\": \"NCH2Ph (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"4.41\"},\n        {\"atoms\": \"NH (1H, br, tentative)\", \"nucleus\": \"1H\", \"shift\": \"about 5.15\"},\n        {\"atoms\": \"aromatic H (5H, m, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"7.2-7.35\"},\n        {\"atoms\": \"CH(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"19.11\"},\n        {\"atoms\": \"CH(CH3)2 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 27.4\"},\n        {\"atoms\": \"NCH2Ph (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 45.7\"},\n        {\"atoms\": \"OCH2 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 72.4\"},\n        {\"atoms\": \"aromatic ipso-C (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 138\"},\n        {\"atoms\": \"carbamate C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 156.5\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: (2R)-2-(tert-butoxycarbonylamino)-3-methoxypropanoic acid (Boc-D-Ser(Me)-OH)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OC(C)(C)C)C(=O)O\",\n      \"amount\": 0.135,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"C(CH3)3 (Boc, 9H, s)\", \"nucleus\": \"1H\", \"shift\": \"1.394\"},\n        {\"atoms\": \"OCH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"3.213\"},\n        {\"atoms\": \"CH2OMe (2H, d, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"3.80\"},\n        {\"atoms\": \"alpha-CH (1H, t, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"4.26\"},\n        {\"atoms\": \"NH (1H, br, tentative)\", \"nucleus\": \"1H\", \"shift\": \"about 5.15\"},\n        {\"atoms\": \"COOH (not observed)\", \"nucleus\": \"1H\", \"shift\": \"not observed\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.33\"},\n        {\"atoms\": \"alpha-CH (from HSQC/HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 54\"},\n        {\"atoms\": \"OCH3 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 58.8\"},\n        {\"atoms\": \"CH2OMe (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 71.4\"},\n        {\"atoms\": \"carbamate C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"about 155.5\"}\n      ]\n    },\n    {\n      \"name\": \"(2R)-N-benzyl-2-(3-benzylureido)-3-methoxypropanamide (benzyl-urea analogue of the product; tentative structure)\",\n      \"smiles\": \"COC[C@@H](NC(=O)NCc1ccccc1)C(=O)NCc1ccccc1\",\n      \"amount\": 0.04,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"OCH3 (3H, s, shoulder)\", \"nucleus\": \"1H\", \"shift\": \"3.230\"},\n        {\"atoms\": \"CH2OMe (2H, d, J = 7 Hz, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"3.74\"},\n        {\"atoms\": \"NCH2Ph (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"4.364\"},\n        {\"atoms\": \"NCH2Ph (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"4.391\"},\n        {\"atoms\": \"alpha-CH (1H, t, J = 7 Hz)\", \"nucleus\": \"1H\", \"shift\": \"4.424\"},\n        {\"atoms\": \"NH (br, tentative)\", \"nucleus\": \"1H\", \"shift\": \"about 4.89\"},\n        {\"atoms\": \"aromatic H (10H, m, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"7.2-7.35\"},\n        {\"atoms\": \"NCH2Ph of the 4.391 signal (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 45.7\"},\n        {\"atoms\": \"OCH3 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 58.6\"},\n        {\"atoms\": \"CH2OMe (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"about 72\"}\n      ]\n    },\n    {\n      \"name\": \"Water (residual, in CDCl3)\",\n      \"smiles\": \"O\",\n      \"amount\": 0.17,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2O (2H, br s)\", \"nucleus\": \"1H\", \"shift\": \"1.56\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate = 1.0",
+  "compounds": [
+   {
+    "name": "Product: tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (Boc-D-Ser(Me)-NHBn)",
+    "smiles": "COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "C(CH3)3 (Boc, 9H, s)",
+      "nucleus": "1H",
+      "shift": "1.38"
+     },
+     {
+      "atoms": "OCH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "3.26"
+     },
+     {
+      "atoms": "CH2OMe (2H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "3.71"
+     },
+     {
+      "atoms": "NCH2Ph (2H, s)",
+      "nucleus": "1H",
+      "shift": "4.01"
+     },
+     {
+      "atoms": "alpha-CH (1H, t, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "4.23"
+     },
+     {
+      "atoms": "carbamate NH (1H, br)",
+      "nucleus": "1H",
+      "shift": "4.74"
+     },
+     {
+      "atoms": "amide NH (1H, br)",
+      "nucleus": "1H",
+      "shift": "6.60"
+     },
+     {
+      "atoms": "aromatic para-H (1H, m)",
+      "nucleus": "1H",
+      "shift": "7.20-7.24"
+     },
+     {
+      "atoms": "aromatic ortho/meta-H (4H, m)",
+      "nucleus": "1H",
+      "shift": "7.27-7.30"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.25"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "nucleus": "13C",
+      "shift": "44.44"
+     },
+     {
+      "atoms": "alpha-CH",
+      "nucleus": "13C",
+      "shift": "54.85"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "58.69"
+     },
+     {
+      "atoms": "CH2OMe",
+      "nucleus": "13C",
+      "shift": "71.42"
+     },
+     {
+      "atoms": "C(CH3)3 quaternary",
+      "nucleus": "13C",
+      "shift": "79.79"
+     },
+     {
+      "atoms": "aromatic para-CH",
+      "nucleus": "13C",
+      "shift": "126.75"
+     },
+     {
+      "atoms": "aromatic ortho/meta-CH (2 x 2C)",
+      "nucleus": "13C",
+      "shift": "127.37, 128.41"
+     },
+     {
+      "atoms": "aromatic ipso-C",
+      "nucleus": "13C",
+      "shift": "138.13"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "nucleus": "13C",
+      "shift": "155.17"
+     },
+     {
+      "atoms": "amide C=O",
+      "nucleus": "13C",
+      "shift": "170.00"
+     }
+    ]
+   },
+   {
+    "name": "Isobutyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (isobutoxycarbonyl analogue of the product, no Boc)",
+    "smiles": "COC[C@@H](NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+    "amount": 0.35,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH(CH3)2 (6H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "0.91"
+     },
+     {
+      "atoms": "CH(CH3)2 (1H, nonet)",
+      "nucleus": "1H",
+      "shift": "1.86"
+     },
+     {
+      "atoms": "OCH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "3.227"
+     },
+     {
+      "atoms": "CH2OMe (2H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "3.74"
+     },
+     {
+      "atoms": "isobutyl OCH2 (2H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "3.88"
+     },
+     {
+      "atoms": "alpha-CH (1H, t, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "4.35"
+     },
+     {
+      "atoms": "NCH2Ph (2H, s)",
+      "nucleus": "1H",
+      "shift": "4.635"
+     },
+     {
+      "atoms": "carbamate NH (1H, br)",
+      "nucleus": "1H",
+      "shift": "4.71"
+     },
+     {
+      "atoms": "amide NH (1H, br)",
+      "nucleus": "1H",
+      "shift": "6.11"
+     },
+     {
+      "atoms": "aromatic H (5H, m)",
+      "nucleus": "1H",
+      "shift": "7.29-7.36"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "nucleus": "13C",
+      "shift": "18.85"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "nucleus": "13C",
+      "shift": "26.99"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "nucleus": "13C",
+      "shift": "44.35"
+     },
+     {
+      "atoms": "alpha-CH",
+      "nucleus": "13C",
+      "shift": "54.94"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "58.50"
+     },
+     {
+      "atoms": "CH2OMe",
+      "nucleus": "13C",
+      "shift": "about 72.1"
+     },
+     {
+      "atoms": "isobutyl OCH2",
+      "nucleus": "13C",
+      "shift": "72.96"
+     },
+     {
+      "atoms": "aromatic CH",
+      "nucleus": "13C",
+      "shift": "127.15, 127.63, 128.54"
+     },
+     {
+      "atoms": "aromatic ipso-C (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 137.6"
+     },
+     {
+      "atoms": "carbamate C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 156.0"
+     },
+     {
+      "atoms": "amide C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 169.1"
+     }
+    ]
+   },
+   {
+    "name": "Isobutyl N-benzylcarbamate (urethane by-product)",
+    "smiles": "CC(C)COC(=O)NCc1ccccc1",
+    "amount": 0.16,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "CH(CH3)2 (6H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "0.91"
+     },
+     {
+      "atoms": "CH(CH3)2 (1H, nonet)",
+      "nucleus": "1H",
+      "shift": "1.97"
+     },
+     {
+      "atoms": "OCH2 (2H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "3.84"
+     },
+     {
+      "atoms": "NCH2Ph (2H, s)",
+      "nucleus": "1H",
+      "shift": "4.41"
+     },
+     {
+      "atoms": "NH (1H, br, tentative)",
+      "nucleus": "1H",
+      "shift": "about 5.15"
+     },
+     {
+      "atoms": "aromatic H (5H, m, overlapped)",
+      "nucleus": "1H",
+      "shift": "7.2-7.35"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "nucleus": "13C",
+      "shift": "19.11"
+     },
+     {
+      "atoms": "CH(CH3)2 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 27.4"
+     },
+     {
+      "atoms": "NCH2Ph (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 45.7"
+     },
+     {
+      "atoms": "OCH2 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 72.4"
+     },
+     {
+      "atoms": "aromatic ipso-C (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 138"
+     },
+     {
+      "atoms": "carbamate C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 156.5"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: (2R)-2-(tert-butoxycarbonylamino)-3-methoxypropanoic acid (Boc-D-Ser(Me)-OH)",
+    "smiles": "COC[C@@H](NC(=O)OC(C)(C)C)C(=O)O",
+    "amount": 0.135,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "C(CH3)3 (Boc, 9H, s)",
+      "nucleus": "1H",
+      "shift": "1.394"
+     },
+     {
+      "atoms": "OCH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "3.213"
+     },
+     {
+      "atoms": "CH2OMe (2H, d, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "3.80"
+     },
+     {
+      "atoms": "alpha-CH (1H, t, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "4.26"
+     },
+     {
+      "atoms": "NH (1H, br, tentative)",
+      "nucleus": "1H",
+      "shift": "about 5.15"
+     },
+     {
+      "atoms": "COOH (not observed)",
+      "nucleus": "1H",
+      "shift": "not observed"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.33"
+     },
+     {
+      "atoms": "alpha-CH (from HSQC/HMBC)",
+      "nucleus": "13C",
+      "shift": "about 54"
+     },
+     {
+      "atoms": "OCH3 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 58.8"
+     },
+     {
+      "atoms": "CH2OMe (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 71.4"
+     },
+     {
+      "atoms": "carbamate C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "about 155.5"
+     }
+    ]
+   },
+   {
+    "name": "(2R)-N-benzyl-2-(3-benzylureido)-3-methoxypropanamide (benzyl-urea analogue of the product; tentative structure)",
+    "smiles": "COC[C@@H](NC(=O)NCc1ccccc1)C(=O)NCc1ccccc1",
+    "amount": 0.04,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "OCH3 (3H, s, shoulder)",
+      "nucleus": "1H",
+      "shift": "3.230"
+     },
+     {
+      "atoms": "CH2OMe (2H, d, J = 7 Hz, overlapped)",
+      "nucleus": "1H",
+      "shift": "3.74"
+     },
+     {
+      "atoms": "NCH2Ph (2H, s)",
+      "nucleus": "1H",
+      "shift": "4.364"
+     },
+     {
+      "atoms": "NCH2Ph (2H, s)",
+      "nucleus": "1H",
+      "shift": "4.391"
+     },
+     {
+      "atoms": "alpha-CH (1H, t, J = 7 Hz)",
+      "nucleus": "1H",
+      "shift": "4.424"
+     },
+     {
+      "atoms": "NH (br, tentative)",
+      "nucleus": "1H",
+      "shift": "about 4.89"
+     },
+     {
+      "atoms": "aromatic H (10H, m, overlapped)",
+      "nucleus": "1H",
+      "shift": "7.2-7.35"
+     },
+     {
+      "atoms": "NCH2Ph of the 4.391 signal (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 45.7"
+     },
+     {
+      "atoms": "OCH3 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 58.6"
+     },
+     {
+      "atoms": "CH2OMe (from HSQC)",
+      "nucleus": "13C",
+      "shift": "about 72"
+     }
+    ]
+   },
+   {
+    "name": "Water (residual, in CDCl3)",
+    "smiles": "O",
+    "amount": 0.17,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O (2H, br s)",
+      "nucleus": "1H",
+      "shift": "1.56"
+     }
+    ]
+   }
+  ]
+ }
+}

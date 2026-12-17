@@ -1,0 +1,8 @@
+name: O23
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CN(C)/C=C/c1occc(=O)c1OCc1ccccc1
+product: O=Cc1occc(=O)c1OCc1ccccc1
+reagent: [Na+].[O-][I+3]([O-])([O-])[O-]
+reagent: O
+reagent: C1CCOC1
+timepoint: crude (reaction): crude

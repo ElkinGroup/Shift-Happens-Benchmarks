@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CC(C)(C)OC(=O)N[C@@H]1CCN(Cc2ccccc2)C1\nReagents: CC(C)(C)[O-].[K+] . COS(=O)(=O)OC . O=C(O)/C=C\\C(=O)O\nIntended product: CN(C(=O)OC(C)(C)C)[C@@H]1CCN(Cc2ccccc2)C1.O=C(O)/C=C\\C(=O)O\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"CN(C(=O)OC(C)(C)C)[C@@H]1CC[N+](C)(Cc2ccccc2)C1.COS(=O)(=O)[O-]\", \"CC(C)(C)OC(=O)N[C@@H]1CC[N+](C)(Cc2ccccc2)C1.COS(=O)(=O)[O-]\", \"CC(C)(C)OC(=O)N[C@@H]1CCN(Cc2ccccc2)C1.O=C(O)/C=C\\\\C(=O)O\", \"CN(C(=O)OC(C)(C)C)[C@@H]1CCN(Cc2ccccc2)C1.O=C(O)/C=C/C(=O)O\", \"COS(=O)(=O)[O-].[K+]\", \"COC(C)(C)C\", \"CO\", \"COC(=O)/C=C\\\\C(=O)O\", \"CN1C(=O)O[C@@H]2CCN(Cc3ccccc3)C2\", \"CN[C@@H]1CCN(Cc2ccccc2)C1\", \"CC(C)(C)O\"]",
+ "input_tokens": 249,
+ "output_tokens": 373
+}

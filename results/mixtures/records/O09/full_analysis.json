@@ -1,0 +1,4306 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O09",
+ "seconds": 2223.4,
+ "dollars": 13.9729,
+ "turns": 51,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 78,
+  "output": 151274,
+  "cache_write": 262558,
+  "cache_read": 5568445
+ },
+ "dollars_second_pass": 9.7909,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 38 turns, ran its own code 36 times and made 2 other data requests in a second pass on what the first pass of 13 turns left open; both took 37 min, about $13.97. Its report is kept.",
+  "error": null,
+  "dollars": 13.9729436,
+  "turns": 51,
+  "seconds": 2221.828696499986,
+  "record_id": "66df85f5-f631-4e73-9b35-7c4e97445dc0",
+  "compounds": 8,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No 1:1:1:1 quartet between 0 and -0.6 ppm in the 1H; only a broad baseline roll near -1 ppm.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Borohydride",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "[BH4-]",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 3.49 in the 1H; the 1.109 singlet the app labelled methanol is a steroid methyl (HSQC carbon 16.6, HMBC to ring carbons).",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "As a carboxylic acid it needs its own H-7 signal: between 3.0 and 4.5 ppm every sharp signal above 0.02 H is assigned, and the CH-OH at 3.684/76.1 first held for it belongs to the 24-alcohol (same amount and line width as the CH2OH at 3.612). The CH2COOH triplets hold 1.27-1.35 acids, which obeticholic acid, the allylic alcohol and one 7-oxo steroid use up. The 24-alcohol itself may still have this ring configuration.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "7-beta-hydroxy epimer of obeticholic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC[C@H]1[C@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Same basis as the 7-beta epimer: no further CH-OH signal above 0.02 H between 3.0 and 4.5 ppm, and no room for a fourth acid in the CH2COOH triplets near 2.44. The 24-alcohol itself may still have this ring configuration.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "6-beta-ethyl epimer of obeticholic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC[C@@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (CHCl3 7.260). 13C 1D as recorded reads 1.13 ppm low (CDCl3 centre at 76.03) and the HMBC carbon axis agrees with it; the HSQC carbon axis reads about 1.4 ppm higher than the 1D (CHCl3 cross-peak at 77.3). Shifts are given as recorded on each spectrum.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Reference of the report (no internal standard was added): H-7 at 3.889 (1 H) set to 1; H3-18 at 0.687 then counts 2.95 H and the ethyl CH3 at 0.994 about 3 H. Any 24-alcohol of obeticholic acid would hide under the same ring signals and is included.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY/ROESY was recorded and the couplings of H-7 are not resolved; the stereodescriptors drawn are those of the scheme, carried over from the starting material, and the 7-alpha hydroxyl is the expected, not a proven, outcome.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.994 t, J 7.0 Hz, 3 H",
+      "shows": "ethyl CH3 (C-6 ethyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "12.88",
+      "shows": "ethyl CH3 (C-6 ethyl)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.993, 14.1",
+      "shows": "ethyl CH3 (C-6 ethyl)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399 m, 2 H",
+      "shows": "ethyl CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "20.12",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 21.5",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577 m, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "44.82",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577, 46.1",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.889 t, J 7.0 Hz, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "71.69",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 73.2",
+      "shows": "H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.742 m, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "41.01",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.742, 42.5",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285 m, 1 H",
+      "shows": "H-9",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "37.58",
+      "shows": "C-9",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 39.2",
+      "shows": "H-9",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.514 m, 2 H",
+      "shows": "H2-11",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "21.20",
+      "shows": "C-11",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.514, 22.8",
+      "shows": "H2-11",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641 m, 2 H",
+      "shows": "H2-12",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "40.80",
+      "shows": "C-12",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641, 42.0",
+      "shows": "H2-12",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.687 s, 3 H",
+      "shows": "H3-18",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "11.96",
+      "shows": "C-18",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.688, 13.3",
+      "shows": "H3-18",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272 m, 1 H",
+      "shows": "H-17",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "56.64",
+      "shows": "C-17",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272, 58.0",
+      "shows": "H-17",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361 m, 1 H",
+      "shows": "H-20",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "36.52",
+      "shows": "C-20",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 37.9",
+      "shows": "H-20",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.910 d, J 7.0 Hz, 3 H",
+      "shows": "H3-21",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "18.04",
+      "shows": "C-21",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.904, 19.5",
+      "shows": "H3-21",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.526 m, 2 H",
+      "shows": "H2-22",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "29.56",
+      "shows": "C-22",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.526, 31.0",
+      "shows": "H2-22",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.441 t, J 7.0 Hz, 2 H",
+      "shows": "H2-23",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "31.49",
+      "shows": "C-23",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.440, 33.0",
+      "shows": "H2-23",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577 m, 2 H",
+      "shows": "H2-16",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "27.74",
+      "shows": "C-16",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577, 29.3",
+      "shows": "H2-16",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.628 m, 2 H",
+      "shows": "H2-15",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "24.55",
+      "shows": "C-15",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.628, 26.0",
+      "shows": "H2-15",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.488 m, 1 H",
+      "shows": "H-14",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "53.04",
+      "shows": "C-14",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.488, 54.3",
+      "shows": "H-14",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.438 m, 2 H",
+      "shows": "H2-1",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "35.57",
+      "shows": "C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.438, 37.1",
+      "shows": "H2-1",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806 m, 2 H",
+      "shows": "H2-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "29.76",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806, 31.4",
+      "shows": "H2-2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.733 t, J 7.0 Hz, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "71.46",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.735, 72.8",
+      "shows": "H-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704 m, 2 H",
+      "shows": "H2-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "34.45",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 35.9",
+      "shows": "H2-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704 m, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "39.74",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 41.2",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.915 s, 3 H",
+      "shows": "H3-19",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "19.43 (no separate HSQC maximum: merged with the C-21 cross-peak at 0.904/19.5; carbon placed by HMBC from H-5 and H2-1)",
+      "shows": "C-19",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "35.32",
+      "shows": "C-10",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "43.40",
+      "shows": "C-13",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "176.47",
+      "shows": "C-24 (COOH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "11.58 br, 1 H (exchangeable, shared with the other acids)",
+      "shows": "COOH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.993, 45.0",
+      "shows": "ethyl CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.993, 20.3",
+      "shows": "ethyl CH3 to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 71.5",
+      "shows": "ethyl CH2 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 44.6",
+      "shows": "ethyl CH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 39.6",
+      "shows": "ethyl CH2 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 12.7",
+      "shows": "ethyl CH2 to ethyl CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 45.0",
+      "shows": "H-7 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 37.4",
+      "shows": "H-7 to C-9",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 40.1",
+      "shows": "H-7 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.735, 39.6",
+      "shows": "H-3 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.735, 29.7",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.735, 35.1",
+      "shows": "H-3 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806, 71.5",
+      "shows": "H2-2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806, 35.1",
+      "shows": "H2-2 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 71.5",
+      "shows": "H2-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 45.0",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       24
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 19.4",
+      "shows": "H-5 to C-19",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       23
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 35.6",
+      "shows": "H2-4 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.425, 19.4",
+      "shows": "H2-1 to C-19",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.425, 29.7",
+      "shows": "H2-1 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       23
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.425, 35.1",
+      "shows": "H2-1 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.438, 37.4",
+      "shows": "H2-1 to C-9",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       4
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 71.5",
+      "shows": "H-9 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 53.1",
+      "shows": "H-9 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 22.1",
+      "shows": "H-9 to C-11",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       23
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 35.1",
+      "shows": "H-9 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.285, 41.0",
+      "shows": "H-9 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.742, 53.1",
+      "shows": "H-8 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       21
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.742, 24.8",
+      "shows": "H-8 to C-15",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.488, 27.9",
+      "shows": "H-14 to C-16",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.488, 11.8",
+      "shows": "H-14 to C-18",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       10
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.501, 43.7",
+      "shows": "H-14 to C-13",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272, 43.2",
+      "shows": "H-17 to C-13",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272, 11.8",
+      "shows": "H-17 to C-18",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272, 27.5",
+      "shows": "H-17 to C-16",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641, 56.7",
+      "shows": "H2-12 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641, 43.2",
+      "shows": "H2-12 to C-13",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641, 21.7",
+      "shows": "H2-12 to C-11",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.641, 12.2",
+      "shows": "H2-12 to C-18",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.628, 53.1",
+      "shows": "H2-15 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.628, 27.9",
+      "shows": "H2-15 to C-16",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       10
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577, 43.2",
+      "shows": "H2-16 to C-13",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577, 36.9",
+      "shows": "H2-16 to C-20",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.577, 24.3",
+      "shows": "H2-16 to C-15",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 56.7",
+      "shows": "H-20 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 29.3",
+      "shows": "H-20 to C-22",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 18.1",
+      "shows": "H-20 to C-21",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 32.0",
+      "shows": "H-20 to C-23",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.526, 176.7",
+      "shows": "H2-22 to C-24",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.526, 56.7",
+      "shows": "H2-22 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.526, 31.5",
+      "shows": "H2-22 to C-23",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.440, 176.7",
+      "shows": "H2-23 to C-24",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.440, 36.5",
+      "shows": "H2-23 to C-20",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.440, 29.7",
+      "shows": "H2-23 to C-22",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.514, 40.5",
+      "shows": "H2-11 to C-12",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       23
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.514, 35.6",
+      "shows": "H2-11 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       30
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.917, 39.6",
+      "shows": "H3-19 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.917, 35.1",
+      "shows": "H3-19 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.904, 56.2",
+      "shows": "H3-21 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.904, 36.9",
+      "shows": "H3-21 to C-20",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.904, 29.7",
+      "shows": "H3-21 to C-22",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       22
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.688, 53.1",
+      "shows": "H3-18 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 1.742",
+      "shows": "H-7/H-8",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.888, 1.564",
+      "shows": "H-7/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       26,
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806, 3.723",
+      "shows": "H2-2/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       29,
+       27
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.704, 3.723",
+      "shows": "H2-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.806, 1.438",
+      "shows": "H2-2/H2-1",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.742, 1.285",
+      "shows": "H-8/H-9",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.399, 0.980",
+      "shows": "ethyl CH2/CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.361, 0.904",
+      "shows": "H-20/H3-21",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.440, 1.539",
+      "shows": "H2-23/H2-22",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       20
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.272, 1.590",
+      "shows": "H-17/H2-16",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       28
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.23 br, 2.85 br and 2.96 br (exchangeable OH of the steroids, not told apart)",
+      "shows": "3-OH / 7-OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.446 t, 2 H (second triplet inside the CH2COOH signal, shared with the minor acids)",
+      "shows": "H2-23",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       28
+      ],
+      "atoms_in": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.895-1.948 br (exchangeable OH hump at 1.916, not told apart)",
+      "shows": "3-OH / 7-OH",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Obeticholic acid",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M42",
+     "M37",
+     "M26",
+     "M27",
+     "M28",
+     "M21",
+     "M20",
+     "M19",
+     "M17",
+     "M16",
+     "M15",
+     "M14",
+     "M13",
+     "M11",
+     "M10",
+     "M9",
+     "M8",
+     "M6",
+     "M5",
+     "M4",
+     "M39",
+     "M40",
+     "M41",
+     "M24",
+     "M33",
+     "M34",
+     "M48"
+    ],
+    "smiles": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "0.25 to 0.33",
+    "amount_basis": "=CH quartet at 5.684 (1 H, 0.32), H-7 doublet at 4.224 (1 H, 0.29-0.31), H2-4 triplet at 2.083 (2 H, 0.25-0.29), methyl singlets 0.711 and 0.845 (3 H each, 0.20-0.25), all against H-7 of obeticholic acid.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Neither the E/Z geometry of the ethylidene nor the configuration at C-7 is shown by these spectra (no NOE data); both are left undrawn.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.684 q, J 6.5 Hz, 1 H",
+      "shows": "=CH (ethylidene)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "122.97",
+      "shows": "C of =CH (ethylidene)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 124.5",
+      "shows": "=CH (ethylidene)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.691 d, J 6.5 Hz, 3 H",
+      "shows": "=CH-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "12.96",
+      "shows": "C of =CH-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.691, 14.6",
+      "shows": "=CH-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.224 d, J 7.0 Hz, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "79.61",
+      "shows": "C of H-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.230, 81.0",
+      "shows": "H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.710 t, J 7.0 Hz, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "40.59",
+      "shows": "C of H-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 42.0",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.083 t, J 7.0 Hz, 2 H",
+      "shows": "H2-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "34.78",
+      "shows": "C of H2-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.085, 36.3",
+      "shows": "H2-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.856 m, 2 H",
+      "shows": "H2-1",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "34.38",
+      "shows": "C of H2-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.856, 35.9",
+      "shows": "H2-1",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.845 s, 3 H",
+      "shows": "H3-19",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "14.24",
+      "shows": "C of H3-19",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.841, 15.8",
+      "shows": "H3-19",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "55.36",
+      "shows": "C of H-17",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.209, 56.8",
+      "shows": "H-17",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.552 m, 1 H",
+      "shows": "H-14",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "51.85",
+      "shows": "C of H-14",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.552, 53.5",
+      "shows": "H-14",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.793 m, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "41.72",
+      "shows": "C of H-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.793, 42.9",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.711 s, 3 H",
+      "shows": "H3-18",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "12.25",
+      "shows": "C-18",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "141.2 (from HMBC; no line picked in the 1D 13C)",
+      "shows": "C-6 (quaternary =C)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "69.86",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.76 m, 1 H (under the H-3 multiplets of the other steroids)",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "37.15",
+      "shows": "C-10",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "42.66",
+      "shows": "C-13",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "30.26",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "21.71",
+      "shows": "C-11",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "35.96",
+      "shows": "C-20",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "17.83",
+      "shows": "C-21",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.879 d, J 7.0 Hz, 3 H",
+      "shows": "H3-21",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.44 t, 2 H (inside the common CH2COOH triplet)",
+      "shows": "H2-23",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "176.47",
+      "shows": "C-24 (COOH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.761, 71.2",
+      "shows": "H-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 141.2",
+      "shows": "=CH to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 79.6",
+      "shows": "=CH to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 41.0",
+      "shows": "=CH to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 13.1",
+      "shows": "=CH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.230, 141.2",
+      "shows": "H-7 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.230, 122.7",
+      "shows": "H-7 to =CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.230, 40.5",
+      "shows": "H-7 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       22
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.218, 51.8",
+      "shows": "H-7 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 141.2",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 123.2",
+      "shows": "H-5 to =CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 79.6",
+      "shows": "H-5 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 69.7",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       23
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 37.4",
+      "shows": "H-5 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       29
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 34.7",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.085, 141.2",
+      "shows": "H2-4 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.085, 69.7",
+      "shows": "H2-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       23
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.085, 36.9",
+      "shows": "H2-4 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       26
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.085, 30.2",
+      "shows": "H2-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.691, 141.2",
+      "shows": "CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.691, 123.2",
+      "shows": "CH3 to =CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.856, 40.5",
+      "shows": "H2-1 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.856, 14.0",
+      "shows": "H2-1 to C-19",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.856, 30.2",
+      "shows": "H2-1 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       30
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.841, 40.5",
+      "shows": "H3-19 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.841, 34.7",
+      "shows": "H3-19 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.714, 55.3",
+      "shows": "H3-18 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.714, 42.8",
+      "shows": "H3-18 to C-13",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.209, 36.0",
+      "shows": "H-17 to C-20",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.209, 18.1",
+      "shows": "H-17 to C-21",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       4
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.552, 79.6",
+      "shows": "H-14 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.793, 21.7",
+      "shows": "H-8 to C-11",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       22
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.793, 52.2",
+      "shows": "H-8 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.879, 55.3",
+      "shows": "H3-21 to C-17",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "5.678, 1.691",
+      "shows": "=CH/CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "4.218, 1.793",
+      "shows": "H-7/H-8",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       30,
+       29
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.707, 2.072",
+      "shows": "H-5/H2-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "12.28 br and 12.98 br (exchangeable acid hydrogens of the minor acids, not told apart)",
+      "shows": "COOH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.152-1.244 m, 1 H (lines at 1.21 and 1.20)",
+      "shows": "H-17",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "71.2",
+      "shows": "C-3 (on the HSQC carbon axis, which reads 1.3 ppm above the 1D)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.761 t, J 7.0 Hz, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M45",
+     "M44",
+     "M43",
+     "M18",
+     "M23",
+     "M31",
+     "M49",
+     "M21",
+     "M5",
+     "M4",
+     "M37",
+     "M27",
+     "M50"
+    ],
+    "smiles": "CC=C1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "0.14",
+    "amount_basis": "=CH quartet at 6.959 (1 H, 0.135-0.146), H-5 at 2.768 and H-8 at 2.614 (1 H each, 0.13-0.14 by line fit), H3-18 at 0.624 (3 H, 0.13), CH3 doublet at 1.882 (3 H, 0.13-0.17).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "The E/Z geometry of the ethylidene is not shown by these spectra and is left undrawn.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.959 q, J 6.5 Hz, 1 H",
+      "shows": "=CH (ethylidene)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "131.87",
+      "shows": "C of =CH (ethylidene)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.960, 133.5",
+      "shows": "=CH (ethylidene)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.882 d, J 6.5 Hz, 3 H",
+      "shows": "=CH-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "13.87",
+      "shows": "C of =CH-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.882, 15.4",
+      "shows": "=CH-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.768 t, J 7.0 Hz, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "44.07",
+      "shows": "C of H-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.771, 45.3",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.614 t, J 7.0 Hz, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "48.05",
+      "shows": "C of H-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.618, 49.4",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.003 t, J 7.0 Hz, 2 H",
+      "shows": "H2-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "35.02",
+      "shows": "C of H2-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.996, 36.3",
+      "shows": "H2-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.794 t, J 7.0 Hz, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "67.54",
+      "shows": "C of H-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.799, 69.1",
+      "shows": "H-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.624 s, 3 H",
+      "shows": "H3-18",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "11.64",
+      "shows": "C of H3-18",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.625, 13.3",
+      "shows": "H3-18",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.942 s, 3 H",
+      "shows": "H3-19",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "204.5 (from HMBC; no line picked in the 1D 13C)",
+      "shows": "C-7 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "141.2 (from HMBC; no line picked in the 1D 13C)",
+      "shows": "C-6 (quaternary =C)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.44 t, 2 H (inside the common CH2COOH triplet)",
+      "shows": "H2-23",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "176.47",
+      "shows": "C-24 (COOH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.942, 15.4",
+      "shows": "H3-19",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.960, 204.5",
+      "shows": "=CH to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.960, 141.2",
+      "shows": "=CH to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.960, 14.0",
+      "shows": "=CH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       2
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.771, 131.7",
+      "shows": "H-5 to =CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       27
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.771, 67.5",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.618, 204.5",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.618, 141.2",
+      "shows": "H-8 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.882, 141.2",
+      "shows": "CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.882, 131.7",
+      "shows": "CH3 to =CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       27
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.009, 67.5",
+      "shows": "H2-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       30
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.009, 44.1",
+      "shows": "H2-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       3
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.996, 141.2",
+      "shows": "H2-4 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       7
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.942, 48.2",
+      "shows": "H3-19 to C-9",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "6.960, 1.895",
+      "shows": "=CH/CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       30,
+       29
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "2.771, 1.996",
+      "shows": "H-5/H2-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       27,
+       29
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.786, 2.021",
+      "shows": "H-3/H2-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.102 q, J 7.0 Hz, 1 H (lines 1.082, 1.095, 1.123; the fourth under the 1.109 singlet)",
+      "shows": "H-17",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "54.73",
+      "shows": "C-17",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.107, 56.0",
+      "shows": "H-17",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.625, 54.5",
+      "shows": "H3-18 to C-17",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "",
+    "name": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M46",
+     "M32",
+     "M29",
+     "M22",
+     "M38",
+     "M3",
+     "M21",
+     "M5",
+     "M27"
+    ],
+    "smiles": "CC=C1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "0.12 to 0.13",
+    "amount_basis": "CH2OH triplet at 3.612 (2 H, 0.125), ethyl CH3 triplet at 1.044 (3 H, 0.126), H3-19 singlet at 0.875 (3 H, 0.126), H-17 quartet at 1.153 (1 H, 0.124), all by line fit against H-7 of obeticholic acid at 3.889; H-7 at 3.684 (1 H) reads 0.09-0.14 on a broad hump.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "C-6 and C-7 are left undrawn: H-7 (3.684) and C-7 (74.5) differ from obeticholic acid (3.889, 71.7) by more than a change at C-24 should cause, so the ring may be a C-6 or C-7 epimer; no NOE data and no usable couplings (all multiplets read 7.0 Hz).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.684 t, J 7.0 Hz, 1 H",
+      "shows": "H-7 (CH-OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "74.45",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 76.1",
+      "shows": "H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.612 t, J 7.0 Hz, 2 H",
+      "shows": "H2-24 (CH2OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "61.64",
+      "shows": "C-24 (CH2OH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.608, 63.0",
+      "shows": "H2-24",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.044 t, J 7.0 Hz, 3 H",
+      "shows": "ethyl CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "11.83 (or 11.69; the other line is C-18)",
+      "shows": "ethyl CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.044, 13.3",
+      "shows": "ethyl CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.47 m, 2 H",
+      "shows": "ethyl CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "19.98",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.153 q, J 7.0 Hz, 1 H (lines 1.133, 1.146, 1.160, 1.174)",
+      "shows": "H-17",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "55.08",
+      "shows": "C-17",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.158, 56.4",
+      "shows": "H-17",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.875 s, 3 H",
+      "shows": "H3-19",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "0.694 s, 3 H (on the flank of the obeticholic acid singlet)",
+      "shows": "H3-18",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "11.69 (or 11.83; the other line is the ethyl CH3)",
+      "shows": "C-18",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.349 m, 2 H (under H-20 of obeticholic acid)",
+      "shows": "H2-22",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "31.93 (weak line, 3.7 times the noise)",
+      "shows": "C-22",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.349, 33.4",
+      "shows": "H2-22",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.54 m, 2 H (from the COSY; under the obeticholic acid multiplets)",
+      "shows": "H2-23",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.51-1.54 m, 1 H (from the COSY and HMBC; under the obeticholic acid multiplets)",
+      "shows": "H-8 or H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 53.6",
+      "shows": "H-7 to C-14",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 44.6",
+      "shows": "H-7 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 41.0",
+      "shows": "H-7 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       29
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 39.2",
+      "shows": "H-7 to C-5 (or C-9)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 19.9",
+      "shows": "H-7 to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.476, 74.2",
+      "shows": "ethyl CH2 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.539, 74.7",
+      "shows": "H-8 (or H-6) to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.608, 29.7",
+      "shows": "H2-24 to C-23",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.349, 61.6",
+      "shows": "H2-22 to C-24",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.146, 12.2",
+      "shows": "H-17 to C-18",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.608, 1.539",
+      "shows": "H2-24/H2-23",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "3.685, 1.514",
+      "shows": "H-7/H-8 (or H-6)",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "1.044, 1.463",
+      "shows": "ethyl CH3/CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "44.6 (from HMBC, H-7 and ethyl CH3; its 1D line is not told from 44.07 and 45.08)",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+      "observed": "29.74 (from HMBC; among the lines 29.61-29.76)",
+      "shows": "C-23",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "6-Ethyl-5beta-cholane-3alpha,7,24-triol (24-alcohol, C26H46O3)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M36",
+     "M12",
+     "M37",
+     "M6",
+     "M5",
+     "M4",
+     "M9"
+    ],
+    "smiles": "CCC1C(O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "0.005",
+    "amount_basis": "Singlet at 0.000 (12 H): 0.06 H against H-7 of obeticholic acid at the line itself (the wider integral stands on a hump).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "possible",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acid reduction to alcohol (C26H44O3)",
+    "reason": "One of Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid, which no signal tells apart: only their sum is measured.",
+    "role": "side product",
+    "set": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "set_amount": "0.12 to 0.15",
+    "set_confidence": "certain",
+    "signals": [],
+    "smiles": "CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "possible",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Starting material 1 (C26H42O4)",
+    "reason": "One of Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid, which no signal tells apart: only their sum is measured.",
+    "role": "starting material left",
+    "set": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "set_amount": "0.12 to 0.15",
+    "set_confidence": "certain",
+    "signals": [],
+    "smiles": "CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M50",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.9831,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M49",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.2826,
+    "size": "1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M48",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 11.5829,
+    "size": "3.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M47",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2599,
+    "size": "0.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M46",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 6.9586,
+    "size": "0.67 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M45",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 5.6835,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M44",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.2241,
+    "size": "1.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.211,
+    "size": "0.08 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.8893,
+    "size": "4.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.886,
+    "size": "0.07 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 3.8629,
+    "size": "0.25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.8215,
+    "size": "0.01 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.7935,
+    "size": "0.43 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.7275,
+    "size": "7.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethyl-5beta-cholane-3alpha,7,24-triol (24-alcohol, C26H46O3)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.6117,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.5459,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.9625,
+    "size": "0.78 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.8506,
+    "size": "0.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.7679,
+    "size": "0.06 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.7094,
+    "size": "1.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.6792,
+    "size": "0.01 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.6144,
+    "size": "0.01 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.4692,
+    "size": "0.06 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.4456,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.4415,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.408,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.2307,
+    "size": "2.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.0832,
+    "size": "2.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.0028,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.8158,
+    "size": "32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.7364,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.7024,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.6881,
+    "size": "7.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.6495,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.6053,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.5228,
+    "size": "0.32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.518,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.4947,
+    "size": "4.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethyl-5beta-cholane-3alpha,7,24-triol (24-alcohol, C26H46O3)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.4738,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.431,
+    "size": "7.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.3989,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.3599,
+    "size": "8.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.2782,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.1088,
+    "size": "2.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "dt",
+    "ppm": 1.0189,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 0.8989,
+    "size": "53 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Obeticholic acid",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 0.6949,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 0.6242,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "0.77 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.983,
+    "size": "4.7 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly obeticholic acid, so the 7-ketone reduction worked, but about 40 % of the steroid is something else: five steroids are present, and two of them end in CH2OH instead of COOH.\nMain compound: obeticholic acid, set to 1 (no internal standard; every amount is mol per mol of obeticholic acid, read on its H-7 triplet at 3.889).\nMinor: the 6-ethylidene allylic alcohol 0.25-0.33; the 6-ethylidene enone 0.14; a saturated 6-ethyl-7-ketone 0.12-0.15 (the starting acid or its 24-alcohol, not told apart); a 6-ethyl-3,7,24-triol 0.12-0.13.\nDecided in this second pass: the minor 7-hydroxy ring (H-7 3.684, C-7 74.5, ethyl CH3 1.044) is not a carboxylic acid epimer of obeticholic acid. It carries the CH2OH at 3.612: same amount (0.125) and the same line width (1.51-1.54 Hz, found on no other steroid here), and a side-chain CH2 at 1.349 links the CH2OH carbon to a C-17 at 54.7. It is recorded as the 24-alcohol with C-6 and C-7 undrawn. The 7-beta and 6-beta-ethyl acid epimers are now recorded absent. The methyl singlets 0.730 and 0.694 are H3-18 of the saturated ketone and of the triol.\nNot decided: which steroid carries the second CH2OH (3.546, 0.127). Its lines are narrow (1.10 Hz), like those of the saturated ketone and the enone only, and both are at 0.12-0.14. If it is on the saturated ketone, that compound is the 24-alcohol C26H44O3 and no starting acid is left. If it is on the enone, the saturated ketone is unreacted starting acid (about 0.13) and the enone entry should read 24-alcohol, not acid. The enone is kept as the acid, as the first pass wrote it.\nWhere the material went: the 7-ketone is mostly reduced (0.12-0.15 of saturated ketone ring left against 1 of product). The enone and the allylic alcohol were not charged: the enone is an impurity of the starting material and the allylic alcohol is its borohydride product. No loading was given, so no yield can be stated.\nDo the integrals add up? The five H3-18 singlets (0.624, 0.687, 0.694, 0.711, 0.730) sum to 1.5-1.6 steroids per obeticholic acid and the separate ring signals to 1.6-1.7. The CH2COOH triplets near 2.44 hold 2.5-2.7 H (1.27-1.35 acids; the baseline is distorted there) and the two CH2OH triplets 0.5 H (0.25 alcohols): 1.5-1.6 side chains. So three steroids are acids and two are alcohols, and no further hidden steroid is needed.\nStill unexplained: the carrier of the CH2OH at 3.546 (LC-MS: 404 for the ketone alcohol, 402 for an enone alcohol). The configuration at C-6 and C-7 of the triol, at C-7 of the product and of the allylic alcohol, and E/Z of both ethylidenes (NOESY or ROESY). Why CH2OH ends are there at all: borohydride in water should not reduce a carboxylate, so check the starting material lot. The broad lines at 2.23, 2.85, 2.96 (OH) and 11.6, 12.3, 13.0 (COOH) are exchangeable and not divided among the compounds; the roll near -1 ppm is baseline.\nNot assigned: obeticholic acid is assigned in full except that C-19 has no HSQC maximum of its own. For the allylic alcohol, the enone, the saturated ketone and the triol only the positions around the functional groups, the methyls and H-17 are assigned; their other ring CH and CH2 lie under the product's multiplets at 1.2-1.8 ppm (six such HSQC cross-peaks are listed as unplaced). For the triol, H3-21, C-19, C-21 and rings A, C and D are not assigned for the same reason, and its ethyl CH2 has no separate HSQC maximum (it merges at 1.47/21.9).",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly obeticholic acid, so the 7-ketone reduction worked, but about 40 % of the steroid is something else: five steroids are present, and two of them end in CH2OH instead of COOH.\nMain compound: obeticholic acid, set to 1 (no internal standard; every amount is mol per mol of obeticholic acid, read on its H-7 triplet at 3.889).\nMinor: the 6-ethylidene allylic alcohol 0.25-0.33; the 6-ethylidene enone 0.14; a saturated 6-ethyl-7-ketone 0.12-0.15 (the starting acid or its 24-alcohol, not told apart); a 6-ethyl-3,7,24-triol 0.12-0.13.\nDecided in this second pass: the minor 7-hydroxy ring (H-7 3.684, C-7 74.5, ethyl CH3 1.044) is not a carboxylic acid epimer of obeticholic acid. It carries the CH2OH at 3.612: same amount (0.125) and the same line width (1.51-1.54 Hz, found on no other steroid here), and a side-chain CH2 at 1.349 links the CH2OH carbon to a C-17 at 54.7. It is recorded as the 24-alcohol with C-6 and C-7 undrawn. The 7-beta and 6-beta-ethyl acid epimers are now recorded absent. The methyl singlets 0.730 and 0.694 are H3-18 of the saturated ketone and of the triol.\nNot decided: which steroid carries the second CH2OH (3.546, 0.127). Its lines are narrow (1.10 Hz), like those of the saturated ketone and the enone only, and both are at 0.12-0.14. If it is on the saturated ketone, that compound is the 24-alcohol C26H44O3 and no starting acid is left. If it is on the enone, the saturated ketone is unreacted starting acid (about 0.13) and the enone entry should read 24-alcohol, not acid. The enone is kept as the acid, as the first pass wrote it.\nWhere the material went: the 7-ketone is mostly reduced (0.12-0.15 of saturated ketone ring left against 1 of product). The enone and the allylic alcohol were not charged: the enone is an impurity of the starting material and the allylic alcohol is its borohydride product. No loading was given, so no yield can be stated.\nDo the integrals add up? The five H3-18 singlets (0.624, 0.687, 0.694, 0.711, 0.730) sum to 1.5-1.6 steroids per obeticholic acid and the separate ring signals to 1.6-1.7. The CH2COOH triplets near 2.44 hold 2.5-2.7 H (1.27-1.35 acids; the baseline is distorted there) and the two CH2OH triplets 0.5 H (0.25 alcohols): 1.5-1.6 side chains. So three steroids are acids and two are alcohols, and no further hidden steroid is needed.\nStill unexplained: the carrier of the CH2OH at 3.546 (LC-MS: 404 for the ketone alcohol, 402 for an enone alcohol). The configuration at C-6 and C-7 of the triol, at C-7 of the product and of the allylic alcohol, and E/Z of both ethylidenes (NOESY or ROESY). Why CH2OH ends are there at all: borohydride in water should not reduce a carboxylate, so check the starting material lot. The broad lines at 2.23, 2.85, 2.96 (OH) and 11.6, 12.3, 13.0 (COOH) are exchangeable and not divided among the compounds; the roll near -1 ppm is baseline.\nNot assigned: obeticholic acid is assigned in full except that C-19 has no HSQC maximum of its own. For the allylic alcohol, the enone, the saturated ketone and the triol only the positions around the functional groups, the methyls and H-17 are assigned; their other ring CH and CH2 lie under the product's multiplets at 1.2-1.8 ppm (six such HSQC cross-peaks are listed as unplaced). For the triol, H3-21, C-19, C-21 and rings A, C and D are not assigned for the same reason, and its ethyl CH2 has no separate HSQC maximum (it merges at 1.47/21.9)."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI negative and positive): Which 7-oxo steroid carries the CH2OH at 3.546: mass 404 means the saturated ketone is the 24-alcohol and no starting acid is left; mass 402 means the enone is the alcohol and the ketone is starting acid. It also confirms the triol (406) and counts the steroids."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY (after chromatography if needed): The configuration at C-6 and C-7 of the triol and at C-7 of the product and the allylic alcohol, and E/Z of the ethylidene compounds."
+    },
+    {
+     "settle_by": "",
+     "text": "1H with an internal standard and known loading; spike with authentic starting material; 1H of the starting material lot: Absolute yield, whether the 2.693 / 1.109 signals are the starting acid itself, and whether the CH2OH and ethylidene impurities came in with the starting material."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the NaBH4/NaOH/water reduction of 6-ethyl-7-keto-lithocholic acid (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (CHCl3 7.260). 13C 1D as recorded reads 1.13 ppm low (CDCl3 centre at 76.03) and the HMBC carbon axis agrees with it; the HSQC carbon axis reads about 1.4 ppm higher than the 1D (CHCl3 cross-peak at 77.3). Shifts are given as recorded on each spectrum."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Obeticholic acid."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "Obeticholic acid",
+   "M11": "Obeticholic acid",
+   "M12": "6-Ethyl-5beta-cholane-3alpha,7,24-triol (24-alcohol, C26H46O3)",
+   "M13": "Obeticholic acid",
+   "M14": "Obeticholic acid",
+   "M15": "Obeticholic acid",
+   "M16": "Obeticholic acid",
+   "M17": "Obeticholic acid",
+   "M18": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M19": "Obeticholic acid",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "Obeticholic acid",
+   "M21": "Obeticholic acid",
+   "M22": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M23": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M24": "Obeticholic acid",
+   "M25": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+   "M26": "Obeticholic acid",
+   "M27": "Obeticholic acid",
+   "M28": "Obeticholic acid",
+   "M29": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M3": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M30": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+   "M31": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M32": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M33": "Obeticholic acid",
+   "M34": "Obeticholic acid",
+   "M35": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+   "M36": "6-Ethyl-5beta-cholane-3alpha,7,24-triol (24-alcohol, C26H46O3)",
+   "M37": "Obeticholic acid",
+   "M38": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M39": "Obeticholic acid",
+   "M4": "Obeticholic acid",
+   "M40": "Obeticholic acid",
+   "M41": "Obeticholic acid",
+   "M42": "Obeticholic acid",
+   "M43": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M44": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M45": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M46": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+   "M47": "solvent",
+   "M48": "Obeticholic acid",
+   "M49": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M5": "Obeticholic acid",
+   "M50": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+   "M6": "Obeticholic acid",
+   "M7": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+   "M8": "Obeticholic acid",
+   "M9": "Obeticholic acid"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the NaBH4/NaOH/water reduction of 6-ethyl-7-keto-lithocholic acid (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [
+   {
+    "amount": "0.12 to 0.15",
+    "amount_basis": "One saturated 7-ketone ring: H3-19 singlet at 1.109 (3 H, 0.125-0.14), H3-18 singlet at 0.730 (3 H, 0.12), H-8 triplet at 2.693 (1 H, 0.14-0.17, overlapped), by line fit against H-7 of obeticholic acid. The CH2OH triplet at 3.546 (2 H, 0.127) has the narrow lines (1.10 Hz) of the two 7-oxo steroids only, so it sits either on this ring (then this is the 24-alcohol and no starting acid is left) or on the enone (then this is unreacted starting acid and the enone is a 24-alcohol). The two 7-oxo steroids have the same amount and line width, and no HMBC or COSY peak ties the CH2OH to one ring.",
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "evidence": [
+     {
+      "observed": "2.693 t, J 7.0 Hz, 1 H",
+      "shows": "H-8 (alpha to C=O)",
+      "technique": "1H"
+     },
+     {
+      "observed": "49.66",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "observed": "2.694, 51.1",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "2.422 q, J 7.0 Hz, 1 H (lines 2.401 and 2.415 free, the others under the CH2COOH triplets)",
+      "shows": "H-6 (alpha to C=O)",
+      "technique": "1H"
+     },
+     {
+      "observed": "53.46 (or 53.85)",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "observed": "2.415, 55.2",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "213.9 (from HMBC; no line picked in the 1D 13C)",
+      "shows": "C-7 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "observed": "1.109 s, 3 H",
+      "shows": "H3-19",
+      "technique": "1H"
+     },
+     {
+      "observed": "1.107, 16.6",
+      "shows": "H3-19",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "0.730 s, 3 H",
+      "shows": "H3-18",
+      "technique": "1H"
+     },
+     {
+      "observed": "0.924 t, J 7.0 Hz, 3 H (lines 0.910, 0.924, 0.938)",
+      "shows": "ethyl CH3",
+      "technique": "1H"
+     },
+     {
+      "observed": "11.45",
+      "shows": "ethyl CH3",
+      "technique": "13C"
+     },
+     {
+      "observed": "0.930, 12.9",
+      "shows": "ethyl CH3",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "21.29",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "observed": "1.653, 23.2",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "1.349, 57.6",
+      "shows": "H-17",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "56.0",
+      "shows": "C-17",
+      "technique": "13C"
+     },
+     {
+      "observed": "2.415, 213.9",
+      "shows": "H-6 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "2.428, 49.5",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "2.428, 21.2",
+      "shows": "H-6 to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "2.428, 11.3",
+      "shows": "H-6 to ethyl CH3",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "0.930, 21.2",
+      "shows": "ethyl CH3 to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "2.694, 53.6",
+      "shows": "H-8 to C-6 (or C-14)",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "1.107, 35.6",
+      "shows": "H3-19 to C-10",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "1.107, 47.7",
+      "shows": "H3-19 to C-5 (or C-9)",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "3.546 t, J 7.0 Hz, 2 H",
+      "shows": "CH2OH, if this ring is the 24-alcohol (otherwise on the enone)",
+      "technique": "1H"
+     },
+     {
+      "observed": "61.82",
+      "shows": "CH2OH carbon (same condition)",
+      "technique": "13C"
+     },
+     {
+      "observed": "3.545, 63.4",
+      "shows": "CH2OH (same condition)",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "3.545, 29.3",
+      "shows": "CH2OH to C-23 (same condition)",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "3.545, 1.564",
+      "shows": "CH2OH/H2-23 (same condition)",
+      "technique": "COSY"
+     },
+     {
+      "observed": "16.6",
+      "shows": "C-19 (on the HSQC carbon axis; no 1D line picked)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "Unreacted starting material, or its 24-alcohol (present in the starting material, or formed from it) that escaped reduction at C-7.",
+    "members": [
+     "Acid reduction to alcohol (C26H44O3)",
+     "Starting material 1 (C26H42O4)"
+    ],
+    "name": "Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "signals": [
+     "M7",
+     "M25",
+     "M30",
+     "M35",
+     "M4",
+     "M5"
+    ],
+    "told_apart_by": "LC-MS of the crude (ESI negative and positive): Which 7-oxo steroid carries the CH2OH at 3.546: mass 404 means the saturated ketone is the 24-alcohol and no starting acid is left; mass 402 means the enone is the alcohol and the ketone is starting acid. It also confirms the triol (406) and counts the steroids."
+   }
+  ],
+  "summary": "The crude is mainly obeticholic acid, so the 7-ketone reduction worked, but about 40 % of the steroid is something else: five steroids are present, and two of them end in CH2OH instead of COOH.\nMain compound: obeticholic acid, set to 1 (no internal standard; every amount is mol per mol of obeticholic acid, read on its H-7 triplet at 3.889).\nMinor: the 6-ethylidene allylic alcohol 0.25-0.33; the 6-ethylidene enone 0.14; a saturated 6-ethyl-7-ketone 0.12-0.15 (the starting acid or its 24-alcohol, not told apart); a 6-ethyl-3,7,24-triol 0.12-0.13.\nDecided in this second pass: the minor 7-hydroxy ring (H-7 3.684, C-7 74.5, ethyl CH3 1.044) is not a carboxylic acid epimer of obeticholic acid. It carries the CH2OH at 3.612: same amount (0.125) and the same line width (1.51-1.54 Hz, found on no other steroid here), and a side-chain CH2 at 1.349 links the CH2OH carbon to a C-17 at 54.7. It is recorded as the 24-alcohol with C-6 and C-7 undrawn. The 7-beta and 6-beta-ethyl acid epimers are now recorded absent. The methyl singlets 0.730 and 0.694 are H3-18 of the saturated ketone and of the triol.\nNot decided: which steroid carries the second CH2OH (3.546, 0.127). Its lines are narrow (1.10 Hz), like those of the saturated ketone and the enone only, and both are at 0.12-0.14. If it is on the saturated ketone, that compound is the 24-alcohol C26H44O3 and no starting acid is left. If it is on the enone, the saturated ketone is unreacted starting acid (about 0.13) and the enone entry should read 24-alcohol, not acid. The enone is kept as the acid, as the first pass wrote it.\nWhere the material went: the 7-ketone is mostly reduced (0.12-0.15 of saturated ketone ring left against 1 of product). The enone and the allylic alcohol were not charged: the enone is an impurity of the starting material and the allylic alcohol is its borohydride product. No loading was given, so no yield can be stated.\nDo the integrals add up? The five H3-18 singlets (0.624, 0.687, 0.694, 0.711, 0.730) sum to 1.5-1.6 steroids per obeticholic acid and the separate ring signals to 1.6-1.7. The CH2COOH triplets near 2.44 hold 2.5-2.7 H (1.27-1.35 acids; the baseline is distorted there) and the two CH2OH triplets 0.5 H (0.25 alcohols): 1.5-1.6 side chains. So three steroids are acids and two are alcohols, and no further hidden steroid is needed.\nStill unexplained: the carrier of the CH2OH at 3.546 (LC-MS: 404 for the ketone alcohol, 402 for an enone alcohol). The configuration at C-6 and C-7 of the triol, at C-7 of the product and of the allylic alcohol, and E/Z of both ethylidenes (NOESY or ROESY). Why CH2OH ends are there at all: borohydride in water should not reduce a carboxylate, so check the starting material lot. The broad lines at 2.23, 2.85, 2.96 (OH) and 11.6, 12.3, 13.0 (COOH) are exchangeable and not divided among the compounds; the roll near -1 ppm is baseline.\nNot assigned: obeticholic acid is assigned in full except that C-19 has no HSQC maximum of its own. For the allylic alcohol, the enone, the saturated ketone and the triol only the positions around the functional groups, the methyls and H-17 are assigned; their other ring CH and CH2 lie under the product's multiplets at 1.2-1.8 ppm (six such HSQC cross-peaks are listed as unplaced). For the triol, H3-21, C-19, C-21 and rings A, C and D are not assigned for the same reason, and its ethyl CH2 has no separate HSQC maximum (it merges at 1.47/21.9).",
+  "unexplained": [],
+  "unit": "Obeticholic acid",
+  "unknowns": [
+   {
+    "amount": "",
+    "amount_basis": "Not integrated: the 1H signals lie under the 1.2-1.6 ppm multiplets of obeticholic acid. The HSQC heights (25-50 times the noise) match those of the assigned positions of the 0.12-0.13 steroids.",
+    "assignments": [
+     {
+      "atoms": "ring CH / CH2 of the minor steroids",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "1.474 m",
+      "signal": "M12"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "HSQC",
+      "shift": "1.476, 45.3"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "45.3 (HSQC axis)"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "HSQC",
+      "shift": "1.463, 42.0"
+     },
+     {
+      "atoms": "CH",
+      "nucleus": "13C",
+      "shift": "42.0 (HSQC axis)"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "HSQC",
+      "shift": "1.463, 28.5"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "13C",
+      "shift": "28.5 (HSQC axis)"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "HSQC",
+      "shift": "1.476, 24.8"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "13C",
+      "shift": "24.8 (HSQC axis; 1D line 23.39)"
+     },
+     {
+      "atoms": "CH2 (alcohol-type C-22)",
+      "nucleus": "HSQC",
+      "shift": "1.311, 33.8"
+     },
+     {
+      "atoms": "CH2 (alcohol-type C-22)",
+      "nucleus": "13C",
+      "shift": "32.67"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "HSQC",
+      "shift": "1.311, 36.7"
+     }
+    ],
+    "candidates": [],
+    "fragment": "HSQC cross-peaks of ring CH and CH2 groups that belong to the three minor steroids at 0.12-0.13 each (the triol, the saturated ketone, the enone) but could not be placed on one of them: CH 1.476/45.3, CH 1.463/42.0, CH2 1.463/28.5, CH2 1.476/24.8, CH2 1.311/33.8 (an alcohol-type C-22, 13C 32.67) and CH2 1.311/36.7.",
+    "name": "Unplaced ring signals of the minor steroids",
+    "named_by": "",
+    "signals": [
+     "M12"
+    ],
+    "tried": "The first pass left the methyl singlets 0.730 and 0.694 and the small multiplets at 1.146 and 1.095 here; they are now placed (0.730 H3-18 of the saturated ketone by HMBC to 56.2 and 53.1; 0.694 H3-18 of the triol; 1.153 q H-17 of the triol; 1.102 q H-17 of the enone). For the rest the HMBC is too broad in carbon (3 ppm) and the COSY too broad in f1 (0.15 ppm) to tie them to one ring. The CH2 at 1.311/33.8 is probably H2-22 of the steroid that carries the CH2OH at 3.546, but it shows no HMBC peak to C-17 or C-24 above 5 times the noise."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report in Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid: certain, 0.12 to 0.15 together",
+    "candidate_id": "9aaeec7c-1835-4529-be9d-2496a119d2fe",
+    "name": "Starting material 1 (C26H42O4)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "recorded by the report: certain, 0.005",
+    "candidate_id": "dd6a69e7-f5c8-463f-b6a0-7823b1591848",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "80203f58-c603-4a95-85ae-8c43a018d6fd",
+    "name": "Obeticholic acid",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a00cc42d-8ef4-46b5-a7d9-733042eef69a",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C4": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "591c3dc1-51d8-441d-86bc-d985eb82bf5a",
+    "name": "Na+",
+    "verdict": "not examined"
+   },
+   "C40": {
+    "basis": "recorded by the report: certain, 0.25 to 0.33",
+    "candidate_id": "77a3b5d3-fdbf-469f-b9dd-d37ced4d846d",
+    "name": "6-Ethylidene-3alpha,7-dihydroxy-5beta-cholan-24-oic acid (allylic alcohol)",
+    "verdict": "present"
+   },
+   "C41": {
+    "basis": "recorded by the report: certain, 0.14",
+    "candidate_id": "4e200cd7-6ddf-40b2-80a7-dff8a7dce24e",
+    "name": "6-Ethylidene-3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid (enone)",
+    "verdict": "present"
+   },
+   "C42": {
+    "basis": "As a carboxylic acid it needs its own H-7 signal: between 3.0 and 4.5 ppm every sharp signal above 0.02 H is assigned, and the CH-OH at 3.684/76.1 first held for it belongs to the 24-alcohol (same amount and line width as the CH2OH at 3.612). The CH2COOH triplets hold 1.27-1.35 acids, which obeticholic acid, the allylic alcohol and one 7-oxo steroid use up. The 24-alcohol itself may still have this ring configuration.",
+    "candidate_id": "1b60cadc-2a82-47d8-a564-6070160b5af0",
+    "name": "7-beta-hydroxy epimer of obeticholic acid",
+    "verdict": "absent"
+   },
+   "C43": {
+    "basis": "Same basis as the 7-beta epimer: no further CH-OH signal above 0.02 H between 3.0 and 4.5 ppm, and no room for a fourth acid in the CH2COOH triplets near 2.44. The 24-alcohol itself may still have this ring configuration.",
+    "candidate_id": "3c2ddcf3-5f67-4ec1-b138-0b5c4d536b0a",
+    "name": "6-beta-ethyl epimer of obeticholic acid",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a7a20511-3efb-4b2a-a179-69e48a33eec5",
+    "name": "Hydroxide ion",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "No 1:1:1:1 quartet between 0 and -0.6 ppm in the 1H; only a broad baseline roll near -1 ppm.",
+    "candidate_id": "faf126a9-6787-4cb8-be6e-e6de07744563",
+    "name": "Borohydride",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "recorded by the report in Saturated 6-ethyl-7-ketone steroid: the 24-alcohol or the starting acid: certain, 0.12 to 0.15 together",
+    "candidate_id": "d4ae2917-a236-4add-9e0b-293672f375af",
+    "name": "Acid reduction to alcohol (C26H44O3)",
+    "verdict": "present"
+   },
+   "C8": {
+    "basis": "recorded by the report: certain, 0.12 to 0.13",
+    "candidate_id": "2a43bfd4-9355-4316-bc82-25dca2231bd3",
+    "name": "Acid reduction to alcohol (C26H46O3)",
+    "verdict": "present"
+   },
+   "C9": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "785f3b90-3f16-43d7-a5c5-7c514ad7e2f7",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 9.790853,
+  "turns": 38,
+  "input_tokens": 78,
+  "output_tokens": 151274,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

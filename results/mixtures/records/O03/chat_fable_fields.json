@@ -1,0 +1,1867 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O03",
+ "seconds": 1289.6,
+ "dollars": 7.1325,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 39,
+ "tokens_detail": {
+  "input": 82,
+  "output": 121657,
+  "cache_write": 178696,
+  "cache_read": 2392806
+ },
+ "calls": [
+  {
+   "seconds": 1227.5,
+   "stop": "end_turn",
+   "tokens": [
+    82,
+    121657,
+    178696,
+    2392806
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains five indazole-bearing species: the desired product, its C2 regioisomer, unreacted amine, a bis-adduct and a small methoxy-for-chloro by-product. No free dichloropyrimidine or methanol remains. I processed the raw FIDs myself (\u00b9H, \u00b9\u00b3C, edited HSQC, HMBC, COSY); the folders contain no chromatogram, \u00b9\u2079F or \u00b3\u00b9P data.\n\n| Compound | Mol ratio (product = 1.0) | Share of indazole | Confidence |\n|---|---|---|---|\n| N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (product) | 1.00 | 50 % | certain |\n| N-(4-chloropyrimidin-2-yl) regioisomer | 0.27 | 14 % | probable |\n| 2,3-dimethyl-2H-indazol-6-amine (starting material) | 0.26 | 13 % | certain |\n| N2,N4-bis(indazolyl)pyrimidine-2,4-diamine | 0.20 (two indazoles each) | 20 % | probable |\n| Methoxy-for-chloro product (2-OMe/4-NHAr favoured) | 0.06 | 3 % | possible (isomer) |\n\nThings to know before relying on the JSON:\n\n- **Product vs regioisomer:** the call rests on the pyrimidine C5 shift (104.0 vs 110.6 ppm) and the expected C4 selectivity, not on a through-bond correlation across NH.\n- **Bis-adduct:** the two indazole sets are each internally consistent, but which one sits on C4-NH and which on C2-NH is not proven; I drew them arbitrarily.\n- **Methoxy compound:** it is clearly a methoxypyrimidinyl-aminoindazole. The 2-OMe isomer is only favoured, so both isomers are in `sets`.\n- **NH protons:** four broad singlets (5.80, 6.53, 6.73, ~8.41 ppm) belong to the regioisomer, bis-adduct and methoxy compound but cannot be assigned individually.\n- **Atom numbers:** RDKit is not installed in the sandbox, so I could not run the check you asked for. I checked the numbers with a small parser that counts atoms in SMILES order, which is the order RDKit keeps.\n\n```json\n{\"unit\": \"N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (product) = 1.0; molar ratios from 1H integrals\", \"mass_balance\": \"Indazole balance, product = 1.00 (1H, 500 MHz, d1 = 10 s): desired 4-anilino-2-chloropyrimidine 1.00, C2-regioisomer 0.27, unreacted 2,3-dimethyl-2H-indazol-6-amine 0.26, 2,4-bis(indazolylamino)pyrimidine 0.20 (carries two indazoles = 0.39), methoxy-for-chloro product 0.06. Total indazole units 1.98: 50 % sits in the desired product, 14 % regioisomer, 13 % unreacted amine, 20 % bis-adduct, 3 % methoxy by-product; amine conversion ~87 %, C4:C2 mono-substitution ~79:21. Every pyrimidine seen is attached to an indazole (1.53 pyrimidine units); no free 2,4-dichloropyrimidine (<= 0.01), no free chloromethoxypyrimidine and no methanol (<= 0.002) remain. Also present, not reaction-related: water 1.56 ppm (~0.18), TMS 0.00, residual CHCl3 7.26 / CDCl3 77.16. No unexplained signal exceeds ~0.01 (traces at 8.28 and 7.93 ppm only). Uncertainty about +/-5 % relative on the three larger by-products, +/-20 % on the methoxy compound. No chromatogram, 19F or 31P data were supplied, so none are assigned. Atom numbers follow SMILES atom order (the order RDKit keeps); RDKit was not available in the sandbox, so they were checked with a SMILES-order parser instead. Caveats: product vs regioisomer rests on pyrimidine C5 (104.0 vs 110.6 ppm) and the expected C4 selectivity; in the bis-adduct the two indazole sets A/B are internally consistent (HSQC/HMBC/COSY) but which sits on C4-NH and which on C2-NH is not proven and is drawn arbitrarily (likewise its two N-CH3 and pyrimidine C2/C4); the methoxy compound is certainly a methoxypyrimidinyl-aminoindazole, the 2-OMe/4-NH isomer is only favoured (all HMBC peaks of OMe, H5, H6 fall at 163-164 ppm). HMBC F1 resolution is 1.8 ppm, so close carbon pairs (117.3/119.0, 119.1/120.5, 158.0/161.1) appear displaced by up to 1 ppm; coordinates are given as measured.\\nNot assigned: (1) NH of the regioisomer, both NH of the bis-adduct and NH of the methoxy compound - four broad singlets at 5.80, 6.53, 6.73 and ~8.41 ppm (areas ~0.1-0.17 each, sum matches) cannot be told apart, no 2D correlations; (2) regioisomer: C7a 13C line (hidden under product C7a 147.34; HMBC from H7/H4 at ~147.3 overlapped), HSQC of CH3 (2.555/9.80) and of H4 (7.731/120.5) and the H6 HMBC peaks - all unresolved from the product peaks 7-14 Hz away; (3) bis-adduct: 13C lines of C3a(A) ~117.3 and C3a(B) ~116.6 (seen only in HMBC, buried under product C5 / regioisomer C5), C6(A) ~141.3 (seen only in HMBC); H5(B) at ~7.72 and its HSQC/HMBC/COSY peaks are buried under the product H4/H5 line; COSY H4/H5 of ring A (7.778/7.639) not resolved from the diagonal (F1 0.1 ppm/pt); (4) product: COSY H4/H5 cross-peak lies on the diagonal (shift difference 3 Hz); HMBC CH3->C3 not observed; (5) starting amine: C6 and C7a give one 13C line at 148.51; (6) methoxy compound (possible): 13C lines below the 1D noise, H5 (~7.47) under the regioisomer H5; only the signals it rests on are listed.\", \"compounds\": [{\"name\": \"N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (desired product)\", \"smiles\": \"Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference; mean of N-CH3 3.933 (3H, deconvolved from the 3.928 shoulder), pyrimidine H5 6.914 and H6 8.378 (regioisomer lines subtracted); the three agree within 3 %\", \"confidence\": \"certain\", \"reason\": \"Major species; one 2,3-dimethyl-2H-indazol-6-yl set and one 2,4-disubstituted pyrimidine (J 5.0 Hz, COSY) in 1:1; pyrimidine C5 104.0 / C6 154.8 and HMBC H5->C4 161.1, H6->C2 158.0/C4 fit the 4-amino-2-chloro pattern; N-CH3->C3 and H4->C3 tie the methyls to the ring.\", \"forms_by\": \"SNAr of the amine at C4 of 2,4-dichloropyrimidine (NaHCO3, MeOH)\", \"assignments\": [{\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.557 (s, 3H; regioisomer CH3 is a shoulder at 2.555)\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"3.933 (s, 3H)\"}, {\"atoms\": \"NH\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"6.08 (br s, 1H, fwhm ~38 Hz)\"}, {\"atoms\": \"pyrimidine H5\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"6.914 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"indazole H4\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.705 (tight AB with H5, J ~ 7.8 Hz; collapses to one line at 7.706, 2H total)\"}, {\"atoms\": \"indazole H5\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.711 (tight AB with H4; same line at 7.706)\"}, {\"atoms\": \"indazole H7\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"8.118 (br s, 1H; 1.6 Hz meta coupling unresolved)\"}, {\"atoms\": \"pyrimidine H6\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.378 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"9.98\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"34.85\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"104.00\"}, {\"atoms\": \"indazole C7\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"105.81\"}, {\"atoms\": \"indazole C5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"117.33\"}, {\"atoms\": \"indazole C3a\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"119.03\"}, {\"atoms\": \"indazole C4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"120.42\"}, {\"atoms\": \"indazole C3\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"137.68\"}, {\"atoms\": \"indazole C6\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"139.73\"}, {\"atoms\": \"indazole C7a\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"147.34\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"154.79\"}, {\"atoms\": \"pyrimidine C2 (C-Cl)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"157.98\"}, {\"atoms\": \"pyrimidine C4 (C-N)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"161.14\"}, {\"atoms\": \"C3-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.558, 9.94\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"3.933, 34.84\"}, {\"atoms\": \"pyrimidine CH-5\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"6.915, 103.99\"}, {\"atoms\": \"indazole CH-4\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.704, 120.41\"}, {\"atoms\": \"indazole CH-5\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.711, 117.34\"}, {\"atoms\": \"indazole CH-7\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"8.119, 105.81\"}, {\"atoms\": \"pyrimidine CH-6\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"8.379, 154.78\"}, {\"atoms\": \"C3-CH3 -> C3a\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.557, 119.04\"}, {\"atoms\": \"N2-CH3 -> C3\", \"atom_numbers\": [19, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.933, 137.65\"}, {\"atoms\": \"pyr H5 -> pyr C6\", \"atom_numbers\": [9, 10], \"nucleus\": \"HMBC\", \"shift\": \"6.914, 154.77\"}, {\"atoms\": \"pyr H5 -> pyr C4\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"6.913, 161.17\"}, {\"atoms\": \"H4 -> C5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.704, 116.87\"}, {\"atoms\": \"H4 -> C3a\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.704, 120.10\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.703, 136.81\"}, {\"atoms\": \"H4 -> C7a\", \"atom_numbers\": [4, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.702, 147.35\"}, {\"atoms\": \"H5 -> C7\", \"atom_numbers\": [5, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.710, 105.81\"}, {\"atoms\": \"H5 -> C6\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.710, 140.22\"}, {\"atoms\": \"H7 -> C5\", \"atom_numbers\": [15, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.116, 116.67\"}, {\"atoms\": \"H7 -> C3a\", \"atom_numbers\": [15, 3], \"nucleus\": \"HMBC\", \"shift\": \"8.117, 120.04\"}, {\"atoms\": \"H7 -> C6\", \"atom_numbers\": [15, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.119, 139.89\"}, {\"atoms\": \"H7 -> C7a\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"8.117, 147.40\"}, {\"atoms\": \"pyr H6 -> pyr C2\", \"atom_numbers\": [10, 12], \"nucleus\": \"HMBC\", \"shift\": \"8.385, 158.60\"}, {\"atoms\": \"pyr H6 -> pyr C4\", \"atom_numbers\": [10, 8], \"nucleus\": \"HMBC\", \"shift\": \"8.387, 161.72\"}, {\"atoms\": \"pyr H5 / pyr H6\", \"atom_numbers\": [9, 10], \"nucleus\": \"COSY\", \"shift\": \"6.914, 8.38\"}, {\"atoms\": \"pyr H6 / pyr H5\", \"atom_numbers\": [10, 9], \"nucleus\": \"COSY\", \"shift\": \"8.373, 6.91\"}, {\"atoms\": \"H7 / H5 (4J)\", \"atom_numbers\": [15, 5], \"nucleus\": \"COSY\", \"shift\": \"8.118, 7.73\"}]}, {\"name\": \"N-(4-chloropyrimidin-2-yl)-2,3-dimethyl-2H-indazol-6-amine (C2 regioisomer)\", \"smiles\": \"Cc1c2ccc(Nc3nccc(Cl)n3)cc2nn1C\", \"role\": \"byproduct (regioisomer)\", \"amount\": 0.27, \"amount_basis\": \"mean of N-CH3 3.896 (3H), pyrimidine H5 6.796, H6 8.386 (deconvolved) and indazole H7 8.132: 0.223 vs 0.818 for the product\", \"confidence\": \"probable\", \"reason\": \"Second 1:1 indazole/pyrimidine set; pyrimidine C5 at 110.6 (vs 104.0 in the product) and H5->C4(Cl) 159.5 are what a 2-amino-4-chloropyrimidine gives; isomer assignment rests on shifts, not on a through-bond link across NH.\", \"forms_by\": \"SNAr of the amine at C2 of 2,4-dichloropyrimidine\", \"assignments\": [{\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.555 (s, 3H; shoulder under the product CH3 at 2.557)\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"3.896 (s, 3H)\"}, {\"atoms\": \"pyrimidine H5\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"6.796 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"indazole H5\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.461 (dd, J = 7.8, 1.6 Hz, 1H)\"}, {\"atoms\": \"indazole H4\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.731 (d, J = 7.8 Hz, 1H; lines 7.723/7.739, partly under other signals)\"}, {\"atoms\": \"indazole H7\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"8.132 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"pyrimidine H6\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.386 (d, J = 5.0 Hz, 1H; lines 8.381/8.391, half under the product H6 doublet)\"}, {\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"9.80\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"34.73\"}, {\"atoms\": \"indazole C7\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"103.31\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"110.61\"}, {\"atoms\": \"indazole C5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"116.73\"}, {\"atoms\": \"indazole C3a\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"119.08\"}, {\"atoms\": \"indazole C4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"120.53\"}, {\"atoms\": \"indazole C3\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"136.03\"}, {\"atoms\": \"indazole C6\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"141.07\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"156.59\"}, {\"atoms\": \"pyrimidine C4 (C-Cl)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"159.50\"}, {\"atoms\": \"pyrimidine C2 (tentative, 4.5 sigma line)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"161.08\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"3.898, 34.75\"}, {\"atoms\": \"pyrimidine CH-5\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"6.797, 110.61\"}, {\"atoms\": \"indazole CH-5\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.461, 116.77\"}, {\"atoms\": \"indazole CH-7\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"8.133, 103.28\"}, {\"atoms\": \"pyrimidine CH-6\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"8.387, 156.7\"}, {\"atoms\": \"C3-CH3 -> C3\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.555, 136.14\"}, {\"atoms\": \"N2-CH3 -> C3\", \"atom_numbers\": [19, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.898, 136.47\"}, {\"atoms\": \"pyr H5 -> pyr C4\", \"atom_numbers\": [11, 12], \"nucleus\": \"HMBC\", \"shift\": \"6.796, 159.41\"}, {\"atoms\": \"H5 -> C7\", \"atom_numbers\": [5, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.462, 103.22\"}, {\"atoms\": \"H5 -> C3a\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.458, 118.04\"}, {\"atoms\": \"H5 -> C4\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.459, 121.05\"}, {\"atoms\": \"H5 -> C6\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.460, 140.99\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.731, 136.4\"}, {\"atoms\": \"H7 -> C5\", \"atom_numbers\": [15, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.142, 116.15\"}, {\"atoms\": \"pyr H5 / pyr H6\", \"atom_numbers\": [11, 10], \"nucleus\": \"COSY\", \"shift\": \"6.796, 8.38\"}, {\"atoms\": \"H5 / H4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"7.451, 7.71\"}, {\"atoms\": \"H4 / H5\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"7.723, 7.47\"}, {\"atoms\": \"H7 / H5 (4J)\", \"atom_numbers\": [15, 5], \"nucleus\": \"COSY\", \"shift\": \"8.132, 7.47\"}]}, {\"name\": \"2,3-dimethyl-2H-indazol-6-amine (unreacted starting material)\", \"smiles\": \"Cc1c2ccc(N)cc2nn1C\", \"role\": \"starting material\", \"amount\": 0.26, \"amount_basis\": \"mean of CH3 2.589, N-CH3 3.986, H5 6.857, H7 6.993, H4 7.557 (all within 0.207-0.217 vs 0.818)\", \"confidence\": \"certain\", \"reason\": \"Complete isolated set with shielded H5/H7 (6.86/6.99; C7 97.0, C5 112.0) and a 2H NH2 at 4.22; no pyrimidine partner; COSY H4/H5 and full HMBC ring walk.\", \"forms_by\": \"left over (about 13 % of all indazole)\", \"assignments\": [{\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.589 (s, 3H)\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"3.986 (s, 3H)\"}, {\"atoms\": \"NH2\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"4.22 (br s, 2H, fwhm ~35 Hz)\"}, {\"atoms\": \"H5\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"6.857 (dd, J = 7.8, 1.6 Hz, 1H)\"}, {\"atoms\": \"H7\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"6.993 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"H4\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.557 (d, J = 7.8 Hz, 1H)\"}, {\"atoms\": \"C3-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"9.59\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"36.83\"}, {\"atoms\": \"C7\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"97.04\"}, {\"atoms\": \"C5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"112.01\"}, {\"atoms\": \"C3a\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"114.36\"}, {\"atoms\": \"C4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"121.23\"}, {\"atoms\": \"C3\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"135.58\"}, {\"atoms\": \"C6 (one line for C6 and C7a, not separated)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"148.51\"}, {\"atoms\": \"C7a (same line as C6, not separated)\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"148.51\"}, {\"atoms\": \"C3-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.590, 9.71\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"3.987, 36.82\"}, {\"atoms\": \"CH-5\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"6.858, 112.03\"}, {\"atoms\": \"CH-7\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"6.993, 97.05\"}, {\"atoms\": \"CH-4\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.557, 121.22\"}, {\"atoms\": \"C3-CH3 -> C3a\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.590, 114.40\"}, {\"atoms\": \"C3-CH3 -> C3\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.589, 135.59\"}, {\"atoms\": \"N2-CH3 -> C3\", \"atom_numbers\": [12, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.986, 135.84\"}, {\"atoms\": \"H5 -> C7\", \"atom_numbers\": [5, 8], \"nucleus\": \"HMBC\", \"shift\": \"6.857, 96.97\"}, {\"atoms\": \"H5 -> C3a\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"6.856, 114.28\"}, {\"atoms\": \"H5 -> C4\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"6.857, 121.19\"}, {\"atoms\": \"H7 -> C5\", \"atom_numbers\": [8, 5], \"nucleus\": \"HMBC\", \"shift\": \"6.993, 111.78\"}, {\"atoms\": \"H7 -> C3a\", \"atom_numbers\": [8, 3], \"nucleus\": \"HMBC\", \"shift\": \"6.993, 115.08\"}, {\"atoms\": \"H7 -> C6 (C7a coincident)\", \"atom_numbers\": [8, 6], \"nucleus\": \"HMBC\", \"shift\": \"6.994, 148.70\"}, {\"atoms\": \"H4 -> C5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.556, 111.72\"}, {\"atoms\": \"H4 -> C3a\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.556, 114.72\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.556, 135.58\"}, {\"atoms\": \"H4 -> C7a (C6 coincident)\", \"atom_numbers\": [4, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.557, 148.75\"}, {\"atoms\": \"H5 / H4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"6.857, 7.56\"}, {\"atoms\": \"H4 / H5\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"7.557, 6.86\"}]}, {\"name\": \"N2,N4-bis(2,3-dimethyl-2H-indazol-6-yl)pyrimidine-2,4-diamine (bis-adduct)\", \"smiles\": \"Cc1c2ccc(Nc3ccnc(Nc4ccc5c(C)n(C)nc5c4)n3)cc2nn1C\", \"role\": \"byproduct (over-reaction)\", \"amount\": 0.2, \"amount_basis\": \"mean of pyrimidine H5 6.431, indazole H7 8.013 and 7.873, CH3 2.672 and 2.651, N-CH3 4.024 (6H): 0.160 vs 0.818\", \"confidence\": \"probable\", \"reason\": \"One pyrimidine H5/H6 pair (most shielded C5 97.7, H5 6.43) with two different indazole sets of equal size, each 1:1 with the pyrimidine; no Cl/OMe-type substituent signal. Which indazole set is on C4-NH vs C2-NH is not established.\", \"forms_by\": \"second SNAr of the amine on the product or on the regioisomer\", \"assignments\": [{\"atoms\": \"C3-CH3, indazole A (drawn on the C4-NH)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.672 (s, 3H)\"}, {\"atoms\": \"C3-CH3, indazole B (drawn on the C2-NH)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"2.651 (s, 3H)\"}, {\"atoms\": \"N2-CH3, indazole A\", \"atom_numbers\": [30], \"nucleus\": \"1H\", \"shift\": \"4.024 (s, 3H; one of two singlets 4.0237/4.0251)\"}, {\"atoms\": \"N2-CH3, indazole B\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"4.025 (s, 3H; the other of the two singlets 4.0237/4.0251)\"}, {\"atoms\": \"pyrimidine H5\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"6.431 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"indazole A H5\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.639 (dd, J = 7.8, 1.6 Hz, 1H)\"}, {\"atoms\": \"indazole B H5\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"~7.72 (dd, buried under product/regioisomer signals; AB partner of 7.746)\"}, {\"atoms\": \"indazole B H4\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.746 (d, J = 7.8 Hz, 1H; lines 7.739/7.754)\"}, {\"atoms\": \"indazole A H4\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.778 (d, J = 7.8 Hz, 1H)\"}, {\"atoms\": \"indazole B H7\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"7.873 (d, J = 1.4 Hz, 1H)\"}, {\"atoms\": \"indazole A H7\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"8.013 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"pyrimidine H6\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.170 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"C3-CH3, indazole B\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"9.12\"}, {\"atoms\": \"C3-CH3, indazole A\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"9.36\"}, {\"atoms\": \"N2-CH3 (A or B)\", \"atom_numbers\": [30], \"nucleus\": \"13C\", \"shift\": \"35.02\"}, {\"atoms\": \"N2-CH3 (B or A)\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"35.57\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"97.70\"}, {\"atoms\": \"indazole B C7\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"102.88\"}, {\"atoms\": \"indazole A C7\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"103.60\"}, {\"atoms\": \"indazole B C5\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"118.16\"}, {\"atoms\": \"indazole A C5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"118.30\"}, {\"atoms\": \"indazole B C4\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"119.53\"}, {\"atoms\": \"indazole A C4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"120.04\"}, {\"atoms\": \"indazole A C3 (A and B not separated)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"137.11\"}, {\"atoms\": \"indazole B C3 (A and B not separated)\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"137.11\"}, {\"atoms\": \"indazole B C6\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"141.70\"}, {\"atoms\": \"indazole B C7a\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"146.89\"}, {\"atoms\": \"indazole A C7a\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"147.00\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"153.03\"}, {\"atoms\": \"pyrimidine C2 (C2/C4 mapping tentative)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"159.77\"}, {\"atoms\": \"pyrimidine C4 (C2/C4 mapping tentative)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"160.01\"}, {\"atoms\": \"C3-CH3, indazole A\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.672, 9.37\"}, {\"atoms\": \"C3-CH3, indazole B\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"2.654, 9.25\"}, {\"atoms\": \"N2-CH3 of A (merged with B)\", \"atom_numbers\": [30, 30], \"nucleus\": \"HSQC\", \"shift\": \"4.025, 35.26\"}, {\"atoms\": \"N2-CH3 of B (merged with A)\", \"atom_numbers\": [21, 21], \"nucleus\": \"HSQC\", \"shift\": \"4.025, 35.26\"}, {\"atoms\": \"pyrimidine CH-5\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"6.432, 97.73\"}, {\"atoms\": \"indazole A CH-5\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.641, 118.28\"}, {\"atoms\": \"indazole B CH-4\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.743, 119.7\"}, {\"atoms\": \"indazole A CH-4\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.778, 120.10\"}, {\"atoms\": \"indazole B CH-7\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"7.874, 102.90\"}, {\"atoms\": \"indazole A CH-7\", \"atom_numbers\": [26, 26], \"nucleus\": \"HSQC\", \"shift\": \"8.014, 103.59\"}, {\"atoms\": \"pyrimidine CH-6\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"8.170, 153.04\"}, {\"atoms\": \"A CH3 -> C3a\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.671, 117.32\"}, {\"atoms\": \"A CH3 -> C3\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.675, 137.20\"}, {\"atoms\": \"B CH3 -> C3a\", \"atom_numbers\": [19, 17], \"nucleus\": \"HMBC\", \"shift\": \"2.652, 116.61\"}, {\"atoms\": \"B CH3 -> C3\", \"atom_numbers\": [19, 18], \"nucleus\": \"HMBC\", \"shift\": \"2.648, 137.09\"}, {\"atoms\": \"A N2-CH3 -> C3 (merged with B)\", \"atom_numbers\": [30, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.022, 136.99\"}, {\"atoms\": \"B N2-CH3 -> C3 (merged with A)\", \"atom_numbers\": [21, 18], \"nucleus\": \"HMBC\", \"shift\": \"4.022, 136.99\"}, {\"atoms\": \"pyr H5 -> pyr C6\", \"atom_numbers\": [9, 10], \"nucleus\": \"HMBC\", \"shift\": \"6.432, 152.84\"}, {\"atoms\": \"pyr H5 -> pyr C4\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"6.431, 160.00\"}, {\"atoms\": \"A H5 -> C7\", \"atom_numbers\": [5, 26], \"nucleus\": \"HMBC\", \"shift\": \"7.646, 104.52\"}, {\"atoms\": \"A H5 -> C3a\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.636, 117.66\"}, {\"atoms\": \"A H5 -> C6\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.642, 141.33\"}, {\"atoms\": \"A H4 -> C5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.774, 118.25\"}, {\"atoms\": \"A H4 -> C3\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.780, 137.50\"}, {\"atoms\": \"A H4 -> C7a\", \"atom_numbers\": [4, 27], \"nucleus\": \"HMBC\", \"shift\": \"7.782, 147.21\"}, {\"atoms\": \"B H7 -> C5\", \"atom_numbers\": [24, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.871, 118.70\"}, {\"atoms\": \"B H7 -> C6\", \"atom_numbers\": [24, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.878, 141.81\"}, {\"atoms\": \"B H7 -> C7a\", \"atom_numbers\": [24, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.871, 146.86\"}, {\"atoms\": \"A H7 -> C5\", \"atom_numbers\": [26, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.015, 117.77\"}, {\"atoms\": \"A H7 -> C7a\", \"atom_numbers\": [26, 27], \"nucleus\": \"HMBC\", \"shift\": \"8.014, 146.97\"}, {\"atoms\": \"pyr H6 -> pyr C5\", \"atom_numbers\": [10, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.168, 97.70\"}, {\"atoms\": \"pyr H6 -> pyr C4 (merged with C2)\", \"atom_numbers\": [10, 8], \"nucleus\": \"HMBC\", \"shift\": \"8.171, 159.89\"}, {\"atoms\": \"pyr H6 -> pyr C2 (merged with C4)\", \"atom_numbers\": [10, 12], \"nucleus\": \"HMBC\", \"shift\": \"8.171, 159.89\"}, {\"atoms\": \"pyr H5 / pyr H6\", \"atom_numbers\": [9, 10], \"nucleus\": \"COSY\", \"shift\": \"6.431, 8.17\"}, {\"atoms\": \"pyr H6 / pyr H5\", \"atom_numbers\": [10, 9], \"nucleus\": \"COSY\", \"shift\": \"8.170, 6.43\"}, {\"atoms\": \"A H7 / A H5 (4J)\", \"atom_numbers\": [26, 5], \"nucleus\": \"COSY\", \"shift\": \"8.013, 7.66\"}]}, {\"name\": \"N-(2-methoxypyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (methoxy-for-chloro product; isomer not proven, see sets)\", \"smiles\": \"COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1\", \"role\": \"byproduct (solvolysis)\", \"amount\": 0.06, \"amount_basis\": \"mean of OCH3 3.846 (3H), pyrimidine H5 6.680 and H6 8.067, indazole H4 7.517, CH3 2.576, N-CH3 3.928: 0.047 vs 0.818\", \"confidence\": \"possible\", \"reason\": \"OCH3 3.846/54.6 with HMBC to a pyrimidine carbon at 163.0, a pyrimidine H5/H6 pair (COSY, C5 99.5) and a fifth minor indazole set, all in the same amount. 2-OMe/4-NH isomer preferred because OMe, H5 and H6 all correlate to carbons at 163-164 (a 4-OMe carbon would sit near 170) and the aryl shifts follow the product; the 4-OMe/2-NH isomer is not excluded.\", \"forms_by\": \"methanolysis of the C-Cl of the product (or of the regioisomer / of dichloropyrimidine before amination) in MeOH/NaHCO3\", \"assignments\": [{\"atoms\": \"C3-CH3\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"2.576 (s, 3H)\"}, {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.846 (s, 3H)\"}, {\"atoms\": \"N2-CH3\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"3.928 (s, 3H; shoulder on the product N-CH3 at 3.933)\"}, {\"atoms\": \"pyrimidine H5\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"6.680 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"indazole H4\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"7.517 (d, J = 7.9 Hz, 1H, roofed towards H5 at ~7.47)\"}, {\"atoms\": \"indazole H7\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.890 (d, J = 1.5 Hz, 1H)\"}, {\"atoms\": \"pyrimidine H6\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"8.067 (d, J = 5.0 Hz, 1H)\"}, {\"atoms\": \"OCH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.847, 54.64\"}, {\"atoms\": \"pyrimidine CH-5\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"6.682, 99.49\"}, {\"atoms\": \"indazole CH-4\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"7.520, 120.72\"}, {\"atoms\": \"indazole CH-7\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.891, 105.37\"}, {\"atoms\": \"pyrimidine CH-6\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"8.069, 155.54\"}, {\"atoms\": \"OCH3 -> pyrimidine C-OMe\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.847, 162.95\"}, {\"atoms\": \"pyr H5 / pyr H6\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"6.680, 8.06\"}]}, {\"name\": \"water\", \"smiles\": \"O\", \"role\": \"adventitious (not reaction-related)\", \"amount\": 0.18, \"amount_basis\": \"1.56 ppm singlet, area/2\", \"confidence\": \"certain\", \"reason\": \"H2O in CDCl3 at 1.56 ppm, no HSQC/HMBC response\", \"forms_by\": \"moisture in sample/solvent\", \"assignments\": [{\"atoms\": \"H2O\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.56 (br s)\"}]}], \"sets\": [{\"name\": \"methoxy-for-chloro aminopyrimidine: 2-OMe/4-NHAr vs 4-OMe/2-NHAr isomer (same material as the 'possible' compound above, counted once)\", \"members\": [{\"smiles\": \"COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1\"}, {\"smiles\": \"COc1ccnc(Nc2ccc3c(C)n(C)nc3c2)n1\"}], \"confidence\": \"probable\", \"amount\": 0.06}], \"unknowns\": [], \"absent\": [{\"name\": \"2,4-dichloropyrimidine\", \"smiles\": \"Clc1ccnc(Cl)n1\", \"at_most\": 0.01, \"amount_basis\": \"no further J ~5 Hz doublet pair in the 1H spectrum; no narrow line above 4 sigma at 7.29-7.43 or 8.42-8.70 ppm\"}, {\"name\": \"methanol\", \"smiles\": \"CO\", \"at_most\": 0.002, \"amount_basis\": \"no singlet above 3 sigma at 3.40-3.60 ppm; no 13C near 50 ppm\"}, {\"name\": \"2-chloro-4-methoxypyrimidine (free, not aminated)\", \"smiles\": \"COc1ccnc(Cl)n1\", \"at_most\": 0.01, \"amount_basis\": \"only one OCH3 (3.846/54.6) is present and it is matched 1:1 by an indazole set; no extra pyrimidine doublets above 4 sigma\"}, {\"name\": \"4-chloro-2-methoxypyrimidine (free, not aminated)\", \"smiles\": \"COc1nccc(Cl)n1\", \"at_most\": 0.01, \"amount_basis\": \"as above\"}]}\n```",
+ "report": {
+  "unit": "N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (product) = 1.0; molar ratios from 1H integrals",
+  "mass_balance": "Indazole balance, product = 1.00 (1H, 500 MHz, d1 = 10 s): desired 4-anilino-2-chloropyrimidine 1.00, C2-regioisomer 0.27, unreacted 2,3-dimethyl-2H-indazol-6-amine 0.26, 2,4-bis(indazolylamino)pyrimidine 0.20 (carries two indazoles = 0.39), methoxy-for-chloro product 0.06. Total indazole units 1.98: 50 % sits in the desired product, 14 % regioisomer, 13 % unreacted amine, 20 % bis-adduct, 3 % methoxy by-product; amine conversion ~87 %, C4:C2 mono-substitution ~79:21. Every pyrimidine seen is attached to an indazole (1.53 pyrimidine units); no free 2,4-dichloropyrimidine (<= 0.01), no free chloromethoxypyrimidine and no methanol (<= 0.002) remain. Also present, not reaction-related: water 1.56 ppm (~0.18), TMS 0.00, residual CHCl3 7.26 / CDCl3 77.16. No unexplained signal exceeds ~0.01 (traces at 8.28 and 7.93 ppm only). Uncertainty about +/-5 % relative on the three larger by-products, +/-20 % on the methoxy compound. No chromatogram, 19F or 31P data were supplied, so none are assigned. Atom numbers follow SMILES atom order (the order RDKit keeps); RDKit was not available in the sandbox, so they were checked with a SMILES-order parser instead. Caveats: product vs regioisomer rests on pyrimidine C5 (104.0 vs 110.6 ppm) and the expected C4 selectivity; in the bis-adduct the two indazole sets A/B are internally consistent (HSQC/HMBC/COSY) but which sits on C4-NH and which on C2-NH is not proven and is drawn arbitrarily (likewise its two N-CH3 and pyrimidine C2/C4); the methoxy compound is certainly a methoxypyrimidinyl-aminoindazole, the 2-OMe/4-NH isomer is only favoured (all HMBC peaks of OMe, H5, H6 fall at 163-164 ppm). HMBC F1 resolution is 1.8 ppm, so close carbon pairs (117.3/119.0, 119.1/120.5, 158.0/161.1) appear displaced by up to 1 ppm; coordinates are given as measured.\nNot assigned: (1) NH of the regioisomer, both NH of the bis-adduct and NH of the methoxy compound - four broad singlets at 5.80, 6.53, 6.73 and ~8.41 ppm (areas ~0.1-0.17 each, sum matches) cannot be told apart, no 2D correlations; (2) regioisomer: C7a 13C line (hidden under product C7a 147.34; HMBC from H7/H4 at ~147.3 overlapped), HSQC of CH3 (2.555/9.80) and of H4 (7.731/120.5) and the H6 HMBC peaks - all unresolved from the product peaks 7-14 Hz away; (3) bis-adduct: 13C lines of C3a(A) ~117.3 and C3a(B) ~116.6 (seen only in HMBC, buried under product C5 / regioisomer C5), C6(A) ~141.3 (seen only in HMBC); H5(B) at ~7.72 and its HSQC/HMBC/COSY peaks are buried under the product H4/H5 line; COSY H4/H5 of ring A (7.778/7.639) not resolved from the diagonal (F1 0.1 ppm/pt); (4) product: COSY H4/H5 cross-peak lies on the diagonal (shift difference 3 Hz); HMBC CH3->C3 not observed; (5) starting amine: C6 and C7a give one 13C line at 148.51; (6) methoxy compound (possible): 13C lines below the 1D noise, H5 (~7.47) under the regioisomer H5; only the signals it rests on are listed.",
+  "compounds": [
+   {
+    "name": "N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (desired product)",
+    "smiles": "Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; mean of N-CH3 3.933 (3H, deconvolved from the 3.928 shoulder), pyrimidine H5 6.914 and H6 8.378 (regioisomer lines subtracted); the three agree within 3 %",
+    "confidence": "certain",
+    "reason": "Major species; one 2,3-dimethyl-2H-indazol-6-yl set and one 2,4-disubstituted pyrimidine (J 5.0 Hz, COSY) in 1:1; pyrimidine C5 104.0 / C6 154.8 and HMBC H5->C4 161.1, H6->C2 158.0/C4 fit the 4-amino-2-chloro pattern; N-CH3->C3 and H4->C3 tie the methyls to the ring.",
+    "forms_by": "SNAr of the amine at C4 of 2,4-dichloropyrimidine (NaHCO3, MeOH)",
+    "assignments": [
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.557 (s, 3H; regioisomer CH3 is a shoulder at 2.555)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "3.933 (s, 3H)"
+     },
+     {
+      "atoms": "NH",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "6.08 (br s, 1H, fwhm ~38 Hz)"
+     },
+     {
+      "atoms": "pyrimidine H5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "6.914 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole H4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.705 (tight AB with H5, J ~ 7.8 Hz; collapses to one line at 7.706, 2H total)"
+     },
+     {
+      "atoms": "indazole H5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.711 (tight AB with H4; same line at 7.706)"
+     },
+     {
+      "atoms": "indazole H7",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.118 (br s, 1H; 1.6 Hz meta coupling unresolved)"
+     },
+     {
+      "atoms": "pyrimidine H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.378 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "9.98"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "34.85"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "104.00"
+     },
+     {
+      "atoms": "indazole C7",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "105.81"
+     },
+     {
+      "atoms": "indazole C5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "117.33"
+     },
+     {
+      "atoms": "indazole C3a",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "119.03"
+     },
+     {
+      "atoms": "indazole C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "120.42"
+     },
+     {
+      "atoms": "indazole C3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "137.68"
+     },
+     {
+      "atoms": "indazole C6",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "139.73"
+     },
+     {
+      "atoms": "indazole C7a",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "147.34"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "154.79"
+     },
+     {
+      "atoms": "pyrimidine C2 (C-Cl)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "157.98"
+     },
+     {
+      "atoms": "pyrimidine C4 (C-N)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "161.14"
+     },
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.558, 9.94"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.933, 34.84"
+     },
+     {
+      "atoms": "pyrimidine CH-5",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.915, 103.99"
+     },
+     {
+      "atoms": "indazole CH-4",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.704, 120.41"
+     },
+     {
+      "atoms": "indazole CH-5",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.711, 117.34"
+     },
+     {
+      "atoms": "indazole CH-7",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.119, 105.81"
+     },
+     {
+      "atoms": "pyrimidine CH-6",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.379, 154.78"
+     },
+     {
+      "atoms": "C3-CH3 -> C3a",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.557, 119.04"
+     },
+     {
+      "atoms": "N2-CH3 -> C3",
+      "atom_numbers": [
+       19,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.933, 137.65"
+     },
+     {
+      "atoms": "pyr H5 -> pyr C6",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.914, 154.77"
+     },
+     {
+      "atoms": "pyr H5 -> pyr C4",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.913, 161.17"
+     },
+     {
+      "atoms": "H4 -> C5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.704, 116.87"
+     },
+     {
+      "atoms": "H4 -> C3a",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.704, 120.10"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.703, 136.81"
+     },
+     {
+      "atoms": "H4 -> C7a",
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.702, 147.35"
+     },
+     {
+      "atoms": "H5 -> C7",
+      "atom_numbers": [
+       5,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.710, 105.81"
+     },
+     {
+      "atoms": "H5 -> C6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.710, 140.22"
+     },
+     {
+      "atoms": "H7 -> C5",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.116, 116.67"
+     },
+     {
+      "atoms": "H7 -> C3a",
+      "atom_numbers": [
+       15,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.117, 120.04"
+     },
+     {
+      "atoms": "H7 -> C6",
+      "atom_numbers": [
+       15,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.119, 139.89"
+     },
+     {
+      "atoms": "H7 -> C7a",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.117, 147.40"
+     },
+     {
+      "atoms": "pyr H6 -> pyr C2",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.385, 158.60"
+     },
+     {
+      "atoms": "pyr H6 -> pyr C4",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.387, 161.72"
+     },
+     {
+      "atoms": "pyr H5 / pyr H6",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "6.914, 8.38"
+     },
+     {
+      "atoms": "pyr H6 / pyr H5",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "8.373, 6.91"
+     },
+     {
+      "atoms": "H7 / H5 (4J)",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "8.118, 7.73"
+     }
+    ]
+   },
+   {
+    "name": "N-(4-chloropyrimidin-2-yl)-2,3-dimethyl-2H-indazol-6-amine (C2 regioisomer)",
+    "smiles": "Cc1c2ccc(Nc3nccc(Cl)n3)cc2nn1C",
+    "role": "byproduct (regioisomer)",
+    "amount": 0.27,
+    "amount_basis": "mean of N-CH3 3.896 (3H), pyrimidine H5 6.796, H6 8.386 (deconvolved) and indazole H7 8.132: 0.223 vs 0.818 for the product",
+    "confidence": "probable",
+    "reason": "Second 1:1 indazole/pyrimidine set; pyrimidine C5 at 110.6 (vs 104.0 in the product) and H5->C4(Cl) 159.5 are what a 2-amino-4-chloropyrimidine gives; isomer assignment rests on shifts, not on a through-bond link across NH.",
+    "forms_by": "SNAr of the amine at C2 of 2,4-dichloropyrimidine",
+    "assignments": [
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.555 (s, 3H; shoulder under the product CH3 at 2.557)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "3.896 (s, 3H)"
+     },
+     {
+      "atoms": "pyrimidine H5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.796 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole H5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.461 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole H4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.731 (d, J = 7.8 Hz, 1H; lines 7.723/7.739, partly under other signals)"
+     },
+     {
+      "atoms": "indazole H7",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.132 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.386 (d, J = 5.0 Hz, 1H; lines 8.381/8.391, half under the product H6 doublet)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "9.80"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "34.73"
+     },
+     {
+      "atoms": "indazole C7",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "103.31"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "110.61"
+     },
+     {
+      "atoms": "indazole C5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "116.73"
+     },
+     {
+      "atoms": "indazole C3a",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "119.08"
+     },
+     {
+      "atoms": "indazole C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "120.53"
+     },
+     {
+      "atoms": "indazole C3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "136.03"
+     },
+     {
+      "atoms": "indazole C6",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "141.07"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "156.59"
+     },
+     {
+      "atoms": "pyrimidine C4 (C-Cl)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "159.50"
+     },
+     {
+      "atoms": "pyrimidine C2 (tentative, 4.5 sigma line)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "161.08"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.898, 34.75"
+     },
+     {
+      "atoms": "pyrimidine CH-5",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.797, 110.61"
+     },
+     {
+      "atoms": "indazole CH-5",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.461, 116.77"
+     },
+     {
+      "atoms": "indazole CH-7",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.133, 103.28"
+     },
+     {
+      "atoms": "pyrimidine CH-6",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.387, 156.7"
+     },
+     {
+      "atoms": "C3-CH3 -> C3",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.555, 136.14"
+     },
+     {
+      "atoms": "N2-CH3 -> C3",
+      "atom_numbers": [
+       19,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.898, 136.47"
+     },
+     {
+      "atoms": "pyr H5 -> pyr C4",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.796, 159.41"
+     },
+     {
+      "atoms": "H5 -> C7",
+      "atom_numbers": [
+       5,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.462, 103.22"
+     },
+     {
+      "atoms": "H5 -> C3a",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.458, 118.04"
+     },
+     {
+      "atoms": "H5 -> C4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.459, 121.05"
+     },
+     {
+      "atoms": "H5 -> C6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.460, 140.99"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.731, 136.4"
+     },
+     {
+      "atoms": "H7 -> C5",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.142, 116.15"
+     },
+     {
+      "atoms": "pyr H5 / pyr H6",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "6.796, 8.38"
+     },
+     {
+      "atoms": "H5 / H4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "7.451, 7.71"
+     },
+     {
+      "atoms": "H4 / H5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "7.723, 7.47"
+     },
+     {
+      "atoms": "H7 / H5 (4J)",
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "8.132, 7.47"
+     }
+    ]
+   },
+   {
+    "name": "2,3-dimethyl-2H-indazol-6-amine (unreacted starting material)",
+    "smiles": "Cc1c2ccc(N)cc2nn1C",
+    "role": "starting material",
+    "amount": 0.26,
+    "amount_basis": "mean of CH3 2.589, N-CH3 3.986, H5 6.857, H7 6.993, H4 7.557 (all within 0.207-0.217 vs 0.818)",
+    "confidence": "certain",
+    "reason": "Complete isolated set with shielded H5/H7 (6.86/6.99; C7 97.0, C5 112.0) and a 2H NH2 at 4.22; no pyrimidine partner; COSY H4/H5 and full HMBC ring walk.",
+    "forms_by": "left over (about 13 % of all indazole)",
+    "assignments": [
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.589 (s, 3H)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "3.986 (s, 3H)"
+     },
+     {
+      "atoms": "NH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "4.22 (br s, 2H, fwhm ~35 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "6.857 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H7",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "6.993 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "H4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.557 (d, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "9.59"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "36.83"
+     },
+     {
+      "atoms": "C7",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "97.04"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "112.01"
+     },
+     {
+      "atoms": "C3a",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "114.36"
+     },
+     {
+      "atoms": "C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "121.23"
+     },
+     {
+      "atoms": "C3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "135.58"
+     },
+     {
+      "atoms": "C6 (one line for C6 and C7a, not separated)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "148.51"
+     },
+     {
+      "atoms": "C7a (same line as C6, not separated)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "148.51"
+     },
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.590, 9.71"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.987, 36.82"
+     },
+     {
+      "atoms": "CH-5",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.858, 112.03"
+     },
+     {
+      "atoms": "CH-7",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.993, 97.05"
+     },
+     {
+      "atoms": "CH-4",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.557, 121.22"
+     },
+     {
+      "atoms": "C3-CH3 -> C3a",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.590, 114.40"
+     },
+     {
+      "atoms": "C3-CH3 -> C3",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.589, 135.59"
+     },
+     {
+      "atoms": "N2-CH3 -> C3",
+      "atom_numbers": [
+       12,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.986, 135.84"
+     },
+     {
+      "atoms": "H5 -> C7",
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.857, 96.97"
+     },
+     {
+      "atoms": "H5 -> C3a",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.856, 114.28"
+     },
+     {
+      "atoms": "H5 -> C4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.857, 121.19"
+     },
+     {
+      "atoms": "H7 -> C5",
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.993, 111.78"
+     },
+     {
+      "atoms": "H7 -> C3a",
+      "atom_numbers": [
+       8,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.993, 115.08"
+     },
+     {
+      "atoms": "H7 -> C6 (C7a coincident)",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.994, 148.70"
+     },
+     {
+      "atoms": "H4 -> C5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.556, 111.72"
+     },
+     {
+      "atoms": "H4 -> C3a",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.556, 114.72"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.556, 135.58"
+     },
+     {
+      "atoms": "H4 -> C7a (C6 coincident)",
+      "atom_numbers": [
+       4,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.557, 148.75"
+     },
+     {
+      "atoms": "H5 / H4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "6.857, 7.56"
+     },
+     {
+      "atoms": "H4 / H5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "7.557, 6.86"
+     }
+    ]
+   },
+   {
+    "name": "N2,N4-bis(2,3-dimethyl-2H-indazol-6-yl)pyrimidine-2,4-diamine (bis-adduct)",
+    "smiles": "Cc1c2ccc(Nc3ccnc(Nc4ccc5c(C)n(C)nc5c4)n3)cc2nn1C",
+    "role": "byproduct (over-reaction)",
+    "amount": 0.2,
+    "amount_basis": "mean of pyrimidine H5 6.431, indazole H7 8.013 and 7.873, CH3 2.672 and 2.651, N-CH3 4.024 (6H): 0.160 vs 0.818",
+    "confidence": "probable",
+    "reason": "One pyrimidine H5/H6 pair (most shielded C5 97.7, H5 6.43) with two different indazole sets of equal size, each 1:1 with the pyrimidine; no Cl/OMe-type substituent signal. Which indazole set is on C4-NH vs C2-NH is not established.",
+    "forms_by": "second SNAr of the amine on the product or on the regioisomer",
+    "assignments": [
+     {
+      "atoms": "C3-CH3, indazole A (drawn on the C4-NH)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.672 (s, 3H)"
+     },
+     {
+      "atoms": "C3-CH3, indazole B (drawn on the C2-NH)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "2.651 (s, 3H)"
+     },
+     {
+      "atoms": "N2-CH3, indazole A",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "4.024 (s, 3H; one of two singlets 4.0237/4.0251)"
+     },
+     {
+      "atoms": "N2-CH3, indazole B",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "4.025 (s, 3H; the other of the two singlets 4.0237/4.0251)"
+     },
+     {
+      "atoms": "pyrimidine H5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "6.431 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole A H5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.639 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole B H5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "~7.72 (dd, buried under product/regioisomer signals; AB partner of 7.746)"
+     },
+     {
+      "atoms": "indazole B H4",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.746 (d, J = 7.8 Hz, 1H; lines 7.739/7.754)"
+     },
+     {
+      "atoms": "indazole A H4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.778 (d, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole B H7",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.873 (d, J = 1.4 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole A H7",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "8.013 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.170 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "C3-CH3, indazole B",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "9.12"
+     },
+     {
+      "atoms": "C3-CH3, indazole A",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "9.36"
+     },
+     {
+      "atoms": "N2-CH3 (A or B)",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "13C",
+      "shift": "35.02"
+     },
+     {
+      "atoms": "N2-CH3 (B or A)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "35.57"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "97.70"
+     },
+     {
+      "atoms": "indazole B C7",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "102.88"
+     },
+     {
+      "atoms": "indazole A C7",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "103.60"
+     },
+     {
+      "atoms": "indazole B C5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "118.16"
+     },
+     {
+      "atoms": "indazole A C5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "118.30"
+     },
+     {
+      "atoms": "indazole B C4",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "119.53"
+     },
+     {
+      "atoms": "indazole A C4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "120.04"
+     },
+     {
+      "atoms": "indazole A C3 (A and B not separated)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "137.11"
+     },
+     {
+      "atoms": "indazole B C3 (A and B not separated)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "137.11"
+     },
+     {
+      "atoms": "indazole B C6",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "141.70"
+     },
+     {
+      "atoms": "indazole B C7a",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "146.89"
+     },
+     {
+      "atoms": "indazole A C7a",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "147.00"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "153.03"
+     },
+     {
+      "atoms": "pyrimidine C2 (C2/C4 mapping tentative)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "159.77"
+     },
+     {
+      "atoms": "pyrimidine C4 (C2/C4 mapping tentative)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "160.01"
+     },
+     {
+      "atoms": "C3-CH3, indazole A",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.672, 9.37"
+     },
+     {
+      "atoms": "C3-CH3, indazole B",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.654, 9.25"
+     },
+     {
+      "atoms": "N2-CH3 of A (merged with B)",
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.025, 35.26"
+     },
+     {
+      "atoms": "N2-CH3 of B (merged with A)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.025, 35.26"
+     },
+     {
+      "atoms": "pyrimidine CH-5",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.432, 97.73"
+     },
+     {
+      "atoms": "indazole A CH-5",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.641, 118.28"
+     },
+     {
+      "atoms": "indazole B CH-4",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.743, 119.7"
+     },
+     {
+      "atoms": "indazole A CH-4",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.778, 120.10"
+     },
+     {
+      "atoms": "indazole B CH-7",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.874, 102.90"
+     },
+     {
+      "atoms": "indazole A CH-7",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.014, 103.59"
+     },
+     {
+      "atoms": "pyrimidine CH-6",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.170, 153.04"
+     },
+     {
+      "atoms": "A CH3 -> C3a",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.671, 117.32"
+     },
+     {
+      "atoms": "A CH3 -> C3",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.675, 137.20"
+     },
+     {
+      "atoms": "B CH3 -> C3a",
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.652, 116.61"
+     },
+     {
+      "atoms": "B CH3 -> C3",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.648, 137.09"
+     },
+     {
+      "atoms": "A N2-CH3 -> C3 (merged with B)",
+      "atom_numbers": [
+       30,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.022, 136.99"
+     },
+     {
+      "atoms": "B N2-CH3 -> C3 (merged with A)",
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.022, 136.99"
+     },
+     {
+      "atoms": "pyr H5 -> pyr C6",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.432, 152.84"
+     },
+     {
+      "atoms": "pyr H5 -> pyr C4",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.431, 160.00"
+     },
+     {
+      "atoms": "A H5 -> C7",
+      "atom_numbers": [
+       5,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.646, 104.52"
+     },
+     {
+      "atoms": "A H5 -> C3a",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.636, 117.66"
+     },
+     {
+      "atoms": "A H5 -> C6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.642, 141.33"
+     },
+     {
+      "atoms": "A H4 -> C5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.774, 118.25"
+     },
+     {
+      "atoms": "A H4 -> C3",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.780, 137.50"
+     },
+     {
+      "atoms": "A H4 -> C7a",
+      "atom_numbers": [
+       4,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.782, 147.21"
+     },
+     {
+      "atoms": "B H7 -> C5",
+      "atom_numbers": [
+       24,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.871, 118.70"
+     },
+     {
+      "atoms": "B H7 -> C6",
+      "atom_numbers": [
+       24,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.878, 141.81"
+     },
+     {
+      "atoms": "B H7 -> C7a",
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.871, 146.86"
+     },
+     {
+      "atoms": "A H7 -> C5",
+      "atom_numbers": [
+       26,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.015, 117.77"
+     },
+     {
+      "atoms": "A H7 -> C7a",
+      "atom_numbers": [
+       26,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.014, 146.97"
+     },
+     {
+      "atoms": "pyr H6 -> pyr C5",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.168, 97.70"
+     },
+     {
+      "atoms": "pyr H6 -> pyr C4 (merged with C2)",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.171, 159.89"
+     },
+     {
+      "atoms": "pyr H6 -> pyr C2 (merged with C4)",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.171, 159.89"
+     },
+     {
+      "atoms": "pyr H5 / pyr H6",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "6.431, 8.17"
+     },
+     {
+      "atoms": "pyr H6 / pyr H5",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "8.170, 6.43"
+     },
+     {
+      "atoms": "A H7 / A H5 (4J)",
+      "atom_numbers": [
+       26,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "8.013, 7.66"
+     }
+    ]
+   },
+   {
+    "name": "N-(2-methoxypyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (methoxy-for-chloro product; isomer not proven, see sets)",
+    "smiles": "COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1",
+    "role": "byproduct (solvolysis)",
+    "amount": 0.06,
+    "amount_basis": "mean of OCH3 3.846 (3H), pyrimidine H5 6.680 and H6 8.067, indazole H4 7.517, CH3 2.576, N-CH3 3.928: 0.047 vs 0.818",
+    "confidence": "possible",
+    "reason": "OCH3 3.846/54.6 with HMBC to a pyrimidine carbon at 163.0, a pyrimidine H5/H6 pair (COSY, C5 99.5) and a fifth minor indazole set, all in the same amount. 2-OMe/4-NH isomer preferred because OMe, H5 and H6 all correlate to carbons at 163-164 (a 4-OMe carbon would sit near 170) and the aryl shifts follow the product; the 4-OMe/2-NH isomer is not excluded.",
+    "forms_by": "methanolysis of the C-Cl of the product (or of the regioisomer / of dichloropyrimidine before amination) in MeOH/NaHCO3",
+    "assignments": [
+     {
+      "atoms": "C3-CH3",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "2.576 (s, 3H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.846 (s, 3H)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "3.928 (s, 3H; shoulder on the product N-CH3 at 3.933)"
+     },
+     {
+      "atoms": "pyrimidine H5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "6.680 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "indazole H4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.517 (d, J = 7.9 Hz, 1H, roofed towards H5 at ~7.47)"
+     },
+     {
+      "atoms": "indazole H7",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.890 (d, J = 1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H6",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "8.067 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.847, 54.64"
+     },
+     {
+      "atoms": "pyrimidine CH-5",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.682, 99.49"
+     },
+     {
+      "atoms": "indazole CH-4",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.520, 120.72"
+     },
+     {
+      "atoms": "indazole CH-7",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.891, 105.37"
+     },
+     {
+      "atoms": "pyrimidine CH-6",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.069, 155.54"
+     },
+     {
+      "atoms": "OCH3 -> pyrimidine C-OMe",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.847, 162.95"
+     },
+     {
+      "atoms": "pyr H5 / pyr H6",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "6.680, 8.06"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "adventitious (not reaction-related)",
+    "amount": 0.18,
+    "amount_basis": "1.56 ppm singlet, area/2",
+    "confidence": "certain",
+    "reason": "H2O in CDCl3 at 1.56 ppm, no HSQC/HMBC response",
+    "forms_by": "moisture in sample/solvent",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.56 (br s)"
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "name": "methoxy-for-chloro aminopyrimidine: 2-OMe/4-NHAr vs 4-OMe/2-NHAr isomer (same material as the 'possible' compound above, counted once)",
+    "members": [
+     {
+      "smiles": "COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1"
+     },
+     {
+      "smiles": "COc1ccnc(Nc2ccc3c(C)n(C)nc3c2)n1"
+     }
+    ],
+    "confidence": "probable",
+    "amount": 0.06
+   }
+  ],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "2,4-dichloropyrimidine",
+    "smiles": "Clc1ccnc(Cl)n1",
+    "at_most": 0.01,
+    "amount_basis": "no further J ~5 Hz doublet pair in the 1H spectrum; no narrow line above 4 sigma at 7.29-7.43 or 8.42-8.70 ppm"
+   },
+   {
+    "name": "methanol",
+    "smiles": "CO",
+    "at_most": 0.002,
+    "amount_basis": "no singlet above 3 sigma at 3.40-3.60 ppm; no 13C near 50 ppm"
+   },
+   {
+    "name": "2-chloro-4-methoxypyrimidine (free, not aminated)",
+    "smiles": "COc1ccnc(Cl)n1",
+    "at_most": 0.01,
+    "amount_basis": "only one OCH3 (3.846/54.6) is present and it is matched 1:1 by an indazole set; no extra pyrimidine doublets above 4 sigma"
+   },
+   {
+    "name": "4-chloro-2-methoxypyrimidine (free, not aminated)",
+    "smiles": "COc1nccc(Cl)n1",
+    "at_most": 0.01,
+    "amount_basis": "as above"
+   }
+  ]
+ }
+}

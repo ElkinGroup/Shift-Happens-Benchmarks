@@ -1,0 +1,10 @@
+name: O14
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1
+product: CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1
+reagent: CN(C)CCN(C)C
+reagent: [CH2]CCC.[Li]
+reagent: CN(C)C=O
+reagent: CCCCCC
+reagent: Cc1ccccc1
+timepoint: crude (reaction): crude

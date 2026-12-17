@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: COC(=O)c1cn(CC(OC)OC)c(C(=O)OC)c(OCc2ccccc2)c1=O\nReagents: NCc1ccc(F)cc1F . CC(=O)O\nIntended product: COC(=O)c1c(OCc2ccccc2)c(=O)c(C(=O)NCc2ccc(F)cc2F)cn1CC(OC)OC\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"CO\",\"O=C(NCc1ccc(F)cc1F)c1cn(CC(OC)OC)c(C(=O)NCc2ccc(F)cc2F)c(OCc2ccccc2)c1=O\",\"COC(=O)c1cn(CC(OC)OC)c(C(=O)NCc2ccc(F)cc2F)c(OCc2ccccc2)c1=O\",\"CC(=O)NCc1ccc(F)cc1F\",\"OC(=O)c1c(OCc2ccccc2)c(=O)c(C(=O)NCc2ccc(F)cc2F)cn1CC(OC)OC\",\"COC(=O)c1c(OCc2ccccc2)c(=O)c(C(=O)O)cn1CC(OC)OC\",\"COC(=O)c1c(OCc2ccccc2)c(=O)c(C(=O)NCc2ccc(F)cc2F)cn1CC=O\"]",
+ "input_tokens": 231,
+ "output_tokens": 1115
+}

@@ -1,0 +1,329 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O10",
+ "seconds": 495.5,
+ "dollars": 2.53,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 27,
+ "tokens_detail": {
+  "input": 58,
+  "output": 43779,
+  "cache_write": 62837,
+  "cache_read": 750092
+ },
+ "calls": [
+  {
+   "seconds": 494.2,
+   "stop": "end_turn",
+   "tokens": [
+    58,
+    43779,
+    62837,
+    750092
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.82,
+ "reply": "The crude contains three tyrosine species \u2013 the product, unreacted starting material, and an O\u2011Boc carbonate that the scheme does not predict \u2013 plus a little water. Amounts are molar, relative to product = 1.00, from Lorentzian line\u2011fitting of the \u00b9H spectrum (zg30, D1 = 10 s), referenced to TMS = 0.00 ppm.\n\n| Compound | Amount (product = 1.00) | Share of Tyr species | Basis |\n|---|---|---|---|\n| Product (O\u2011but\u20112\u2011ynyl ether) | 1.00 | about 67 % | all seven signal groups agree at 3.07\u20133.09 area units per H |\n| Boc\u2011Tyr(Boc)\u2011OtBu (O\u2011Boc carbonate) | 0.37 | about 25 % | CH, CH2, three tBu and NH give 1.15\u20131.19 per H (ArH 1.20) |\n| Starting material Boc\u2011Tyr\u2011OtBu | 0.12 | about 8 % | signals give 0.34\u20130.39 per H |\n| Water | about 0.14 | \u2013 | 1.56 ppm, on the foot of the tBu signals, so \u00b120 % |\n\n**Product.** Every expected signal is present and HMBC links the OCH2 (4.56) to the aryl C\u2013O (156.9) and both alkyne carbons, so the ether linkage is certain. The \u03b1\u2011CH/CH2 pair is confirmed by COSY (4.08 \u2194 3.29).\n\n**O\u2011Boc carbonate.** This is a second tyrosine skeleton (COSY 4.36 \u2194 3.19) with no butynyl signals and three 9H singlets. The evidence for an aryl tert\u2011butyl carbonate is:\n- The aromatic protons collapse to a tight AB pattern at 7.15/7.11, with the carbon ortho to oxygen at 121.1 rather than about 115.\n- HMBC shows the aryl C\u2013O at about 151.5 and the ipso carbon at about 134.\n- The extra tBu (1.47) correlates to a quaternary carbon at 83.0.\n\nA tert\u2011butyl aryl ether or N,N\u2011di\u2011Boc compound does not fit these shifts. Nothing in the scheme generates this compound, so it most likely came in with the starting material (over\u2011Boc'd impurity). I rate it \"probable\" because its quaternary carbons are seen only by HMBC, not in the weak 1D \u00b9\u00b3C.\n\n**Starting material.** It shows the phenol pattern at 6.95/6.68 (HSQC 129.9/116.4), a broad OH at 5.83, CH at 4.12, CH2 at 3.21 and a tBu at 1.369. Its second tBu sits under the product's 1.382 signal, which is why that peak integrates about 9 % high.\n\n**NH signals.** The broad humps under the 4.56 singlet are the carbamate NHs. The one at 4.51 matches product plus starting material (3.44 found, 3.45 expected); the one at 4.61 matches the carbonate (1.2 found, 1.16 expected).\n\n**Not detected.** There is no DMF (nothing at 8.02, 2.96 or 2.88) and no 1\u2011bromo\u20112\u2011butyne or 2\u2011butyn\u20111\u2011ol (the 1.90 signal integrates to exactly 3H of product, and there is no extra CH2 at 3.9\u20134.3). K2CO3 and KF are NMR\u2011silent. Residual CHCl3 (7.26, about 0.075) and TMS (0.00, about 0.013) are also present; I left them out of the JSON as NMR\u2011solvent components.\n\nWithin the carbonate and the starting material, which tBu singlet is N\u2011Boc and which is the ester is assigned by analogy with the product, since HMBC cannot resolve them.\n\n```json\n{\n  \"unit\": \"product (tert-butyl N-Boc-O-(but-2-yn-1-yl)-L-tyrosinate) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: tert-butyl N-Boc-O-(but-2-yn-1-yl)-L-tyrosinate\",\n      \"smiles\": \"CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"ArH-2,6 (ortho to CH2), 2H, d J=7.7 Hz\", \"nucleus\": \"1H\", \"shift\": \"7.02\"},\n        {\"atoms\": \"ArH-3,5 (ortho to O), 2H, d J=7.7 Hz\", \"nucleus\": \"1H\", \"shift\": \"6.83\"},\n        {\"atoms\": \"OCH2-C\u2261C, 2H, s\", \"nucleus\": \"1H\", \"shift\": \"4.56\"},\n        {\"atoms\": \"NH, 1H, broad s (overlaps SM NH)\", \"nucleus\": \"1H\", \"shift\": \"4.51\"},\n        {\"atoms\": \"alpha-CH, 1H, t J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"4.08\"},\n        {\"atoms\": \"ArCH2 (beta), 2H, d J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"3.29\"},\n        {\"atoms\": \"C\u2261C-CH3, 3H, s\", \"nucleus\": \"1H\", \"shift\": \"1.90\"},\n        {\"atoms\": \"N-Boc C(CH3)3, 9H, s\", \"nucleus\": \"1H\", \"shift\": \"1.405\"},\n        {\"atoms\": \"ester OC(CH3)3, 9H, s\", \"nucleus\": \"1H\", \"shift\": \"1.382\"},\n        {\"atoms\": \"ester C=O\", \"nucleus\": \"13C\", \"shift\": \"170.9\"},\n        {\"atoms\": \"ArC-4 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"156.9\"},\n        {\"atoms\": \"Boc C=O\", \"nucleus\": \"13C\", \"shift\": \"154.3\"},\n        {\"atoms\": \"ArCH-2,6\", \"nucleus\": \"13C\", \"shift\": \"130.4\"},\n        {\"atoms\": \"ArC-1 (ipso)\", \"nucleus\": \"13C\", \"shift\": \"129.2\"},\n        {\"atoms\": \"ArCH-3,5\", \"nucleus\": \"13C\", \"shift\": \"115.1\"},\n        {\"atoms\": \"C\u2261C-CH3 (alkyne C bearing CH3)\", \"nucleus\": \"13C\", \"shift\": \"81.6\"},\n        {\"atoms\": \"ester OC(CH3)3 quaternary\", \"nucleus\": \"13C\", \"shift\": \"81.2\"},\n        {\"atoms\": \"Boc OC(CH3)3 quaternary\", \"nucleus\": \"13C\", \"shift\": \"79.5\"},\n        {\"atoms\": \"OCH2-C\u2261 (alkyne C bearing CH2)\", \"nucleus\": \"13C\", \"shift\": \"75.3\"},\n        {\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"56.1\"},\n        {\"atoms\": \"alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"55.3\"},\n        {\"atoms\": \"ArCH2 (beta)\", \"nucleus\": \"13C\", \"shift\": \"38.2\"},\n        {\"atoms\": \"Boc C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.3\"},\n        {\"atoms\": \"ester C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.1\"},\n        {\"atoms\": \"C\u2261C-CH3\", \"nucleus\": \"13C\", \"shift\": \"3.3\"}\n      ]\n    },\n    {\n      \"name\": \"By-product/impurity: tert-butyl N-Boc-O-Boc-L-tyrosinate (aryl tert-butyl carbonate)\",\n      \"smiles\": \"CC(C)(C)OC(=O)N[C@@H](Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C\",\n      \"amount\": 0.37,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"ArH-2,6 (ortho to CH2), 2H, AB d J=7.8 Hz\", \"nucleus\": \"1H\", \"shift\": \"7.15\"},\n        {\"atoms\": \"ArH-3,5 (ortho to OBoc), 2H, AB d J=7.8 Hz\", \"nucleus\": \"1H\", \"shift\": \"7.11\"},\n        {\"atoms\": \"NH, 1H, broad s\", \"nucleus\": \"1H\", \"shift\": \"4.61\"},\n        {\"atoms\": \"alpha-CH, 1H, t J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"4.36\"},\n        {\"atoms\": \"ArCH2 (beta), 2H, d J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"3.19\"},\n        {\"atoms\": \"O-Boc (carbonate) C(CH3)3, 9H, s\", \"nucleus\": \"1H\", \"shift\": \"1.474\"},\n        {\"atoms\": \"N-Boc C(CH3)3, 9H, s (by analogy with product)\", \"nucleus\": \"1H\", \"shift\": \"1.417\"},\n        {\"atoms\": \"ester OC(CH3)3, 9H, s (by analogy with product)\", \"nucleus\": \"1H\", \"shift\": \"1.396\"},\n        {\"atoms\": \"ArC-4 (C-O) / carbonate C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~151.5\"},\n        {\"atoms\": \"ArC-1 ipso (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~134.2\"},\n        {\"atoms\": \"ArCH-2,6\", \"nucleus\": \"13C\", \"shift\": \"130.2\"},\n        {\"atoms\": \"ArCH-3,5\", \"nucleus\": \"13C\", \"shift\": \"121.1\"},\n        {\"atoms\": \"carbonate OC(CH3)3 quaternary (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~83.0\"},\n        {\"atoms\": \"alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"55.6\"},\n        {\"atoms\": \"ArCH2 (beta)\", \"nucleus\": \"13C\", \"shift\": \"38.2\"},\n        {\"atoms\": \"carbonate C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"27.8\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: tert-butyl N-Boc-L-tyrosinate (Boc-Tyr-OtBu)\",\n      \"smiles\": \"CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)OC(C)(C)C\",\n      \"amount\": 0.12,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"ArH-2,6 (ortho to CH2), 2H, d J=7.7 Hz\", \"nucleus\": \"1H\", \"shift\": \"6.95\"},\n        {\"atoms\": \"ArH-3,5 (ortho to OH), 2H, d J=7.7 Hz\", \"nucleus\": \"1H\", \"shift\": \"6.68\"},\n        {\"atoms\": \"ArOH, 1H, broad s\", \"nucleus\": \"1H\", \"shift\": \"5.83\"},\n        {\"atoms\": \"NH, 1H, broad (under product NH)\", \"nucleus\": \"1H\", \"shift\": \"~4.51\"},\n        {\"atoms\": \"alpha-CH, 1H, t J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"4.12\"},\n        {\"atoms\": \"ArCH2 (beta), 2H, d J=7.0 Hz\", \"nucleus\": \"1H\", \"shift\": \"3.21\"},\n        {\"atoms\": \"one C(CH3)3, 9H, s (overlapped with product 1.382)\", \"nucleus\": \"1H\", \"shift\": \"~1.38\"},\n        {\"atoms\": \"other C(CH3)3, 9H, s\", \"nucleus\": \"1H\", \"shift\": \"1.369\"},\n        {\"atoms\": \"ArCH-2,6 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~129.9\"},\n        {\"atoms\": \"ArCH-3,5 (from HSQC)\", \"nucleus\": \"13C\", \"shift\": \"~116.4\"}\n      ]\n    },\n    {\n      \"name\": \"Water\",\n      \"smiles\": \"O\",\n      \"amount\": 0.14,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2O, 2H, broad s\", \"nucleus\": \"1H\", \"shift\": \"1.56\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product (tert-butyl N-Boc-O-(but-2-yn-1-yl)-L-tyrosinate) = 1.0",
+  "compounds": [
+   {
+    "name": "Product: tert-butyl N-Boc-O-(but-2-yn-1-yl)-L-tyrosinate",
+    "smiles": "CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "ArH-2,6 (ortho to CH2), 2H, d J=7.7 Hz",
+      "nucleus": "1H",
+      "shift": "7.02"
+     },
+     {
+      "atoms": "ArH-3,5 (ortho to O), 2H, d J=7.7 Hz",
+      "nucleus": "1H",
+      "shift": "6.83"
+     },
+     {
+      "atoms": "OCH2-C\u2261C, 2H, s",
+      "nucleus": "1H",
+      "shift": "4.56"
+     },
+     {
+      "atoms": "NH, 1H, broad s (overlaps SM NH)",
+      "nucleus": "1H",
+      "shift": "4.51"
+     },
+     {
+      "atoms": "alpha-CH, 1H, t J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "4.08"
+     },
+     {
+      "atoms": "ArCH2 (beta), 2H, d J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "3.29"
+     },
+     {
+      "atoms": "C\u2261C-CH3, 3H, s",
+      "nucleus": "1H",
+      "shift": "1.90"
+     },
+     {
+      "atoms": "N-Boc C(CH3)3, 9H, s",
+      "nucleus": "1H",
+      "shift": "1.405"
+     },
+     {
+      "atoms": "ester OC(CH3)3, 9H, s",
+      "nucleus": "1H",
+      "shift": "1.382"
+     },
+     {
+      "atoms": "ester C=O",
+      "nucleus": "13C",
+      "shift": "170.9"
+     },
+     {
+      "atoms": "ArC-4 (C-O)",
+      "nucleus": "13C",
+      "shift": "156.9"
+     },
+     {
+      "atoms": "Boc C=O",
+      "nucleus": "13C",
+      "shift": "154.3"
+     },
+     {
+      "atoms": "ArCH-2,6",
+      "nucleus": "13C",
+      "shift": "130.4"
+     },
+     {
+      "atoms": "ArC-1 (ipso)",
+      "nucleus": "13C",
+      "shift": "129.2"
+     },
+     {
+      "atoms": "ArCH-3,5",
+      "nucleus": "13C",
+      "shift": "115.1"
+     },
+     {
+      "atoms": "C\u2261C-CH3 (alkyne C bearing CH3)",
+      "nucleus": "13C",
+      "shift": "81.6"
+     },
+     {
+      "atoms": "ester OC(CH3)3 quaternary",
+      "nucleus": "13C",
+      "shift": "81.2"
+     },
+     {
+      "atoms": "Boc OC(CH3)3 quaternary",
+      "nucleus": "13C",
+      "shift": "79.5"
+     },
+     {
+      "atoms": "OCH2-C\u2261 (alkyne C bearing CH2)",
+      "nucleus": "13C",
+      "shift": "75.3"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "56.1"
+     },
+     {
+      "atoms": "alpha-CH",
+      "nucleus": "13C",
+      "shift": "55.3"
+     },
+     {
+      "atoms": "ArCH2 (beta)",
+      "nucleus": "13C",
+      "shift": "38.2"
+     },
+     {
+      "atoms": "Boc C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.3"
+     },
+     {
+      "atoms": "ester C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.1"
+     },
+     {
+      "atoms": "C\u2261C-CH3",
+      "nucleus": "13C",
+      "shift": "3.3"
+     }
+    ]
+   },
+   {
+    "name": "By-product/impurity: tert-butyl N-Boc-O-Boc-L-tyrosinate (aryl tert-butyl carbonate)",
+    "smiles": "CC(C)(C)OC(=O)N[C@@H](Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+    "amount": 0.37,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "ArH-2,6 (ortho to CH2), 2H, AB d J=7.8 Hz",
+      "nucleus": "1H",
+      "shift": "7.15"
+     },
+     {
+      "atoms": "ArH-3,5 (ortho to OBoc), 2H, AB d J=7.8 Hz",
+      "nucleus": "1H",
+      "shift": "7.11"
+     },
+     {
+      "atoms": "NH, 1H, broad s",
+      "nucleus": "1H",
+      "shift": "4.61"
+     },
+     {
+      "atoms": "alpha-CH, 1H, t J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "4.36"
+     },
+     {
+      "atoms": "ArCH2 (beta), 2H, d J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "3.19"
+     },
+     {
+      "atoms": "O-Boc (carbonate) C(CH3)3, 9H, s",
+      "nucleus": "1H",
+      "shift": "1.474"
+     },
+     {
+      "atoms": "N-Boc C(CH3)3, 9H, s (by analogy with product)",
+      "nucleus": "1H",
+      "shift": "1.417"
+     },
+     {
+      "atoms": "ester OC(CH3)3, 9H, s (by analogy with product)",
+      "nucleus": "1H",
+      "shift": "1.396"
+     },
+     {
+      "atoms": "ArC-4 (C-O) / carbonate C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~151.5"
+     },
+     {
+      "atoms": "ArC-1 ipso (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~134.2"
+     },
+     {
+      "atoms": "ArCH-2,6",
+      "nucleus": "13C",
+      "shift": "130.2"
+     },
+     {
+      "atoms": "ArCH-3,5",
+      "nucleus": "13C",
+      "shift": "121.1"
+     },
+     {
+      "atoms": "carbonate OC(CH3)3 quaternary (from HMBC)",
+      "nucleus": "13C",
+      "shift": "~83.0"
+     },
+     {
+      "atoms": "alpha-CH",
+      "nucleus": "13C",
+      "shift": "55.6"
+     },
+     {
+      "atoms": "ArCH2 (beta)",
+      "nucleus": "13C",
+      "shift": "38.2"
+     },
+     {
+      "atoms": "carbonate C(CH3)3",
+      "nucleus": "13C",
+      "shift": "27.8"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: tert-butyl N-Boc-L-tyrosinate (Boc-Tyr-OtBu)",
+    "smiles": "CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+    "amount": 0.12,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "ArH-2,6 (ortho to CH2), 2H, d J=7.7 Hz",
+      "nucleus": "1H",
+      "shift": "6.95"
+     },
+     {
+      "atoms": "ArH-3,5 (ortho to OH), 2H, d J=7.7 Hz",
+      "nucleus": "1H",
+      "shift": "6.68"
+     },
+     {
+      "atoms": "ArOH, 1H, broad s",
+      "nucleus": "1H",
+      "shift": "5.83"
+     },
+     {
+      "atoms": "NH, 1H, broad (under product NH)",
+      "nucleus": "1H",
+      "shift": "~4.51"
+     },
+     {
+      "atoms": "alpha-CH, 1H, t J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "4.12"
+     },
+     {
+      "atoms": "ArCH2 (beta), 2H, d J=7.0 Hz",
+      "nucleus": "1H",
+      "shift": "3.21"
+     },
+     {
+      "atoms": "one C(CH3)3, 9H, s (overlapped with product 1.382)",
+      "nucleus": "1H",
+      "shift": "~1.38"
+     },
+     {
+      "atoms": "other C(CH3)3, 9H, s",
+      "nucleus": "1H",
+      "shift": "1.369"
+     },
+     {
+      "atoms": "ArCH-2,6 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "~129.9"
+     },
+     {
+      "atoms": "ArCH-3,5 (from HSQC)",
+      "nucleus": "13C",
+      "shift": "~116.4"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "amount": 0.14,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O, 2H, broad s",
+      "nucleus": "1H",
+      "shift": "1.56"
+     }
+    ]
+   }
+  ]
+ }
+}

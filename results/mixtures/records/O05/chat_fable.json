@@ -1,0 +1,742 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O05",
+ "seconds": 1000.0,
+ "dollars": 6.2851,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 41,
+ "tokens_detail": {
+  "input": 86,
+  "output": 88631,
+  "cache_write": 188095,
+  "cache_read": 4291027
+ },
+ "calls": [
+  {
+   "seconds": 998.4,
+   "stop": "end_turn",
+   "tokens": [
+    86,
+    88631,
+    188095,
+    4291027
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.71,
+ "reply": "The crude contains five morphinans and none of the small-molecule reagents: nalbuphine is the main component (about 52 mol %), with four minor species quantified against it below.\n\nI processed the raw FIDs myself (1H, 13C, HSQC, HMBC, COSY), referenced to TMS 0.00 / CDCl3 77.16. Amounts come from the resolved H5 signals, cross-checked against H6, H9, alkene and aromatic signals.\n\n| # | Compound | Key evidence | Amount (nalbuphine = 1.00) | mol % |\n|---|---|---|---|---|\n| A | Nalbuphine (product) | H5 4.66 d / C5 89.9; H6 4.09 / C6 68.0; full N-cyclobutylmethyl set | 1.00 | 52 |\n| B | N-cyclobutylmethyl-noroxymorphone (6-ketone, not yet reduced) | H5 4.82 s / C5 90.2; H7 2.47 \u2192 C=O ~206; H9 \u2192 NCH2 60.2 | 0.34 | 18 |\n| D | 7,8-Didehydro-nalbuphine (allylic alcohol) | COSY chain H5 4.72 \u2013 H6 4.52 \u2013 H7 5.79 \u2013 H8 6.02 (d, so C14 is quaternary); H9 \u2192 NCH2 59.6 | 0.27 | 14 |\n| C | 7,8-Didehydro-N-cyclobutylmethyl-noroxymorphone (enone) | H7 6.08 / H8 6.585 (J 10.5); H5 4.775 s \u2192 C=O ~196; H9 \u2192 NCH2 ~60.7 | 0.17 | 9 |\n| E | Noroxymorphone (starting material) | H5 4.73 s \u2192 C=O ~206; C16 at 39.1 (N\u2013H) instead of 44\u201345; H9 \u2192 C16 39 | 0.15 | 8 |\n\n- **Conversion:** about 92 % of the morphinan material is N-alkylated; about 26 % still carries the 6-ketone (B + C + E).\n- **Reagents not detected:** no aldehyde CHO (~9.7), no acetic acid/acetate singlet (~2.1), no DMSO singlet (~2.6), no Me4N+ singlet (~3.2\u20133.4). Only TMS, residual CHCl3 and water (1.56) appear besides the morphinans.\n- **Proton balance:** the total integral (about 49.0 H per nalbuphine) matches these five structures (48.7 H expected).\n\nWhat is less certain:\n- **Minor-component carbons:** the 1D 13C has low signal-to-noise, so most minor-component carbons come from HSQC/HMBC (\u00b10.3\u20130.5 ppm; marked \"~\").\n- **N-substituent of C and E:** these two are similar in amount, so which one is N-alkylated rests on the C16 shifts and the H9 HMBC correlations, not on integrals.\n- **Stereochemistry:** the C6 configuration of A and D cannot be determined from these data; I drew both as 6\u03b1, following the scheme's product.\n- **SMILES:** B, C and D were written by hand from the product SMILES and not machine-validated.\n- **Enone/allylic alcohol pair:** the spectra show these two structures clearly, but the scheme does not explain where the 7,8-double bond comes from.\n\n```json\n{\n  \"unit\": \"nalbuphine (product) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Nalbuphine (product)\",\n      \"smiles\": \"Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"6.64 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H2\", \"nucleus\": \"1H\", \"shift\": \"6.58 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"4.66 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"4.09 (m)\"},\n        {\"atoms\": \"H9\", \"nucleus\": \"1H\", \"shift\": \"3.12 (t-like, J\u22487 Hz)\"},\n        {\"atoms\": \"H10 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.80 (m)\"},\n        {\"atoms\": \"N-CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.79 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"H16 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.64 (t, J=7 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"1H\", \"shift\": \"2.43 (m)\"},\n        {\"atoms\": \"H15 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.00 (t, J=7 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH2 x3 (6H)\", \"nucleus\": \"1H\", \"shift\": \"1.96-1.97 (m)\"},\n        {\"atoms\": \"H7 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.81 (m)\"},\n        {\"atoms\": \"H8 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.74 (t, J\u22487 Hz)\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"119.4\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"115.2\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"139.6\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"145.3\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"89.9\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"68.0\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"24.2\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"29.2\"},\n        {\"atoms\": \"C9\", \"nucleus\": \"13C\", \"shift\": \"64.7\"},\n        {\"atoms\": \"C10\", \"nucleus\": \"13C\", \"shift\": \"23.5\"},\n        {\"atoms\": \"C11\", \"nucleus\": \"13C\", \"shift\": \"124.0\"},\n        {\"atoms\": \"C12\", \"nucleus\": \"13C\", \"shift\": \"132.5\"},\n        {\"atoms\": \"C13\", \"nucleus\": \"13C\", \"shift\": \"52.2\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"72.0\"},\n        {\"atoms\": \"C15\", \"nucleus\": \"13C\", \"shift\": \"33.7\"},\n        {\"atoms\": \"C16\", \"nucleus\": \"13C\", \"shift\": \"44.2\"},\n        {\"atoms\": \"N-CH2\", \"nucleus\": \"13C\", \"shift\": \"59.5\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"13C\", \"shift\": \"34.6\"},\n        {\"atoms\": \"cyclobutyl CH2 (2C)\", \"nucleus\": \"13C\", \"shift\": \"27.6\"},\n        {\"atoms\": \"cyclobutyl CH2 (C3')\", \"nucleus\": \"13C\", \"shift\": \"19.0\"}\n      ]\n    },\n    {\n      \"name\": \"N-Cyclobutylmethyl-noroxymorphone (6-keto intermediate, ketone not reduced)\",\n      \"smiles\": \"Oc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314\",\n      \"amount\": 0.34,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H2\", \"nucleus\": \"1H\", \"shift\": \"6.67 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"6.64 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"4.82 (s)\"},\n        {\"atoms\": \"H9\", \"nucleus\": \"1H\", \"shift\": \"3.13 (t, J\u22487 Hz)\"},\n        {\"atoms\": \"N-CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.84 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"H10 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~2.84 (m)\"},\n        {\"atoms\": \"H16 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.56 (t, J=7 Hz)\"},\n        {\"atoms\": \"H7 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.47 (t, J=7 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"1H\", \"shift\": \"2.34 (m)\"},\n        {\"atoms\": \"H8 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.96 (m)\"},\n        {\"atoms\": \"H15 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.96 (m)\"},\n        {\"atoms\": \"cyclobutyl CH2 (6H)\", \"nucleus\": \"1H\", \"shift\": \"1.85-1.91 (m)\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"90.2\"},\n        {\"atoms\": \"C6 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"~206 (HMBC)\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"34.8\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"30.1\"},\n        {\"atoms\": \"C9\", \"nucleus\": \"13C\", \"shift\": \"65.2\"},\n        {\"atoms\": \"C10\", \"nucleus\": \"13C\", \"shift\": \"~23.7\"},\n        {\"atoms\": \"C13\", \"nucleus\": \"13C\", \"shift\": \"~52 (HMBC)\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"~71.3 (HMBC)\"},\n        {\"atoms\": \"C15\", \"nucleus\": \"13C\", \"shift\": \"32.6\"},\n        {\"atoms\": \"C16\", \"nucleus\": \"13C\", \"shift\": \"~44.2\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"~145.2 (HMBC)\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"~115.8\"},\n        {\"atoms\": \"N-CH2\", \"nucleus\": \"13C\", \"shift\": \"60.2\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"13C\", \"shift\": \"36.0\"},\n        {\"atoms\": \"cyclobutyl CH2 (2C)\", \"nucleus\": \"13C\", \"shift\": \"26.8\"},\n        {\"atoms\": \"cyclobutyl CH2 (C3')\", \"nucleus\": \"13C\", \"shift\": \"~19.4\"}\n      ]\n    },\n    {\n      \"name\": \"7,8-Didehydro-nalbuphine (N-cyclobutylmethyl-14-hydroxynormorphine, allylic alcohol; C6 configuration assumed as in product)\",\n      \"smiles\": \"Oc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314\",\n      \"amount\": 0.27,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"6.64 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H2\", \"nucleus\": \"1H\", \"shift\": \"6.60 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"6.02 (d, J=10.5 Hz)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"5.79 (dd, J=10.5, 6.4 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"4.72 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"4.52 (dd\u2248t, J\u22486.8 Hz)\"},\n        {\"atoms\": \"H9\", \"nucleus\": \"1H\", \"shift\": \"3.34 (t, J=7.0 Hz)\"},\n        {\"atoms\": \"H10 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~2.84 (m)\"},\n        {\"atoms\": \"H16 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.77 (m)\"},\n        {\"atoms\": \"N-CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.73 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"1H\", \"shift\": \"2.31 (m)\"},\n        {\"atoms\": \"H15 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.11 (t, J=7 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH2 (6H)\", \"nucleus\": \"1H\", \"shift\": \"1.85-1.91 (m)\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"88.5\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"68.0\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"127.3\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"134.2\"},\n        {\"atoms\": \"C9\", \"nucleus\": \"13C\", \"shift\": \"63.5\"},\n        {\"atoms\": \"C10\", \"nucleus\": \"13C\", \"shift\": \"~23.9\"},\n        {\"atoms\": \"C11\", \"nucleus\": \"13C\", \"shift\": \"~125.2 (HMBC)\"},\n        {\"atoms\": \"C12\", \"nucleus\": \"13C\", \"shift\": \"~131.4 (HMBC)\"},\n        {\"atoms\": \"C13\", \"nucleus\": \"13C\", \"shift\": \"~51.6 (HMBC)\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"~72.9 (HMBC)\"},\n        {\"atoms\": \"C15\", \"nucleus\": \"13C\", \"shift\": \"34.4\"},\n        {\"atoms\": \"C16\", \"nucleus\": \"13C\", \"shift\": \"45.1\"},\n        {\"atoms\": \"N-CH2\", \"nucleus\": \"13C\", \"shift\": \"~59.6\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"13C\", \"shift\": \"32.6\"},\n        {\"atoms\": \"cyclobutyl CH2 (2C)\", \"nucleus\": \"13C\", \"shift\": \"~27.1\"},\n        {\"atoms\": \"cyclobutyl CH2 (C3')\", \"nucleus\": \"13C\", \"shift\": \"~19.5\"}\n      ]\n    },\n    {\n      \"name\": \"7,8-Didehydro-N-cyclobutylmethyl-noroxymorphone (N-cyclobutylmethyl-14-hydroxynormorphinone, enone)\",\n      \"smiles\": \"Oc1ccc2c3c1O[C@H]1C(=O)C=C[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314\",\n      \"amount\": 0.17,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"6.70 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H2\", \"nucleus\": \"1H\", \"shift\": \"6.62 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"6.585 (d, J=10.5 Hz)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"6.08 (d, J=10.5 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"4.775 (s)\"},\n        {\"atoms\": \"H9\", \"nucleus\": \"1H\", \"shift\": \"3.39 (t, J=7.0 Hz)\"},\n        {\"atoms\": \"H10 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~2.84 (m)\"},\n        {\"atoms\": \"N-CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.74 (d, J=7.0 Hz)\"},\n        {\"atoms\": \"H16 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.69 (t, J=7 Hz)\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"1H\", \"shift\": \"~2.39 (m, overlapped)\"},\n        {\"atoms\": \"H15 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~2.00 (overlapped, from COSY)\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"87.3\"},\n        {\"atoms\": \"C6 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"~196 (HMBC)\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"127.7\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"151.8\"},\n        {\"atoms\": \"C9\", \"nucleus\": \"13C\", \"shift\": \"61.7\"},\n        {\"atoms\": \"C10\", \"nucleus\": \"13C\", \"shift\": \"~23 (HMBC)\"},\n        {\"atoms\": \"C11\", \"nucleus\": \"13C\", \"shift\": \"~125.9 (HMBC)\"},\n        {\"atoms\": \"C12\", \"nucleus\": \"13C\", \"shift\": \"~130 (HMBC)\"},\n        {\"atoms\": \"C13\", \"nucleus\": \"13C\", \"shift\": \"~50.8 (HMBC)\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"~72 (HMBC)\"},\n        {\"atoms\": \"C16\", \"nucleus\": \"13C\", \"shift\": \"45.3\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"119.7\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"~147 (HMBC)\"},\n        {\"atoms\": \"N-CH2\", \"nucleus\": \"13C\", \"shift\": \"~60.7 (HMBC)\"},\n        {\"atoms\": \"cyclobutyl CH\", \"nucleus\": \"13C\", \"shift\": \"~33.7\"},\n        {\"atoms\": \"cyclobutyl CH2 (2C)\", \"nucleus\": \"13C\", \"shift\": \"~26.9\"}\n      ]\n    },\n    {\n      \"name\": \"Noroxymorphone (unreacted starting material)\",\n      \"smiles\": \"O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3)[C@H]1O5\",\n      \"amount\": 0.15,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2\", \"nucleus\": \"1H\", \"shift\": \"6.67 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"6.61 (d, J\u22488 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"4.73 (s)\"},\n        {\"atoms\": \"H9\", \"nucleus\": \"1H\", \"shift\": \"3.15 (t, J\u22487 Hz)\"},\n        {\"atoms\": \"H16 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.83 (m)\"},\n        {\"atoms\": \"H10 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~2.84 (m, overlapped)\"},\n        {\"atoms\": \"H7 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.42 (t, J=7 Hz)\"},\n        {\"atoms\": \"H15 (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.10 (t, J=7 Hz)\"},\n        {\"atoms\": \"H8 (2H)\", \"nucleus\": \"1H\", \"shift\": \"~1.74 (overlapped)\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"~90.3\"},\n        {\"atoms\": \"C6 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"~206 (HMBC)\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"~31.6\"},\n        {\"atoms\": \"C9\", \"nucleus\": \"13C\", \"shift\": \"~63.3\"},\n        {\"atoms\": \"C15\", \"nucleus\": \"13C\", \"shift\": \"~34.3\"},\n        {\"atoms\": \"C16\", \"nucleus\": \"13C\", \"shift\": \"39.1\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"~115.8\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "nalbuphine (product) = 1.0",
+  "compounds": [
+   {
+    "name": "Nalbuphine (product)",
+    "smiles": "Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "6.64 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H2",
+      "nucleus": "1H",
+      "shift": "6.58 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "4.66 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "4.09 (m)"
+     },
+     {
+      "atoms": "H9",
+      "nucleus": "1H",
+      "shift": "3.12 (t-like, J\u22487 Hz)"
+     },
+     {
+      "atoms": "H10 (2H)",
+      "nucleus": "1H",
+      "shift": "2.80 (m)"
+     },
+     {
+      "atoms": "N-CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "2.79 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H16 (2H)",
+      "nucleus": "1H",
+      "shift": "2.64 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "1H",
+      "shift": "2.43 (m)"
+     },
+     {
+      "atoms": "H15 (2H)",
+      "nucleus": "1H",
+      "shift": "2.00 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH2 x3 (6H)",
+      "nucleus": "1H",
+      "shift": "1.96-1.97 (m)"
+     },
+     {
+      "atoms": "H7 (2H)",
+      "nucleus": "1H",
+      "shift": "1.81 (m)"
+     },
+     {
+      "atoms": "H8 (2H)",
+      "nucleus": "1H",
+      "shift": "1.74 (t, J\u22487 Hz)"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "119.4"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "115.2"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "139.6"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "145.3"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "89.9"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "68.0"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "24.2"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "29.2"
+     },
+     {
+      "atoms": "C9",
+      "nucleus": "13C",
+      "shift": "64.7"
+     },
+     {
+      "atoms": "C10",
+      "nucleus": "13C",
+      "shift": "23.5"
+     },
+     {
+      "atoms": "C11",
+      "nucleus": "13C",
+      "shift": "124.0"
+     },
+     {
+      "atoms": "C12",
+      "nucleus": "13C",
+      "shift": "132.5"
+     },
+     {
+      "atoms": "C13",
+      "nucleus": "13C",
+      "shift": "52.2"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "72.0"
+     },
+     {
+      "atoms": "C15",
+      "nucleus": "13C",
+      "shift": "33.7"
+     },
+     {
+      "atoms": "C16",
+      "nucleus": "13C",
+      "shift": "44.2"
+     },
+     {
+      "atoms": "N-CH2",
+      "nucleus": "13C",
+      "shift": "59.5"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "13C",
+      "shift": "34.6"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (2C)",
+      "nucleus": "13C",
+      "shift": "27.6"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (C3')",
+      "nucleus": "13C",
+      "shift": "19.0"
+     }
+    ]
+   },
+   {
+    "name": "N-Cyclobutylmethyl-noroxymorphone (6-keto intermediate, ketone not reduced)",
+    "smiles": "Oc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+    "amount": 0.34,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H2",
+      "nucleus": "1H",
+      "shift": "6.67 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "6.64 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "4.82 (s)"
+     },
+     {
+      "atoms": "H9",
+      "nucleus": "1H",
+      "shift": "3.13 (t, J\u22487 Hz)"
+     },
+     {
+      "atoms": "N-CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "2.84 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H10 (2H)",
+      "nucleus": "1H",
+      "shift": "~2.84 (m)"
+     },
+     {
+      "atoms": "H16 (2H)",
+      "nucleus": "1H",
+      "shift": "2.56 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "H7 (2H)",
+      "nucleus": "1H",
+      "shift": "2.47 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "1H",
+      "shift": "2.34 (m)"
+     },
+     {
+      "atoms": "H8 (2H)",
+      "nucleus": "1H",
+      "shift": "1.96 (m)"
+     },
+     {
+      "atoms": "H15 (2H)",
+      "nucleus": "1H",
+      "shift": "1.96 (m)"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (6H)",
+      "nucleus": "1H",
+      "shift": "1.85-1.91 (m)"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "90.2"
+     },
+     {
+      "atoms": "C6 (C=O)",
+      "nucleus": "13C",
+      "shift": "~206 (HMBC)"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "34.8"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "30.1"
+     },
+     {
+      "atoms": "C9",
+      "nucleus": "13C",
+      "shift": "65.2"
+     },
+     {
+      "atoms": "C10",
+      "nucleus": "13C",
+      "shift": "~23.7"
+     },
+     {
+      "atoms": "C13",
+      "nucleus": "13C",
+      "shift": "~52 (HMBC)"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "~71.3 (HMBC)"
+     },
+     {
+      "atoms": "C15",
+      "nucleus": "13C",
+      "shift": "32.6"
+     },
+     {
+      "atoms": "C16",
+      "nucleus": "13C",
+      "shift": "~44.2"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "~145.2 (HMBC)"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "~115.8"
+     },
+     {
+      "atoms": "N-CH2",
+      "nucleus": "13C",
+      "shift": "60.2"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "13C",
+      "shift": "36.0"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (2C)",
+      "nucleus": "13C",
+      "shift": "26.8"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (C3')",
+      "nucleus": "13C",
+      "shift": "~19.4"
+     }
+    ]
+   },
+   {
+    "name": "7,8-Didehydro-nalbuphine (N-cyclobutylmethyl-14-hydroxynormorphine, allylic alcohol; C6 configuration assumed as in product)",
+    "smiles": "Oc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+    "amount": 0.27,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "6.64 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H2",
+      "nucleus": "1H",
+      "shift": "6.60 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "6.02 (d, J=10.5 Hz)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "5.79 (dd, J=10.5, 6.4 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "4.72 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "4.52 (dd\u2248t, J\u22486.8 Hz)"
+     },
+     {
+      "atoms": "H9",
+      "nucleus": "1H",
+      "shift": "3.34 (t, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H10 (2H)",
+      "nucleus": "1H",
+      "shift": "~2.84 (m)"
+     },
+     {
+      "atoms": "H16 (2H)",
+      "nucleus": "1H",
+      "shift": "2.77 (m)"
+     },
+     {
+      "atoms": "N-CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "2.73 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "1H",
+      "shift": "2.31 (m)"
+     },
+     {
+      "atoms": "H15 (2H)",
+      "nucleus": "1H",
+      "shift": "2.11 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (6H)",
+      "nucleus": "1H",
+      "shift": "1.85-1.91 (m)"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "88.5"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "68.0"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "127.3"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "134.2"
+     },
+     {
+      "atoms": "C9",
+      "nucleus": "13C",
+      "shift": "63.5"
+     },
+     {
+      "atoms": "C10",
+      "nucleus": "13C",
+      "shift": "~23.9"
+     },
+     {
+      "atoms": "C11",
+      "nucleus": "13C",
+      "shift": "~125.2 (HMBC)"
+     },
+     {
+      "atoms": "C12",
+      "nucleus": "13C",
+      "shift": "~131.4 (HMBC)"
+     },
+     {
+      "atoms": "C13",
+      "nucleus": "13C",
+      "shift": "~51.6 (HMBC)"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "~72.9 (HMBC)"
+     },
+     {
+      "atoms": "C15",
+      "nucleus": "13C",
+      "shift": "34.4"
+     },
+     {
+      "atoms": "C16",
+      "nucleus": "13C",
+      "shift": "45.1"
+     },
+     {
+      "atoms": "N-CH2",
+      "nucleus": "13C",
+      "shift": "~59.6"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "13C",
+      "shift": "32.6"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (2C)",
+      "nucleus": "13C",
+      "shift": "~27.1"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (C3')",
+      "nucleus": "13C",
+      "shift": "~19.5"
+     }
+    ]
+   },
+   {
+    "name": "7,8-Didehydro-N-cyclobutylmethyl-noroxymorphone (N-cyclobutylmethyl-14-hydroxynormorphinone, enone)",
+    "smiles": "Oc1ccc2c3c1O[C@H]1C(=O)C=C[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+    "amount": 0.17,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "6.70 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H2",
+      "nucleus": "1H",
+      "shift": "6.62 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "6.585 (d, J=10.5 Hz)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "6.08 (d, J=10.5 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "4.775 (s)"
+     },
+     {
+      "atoms": "H9",
+      "nucleus": "1H",
+      "shift": "3.39 (t, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H10 (2H)",
+      "nucleus": "1H",
+      "shift": "~2.84 (m)"
+     },
+     {
+      "atoms": "N-CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "2.74 (d, J=7.0 Hz)"
+     },
+     {
+      "atoms": "H16 (2H)",
+      "nucleus": "1H",
+      "shift": "2.69 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "1H",
+      "shift": "~2.39 (m, overlapped)"
+     },
+     {
+      "atoms": "H15 (2H)",
+      "nucleus": "1H",
+      "shift": "~2.00 (overlapped, from COSY)"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "87.3"
+     },
+     {
+      "atoms": "C6 (C=O)",
+      "nucleus": "13C",
+      "shift": "~196 (HMBC)"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "127.7"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "151.8"
+     },
+     {
+      "atoms": "C9",
+      "nucleus": "13C",
+      "shift": "61.7"
+     },
+     {
+      "atoms": "C10",
+      "nucleus": "13C",
+      "shift": "~23 (HMBC)"
+     },
+     {
+      "atoms": "C11",
+      "nucleus": "13C",
+      "shift": "~125.9 (HMBC)"
+     },
+     {
+      "atoms": "C12",
+      "nucleus": "13C",
+      "shift": "~130 (HMBC)"
+     },
+     {
+      "atoms": "C13",
+      "nucleus": "13C",
+      "shift": "~50.8 (HMBC)"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "~72 (HMBC)"
+     },
+     {
+      "atoms": "C16",
+      "nucleus": "13C",
+      "shift": "45.3"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "119.7"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "~147 (HMBC)"
+     },
+     {
+      "atoms": "N-CH2",
+      "nucleus": "13C",
+      "shift": "~60.7 (HMBC)"
+     },
+     {
+      "atoms": "cyclobutyl CH",
+      "nucleus": "13C",
+      "shift": "~33.7"
+     },
+     {
+      "atoms": "cyclobutyl CH2 (2C)",
+      "nucleus": "13C",
+      "shift": "~26.9"
+     }
+    ]
+   },
+   {
+    "name": "Noroxymorphone (unreacted starting material)",
+    "smiles": "O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3)[C@H]1O5",
+    "amount": 0.15,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2",
+      "nucleus": "1H",
+      "shift": "6.67 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "6.61 (d, J\u22488 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "4.73 (s)"
+     },
+     {
+      "atoms": "H9",
+      "nucleus": "1H",
+      "shift": "3.15 (t, J\u22487 Hz)"
+     },
+     {
+      "atoms": "H16 (2H)",
+      "nucleus": "1H",
+      "shift": "2.83 (m)"
+     },
+     {
+      "atoms": "H10 (2H)",
+      "nucleus": "1H",
+      "shift": "~2.84 (m, overlapped)"
+     },
+     {
+      "atoms": "H7 (2H)",
+      "nucleus": "1H",
+      "shift": "2.42 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "H15 (2H)",
+      "nucleus": "1H",
+      "shift": "2.10 (t, J=7 Hz)"
+     },
+     {
+      "atoms": "H8 (2H)",
+      "nucleus": "1H",
+      "shift": "~1.74 (overlapped)"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "~90.3"
+     },
+     {
+      "atoms": "C6 (C=O)",
+      "nucleus": "13C",
+      "shift": "~206 (HMBC)"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "~31.6"
+     },
+     {
+      "atoms": "C9",
+      "nucleus": "13C",
+      "shift": "~63.3"
+     },
+     {
+      "atoms": "C15",
+      "nucleus": "13C",
+      "shift": "~34.3"
+     },
+     {
+      "atoms": "C16",
+      "nucleus": "13C",
+      "shift": "39.1"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "~115.8"
+     }
+    ]
+   }
+  ]
+ }
+}

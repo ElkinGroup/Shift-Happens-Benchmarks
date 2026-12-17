@@ -1,0 +1,532 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O15",
+ "seconds": 877.1,
+ "dollars": 4.6285,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 32,
+ "tokens_detail": {
+  "input": 68,
+  "output": 81585,
+  "cache_write": 106841,
+  "cache_read": 1480849
+ },
+ "calls": [
+  {
+   "seconds": 875.6,
+   "stop": "end_turn",
+   "tokens": [
+    68,
+    81585,
+    106841,
+    1480849
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.79,
+ "reply": "**Result:** the crude contains four organic species: rilpivirine (product), its benzamide analogue, a double-arylation by-product, and unreacted Boc-protected starting material. Amounts are molar, relative to product = 1.0, from line-shape fitting of the \u00b9H spectrum (10 s relaxation delay); the \u00b9\u00b3C, HSQC, HMBC and COSY data were used for the assignments.\n\n| # | Compound | Amount | Mol % of organics | Confidence |\n|---|---|---|---|---|\n| A | Rilpivirine (product) | 1.00 | 62 % | certain |\n| B | Rilpivirine with Ar\u2013C\u2261N hydrated to Ar\u2013CONH\u2082 | 0.35 | 22 % | probable |\n| C | Bis-arylation product: 4-aminobenzonitrile N carrying two 4-(arylamino)pyrimidin-2-yl arms | 0.135 | 8 % | probable |\n| D | Starting material (N-Boc, 2-Cl) | 0.13 | 8 % | certain |\n| \u2013 | Water, broad at 1.56 ppm under the Boc singlet | \u22480.16 | \u2013 | probable |\n\nNot detected (below about 1 % of product): free 4-aminobenzonitrile (nothing at 6.65 ppm) and acetic acid (nothing at 2.10 ppm). CHCl\u2083 (7.26) and TMS (0.00) are also present.\n\n**How the sets were separated**\n\n- **Four spin systems:** each has its own pyrimidine H5/H6 pair (J = 5.0 Hz, COSY), E-vinyl pair (J = 16.0 Hz), ArH singlet and ArCH\u2083 singlet, with consistent integrals within each set.\n- **A, product:** the cyanoanilino ring shows CH at 118.2 and 133.2 ppm, with HMBC to C\u2013CN at 104.1 and C\u2013N at 142.8.\n- **D, starting material:** it carries the Boc group (1.56 / 28.3 / 82.7 ppm, 9H matching the rest of the set) and has no cyanophenyl ring or NH. Its pyrimidine C5 is at 111 ppm and its methyl HMBC pattern (127.7, 138.0) differs from the three NH-linked compounds.\n- **B, amide:** the aniline ring has CH at 129.0 ppm (H 7.83) with HMBC to a carbonyl at about 167 ppm, plus a 2H broad signal at 5.74 ppm (CONH\u2082). The vinyl nitrile is intact (=CH at 93.5 ppm, J = 16 Hz), so it is the benzonitrile that is hydrated.\n- **C, bis-arylation product:** the cyanophenyl ring at 7.75/7.68 ppm integrates exactly 1 ring per 2 arms and has the same linewidth as the arm signals. Its carbons (CH 125.3, C\u2013CN about 110, C\u2013N about 142) fit a fully substituted nitrogen, not an NH-aryl.\n\nThe assignment of C is the least secure. The alternative reading is the Boc-deprotected chloro intermediate at 0.27 plus a separate cyanophenyl species at 0.135. I rejected it because of the exact 2:1 ratio and matching linewidth, and because no sensible free cyanophenyl species fits those shifts.\n\nWhich broad NH signal belongs to which nitrogen within a compound is arbitrary. The two NH signals given to C (7.38 and 6.97 ppm) integrate about 0.127 each, which fits C (0.135) within the fit error of \u00b10.012.\n\n```json\n{\n  \"unit\": \"mol relative to product (rilpivirine) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Rilpivirine (product)\",\n      \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"2 x ArCH3 (6H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.320\"},\n        {\"atoms\": \"=CH-CN (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"5.805\"},\n        {\"atoms\": \"ArCH= (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.191\"},\n        {\"atoms\": \"dimethylphenyl H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.217\"},\n        {\"atoms\": \"pyrimidine H5 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"6.290\"},\n        {\"atoms\": \"pyrimidine H6 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.910\"},\n        {\"atoms\": \"cyanophenyl H ortho to NH (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.573\"},\n        {\"atoms\": \"cyanophenyl H ortho to CN (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.601\"},\n        {\"atoms\": \"2 x NH (br s, 1H each; individual assignment interchangeable)\", \"nucleus\": \"1H\", \"shift\": \"6.39, 6.33\"},\n        {\"atoms\": \"ArCH3\", \"nucleus\": \"13C\", \"shift\": \"18.0\"},\n        {\"atoms\": \"=CH-CN\", \"nucleus\": \"13C\", \"shift\": \"94.1\"},\n        {\"atoms\": \"ArCH=\", \"nucleus\": \"13C\", \"shift\": \"149.1\"},\n        {\"atoms\": \"dimethylphenyl C3/C5 (CH)\", \"nucleus\": \"13C\", \"shift\": \"127.1\"},\n        {\"atoms\": \"dimethylphenyl C2/C6 and C4 (HMBC; C4 tentative)\", \"nucleus\": \"13C\", \"shift\": \"131.4, 131.3\"},\n        {\"atoms\": \"dimethylphenyl C1 (C-N)\", \"nucleus\": \"13C\", \"shift\": \"142.2\"},\n        {\"atoms\": \"pyrimidine C5\", \"nucleus\": \"13C\", \"shift\": \"102.0\"},\n        {\"atoms\": \"pyrimidine C6\", \"nucleus\": \"13C\", \"shift\": \"155.1\"},\n        {\"atoms\": \"pyrimidine C4\", \"nucleus\": \"13C\", \"shift\": \"162.3\"},\n        {\"atoms\": \"pyrimidine C2 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"158.3\"},\n        {\"atoms\": \"cyanophenyl CH ortho to NH\", \"nucleus\": \"13C\", \"shift\": \"118.2\"},\n        {\"atoms\": \"cyanophenyl CH ortho to CN\", \"nucleus\": \"13C\", \"shift\": \"133.2\"},\n        {\"atoms\": \"cyanophenyl C-N\", \"nucleus\": \"13C\", \"shift\": \"142.8\"},\n        {\"atoms\": \"cyanophenyl C-CN\", \"nucleus\": \"13C\", \"shift\": \"104.1\"},\n        {\"atoms\": \"2 x C#N (aryl and vinyl, interchangeable)\", \"nucleus\": \"13C\", \"shift\": \"118.5, 118.7\"}\n      ]\n    },\n    {\n      \"name\": \"Rilpivirine amide by-product: 4-[[4-[4-[(E)-2-cyanovinyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzamide (benzonitrile hydrated)\",\n      \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1\",\n      \"amount\": 0.35,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"2 x ArCH3 (6H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.335\"},\n        {\"atoms\": \"=CH-CN (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"5.957\"},\n        {\"atoms\": \"ArCH= (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.301\"},\n        {\"atoms\": \"dimethylphenyl H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.278\"},\n        {\"atoms\": \"pyrimidine H5 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"6.463\"},\n        {\"atoms\": \"pyrimidine H6 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.956\"},\n        {\"atoms\": \"benzamide ring H ortho to C(O)NH2 (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.826\"},\n        {\"atoms\": \"benzamide ring H ortho to NH (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.552\"},\n        {\"atoms\": \"CONH2 (br s, 2H)\", \"nucleus\": \"1H\", \"shift\": \"5.74\"},\n        {\"atoms\": \"2 x NH (br s, 1H each; interchangeable)\", \"nucleus\": \"1H\", \"shift\": \"6.03, 7.57\"},\n        {\"atoms\": \"ArCH3\", \"nucleus\": \"13C\", \"shift\": \"18.1\"},\n        {\"atoms\": \"=CH-CN\", \"nucleus\": \"13C\", \"shift\": \"93.5\"},\n        {\"atoms\": \"ArCH=\", \"nucleus\": \"13C\", \"shift\": \"148.9\"},\n        {\"atoms\": \"dimethylphenyl C3/C5 (CH)\", \"nucleus\": \"13C\", \"shift\": \"127.3\"},\n        {\"atoms\": \"dimethylphenyl C2/C6 (HMBC)\", \"nucleus\": \"13C\", \"shift\": \"131.3\"},\n        {\"atoms\": \"dimethylphenyl C1 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~141\"},\n        {\"atoms\": \"pyrimidine C5\", \"nucleus\": \"13C\", \"shift\": \"101.7\"},\n        {\"atoms\": \"pyrimidine C6\", \"nucleus\": \"13C\", \"shift\": \"155.3\"},\n        {\"atoms\": \"pyrimidine C4\", \"nucleus\": \"13C\", \"shift\": \"162.7\"},\n        {\"atoms\": \"pyrimidine C2 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~159.6\"},\n        {\"atoms\": \"benzamide ring CH ortho to C=O\", \"nucleus\": \"13C\", \"shift\": \"129.0\"},\n        {\"atoms\": \"benzamide ring CH ortho to NH\", \"nucleus\": \"13C\", \"shift\": \"118.1\"},\n        {\"atoms\": \"benzamide ring C-N (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~142.5\"},\n        {\"atoms\": \"C(=O)NH2 (HMBC from 7.83, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~167\"},\n        {\"atoms\": \"vinyl C#N (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~118.9\"}\n      ]\n    },\n    {\n      \"name\": \"Bis-arylation by-product: 4-[bis[4-[4-[(E)-2-cyanovinyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzonitrile\",\n      \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(N(c2ccc(C#N)cc2)c2nccc(Nc3c(C)cc(/C=C/C#N)cc3C)n2)n1\",\n      \"amount\": 0.135,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"4 x ArCH3 (12H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.376\"},\n        {\"atoms\": \"2 x =CH-CN (2H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"5.989\"},\n        {\"atoms\": \"2 x ArCH= (2H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.289\"},\n        {\"atoms\": \"dimethylphenyl H3/H5 (4H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.298\"},\n        {\"atoms\": \"2 x pyrimidine H5 (2H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"6.433\"},\n        {\"atoms\": \"2 x pyrimidine H6 (2H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"8.114\"},\n        {\"atoms\": \"N-cyanophenyl H ortho to CN (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.752\"},\n        {\"atoms\": \"N-cyanophenyl H ortho to N (2H, AA'BB')\", \"nucleus\": \"1H\", \"shift\": \"7.675\"},\n        {\"atoms\": \"2 x NH (br s, 1H each; tentative)\", \"nucleus\": \"1H\", \"shift\": \"7.38, 6.97\"},\n        {\"atoms\": \"ArCH3 (overlapped)\", \"nucleus\": \"13C\", \"shift\": \"~18.0\"},\n        {\"atoms\": \"=CH-CN\", \"nucleus\": \"13C\", \"shift\": \"97.6\"},\n        {\"atoms\": \"ArCH= (tentative)\", \"nucleus\": \"13C\", \"shift\": \"148.4\"},\n        {\"atoms\": \"dimethylphenyl C3/C5 (CH)\", \"nucleus\": \"13C\", \"shift\": \"127.5\"},\n        {\"atoms\": \"dimethylphenyl C2/C6\", \"nucleus\": \"13C\", \"shift\": \"130.7\"},\n        {\"atoms\": \"dimethylphenyl C1 (HMBC)\", \"nucleus\": \"13C\", \"shift\": \"~141.3\"},\n        {\"atoms\": \"pyrimidine C5\", \"nucleus\": \"13C\", \"shift\": \"103.6\"},\n        {\"atoms\": \"pyrimidine C6\", \"nucleus\": \"13C\", \"shift\": \"154.2\"},\n        {\"atoms\": \"pyrimidine C4 and C2 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~161.5, ~156.7\"},\n        {\"atoms\": \"N-cyanophenyl CH ortho to CN\", \"nucleus\": \"13C\", \"shift\": \"133.7\"},\n        {\"atoms\": \"N-cyanophenyl CH ortho to N\", \"nucleus\": \"13C\", \"shift\": \"125.3\"},\n        {\"atoms\": \"N-cyanophenyl C-N (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~142.1\"},\n        {\"atoms\": \"N-cyanophenyl C-CN (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~110.2\"},\n        {\"atoms\": \"C#N (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~118\"}\n      ]\n    },\n    {\n      \"name\": \"Unreacted starting material: tert-butyl N-(2-chloropyrimidin-4-yl)-N-[4-[(E)-2-cyanovinyl]-2,6-dimethylphenyl]carbamate\",\n      \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1\",\n      \"amount\": 0.13,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"C(CH3)3 (9H, s)\", \"nucleus\": \"1H\", \"shift\": \"1.560\"},\n        {\"atoms\": \"2 x ArCH3 (6H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.189\"},\n        {\"atoms\": \"=CH-CN (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"6.178\"},\n        {\"atoms\": \"ArCH= (1H, d, J=16.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"7.174\"},\n        {\"atoms\": \"dimethylphenyl H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.396\"},\n        {\"atoms\": \"pyrimidine H5 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"6.968\"},\n        {\"atoms\": \"pyrimidine H6 (1H, d, J=5.0 Hz)\", \"nucleus\": \"1H\", \"shift\": \"8.157\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.3\"},\n        {\"atoms\": \"O-C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"82.7\"},\n        {\"atoms\": \"ArCH3\", \"nucleus\": \"13C\", \"shift\": \"18.9\"},\n        {\"atoms\": \"=CH-CN\", \"nucleus\": \"13C\", \"shift\": \"99.0\"},\n        {\"atoms\": \"ArCH= (HSQC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~149\"},\n        {\"atoms\": \"dimethylphenyl C3/C5 (CH)\", \"nucleus\": \"13C\", \"shift\": \"127.9\"},\n        {\"atoms\": \"dimethylphenyl C2/C6 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~138.0\"},\n        {\"atoms\": \"dimethylphenyl C1 or C4 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~134.4\"},\n        {\"atoms\": \"pyrimidine C5\", \"nucleus\": \"13C\", \"shift\": \"111.1\"},\n        {\"atoms\": \"pyrimidine C6 (HSQC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~157\"},\n        {\"atoms\": \"pyrimidine C2/C4 (HMBC, approx.)\", \"nucleus\": \"13C\", \"shift\": \"~158.6\"}\n      ]\n    },\n    {\n      \"name\": \"Water (residual, in CDCl3)\",\n      \"smiles\": \"O\",\n      \"amount\": 0.16,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2O (br s, under the Boc singlet)\", \"nucleus\": \"1H\", \"shift\": \"1.56\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "mol relative to product (rilpivirine) = 1.0",
+  "compounds": [
+   {
+    "name": "Rilpivirine (product)",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "2 x ArCH3 (6H, s)",
+      "nucleus": "1H",
+      "shift": "2.320"
+     },
+     {
+      "atoms": "=CH-CN (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "5.805"
+     },
+     {
+      "atoms": "ArCH= (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.191"
+     },
+     {
+      "atoms": "dimethylphenyl H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.217"
+     },
+     {
+      "atoms": "pyrimidine H5 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "6.290"
+     },
+     {
+      "atoms": "pyrimidine H6 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.910"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to NH (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.573"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to CN (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.601"
+     },
+     {
+      "atoms": "2 x NH (br s, 1H each; individual assignment interchangeable)",
+      "nucleus": "1H",
+      "shift": "6.39, 6.33"
+     },
+     {
+      "atoms": "ArCH3",
+      "nucleus": "13C",
+      "shift": "18.0"
+     },
+     {
+      "atoms": "=CH-CN",
+      "nucleus": "13C",
+      "shift": "94.1"
+     },
+     {
+      "atoms": "ArCH=",
+      "nucleus": "13C",
+      "shift": "149.1"
+     },
+     {
+      "atoms": "dimethylphenyl C3/C5 (CH)",
+      "nucleus": "13C",
+      "shift": "127.1"
+     },
+     {
+      "atoms": "dimethylphenyl C2/C6 and C4 (HMBC; C4 tentative)",
+      "nucleus": "13C",
+      "shift": "131.4, 131.3"
+     },
+     {
+      "atoms": "dimethylphenyl C1 (C-N)",
+      "nucleus": "13C",
+      "shift": "142.2"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "nucleus": "13C",
+      "shift": "102.0"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "nucleus": "13C",
+      "shift": "155.1"
+     },
+     {
+      "atoms": "pyrimidine C4",
+      "nucleus": "13C",
+      "shift": "162.3"
+     },
+     {
+      "atoms": "pyrimidine C2 (tentative)",
+      "nucleus": "13C",
+      "shift": "158.3"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to NH",
+      "nucleus": "13C",
+      "shift": "118.2"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to CN",
+      "nucleus": "13C",
+      "shift": "133.2"
+     },
+     {
+      "atoms": "cyanophenyl C-N",
+      "nucleus": "13C",
+      "shift": "142.8"
+     },
+     {
+      "atoms": "cyanophenyl C-CN",
+      "nucleus": "13C",
+      "shift": "104.1"
+     },
+     {
+      "atoms": "2 x C#N (aryl and vinyl, interchangeable)",
+      "nucleus": "13C",
+      "shift": "118.5, 118.7"
+     }
+    ]
+   },
+   {
+    "name": "Rilpivirine amide by-product: 4-[[4-[4-[(E)-2-cyanovinyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzamide (benzonitrile hydrated)",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+    "amount": 0.35,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "2 x ArCH3 (6H, s)",
+      "nucleus": "1H",
+      "shift": "2.335"
+     },
+     {
+      "atoms": "=CH-CN (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "5.957"
+     },
+     {
+      "atoms": "ArCH= (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.301"
+     },
+     {
+      "atoms": "dimethylphenyl H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.278"
+     },
+     {
+      "atoms": "pyrimidine H5 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "6.463"
+     },
+     {
+      "atoms": "pyrimidine H6 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.956"
+     },
+     {
+      "atoms": "benzamide ring H ortho to C(O)NH2 (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.826"
+     },
+     {
+      "atoms": "benzamide ring H ortho to NH (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.552"
+     },
+     {
+      "atoms": "CONH2 (br s, 2H)",
+      "nucleus": "1H",
+      "shift": "5.74"
+     },
+     {
+      "atoms": "2 x NH (br s, 1H each; interchangeable)",
+      "nucleus": "1H",
+      "shift": "6.03, 7.57"
+     },
+     {
+      "atoms": "ArCH3",
+      "nucleus": "13C",
+      "shift": "18.1"
+     },
+     {
+      "atoms": "=CH-CN",
+      "nucleus": "13C",
+      "shift": "93.5"
+     },
+     {
+      "atoms": "ArCH=",
+      "nucleus": "13C",
+      "shift": "148.9"
+     },
+     {
+      "atoms": "dimethylphenyl C3/C5 (CH)",
+      "nucleus": "13C",
+      "shift": "127.3"
+     },
+     {
+      "atoms": "dimethylphenyl C2/C6 (HMBC)",
+      "nucleus": "13C",
+      "shift": "131.3"
+     },
+     {
+      "atoms": "dimethylphenyl C1 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~141"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "nucleus": "13C",
+      "shift": "101.7"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "nucleus": "13C",
+      "shift": "155.3"
+     },
+     {
+      "atoms": "pyrimidine C4",
+      "nucleus": "13C",
+      "shift": "162.7"
+     },
+     {
+      "atoms": "pyrimidine C2 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~159.6"
+     },
+     {
+      "atoms": "benzamide ring CH ortho to C=O",
+      "nucleus": "13C",
+      "shift": "129.0"
+     },
+     {
+      "atoms": "benzamide ring CH ortho to NH",
+      "nucleus": "13C",
+      "shift": "118.1"
+     },
+     {
+      "atoms": "benzamide ring C-N (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~142.5"
+     },
+     {
+      "atoms": "C(=O)NH2 (HMBC from 7.83, approx.)",
+      "nucleus": "13C",
+      "shift": "~167"
+     },
+     {
+      "atoms": "vinyl C#N (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~118.9"
+     }
+    ]
+   },
+   {
+    "name": "Bis-arylation by-product: 4-[bis[4-[4-[(E)-2-cyanovinyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzonitrile",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(N(c2ccc(C#N)cc2)c2nccc(Nc3c(C)cc(/C=C/C#N)cc3C)n2)n1",
+    "amount": 0.135,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "4 x ArCH3 (12H, s)",
+      "nucleus": "1H",
+      "shift": "2.376"
+     },
+     {
+      "atoms": "2 x =CH-CN (2H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "5.989"
+     },
+     {
+      "atoms": "2 x ArCH= (2H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.289"
+     },
+     {
+      "atoms": "dimethylphenyl H3/H5 (4H, s)",
+      "nucleus": "1H",
+      "shift": "7.298"
+     },
+     {
+      "atoms": "2 x pyrimidine H5 (2H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "6.433"
+     },
+     {
+      "atoms": "2 x pyrimidine H6 (2H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "8.114"
+     },
+     {
+      "atoms": "N-cyanophenyl H ortho to CN (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.752"
+     },
+     {
+      "atoms": "N-cyanophenyl H ortho to N (2H, AA'BB')",
+      "nucleus": "1H",
+      "shift": "7.675"
+     },
+     {
+      "atoms": "2 x NH (br s, 1H each; tentative)",
+      "nucleus": "1H",
+      "shift": "7.38, 6.97"
+     },
+     {
+      "atoms": "ArCH3 (overlapped)",
+      "nucleus": "13C",
+      "shift": "~18.0"
+     },
+     {
+      "atoms": "=CH-CN",
+      "nucleus": "13C",
+      "shift": "97.6"
+     },
+     {
+      "atoms": "ArCH= (tentative)",
+      "nucleus": "13C",
+      "shift": "148.4"
+     },
+     {
+      "atoms": "dimethylphenyl C3/C5 (CH)",
+      "nucleus": "13C",
+      "shift": "127.5"
+     },
+     {
+      "atoms": "dimethylphenyl C2/C6",
+      "nucleus": "13C",
+      "shift": "130.7"
+     },
+     {
+      "atoms": "dimethylphenyl C1 (HMBC)",
+      "nucleus": "13C",
+      "shift": "~141.3"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "nucleus": "13C",
+      "shift": "103.6"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "nucleus": "13C",
+      "shift": "154.2"
+     },
+     {
+      "atoms": "pyrimidine C4 and C2 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~161.5, ~156.7"
+     },
+     {
+      "atoms": "N-cyanophenyl CH ortho to CN",
+      "nucleus": "13C",
+      "shift": "133.7"
+     },
+     {
+      "atoms": "N-cyanophenyl CH ortho to N",
+      "nucleus": "13C",
+      "shift": "125.3"
+     },
+     {
+      "atoms": "N-cyanophenyl C-N (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~142.1"
+     },
+     {
+      "atoms": "N-cyanophenyl C-CN (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~110.2"
+     },
+     {
+      "atoms": "C#N (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~118"
+     }
+    ]
+   },
+   {
+    "name": "Unreacted starting material: tert-butyl N-(2-chloropyrimidin-4-yl)-N-[4-[(E)-2-cyanovinyl]-2,6-dimethylphenyl]carbamate",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+    "amount": 0.13,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "C(CH3)3 (9H, s)",
+      "nucleus": "1H",
+      "shift": "1.560"
+     },
+     {
+      "atoms": "2 x ArCH3 (6H, s)",
+      "nucleus": "1H",
+      "shift": "2.189"
+     },
+     {
+      "atoms": "=CH-CN (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "6.178"
+     },
+     {
+      "atoms": "ArCH= (1H, d, J=16.0 Hz)",
+      "nucleus": "1H",
+      "shift": "7.174"
+     },
+     {
+      "atoms": "dimethylphenyl H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.396"
+     },
+     {
+      "atoms": "pyrimidine H5 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "6.968"
+     },
+     {
+      "atoms": "pyrimidine H6 (1H, d, J=5.0 Hz)",
+      "nucleus": "1H",
+      "shift": "8.157"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.3"
+     },
+     {
+      "atoms": "O-C(CH3)3",
+      "nucleus": "13C",
+      "shift": "82.7"
+     },
+     {
+      "atoms": "ArCH3",
+      "nucleus": "13C",
+      "shift": "18.9"
+     },
+     {
+      "atoms": "=CH-CN",
+      "nucleus": "13C",
+      "shift": "99.0"
+     },
+     {
+      "atoms": "ArCH= (HSQC, approx.)",
+      "nucleus": "13C",
+      "shift": "~149"
+     },
+     {
+      "atoms": "dimethylphenyl C3/C5 (CH)",
+      "nucleus": "13C",
+      "shift": "127.9"
+     },
+     {
+      "atoms": "dimethylphenyl C2/C6 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~138.0"
+     },
+     {
+      "atoms": "dimethylphenyl C1 or C4 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~134.4"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "nucleus": "13C",
+      "shift": "111.1"
+     },
+     {
+      "atoms": "pyrimidine C6 (HSQC, approx.)",
+      "nucleus": "13C",
+      "shift": "~157"
+     },
+     {
+      "atoms": "pyrimidine C2/C4 (HMBC, approx.)",
+      "nucleus": "13C",
+      "shift": "~158.6"
+     }
+    ]
+   },
+   {
+    "name": "Water (residual, in CDCl3)",
+    "smiles": "O",
+    "amount": 0.16,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O (br s, under the Boc singlet)",
+      "nucleus": "1H",
+      "shift": "1.56"
+     }
+    ]
+   }
+  ]
+ }
+}

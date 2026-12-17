@@ -1,0 +1,2151 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O04",
+ "seconds": 2066.4,
+ "dollars": 12.9397,
+ "turns": 46,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 78,
+  "output": 169723,
+  "cache_write": 295645,
+  "cache_read": 6519364
+ },
+ "dollars_second_pass": 11.0499,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 38 turns, ran its own code 38 times and made 2 other data requests in a second pass on what the first pass of 8 turns left open; both took 34 min, about $12.94. Its report is kept.",
+  "error": null,
+  "dollars": 12.939674800000002,
+  "turns": 46,
+  "seconds": 2065.6390907999885,
+  "record_id": "b983ee8c-940f-46db-85a3-06ea30080ff6",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No line at 2.36 (CH3) or 7.1-7.3 (aryl) above 5 times the noise; a 3 H singlet at 5 times the noise is 0.001 mol per mol dexrazoxane",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Toluene",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The 3.549 singlet the app gave to methanol is a CH2 in the edited HSQC with HMBC to C=O 176.0; no CH3 cross-peak near 3.49/50",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No formyl CH with a carbon at 163-167 in the HSQC. The only lines at 8.0-8.5 are the 8.05 and 8.42 doublets (0.065 H each), which couple to each other and sit on carbons near 146 and 151; were 8.05 formamide after all, it would be 0.065.",
+    "at_most": 0.07,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Formamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "NC=O",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000, 13C on CDCl3 at 77.16, used as recorded. The HSQC 13C axis reads about 1.9 ppm low after the app's second shift (CHCl3 cross-peak at 75.1; CH3 10.7 against 12.61 in the 13C); HSQC and HMBC coordinates are given as the maps read.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. Its 1H signals 3.794 (s, 4 H), 3.687 (s, 4 H), 3.236 (d, 2 H), 3.42 (m, 1 H) and 1.262 (d, 3 H) give 2.0 to 2.1e6 area units per hydrogen (line fits), ratio 4 : 4 : 1.8 : 1.1 : 2.5-3.0.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral probe or optical measurement; the spectra do not tell the enantiomers apart, so the stereocentre is left undrawn (the scheme draws the S enantiomer from the starting acid).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "1.262 d, J 7.0 Hz, 3 H",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.42 m (sextet-like, J 7.0), 1 H",
+      "shows": "CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.236 d, J 7.0 Hz, 2 H",
+      "shows": "NCH2 (chain)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.687 s, 4 H",
+      "shows": "ring CH2 x2 on the CH2-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       19
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.794 s, 4 H",
+      "shows": "ring CH2 x2 on the CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       16
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "8.51 br, with shoulder 8.56 and tail to 8.9 (8.777, 8.889), 2 H",
+      "shows": "imide NH x2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "12.61",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "54.20",
+      "shows": "CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "57.64",
+      "shows": "NCH2 (chain)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "58.07",
+      "shows": "ring CH2 x2 on the CH2-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       19
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "54.44",
+      "shows": "ring CH2 x2 on the CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       9
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "171.20",
+      "shows": "C=O x2, ring on the CH2-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       17
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "169.95",
+      "shows": "C=O x2, ring on the CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "1.26, 10.7",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.418, 52.1",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.24, 55.8",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       11,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.685, 56.2",
+      "shows": "ring CH2 on CH2-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       19,
+       19
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.799, 52.5",
+      "shows": "ring CH2 on CH-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "1.26, 54.2",
+      "shows": "CH3 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "1.26, 57.8",
+      "shows": "CH3 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.24, 58.3",
+      "shows": "NCH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.24, 12.5",
+      "shows": "NCH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.24, 53.8",
+      "shows": "NCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       13,
+       2,
+       19
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.418, 54.7",
+      "shows": "CH to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.418, 12.5",
+      "shows": "CH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3,
+       11,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.685, 57.8",
+      "shows": "ring CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6,
+       11,
+       9
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.685, 171.0",
+      "shows": "ring CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       19,
+       17
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.799, 170.1",
+      "shows": "ring CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       2,
+       19,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.799, 54.2",
+      "shows": "ring CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.418, 3.24",
+      "shows": "CH / NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.418, 1.26",
+      "shows": "CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "1.26, 3.418",
+      "shows": "CH3 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.24, 3.444",
+      "shows": "NCH2 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       16
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "8.777 br",
+      "shows": "imide NH tail",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       16
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "8.889 br",
+      "shows": "imide NH tail",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "52.1 on the HSQC axis, which reads 1.9-2.1 ppm low; the 13C line itself is 54.20",
+      "shows": "CH, as the HSQC row reads it",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       16
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "8.876 br",
+      "shows": "imide NH tail",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       16
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "8.909 br",
+      "shows": "imide NH tail",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       19
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+      "observed": "3.80, flank of 3.794 s",
+      "shows": "ring CH2 x2 on the CH-N: flank of the 3.794 singlet, which runs under the 3.804 line (the HSQC column 3.799 holds both)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Dexrazoxane",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M13",
+     "M12",
+     "M7",
+     "M9",
+     "M3",
+     "M26",
+     "M27",
+     "M14"
+    ],
+    "smiles": "CC(CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1",
+    "source": "report"
+   },
+   {
+    "amount": "0.28",
+    "amount_basis": "Lorentzian fits against dexrazoxane's CH3 doublet as 3 H: CH3 doublet 1.232 (3 H) gives 0.278, CH multiplet 3.617 (1 H) 0.27, the 3.853 singlet (2 H) 0.278, the 3.364 doublet (2 H) 0.27.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral probe or optical measurement; the stereocentre is left undrawn (it is S if carried over from the starting acid).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "1.232 d, J 7.0 Hz, 3 H",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.617 m (sextet-like, J 7.0), 1 H",
+      "shows": "CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.364 d, J 7.0 Hz, 2 H",
+      "shows": "NCH2 (chain)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.700 s, 4 H (in the 3.700 pile, not resolved from two other singlets)",
+      "shows": "ring CH2 x2 on the CH2-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.853 s, 2 H",
+      "shows": "NCH2COOH on the CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.687 s, 2 H (hidden under dexrazoxane's ring singlet; found by line fit)",
+      "shows": "NCH2CONH2 on the CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "6.20 br, 2 H (pairing of the three NH2 humps with compounds is by size only)",
+      "shows": "CONH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "8.24 br, 1 H (shared hump of the one-ring species)",
+      "shows": "imide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "14.35",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "54.68",
+      "shows": "CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "58.01",
+      "shows": "NCH2 (chain)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "57.73",
+      "shows": "ring CH2 x2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "56.71",
+      "shows": "NCH2COOH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "56.21",
+      "shows": "NCH2CONH2 (tentative: unused line of fitting size; the HMBC from the CH centres at 56.5, between this and 56.71)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "1.235, 12.3",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.621, 52.9",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.367, 55.8",
+      "shows": "NCH2 (chain)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.85, 55.0",
+      "shows": "NCH2COOH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       13,
+       2,
+       17,
+       2,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.621, 56.5",
+      "shows": "CH to arm CH2 and chain CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.621, 14.2",
+      "shows": "CH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       11
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.367, 57.4",
+      "shows": "chain NCH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.367, 54.7",
+      "shows": "chain NCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.367, 14.2",
+      "shows": "chain NCH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "1.222, 57.4",
+      "shows": "CH3 to chain NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       13
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.85, 56.5",
+      "shows": "NCH2COOH to the other arm CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.85, 172.8",
+      "shows": "NCH2COOH to COOH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.621, 1.235",
+      "shows": "CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "1.235, 3.621",
+      "shows": "CH3 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.621, 3.367",
+      "shows": "CH / NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "3.367, 3.647",
+      "shows": "NCH2 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "11.373 br",
+      "shows": "COOH (broad hump near 11.4; pairing with this compound is by size only)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "11.411 br",
+      "shows": "COOH (broad hump near 11.4; pairing with this compound is by size only)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "6.306 br",
+      "shows": "CONH2 (shoulder of the 6.20 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "6.314 br",
+      "shows": "CONH2 (shoulder of the 6.20 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "6.320 br",
+      "shows": "CONH2 (shoulder of the 6.20 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "8.319 br",
+      "shows": "imide NH (shoulder of the 8.24 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+      "observed": "8.341 br",
+      "shows": "imide NH (shoulder of the 8.24 hump)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M11",
+     "M8",
+     "M15",
+     "M12",
+     "M19",
+     "M24"
+    ],
+    "smiles": "CC(CN1CC(=O)NC(=O)C1)N(CC(N)=O)CC(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "0.19",
+    "amount_basis": "Lorentzian fits against dexrazoxane's CH3 doublet as 3 H: CH3 doublet 1.212 (3 H) gives 0.19, the 3.209 doublet (2 H) 0.19, the 3.761 singlet (4 H) 0.19, the 3.549 singlet (2 H) 0.19, the CH multiplet 3.565 (1 H) 0.21.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral probe or optical measurement; the stereocentre is left undrawn (it is S if carried over from the starting acid).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "1.212 d, J 7.0 Hz, 3 H",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.565 m (sextet-like, J 7.0), 1 H",
+      "shows": "CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.209 d, J 7.0 Hz, 2 H",
+      "shows": "NCH2 (chain)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       20
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.761 s, 4 H",
+      "shows": "ring CH2 x2 on the CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.549 s, 2 H",
+      "shows": "NCH2CONH2 on the CH2-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "about 3.70 s, 2 H (in the 3.700 pile, not resolved)",
+      "shows": "NCH2COOH on the CH2-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "6.44 br, 2 H (pairing of the three NH2 humps with compounds is by size only)",
+      "shows": "CONH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "8.24 br, 1 H (shared hump of the one-ring species)",
+      "shows": "imide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       20
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "53.48",
+      "shows": "ring CH2 x2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       18
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "169.51",
+      "shows": "ring C=O x2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "58.59",
+      "shows": "NCH2CONH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.57, 51.7",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.545, 56.2",
+      "shows": "NCH2CONH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       20,
+       20,
+       14,
+       14,
+       2,
+       20,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.761, 53.8",
+      "shows": "ring CH2 to ring CH2 and CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.545, 176.0",
+      "shows": "NCH2CONH2 to CONH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9,
+       5,
+       3
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.545, 57.8",
+      "shows": "NCH2CONH2 to the other arm CH2 and chain NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       14,
+       2,
+       20
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.558, 53.8",
+      "shows": "CH to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5,
+       3,
+       9
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.202, 57.8",
+      "shows": "chain NCH2 to arm CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.202, 53.8",
+      "shows": "chain NCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "1.209, 54.2",
+      "shows": "CH3 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.558, 1.209",
+      "shows": "CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "3.558, 3.215",
+      "shows": "CH / NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "6.505 br",
+      "shows": "CONH2 (shoulder of the 6.44 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "6.515 br",
+      "shows": "CONH2 (shoulder of the 6.44 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "8.319 br",
+      "shows": "imide NH (shoulder of the 8.24 hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+      "observed": "8.341 br",
+      "shows": "imide NH (shoulder of the 8.24 hump)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M11",
+     "M7",
+     "M10",
+     "M12",
+     "M20",
+     "M24"
+    ],
+    "smiles": "CC(CN(CC(N)=O)CC(=O)O)N1CC(=O)NC(=O)C1",
+    "source": "report"
+   },
+   {
+    "amount": "0.15",
+    "amount_basis": "Lorentzian fits against dexrazoxane's CH3 doublet as 3 H: CH3 doublet 1.187 (3 H) gives 0.148; the 3.890 and 3.804 singlets (4 H each) give 0.146 each.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral probe or optical measurement; the stereocentre is left undrawn (it is S if carried over from the starting acid).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "1.187 d, J 7.0 Hz, 3 H (line 1.180 is this entry; line 1.194 lies in the next one)",
+      "shows": "CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "1.194, half of the 1.187 doublet",
+      "shows": "CH3 (second line of the doublet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "about 3.71 m, 1 H (hidden under the 3.69-3.73 singlets; placed by COSY)",
+      "shows": "CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.431 d, J 7.0 Hz, 2 H (under dexrazoxane's CH multiplet; 0.3 H more than dexrazoxane's 1 H there)",
+      "shows": "NCH2 (chain)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       18
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.890 s, 4 H",
+      "shows": "N(CH2COOH)2 on the CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.804 s, 4 H (on the flank of dexrazoxane's 3.794 singlet)",
+      "shows": "N(CH2COOH)2 on the CH2-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "11.9 br (10.8-12.5), shared with the acid OH of the acid-amides",
+      "shows": "COOH x4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "58.85",
+      "shows": "N(CH2COOH)2 on the CH2-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       18
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "57.00",
+      "shows": "N(CH2COOH)2 on the CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "59.63 (weak, 3.4 times the noise)",
+      "shows": "NCH2 (chain)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14,
+       18,
+       18
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.888, 55.0",
+      "shows": "N(CH2COOH)2 on the CH-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       9,
+       9
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.799, 57.0",
+      "shows": "N(CH2COOH)2 on the CH2-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.431, 57.4",
+      "shows": "NCH2 (chain)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       18,
+       18,
+       14
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.888, 56.9",
+      "shows": "arm CH2 to the other arm CH2 (CH-N)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       18,
+       19
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.888, 171.9",
+      "shows": "arm CH2 to COOH (CH-N)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9,
+       9,
+       5
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.799, 59.2",
+      "shows": "arm CH2 to the other arm CH2 (CH2-N)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "1.184, 59.6",
+      "shows": "CH3 to chain NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "1.184, 3.697",
+      "shows": "CH3 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.71, 1.209",
+      "shows": "CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "3.431, 3.723",
+      "shows": "NCH2 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "11.842 br",
+      "shows": "COOH (ripple on the broad acid OH hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "11.980 br",
+      "shows": "COOH (ripple on the broad acid OH hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "12.004 br",
+      "shows": "COOH (ripple on the broad acid OH hump)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12,
+       17,
+       21
+      ],
+      "atoms_in": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+      "observed": "12.023 br",
+      "shows": "COOH (ripple on the broad acid OH hump)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (C11H18N2O8)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2",
+     "M3",
+     "M14",
+     "M15",
+     "M9",
+     "M12"
+    ],
+    "smiles": "CC(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "0.014",
+    "amount_basis": "0.000 s counted as 12 H against 2.05e6 area units per hydrogen of dexrazoxane",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Dexrazoxane",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.5588,
+    "size": "1.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.5118,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M25",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "s",
+    "ppm": 8.4233,
+    "size": "0.49 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.2306,
+    "size": "3.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M23",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "d",
+    "ppm": 8.0474,
+    "size": "0.31 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M22",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2654,
+    "size": "1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M21",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2608,
+    "size": "0.84 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.4441,
+    "size": "3.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.1972,
+    "size": "7.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M18",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain: CH3 1.307 d (J 7.0; HSQC 1.311/12.3 on the map axis, 13C near 14.3); CH near 3.69, hidden (COSY 1.311/3.697 and 3.685/1.311; HMBC from the CH3 to 55.1); NCH2 3.378 d (J 7.0; HMBC to 54.7 and 13.8-14.2). Three separate 2 H N-CH2-C(=O) singlets at 3.729, 3.725 and 3.712 (0.32 H each, 1.2 Hz wide like the 1.307 doublet; CH2 in the edited HSQC, carbons 57.5-58.5 on the 13C scale), with HMBC to C=O 172.4-172.8 from 3.72-3.735 and to about 168.8 from 3.71. A fourth 2 H is not resolved (near 3.70). So no nitrogen carries two equal arms and there is no 4 H ring singlet.",
+    "pattern": "br",
+    "ppm": 5.7444,
+    "size": "3.1 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M17",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "s",
+    "ppm": 4.2879,
+    "size": "1.6 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M16",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "q",
+    "ppm": 4.0033,
+    "size": "2.1 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.8715,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.8041,
+    "size": "9.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.7936,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.7011,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "dt",
+    "ppm": 3.5872,
+    "size": "6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.5492,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 3.428,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.371,
+    "size": "9.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 3.2221,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M6",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "d",
+    "ppm": 3.0995,
+    "size": "0.99 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "solvent (known: Water)",
+    "id": "M5",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5595,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M4",
+    "note": "Unknown: CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "pattern": "m",
+    "ppm": 1.3058,
+    "size": "4.4 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Dexrazoxane",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.2452,
+    "size": "57 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C11H18N2O8)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.1798,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0002,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly dexrazoxane, but only about 54 % of the propylenediamine skeleton has closed both rings; the rest is two one-ring acid-amides, tetraacid left over, one unidentified analogue and a trace species. This second pass names three of the first pass's four unknown analogues and corrects their amounts upward (0.84 in total, not 0.45: the first pass's line-fit areas read the minor doublets low).\nMain compound: dexrazoxane, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the acid-amide with the ring at the CH nitrogen open, 0.28; the acid-amide with the ring at the CH2 nitrogen open, 0.19; the analogue with CH3 at 1.307, not identified, 0.16; the starting tetraacid, 0.15; a trace species with an N-CH at 4.00 and two coupled sp2 CH, 0.065; TMS 0.014. All per mole of dexrazoxane.\nWhere the material went: of the tetraacid skeleton found (1.84 per dexrazoxane), 54 % is dexrazoxane (both rings closed), 25 % has one ring closed and the other nitrogen left with one acid and one amide arm (15 % open at the CH nitrogen, 10 % at the CH2 nitrogen), 8 % is tetraacid, 9 % is the 1.307 analogue and 3.5 % the trace species. Toluene is gone (at most 0.002). Formamide is not seen; the 8.05 line the first pass held as possible formamide is one of two CH doublets coupled to each other and belongs to the trace species.\nDo the integrals add up? Yes, within about 5 %. The N-CH2-C(=O) singlets from 3.55 to 3.89, apart from dexrazoxane's, hold 6.4 H (Lorentzian fits, dexrazoxane's 3.794 singlet as 4 H); the four analogues explain 6.2 H and hidden CH2 of the trace species up to 0.3 H. The 3.36-3.38 doublets hold 0.90 H against 0.88 H expected. The NH2 humps at 6.44, 6.20 and 5.74 hold 1.5 H; the two acid-amides explain 0.94 H, so about 0.6 H of NH2 belongs to the 1.307 analogue or the trace species. The imide NH hump at 8.24 holds about 0.7 H against 0.47 H for the two acid-amides. The broad acid OH from 10.8 to 12.5 holds at least 1.2 H against 1.05 H expected.\nStill unexplained: the 1.307 analogue: three or four unequal 2 H arms and no ring singlet; LC-MS would decide (305 for both rings open as acid-amide on each nitrogen). The trace species: its chain and N-CH2 singlet fit a 2-oxopiperazine lactam, but no drawn structure holds the 8.42/8.05 CH pair as well; LC-MS and an HMBC with more scans would decide. Which arm of each acid-amide is the acid: assigned from the carbonyl shifts (172 acid, 176 amide) and not proven. The tetraacid against a diacid-diamide: LC-MS (307 against 305).\nNot assigned: dexrazoxane is assigned in full, its absolute configuration aside. For the acid-amide open at the CH nitrogen the ring CH2 (3.700, in a pile of three singlets) and the amide arm (under dexrazoxane's 3.687 line) are placed by line fit only, and its ring and amide C=O are not resolved in the HMBC. For the acid-amide open at the CH2 nitrogen the acid arm (near 3.70) and its C=O, the chain CH2 and CH3 carbons are not resolved. For the tetraacid the CH (3.71) is hidden under the singlets, and its CH, CH3 and C=O 13C lines are below the noise or overlapped. The 13C spectrum shows only the stronger lines of the minor species (single carbons of a 0.15 mol species are 3 to 4 times the noise).\nSmall broad features: 0.8-0.95 is grease-type alkane; 4.06-4.34 and the steps beside tall lines are phase and baseline ripple (the 1H phase is off by about 0.12 rad per ppm).",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [
+    {
+     "settle_by": "",
+     "text": "Ring-opened acid-amide (open at the CH nitrogen) : Ring-opened acid-amide (open at the CH2 nitrogen): 1.5 : 1, read from CH3 doublets 1.232 and 1.212 (Lorentzian fits, 0.278 : 0.19); CH multiplets 3.617 and 3.565 agree (0.27 : 0.21)"
+    }
+   ],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly dexrazoxane, but only about 54 % of the propylenediamine skeleton has closed both rings; the rest is two one-ring acid-amides, tetraacid left over, one unidentified analogue and a trace species. This second pass names three of the first pass's four unknown analogues and corrects their amounts upward (0.84 in total, not 0.45: the first pass's line-fit areas read the minor doublets low).\nMain compound: dexrazoxane, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the acid-amide with the ring at the CH nitrogen open, 0.28; the acid-amide with the ring at the CH2 nitrogen open, 0.19; the analogue with CH3 at 1.307, not identified, 0.16; the starting tetraacid, 0.15; a trace species with an N-CH at 4.00 and two coupled sp2 CH, 0.065; TMS 0.014. All per mole of dexrazoxane.\nWhere the material went: of the tetraacid skeleton found (1.84 per dexrazoxane), 54 % is dexrazoxane (both rings closed), 25 % has one ring closed and the other nitrogen left with one acid and one amide arm (15 % open at the CH nitrogen, 10 % at the CH2 nitrogen), 8 % is tetraacid, 9 % is the 1.307 analogue and 3.5 % the trace species. Toluene is gone (at most 0.002). Formamide is not seen; the 8.05 line the first pass held as possible formamide is one of two CH doublets coupled to each other and belongs to the trace species.\nDo the integrals add up? Yes, within about 5 %. The N-CH2-C(=O) singlets from 3.55 to 3.89, apart from dexrazoxane's, hold 6.4 H (Lorentzian fits, dexrazoxane's 3.794 singlet as 4 H); the four analogues explain 6.2 H and hidden CH2 of the trace species up to 0.3 H. The 3.36-3.38 doublets hold 0.90 H against 0.88 H expected. The NH2 humps at 6.44, 6.20 and 5.74 hold 1.5 H; the two acid-amides explain 0.94 H, so about 0.6 H of NH2 belongs to the 1.307 analogue or the trace species. The imide NH hump at 8.24 holds about 0.7 H against 0.47 H for the two acid-amides. The broad acid OH from 10.8 to 12.5 holds at least 1.2 H against 1.05 H expected.\nStill unexplained: the 1.307 analogue: three or four unequal 2 H arms and no ring singlet; LC-MS would decide (305 for both rings open as acid-amide on each nitrogen). The trace species: its chain and N-CH2 singlet fit a 2-oxopiperazine lactam, but no drawn structure holds the 8.42/8.05 CH pair as well; LC-MS and an HMBC with more scans would decide. Which arm of each acid-amide is the acid: assigned from the carbonyl shifts (172 acid, 176 amide) and not proven. The tetraacid against a diacid-diamide: LC-MS (307 against 305).\nNot assigned: dexrazoxane is assigned in full, its absolute configuration aside. For the acid-amide open at the CH nitrogen the ring CH2 (3.700, in a pile of three singlets) and the amide arm (under dexrazoxane's 3.687 line) are placed by line fit only, and its ring and amide C=O are not resolved in the HMBC. For the acid-amide open at the CH2 nitrogen the acid arm (near 3.70) and its C=O, the chain CH2 and CH3 carbons are not resolved. For the tetraacid the CH (3.71) is hidden under the singlets, and its CH, CH3 and C=O 13C lines are below the noise or overlapped. The 13C spectrum shows only the stronger lines of the minor species (single carbons of a 0.15 mol species are 3 to 4 times the noise).\nSmall broad features: 0.8-0.95 is grease-type alkane; 4.06-4.34 and the steps beside tall lines are phase and baseline ripple (the 1H phase is off by about 0.12 rad per ppm)."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms the formulas: dexrazoxane 269, the two acid-amides 287, tetraacid 307; names the 1.307 analogue (305 if both rings are open as acid-amide) and the trace species."
+    },
+    {
+     "settle_by": "",
+     "text": "1H, HSQC and HMBC of the same crude in DMSO-d6, HMBC with more scans and finer 13C resolution: Separates the 3.69-3.73 singlets, counts imide NH, CONH2 and COOH for each species, and shows which arm of each acid-amide is the acid and whether the 8.42/8.05 CH pair is bonded to the trace species' chain."
+    },
+    {
+     "settle_by": "",
+     "text": "Spike the tube with authentic tetraacid: Whether the 1.187 chain with the 3.890 and 3.804 singlets is the starting material."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the tetraacid + formamide cyclisation in toluene; 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000, 13C on CDCl3 at 77.16, used as recorded. The HSQC 13C axis reads about 1.9 ppm low after the app's second shift (CHCl3 cross-peak at 75.1; CH3 10.7 against 12.61 in the 13C); HSQC and HMBC coordinates are given as the maps read."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Dexrazoxane."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+   "M11": "Ring-opened acid-amide (open at the CH nitrogen)",
+   "M12": "Dexrazoxane",
+   "M13": "Dexrazoxane",
+   "M14": "Dexrazoxane",
+   "M15": "Ring-opened acid-amide (open at the CH nitrogen)",
+   "M19": "Ring-opened acid-amide (open at the CH nitrogen)",
+   "M2": "Starting material 1 (C11H18N2O8)",
+   "M20": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+   "M21": "solvent",
+   "M22": "solvent",
+   "M24": "Ring-opened acid-amide (open at the CH nitrogen)",
+   "M26": "Dexrazoxane",
+   "M27": "Dexrazoxane",
+   "M3": "Dexrazoxane",
+   "M5": "solvent",
+   "M7": "Dexrazoxane",
+   "M8": "Ring-opened acid-amide (open at the CH nitrogen)",
+   "M9": "Dexrazoxane"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the tetraacid + formamide cyclisation in toluene; 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly dexrazoxane, but only about 54 % of the propylenediamine skeleton has closed both rings; the rest is two one-ring acid-amides, tetraacid left over, one unidentified analogue and a trace species. This second pass names three of the first pass's four unknown analogues and corrects their amounts upward (0.84 in total, not 0.45: the first pass's line-fit areas read the minor doublets low).\nMain compound: dexrazoxane, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the acid-amide with the ring at the CH nitrogen open, 0.28; the acid-amide with the ring at the CH2 nitrogen open, 0.19; the analogue with CH3 at 1.307, not identified, 0.16; the starting tetraacid, 0.15; a trace species with an N-CH at 4.00 and two coupled sp2 CH, 0.065; TMS 0.014. All per mole of dexrazoxane.\nWhere the material went: of the tetraacid skeleton found (1.84 per dexrazoxane), 54 % is dexrazoxane (both rings closed), 25 % has one ring closed and the other nitrogen left with one acid and one amide arm (15 % open at the CH nitrogen, 10 % at the CH2 nitrogen), 8 % is tetraacid, 9 % is the 1.307 analogue and 3.5 % the trace species. Toluene is gone (at most 0.002). Formamide is not seen; the 8.05 line the first pass held as possible formamide is one of two CH doublets coupled to each other and belongs to the trace species.\nDo the integrals add up? Yes, within about 5 %. The N-CH2-C(=O) singlets from 3.55 to 3.89, apart from dexrazoxane's, hold 6.4 H (Lorentzian fits, dexrazoxane's 3.794 singlet as 4 H); the four analogues explain 6.2 H and hidden CH2 of the trace species up to 0.3 H. The 3.36-3.38 doublets hold 0.90 H against 0.88 H expected. The NH2 humps at 6.44, 6.20 and 5.74 hold 1.5 H; the two acid-amides explain 0.94 H, so about 0.6 H of NH2 belongs to the 1.307 analogue or the trace species. The imide NH hump at 8.24 holds about 0.7 H against 0.47 H for the two acid-amides. The broad acid OH from 10.8 to 12.5 holds at least 1.2 H against 1.05 H expected.\nStill unexplained: the 1.307 analogue: three or four unequal 2 H arms and no ring singlet; LC-MS would decide (305 for both rings open as acid-amide on each nitrogen). The trace species: its chain and N-CH2 singlet fit a 2-oxopiperazine lactam, but no drawn structure holds the 8.42/8.05 CH pair as well; LC-MS and an HMBC with more scans would decide. Which arm of each acid-amide is the acid: assigned from the carbonyl shifts (172 acid, 176 amide) and not proven. The tetraacid against a diacid-diamide: LC-MS (307 against 305).\nNot assigned: dexrazoxane is assigned in full, its absolute configuration aside. For the acid-amide open at the CH nitrogen the ring CH2 (3.700, in a pile of three singlets) and the amide arm (under dexrazoxane's 3.687 line) are placed by line fit only, and its ring and amide C=O are not resolved in the HMBC. For the acid-amide open at the CH2 nitrogen the acid arm (near 3.70) and its C=O, the chain CH2 and CH3 carbons are not resolved. For the tetraacid the CH (3.71) is hidden under the singlets, and its CH, CH3 and C=O 13C lines are below the noise or overlapped. The 13C spectrum shows only the stronger lines of the minor species (single carbons of a 0.15 mol species are 3 to 4 times the noise).\nSmall broad features: 0.8-0.95 is grease-type alkane; 4.06-4.34 and the steps beside tall lines are phase and baseline ripple (the 1H phase is off by about 0.12 rad per ppm).",
+  "unexplained": [],
+  "unit": "Dexrazoxane",
+  "unknowns": [
+   {
+    "amount": "0.16",
+    "amount_basis": "CH3 doublet 1.307 counted as 3 H against dexrazoxane's CH3 doublet (Lorentzian fits) gives 0.16; each of the 3.729, 3.725 and 3.712 singlets counted as 2 H gives 0.16; the 3.378 doublet counted as 2 H gives 0.19 (overlapped).",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "1.307 d, J 7.0 Hz",
+      "signal": "M4"
+     },
+     {
+      "atoms": "NCH2 (chain)",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "3.378 d, J 7.0 Hz",
+      "signal": "M8"
+     },
+     {
+      "atoms": "three N-CH2-C(=O), 2 H each",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "3.729 s, 3.725 s, 3.712 s",
+      "signal": "M12"
+     },
+     {
+      "atoms": "CH (hidden)",
+      "nucleus": "COSY",
+      "shift": "1.311, 3.697"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "HSQC",
+      "shift": "1.311, 12.3"
+     },
+     {
+      "atoms": "CH3 to CH",
+      "nucleus": "HMBC",
+      "shift": "1.311, 55.1"
+     },
+     {
+      "atoms": "NH2 (possibly)",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "5.74 br",
+      "signal": "M18"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "LC-MS: [M+H]+ 305; in DMSO-d6 two CONH2 groups (4 H) and no imide NH",
+      "smiles": "CC(CN(CC(N)=O)CC(=O)O)N(CC(N)=O)CC(=O)O"
+     },
+     {
+      "settles": "LC-MS: [M+H]+ 306; would need two of the four arms to be equal, so a 4 H singlet hidden near 3.70",
+      "smiles": "CC(CN(CC(N)=O)CC(=O)O)N(CC(=O)O)CC(=O)O"
+     },
+     {
+      "settles": "LC-MS: [M+H]+ 306; HMBC at higher 13C resolution from the hidden CH at 3.69 to the arm carbons",
+      "smiles": "CC(CN(CC(=O)O)CC(=O)O)N(CC(N)=O)CC(=O)O"
+     }
+    ],
+    "fragment": "CH3-CH(N)-CH2-N chain: CH3 1.307 d (J 7.0; HSQC 1.311/12.3 on the map axis, 13C near 14.3); CH near 3.69, hidden (COSY 1.311/3.697 and 3.685/1.311; HMBC from the CH3 to 55.1); NCH2 3.378 d (J 7.0; HMBC to 54.7 and 13.8-14.2). Three separate 2 H N-CH2-C(=O) singlets at 3.729, 3.725 and 3.712 (0.32 H each, 1.2 Hz wide like the 1.307 doublet; CH2 in the edited HSQC, carbons 57.5-58.5 on the 13C scale), with HMBC to C=O 172.4-172.8 from 3.72-3.735 and to about 168.8 from 3.71. A fourth 2 H is not resolved (near 3.70). So no nitrogen carries two equal arms and there is no 4 H ring singlet.",
+    "name": "Minor analogue with CH3 at 1.307",
+    "named_by": "LC-MS of the crude (ESI+): Confirms the formulas: dexrazoxane 269, the two acid-amides 287, tetraacid 307; names the 1.307 analogue (305 if both rings are open as acid-amide) and the trace species.",
+    "signals": [
+     "M4",
+     "M8",
+     "M12",
+     "M18"
+    ],
+    "tried": "Tested against the mono-imide diacids and diamides (each needs a 4 H ring singlet and a 4 H arm singlet: not found, three unequal 2 H singlets instead) and against the tetraacid (assigned to the 1.187 chain). With only acid and amide arms, three or four unequal arms leave the species with both rings open and one acid plus one amide on each nitrogen; against it, its carbonyls read 172.6 and 168.8 in the HMBC, not the 176 seen for the amide arm of the acid-amide opened at the CH2 nitrogen, and the four arms lie within 0.03 ppm. The broad NH2 hump at 5.74 (0.27 H) may be its amide."
+   },
+   {
+    "amount": "0.065",
+    "amount_basis": "Lorentzian fits against dexrazoxane's CH3 doublet as 3 H: CH3 1.281 (3 H), CH 4.003 (1 H), NCH2 3.099 (2 H) and the 4.288 singlet (2 H) each give 0.065; the 8.42 and 8.05 doublets each hold 0.065 H.",
+    "assignments": [
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "1.281 d, J 7.0 Hz",
+      "signal": "M4"
+     },
+     {
+      "atoms": "NCH",
+      "nucleus": "1H",
+      "shift": "4.003 sextet, J 6.9 Hz",
+      "signal": "M16"
+     },
+     {
+      "atoms": "NCH2 (chain)",
+      "nucleus": "1H",
+      "shift": "3.099 d, J 7.0 Hz",
+      "signal": "M6"
+     },
+     {
+      "atoms": "NCH2C(=O)",
+      "nucleus": "1H",
+      "shift": "4.288 s",
+      "signal": "M17"
+     },
+     {
+      "atoms": "sp2 CH",
+      "nucleus": "1H",
+      "shift": "8.047 d, J 1.6 Hz",
+      "signal": "M23"
+     },
+     {
+      "atoms": "sp2 CH",
+      "nucleus": "1H",
+      "shift": "8.422 d, J 1.6 Hz",
+      "signal": "M25"
+     },
+     {
+      "atoms": "NCH",
+      "nucleus": "HSQC",
+      "shift": "4.002, 49.6"
+     },
+     {
+      "atoms": "NCH2 (chain)",
+      "nucleus": "HSQC",
+      "shift": "3.101, 54.5"
+     },
+     {
+      "atoms": "NCH2C(=O)",
+      "nucleus": "HSQC",
+      "shift": "4.294, 47.2"
+     },
+     {
+      "atoms": "sp2 CH",
+      "nucleus": "HSQC",
+      "shift": "8.42, 149.3"
+     },
+     {
+      "atoms": "sp2 CH",
+      "nucleus": "HSQC",
+      "shift": "8.052, 143.6"
+     },
+     {
+      "atoms": "NCH2C(=O) to C=O",
+      "nucleus": "HMBC",
+      "shift": "4.294, 166.6"
+     },
+     {
+      "atoms": "NCH2C(=O) to NCH",
+      "nucleus": "HMBC",
+      "shift": "4.294, 52.0"
+     },
+     {
+      "atoms": "NCH / CH3",
+      "nucleus": "COSY",
+      "shift": "4.002, 1.285"
+     },
+     {
+      "atoms": "NCH / NCH2",
+      "nucleus": "COSY",
+      "shift": "4.002, 3.088"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "LC-MS: [M+H]+ 229; it would leave the 8.42/8.05 pair to a second compound of the same amount",
+      "smiles": "CC1CN(CC(N)=O)CC(=O)N1CC(N)=O"
+     },
+     {
+      "settles": "LC-MS: [M+H]+ 231; HMBC with more scans from 4.288 to the arm C=O",
+      "smiles": "CC1CN(CC(=O)O)CC(=O)N1CC(=O)O"
+     }
+    ],
+    "fragment": "CH3-CH(N)-CH2-N chain with the CH far downfield: CH3 1.281 d (J 7.0), CH 4.003 sextet (J 6.9; HSQC 4.002/49.6 on the map axis; COSY to 1.285 and 3.09), NCH2 3.099 d (J 7.0; HSQC 3.101/54.5; HMBC to 57.8, 51.5, 15.1). An N-CH2 singlet at 4.288 (2 H; HSQC 4.294/47.2) on the same nitrogen as the CH: HMBC to the CH carbon (52.0) and to a C=O at 166.6. Two CH doublets at 8.42 and 8.05 (J 1.6 Hz each, 0.065 H each; HSQC carbons 149.3 and 143.6 on the map axis, about 151 and 146 on the 13C scale; a weak mirrored COSY peak links them at 5 times the noise). All six signals have 0.065 mol per mol dexrazoxane and the same 1.35-1.40 Hz line width, so they are read as one compound; no HMBC or COSY peak ties the sp2 CH pair to the chain.",
+    "name": "Trace species with an N-CH at 4.00 and two coupled sp2 CH",
+    "named_by": "LC-MS of the crude (ESI+): Confirms the formulas: dexrazoxane 269, the two acid-amides 287, tetraacid 307; names the 1.307 analogue (305 if both rings are open as acid-amide) and the trace species.",
+    "signals": [
+     "M16",
+     "M6",
+     "M17",
+     "M23",
+     "M25",
+     "M4"
+    ],
+    "tried": "A CH at 4.00 on the nitrogen that also bears the 4.288 CH2 points to an acylated nitrogen, as in a 6-methyl-2-oxopiperazine (lactam) with N-CH2-C(=O) arms; its two further CH2 singlets would be hidden near 3.70. Formamide (the first pass's possible owner of 8.05) and formate do not fit the sp2 CH pair: two CH coupled to each other by 1.6 Hz with carbons near 151 and 146 are amidine- or heteroaryl-like, not formyl (163-167). No structure that holds both the chain and the CH pair could be drawn from these data."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.15",
+    "candidate_id": "5a7b6a47-0843-4968-bf50-35885f4caad9",
+    "name": "Starting material 1 (C11H18N2O8)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "e6bc8b1a-258e-4a19-bd27-ab319541c9c6",
+    "name": "Dexrazoxane",
+    "verdict": "present"
+   },
+   "C22": {
+    "basis": "recorded by the report: certain, 0.28",
+    "candidate_id": "6ce8dd67-940d-4fc2-b0ab-ddf180c97ebe",
+    "name": "Ring-opened acid-amide (open at the CH nitrogen)",
+    "verdict": "present"
+   },
+   "C23": {
+    "basis": "recorded by the report: certain, 0.19",
+    "candidate_id": "a5689a3b-2ccb-4c50-aabc-4b24d8990139",
+    "name": "Ring-opened acid-amide (open at the CH2 nitrogen)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No line at 2.36 (CH3) or 7.1-7.3 (aryl) above 5 times the noise; a 3 H singlet at 5 times the noise is 0.001 mol per mol dexrazoxane",
+    "candidate_id": "dbc3e2c3-13af-4a6d-bf77-8195c1682da1",
+    "name": "Toluene",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No formyl CH with a carbon at 163-167 in the HSQC. The only lines at 8.0-8.5 are the 8.05 and 8.42 doublets (0.065 H each), which couple to each other and sit on carbons near 146 and 151; were 8.05 formamide after all, it would be 0.065.",
+    "candidate_id": "eac87afb-f3c7-4d3d-be70-119129af3d80",
+    "name": "Formamide",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "2b4cc74e-a5b7-4453-aaf4-42fdb72232c8",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C6": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "401ec5fd-deb8-4ea5-9f59-a83adc4b6110",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C7": {
+    "basis": "recorded by the report: certain, 0.014",
+    "candidate_id": "fc0ac5bf-6173-40c0-bbf5-7471cd1e3ea0",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 11.049866800000002,
+  "turns": 38,
+  "input_tokens": 78,
+  "output_tokens": 169723,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

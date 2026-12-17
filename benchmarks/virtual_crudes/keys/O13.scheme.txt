@@ -1,0 +1,9 @@
+name: O13
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: Nc1nc(Cl)c2nc[nH]c2n1
+product: COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C
+reagent: COc1c(C)cnc(CCl)c1C
+reagent: Cl
+reagent: O=C([O-])[O-].[K+].[K+]
+reagent: CC(=O)N(C)C
+timepoint: crude (reaction): crude

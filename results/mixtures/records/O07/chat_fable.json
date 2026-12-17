@@ -1,0 +1,717 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O07",
+ "seconds": 625.6,
+ "dollars": 3.2906,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 26,
+ "tokens_detail": {
+  "input": 54,
+  "output": 55224,
+  "cache_write": 92342,
+  "cache_read": 788961
+ },
+ "calls": [
+  {
+   "seconds": 624.4,
+   "stop": "end_turn",
+   "tokens": [
+    54,
+    55224,
+    92342,
+    788961
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.7,
+ "reply": "The crude contains five related compounds: the product (major), its O\u2011benzoate ester, an O\u2011methyl ether analogue, unreacted starting material and a bis\u2011alkylated by\u2011product. I processed the raw 1H, 13C, HSQC, HMBC and COSY data and quantified by line\u2011fitting the quantitative 1H spectrum, taking the product as 1.00.\n\n| # | Compound | Mol. amount (product = 1.00) | Key evidence |\n|---|---|---|---|\n| 1 | Product (phenol O\u2011CH2CH2NMe2) | 1.00 | ArOCH2 3.96 t / NCH2 2.86 t / NMe2 2.39 s, COSY\u2011linked, all at one consistent integral |\n| 2 | Product O\u2011benzoate (ester on the CH2OH) | 0.34 | CH2O shifted to 4.21 (65.5); extra benzoyl with ortho\u2011H 7.94 on C 130.3; HMBC from both 7.94 and 4.21 to the same C=O at 167.0 |\n| 3 | O\u2011methyl ether analogue (ArOMe instead of ArOCH2CH2NMe2) | 0.19 | 3H singlet 3.68 on a CH3 carbon at 55.2 (HSQC), matching a full peptide spin system at the same level with no aminoethyl chain and no phenol signals |\n| 4 | Starting material (free phenol) | 0.14 | Phenol AA'BB' 7.00/6.68 (130.4/116.5, C\u2013OH 156.5); no aminoethyl chain |\n| 5 | Bis\u2011alkylated (phenol and CH2OH both alkylated) | 0.12 | Second chain OCH2 3.58 t (66.7) / NCH2 2.59 t (59.1) / NMe2 2.31 s; CH2O at 3.57 on C 72.3; two NMe2 singlets of equal area |\n\n- **Quantification:** each amount is the mean of five to eight resolved multiplets per compound, which agree within a few percent. The mole fractions are roughly 56 : 19 : 10.5 : 8 : 6.5 %.\n- **Compound 2:** the benzoate ester is firmly evidenced by the spectra, but the scheme has no benzoyl source. It most likely comes from an O,N\u2011dibenzoylated impurity in the starting material; that origin is my inference.\n- **Compound 3:** the methyl ether is the least certain identification. It rests on the 3.68/55.2 OMe signal and integral matching; the HMBC from OMe to the aryl carbon is too weak to see, and its formation (methyl transfer from the ammonium reagent) is my assumption.\n- **Compound 5:** which NMe2 singlet (2.37 or 2.31) belongs to which chain is assigned by analogy and could be swapped.\n- **Not detected:** 1,4\u2011dioxane (no 3.70 s / 67 ppm), 2\u2011chloro\u2011N,N\u2011dimethylethylamine and dimethylaminoethanol.\n- **Other signals:** residual CHCl3 7.26 / CDCl3 77.16, TMS 0.00 (about 0.015 eq) and water 1.56 (about 0.18 eq).\n- **Limits:** 13C signal\u2011to\u2011noise is low, so carbons of compounds 3\u20135 come mainly from HSQC/HMBC (\u00b10.3 ppm). Aromatic multiplets of the minor species overlap between 7.1 and 7.4 and are not individually assigned.\n\n```json\n{\n  \"unit\": \"product (CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: N-benzoyl-O-[2-(dimethylamino)ethyl]-tyrosyl-phenylalaninol\",\n      \"smiles\": \"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"1H\", \"shift\": \"2.39 (s, 6H)\"},\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"45.4\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"2.86 (t, J=7 Hz, 2H)\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"58.6\"},\n        {\"atoms\": \"ArOCH2\", \"nucleus\": \"1H\", \"shift\": \"3.96 (t, J=7 Hz, 2H)\"},\n        {\"atoms\": \"ArOCH2\", \"nucleus\": \"13C\", \"shift\": \"62.9\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"1H\", \"shift\": \"4.68 (t, 1H)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"56.2\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.13 (d, 2H)\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"13C\", \"shift\": \"37.1\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"1H\", \"shift\": \"4.01 (m, 1H)\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"13C\", \"shift\": \"55.6\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"1H\", \"shift\": \"3.49 (d, 2H)\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"13C\", \"shift\": \"64.0\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"1H\", \"shift\": \"2.71 (d, 2H)\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"13C\", \"shift\": \"36.1\"},\n        {\"atoms\": \"Tyr H-2/6\", \"nucleus\": \"1H\", \"shift\": \"7.10 (d, 2H)\"},\n        {\"atoms\": \"Tyr C-2/6\", \"nucleus\": \"13C\", \"shift\": \"130.95\"},\n        {\"atoms\": \"Tyr H-3/5\", \"nucleus\": \"1H\", \"shift\": \"6.78 (d, 2H)\"},\n        {\"atoms\": \"Tyr C-3/5\", \"nucleus\": \"13C\", \"shift\": \"115.55\"},\n        {\"atoms\": \"Tyr C-4 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"157.3\"},\n        {\"atoms\": \"Tyr C-1\", \"nucleus\": \"13C\", \"shift\": \"129.4 (tentative)\"},\n        {\"atoms\": \"benzamide ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.90 (m, 2H)\"},\n        {\"atoms\": \"benzamide ortho-C\", \"nucleus\": \"13C\", \"shift\": \"127.4\"},\n        {\"atoms\": \"benzamide meta-H\", \"nucleus\": \"1H\", \"shift\": \"7.29 (m, 2H)\"},\n        {\"atoms\": \"benzamide meta-C\", \"nucleus\": \"13C\", \"shift\": \"128.6 (may be swapped with 128.8)\"},\n        {\"atoms\": \"benzamide para-H\", \"nucleus\": \"1H\", \"shift\": \"7.32 (m, 1H)\"},\n        {\"atoms\": \"benzamide para-C\", \"nucleus\": \"13C\", \"shift\": \"131.5\"},\n        {\"atoms\": \"benzamide ipso-C\", \"nucleus\": \"13C\", \"shift\": \"134.6\"},\n        {\"atoms\": \"benzamide C=O\", \"nucleus\": \"13C\", \"shift\": \"167.4\"},\n        {\"atoms\": \"Tyr amide C=O\", \"nucleus\": \"13C\", \"shift\": \"171.7\"},\n        {\"atoms\": \"phenylalaninol Ph ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.14 (m, 2H)\"},\n        {\"atoms\": \"phenylalaninol Ph ortho-C\", \"nucleus\": \"13C\", \"shift\": \"128.8\"},\n        {\"atoms\": \"phenylalaninol Ph meta-H\", \"nucleus\": \"1H\", \"shift\": \"7.21 (m, 2H)\"},\n        {\"atoms\": \"phenylalaninol Ph meta-C\", \"nucleus\": \"13C\", \"shift\": \"129.3\"},\n        {\"atoms\": \"phenylalaninol Ph para-H\", \"nucleus\": \"1H\", \"shift\": \"7.20 (m, 1H)\"},\n        {\"atoms\": \"phenylalaninol Ph para-C\", \"nucleus\": \"13C\", \"shift\": \"127.0\"},\n        {\"atoms\": \"phenylalaninol Ph ipso-C\", \"nucleus\": \"13C\", \"shift\": \"137.9\"},\n        {\"atoms\": \"2 x NH\", \"nucleus\": \"1H\", \"shift\": \"6.39 (br), 6.02 (br)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"2.53 (br, 1H)\"}\n      ]\n    },\n    {\n      \"name\": \"Product O-benzoate (benzoate ester at the phenylalaninol CH2O)\",\n      \"smiles\": \"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1\",\n      \"amount\": 0.34,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"1H\", \"shift\": \"2.405 (s, 6H)\"},\n        {\"atoms\": \"N(CH3)2\", \"nucleus\": \"13C\", \"shift\": \"44.2\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"2.78 (t, 2H)\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"58.6\"},\n        {\"atoms\": \"ArOCH2\", \"nucleus\": \"1H\", \"shift\": \"4.00 (t, 2H)\"},\n        {\"atoms\": \"ArOCH2\", \"nucleus\": \"13C\", \"shift\": \"63.8\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"1H\", \"shift\": \"4.82 (t, 1H)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"55.9\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.08 (d, 2H)\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"13C\", \"shift\": \"36.7\"},\n        {\"atoms\": \"N-CH (CH2OBz side)\", \"nucleus\": \"1H\", \"shift\": \"4.36 (m, 1H)\"},\n        {\"atoms\": \"N-CH (CH2OBz side)\", \"nucleus\": \"13C\", \"shift\": \"52.9\"},\n        {\"atoms\": \"CH2OC(=O)Ph\", \"nucleus\": \"1H\", \"shift\": \"4.21 (d, 2H)\"},\n        {\"atoms\": \"CH2OC(=O)Ph\", \"nucleus\": \"13C\", \"shift\": \"65.5\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"1H\", \"shift\": \"2.97 (d, 2H)\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"13C\", \"shift\": \"37.0\"},\n        {\"atoms\": \"benzoate ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.94 (dd, 2H)\"},\n        {\"atoms\": \"benzoate ortho-C\", \"nucleus\": \"13C\", \"shift\": \"130.3\"},\n        {\"atoms\": \"benzoate meta-H\", \"nucleus\": \"1H\", \"shift\": \"7.36 (m, 2H)\"},\n        {\"atoms\": \"benzoate meta-C\", \"nucleus\": \"13C\", \"shift\": \"128.6\"},\n        {\"atoms\": \"benzoate para-H\", \"nucleus\": \"1H\", \"shift\": \"7.46 (m, 1H)\"},\n        {\"atoms\": \"benzoate para-C\", \"nucleus\": \"13C\", \"shift\": \"132.3\"},\n        {\"atoms\": \"benzoate C=O\", \"nucleus\": \"13C\", \"shift\": \"167.0 (HMBC from 7.94 and 4.21)\"},\n        {\"atoms\": \"benzamide ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.87 (dd, 2H)\"},\n        {\"atoms\": \"benzamide ortho-C\", \"nucleus\": \"13C\", \"shift\": \"127.5\"},\n        {\"atoms\": \"benzamide C=O\", \"nucleus\": \"13C\", \"shift\": \"167.7 (HMBC)\"},\n        {\"atoms\": \"Tyr amide C=O\", \"nucleus\": \"13C\", \"shift\": \"170.6 (HMBC)\"},\n        {\"atoms\": \"Tyr H-3/5\", \"nucleus\": \"1H\", \"shift\": \"6.79 (d, 2H)\"},\n        {\"atoms\": \"Tyr C-3/5\", \"nucleus\": \"13C\", \"shift\": \"115.2\"},\n        {\"atoms\": \"Tyr H-2/6\", \"nucleus\": \"1H\", \"shift\": \"7.1 (d, 2H, overlapped)\"},\n        {\"atoms\": \"Tyr C-2/6\", \"nucleus\": \"13C\", \"shift\": \"130.8\"},\n        {\"atoms\": \"Tyr C-4 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"158.5 (HMBC)\"},\n        {\"atoms\": \"NH\", \"nucleus\": \"1H\", \"shift\": \"5.80 (br); second NH under 6.4\"}\n      ]\n    },\n    {\n      \"name\": \"O-methyl ether analogue: N-benzoyl-O-methyl-tyrosyl-phenylalaninol\",\n      \"smiles\": \"COc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\",\n      \"amount\": 0.19,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"1H\", \"shift\": \"3.68 (s, 3H)\"},\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"13C\", \"shift\": \"55.2\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"1H\", \"shift\": \"4.61 (t, 1H)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"55.9\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.14 (d, 2H)\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"13C\", \"shift\": \"37.1\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"1H\", \"shift\": \"4.17 (m, 1H)\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"13C\", \"shift\": \"54.9\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"1H\", \"shift\": \"3.48 (d, 2H)\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"13C\", \"shift\": \"64 (overlapped with product)\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"1H\", \"shift\": \"2.71 (d, 2H, under product doublet)\"},\n        {\"atoms\": \"benzamide ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.77-7.79 (m, 2H, overlapped with SM and bis-alkylated)\"},\n        {\"atoms\": \"benzamide ortho-C\", \"nucleus\": \"13C\", \"shift\": \"127.6\"},\n        {\"atoms\": \"amide C=O / benzamide C=O\", \"nucleus\": \"13C\", \"shift\": \"172.4 / 167.7 (HMBC)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"1.71 (br, 1H)\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: N-benzoyl-tyrosyl-phenylalaninol (free phenol)\",\n      \"smiles\": \"O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1\",\n      \"amount\": 0.14,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"Tyr H-2/6\", \"nucleus\": \"1H\", \"shift\": \"7.00 (d, 2H)\"},\n        {\"atoms\": \"Tyr C-2/6\", \"nucleus\": \"13C\", \"shift\": \"130.4\"},\n        {\"atoms\": \"Tyr H-3/5\", \"nucleus\": \"1H\", \"shift\": \"6.68 (d, 2H)\"},\n        {\"atoms\": \"Tyr C-3/5\", \"nucleus\": \"13C\", \"shift\": \"116.5\"},\n        {\"atoms\": \"Tyr C-4 (C-OH)\", \"nucleus\": \"13C\", \"shift\": \"156.5 (HMBC)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"1H\", \"shift\": \"4.61 (t, 1H)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"55.9\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.01 (d, 2H)\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"13C\", \"shift\": \"37.0\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"1H\", \"shift\": \"4.29 (m, 1H)\"},\n        {\"atoms\": \"phenylalaninol N-CH\", \"nucleus\": \"13C\", \"shift\": \"56.0\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"1H\", \"shift\": \"3.64 (d, 2H)\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"13C\", \"shift\": \"63.75\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"1H\", \"shift\": \"2.79 (d, 2H)\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"13C\", \"shift\": \"37.1\"},\n        {\"atoms\": \"benzamide ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.77-7.79 (m, 2H, overlapped)\"},\n        {\"atoms\": \"benzamide ortho-C\", \"nucleus\": \"13C\", \"shift\": \"127.6\"},\n        {\"atoms\": \"Tyr amide C=O\", \"nucleus\": \"13C\", \"shift\": \"171.5 (HMBC)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"1.97 (br)\"}\n      ]\n    },\n    {\n      \"name\": \"Bis-alkylated by-product (phenol and primary alcohol both O-CH2CH2NMe2)\",\n      \"smiles\": \"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COCCN(C)C)Cc2ccccc2)cc1\",\n      \"amount\": 0.12,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"ArOCH2\", \"nucleus\": \"1H\", \"shift\": \"3.945 (t, 2H, partly under product triplet)\"},\n        {\"atoms\": \"ArOCH2CH2N\", \"nucleus\": \"1H\", \"shift\": \"2.725 (t, 2H)\"},\n        {\"atoms\": \"ArOCH2CH2N\", \"nucleus\": \"13C\", \"shift\": \"58.6\"},\n        {\"atoms\": \"N(CH3)2 (aryl ether chain)\", \"nucleus\": \"1H\", \"shift\": \"2.37 (s, 6H; may be swapped with 2.31)\"},\n        {\"atoms\": \"N(CH3)2 (aryl ether chain)\", \"nucleus\": \"13C\", \"shift\": \"45.3\"},\n        {\"atoms\": \"CH-CH2-O (alkyl ether)\", \"nucleus\": \"1H\", \"shift\": \"3.57 (d, 2H)\"},\n        {\"atoms\": \"CH-CH2-O (alkyl ether)\", \"nucleus\": \"13C\", \"shift\": \"72.3\"},\n        {\"atoms\": \"alkyl-OCH2CH2N\", \"nucleus\": \"1H\", \"shift\": \"3.58 (t, 2H)\"},\n        {\"atoms\": \"alkyl-OCH2CH2N\", \"nucleus\": \"13C\", \"shift\": \"66.7\"},\n        {\"atoms\": \"alkyl-OCH2CH2N\", \"nucleus\": \"1H\", \"shift\": \"2.59 (t, 2H)\"},\n        {\"atoms\": \"alkyl-OCH2CH2N\", \"nucleus\": \"13C\", \"shift\": \"59.1\"},\n        {\"atoms\": \"N(CH3)2 (alkyl ether chain)\", \"nucleus\": \"1H\", \"shift\": \"2.31 (s, 6H)\"},\n        {\"atoms\": \"N(CH3)2 (alkyl ether chain)\", \"nucleus\": \"13C\", \"shift\": \"45.0\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"1H\", \"shift\": \"4.92 (t, 1H)\"},\n        {\"atoms\": \"Tyr alpha-CH\", \"nucleus\": \"13C\", \"shift\": \"57.0\"},\n        {\"atoms\": \"Tyr beta-CH2\", \"nucleus\": \"1H\", \"shift\": \"3.17 (d, 2H)\"},\n        {\"atoms\": \"N-CH\", \"nucleus\": \"1H\", \"shift\": \"4.17 (m, 1H)\"},\n        {\"atoms\": \"N-CH\", \"nucleus\": \"13C\", \"shift\": \"52.9\"},\n        {\"atoms\": \"CH2Ph\", \"nucleus\": \"1H\", \"shift\": \"2.81 (d, 2H)\"},\n        {\"atoms\": \"benzamide ortho-H\", \"nucleus\": \"1H\", \"shift\": \"7.77-7.79 (m, 2H, overlapped)\"},\n        {\"atoms\": \"Tyr amide C=O\", \"nucleus\": \"13C\", \"shift\": \"170.6-171.9 (HMBC)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product (CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1) = 1.0",
+  "compounds": [
+   {
+    "name": "Product: N-benzoyl-O-[2-(dimethylamino)ethyl]-tyrosyl-phenylalaninol",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "1H",
+      "shift": "2.39 (s, 6H)"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "13C",
+      "shift": "45.4"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "2.86 (t, J=7 Hz, 2H)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "58.6"
+     },
+     {
+      "atoms": "ArOCH2",
+      "nucleus": "1H",
+      "shift": "3.96 (t, J=7 Hz, 2H)"
+     },
+     {
+      "atoms": "ArOCH2",
+      "nucleus": "13C",
+      "shift": "62.9"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "1H",
+      "shift": "4.68 (t, 1H)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "13C",
+      "shift": "56.2"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "1H",
+      "shift": "3.13 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "13C",
+      "shift": "37.1"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "1H",
+      "shift": "4.01 (m, 1H)"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "13C",
+      "shift": "55.6"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "1H",
+      "shift": "3.49 (d, 2H)"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "13C",
+      "shift": "64.0"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "1H",
+      "shift": "2.71 (d, 2H)"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "13C",
+      "shift": "36.1"
+     },
+     {
+      "atoms": "Tyr H-2/6",
+      "nucleus": "1H",
+      "shift": "7.10 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "nucleus": "13C",
+      "shift": "130.95"
+     },
+     {
+      "atoms": "Tyr H-3/5",
+      "nucleus": "1H",
+      "shift": "6.78 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "nucleus": "13C",
+      "shift": "115.55"
+     },
+     {
+      "atoms": "Tyr C-4 (C-O)",
+      "nucleus": "13C",
+      "shift": "157.3"
+     },
+     {
+      "atoms": "Tyr C-1",
+      "nucleus": "13C",
+      "shift": "129.4 (tentative)"
+     },
+     {
+      "atoms": "benzamide ortho-H",
+      "nucleus": "1H",
+      "shift": "7.90 (m, 2H)"
+     },
+     {
+      "atoms": "benzamide ortho-C",
+      "nucleus": "13C",
+      "shift": "127.4"
+     },
+     {
+      "atoms": "benzamide meta-H",
+      "nucleus": "1H",
+      "shift": "7.29 (m, 2H)"
+     },
+     {
+      "atoms": "benzamide meta-C",
+      "nucleus": "13C",
+      "shift": "128.6 (may be swapped with 128.8)"
+     },
+     {
+      "atoms": "benzamide para-H",
+      "nucleus": "1H",
+      "shift": "7.32 (m, 1H)"
+     },
+     {
+      "atoms": "benzamide para-C",
+      "nucleus": "13C",
+      "shift": "131.5"
+     },
+     {
+      "atoms": "benzamide ipso-C",
+      "nucleus": "13C",
+      "shift": "134.6"
+     },
+     {
+      "atoms": "benzamide C=O",
+      "nucleus": "13C",
+      "shift": "167.4"
+     },
+     {
+      "atoms": "Tyr amide C=O",
+      "nucleus": "13C",
+      "shift": "171.7"
+     },
+     {
+      "atoms": "phenylalaninol Ph ortho-H",
+      "nucleus": "1H",
+      "shift": "7.14 (m, 2H)"
+     },
+     {
+      "atoms": "phenylalaninol Ph ortho-C",
+      "nucleus": "13C",
+      "shift": "128.8"
+     },
+     {
+      "atoms": "phenylalaninol Ph meta-H",
+      "nucleus": "1H",
+      "shift": "7.21 (m, 2H)"
+     },
+     {
+      "atoms": "phenylalaninol Ph meta-C",
+      "nucleus": "13C",
+      "shift": "129.3"
+     },
+     {
+      "atoms": "phenylalaninol Ph para-H",
+      "nucleus": "1H",
+      "shift": "7.20 (m, 1H)"
+     },
+     {
+      "atoms": "phenylalaninol Ph para-C",
+      "nucleus": "13C",
+      "shift": "127.0"
+     },
+     {
+      "atoms": "phenylalaninol Ph ipso-C",
+      "nucleus": "13C",
+      "shift": "137.9"
+     },
+     {
+      "atoms": "2 x NH",
+      "nucleus": "1H",
+      "shift": "6.39 (br), 6.02 (br)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "2.53 (br, 1H)"
+     }
+    ]
+   },
+   {
+    "name": "Product O-benzoate (benzoate ester at the phenylalaninol CH2O)",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+    "amount": 0.34,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "1H",
+      "shift": "2.405 (s, 6H)"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "nucleus": "13C",
+      "shift": "44.2"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "2.78 (t, 2H)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "58.6"
+     },
+     {
+      "atoms": "ArOCH2",
+      "nucleus": "1H",
+      "shift": "4.00 (t, 2H)"
+     },
+     {
+      "atoms": "ArOCH2",
+      "nucleus": "13C",
+      "shift": "63.8"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "1H",
+      "shift": "4.82 (t, 1H)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "13C",
+      "shift": "55.9"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "1H",
+      "shift": "3.08 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "13C",
+      "shift": "36.7"
+     },
+     {
+      "atoms": "N-CH (CH2OBz side)",
+      "nucleus": "1H",
+      "shift": "4.36 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH (CH2OBz side)",
+      "nucleus": "13C",
+      "shift": "52.9"
+     },
+     {
+      "atoms": "CH2OC(=O)Ph",
+      "nucleus": "1H",
+      "shift": "4.21 (d, 2H)"
+     },
+     {
+      "atoms": "CH2OC(=O)Ph",
+      "nucleus": "13C",
+      "shift": "65.5"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "1H",
+      "shift": "2.97 (d, 2H)"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "13C",
+      "shift": "37.0"
+     },
+     {
+      "atoms": "benzoate ortho-H",
+      "nucleus": "1H",
+      "shift": "7.94 (dd, 2H)"
+     },
+     {
+      "atoms": "benzoate ortho-C",
+      "nucleus": "13C",
+      "shift": "130.3"
+     },
+     {
+      "atoms": "benzoate meta-H",
+      "nucleus": "1H",
+      "shift": "7.36 (m, 2H)"
+     },
+     {
+      "atoms": "benzoate meta-C",
+      "nucleus": "13C",
+      "shift": "128.6"
+     },
+     {
+      "atoms": "benzoate para-H",
+      "nucleus": "1H",
+      "shift": "7.46 (m, 1H)"
+     },
+     {
+      "atoms": "benzoate para-C",
+      "nucleus": "13C",
+      "shift": "132.3"
+     },
+     {
+      "atoms": "benzoate C=O",
+      "nucleus": "13C",
+      "shift": "167.0 (HMBC from 7.94 and 4.21)"
+     },
+     {
+      "atoms": "benzamide ortho-H",
+      "nucleus": "1H",
+      "shift": "7.87 (dd, 2H)"
+     },
+     {
+      "atoms": "benzamide ortho-C",
+      "nucleus": "13C",
+      "shift": "127.5"
+     },
+     {
+      "atoms": "benzamide C=O",
+      "nucleus": "13C",
+      "shift": "167.7 (HMBC)"
+     },
+     {
+      "atoms": "Tyr amide C=O",
+      "nucleus": "13C",
+      "shift": "170.6 (HMBC)"
+     },
+     {
+      "atoms": "Tyr H-3/5",
+      "nucleus": "1H",
+      "shift": "6.79 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "nucleus": "13C",
+      "shift": "115.2"
+     },
+     {
+      "atoms": "Tyr H-2/6",
+      "nucleus": "1H",
+      "shift": "7.1 (d, 2H, overlapped)"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "nucleus": "13C",
+      "shift": "130.8"
+     },
+     {
+      "atoms": "Tyr C-4 (C-O)",
+      "nucleus": "13C",
+      "shift": "158.5 (HMBC)"
+     },
+     {
+      "atoms": "NH",
+      "nucleus": "1H",
+      "shift": "5.80 (br); second NH under 6.4"
+     }
+    ]
+   },
+   {
+    "name": "O-methyl ether analogue: N-benzoyl-O-methyl-tyrosyl-phenylalaninol",
+    "smiles": "COc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "amount": 0.19,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "1H",
+      "shift": "3.68 (s, 3H)"
+     },
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "13C",
+      "shift": "55.2"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "1H",
+      "shift": "4.61 (t, 1H)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "13C",
+      "shift": "55.9"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "1H",
+      "shift": "3.14 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "13C",
+      "shift": "37.1"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "1H",
+      "shift": "4.17 (m, 1H)"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "13C",
+      "shift": "54.9"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "1H",
+      "shift": "3.48 (d, 2H)"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "13C",
+      "shift": "64 (overlapped with product)"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "1H",
+      "shift": "2.71 (d, 2H, under product doublet)"
+     },
+     {
+      "atoms": "benzamide ortho-H",
+      "nucleus": "1H",
+      "shift": "7.77-7.79 (m, 2H, overlapped with SM and bis-alkylated)"
+     },
+     {
+      "atoms": "benzamide ortho-C",
+      "nucleus": "13C",
+      "shift": "127.6"
+     },
+     {
+      "atoms": "amide C=O / benzamide C=O",
+      "nucleus": "13C",
+      "shift": "172.4 / 167.7 (HMBC)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "1.71 (br, 1H)"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: N-benzoyl-tyrosyl-phenylalaninol (free phenol)",
+    "smiles": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+    "amount": 0.14,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "Tyr H-2/6",
+      "nucleus": "1H",
+      "shift": "7.00 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "nucleus": "13C",
+      "shift": "130.4"
+     },
+     {
+      "atoms": "Tyr H-3/5",
+      "nucleus": "1H",
+      "shift": "6.68 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "nucleus": "13C",
+      "shift": "116.5"
+     },
+     {
+      "atoms": "Tyr C-4 (C-OH)",
+      "nucleus": "13C",
+      "shift": "156.5 (HMBC)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "1H",
+      "shift": "4.61 (t, 1H)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "13C",
+      "shift": "55.9"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "1H",
+      "shift": "3.01 (d, 2H)"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "13C",
+      "shift": "37.0"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "1H",
+      "shift": "4.29 (m, 1H)"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "nucleus": "13C",
+      "shift": "56.0"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "1H",
+      "shift": "3.64 (d, 2H)"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "13C",
+      "shift": "63.75"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "1H",
+      "shift": "2.79 (d, 2H)"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "13C",
+      "shift": "37.1"
+     },
+     {
+      "atoms": "benzamide ortho-H",
+      "nucleus": "1H",
+      "shift": "7.77-7.79 (m, 2H, overlapped)"
+     },
+     {
+      "atoms": "benzamide ortho-C",
+      "nucleus": "13C",
+      "shift": "127.6"
+     },
+     {
+      "atoms": "Tyr amide C=O",
+      "nucleus": "13C",
+      "shift": "171.5 (HMBC)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "1.97 (br)"
+     }
+    ]
+   },
+   {
+    "name": "Bis-alkylated by-product (phenol and primary alcohol both O-CH2CH2NMe2)",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COCCN(C)C)Cc2ccccc2)cc1",
+    "amount": 0.12,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "ArOCH2",
+      "nucleus": "1H",
+      "shift": "3.945 (t, 2H, partly under product triplet)"
+     },
+     {
+      "atoms": "ArOCH2CH2N",
+      "nucleus": "1H",
+      "shift": "2.725 (t, 2H)"
+     },
+     {
+      "atoms": "ArOCH2CH2N",
+      "nucleus": "13C",
+      "shift": "58.6"
+     },
+     {
+      "atoms": "N(CH3)2 (aryl ether chain)",
+      "nucleus": "1H",
+      "shift": "2.37 (s, 6H; may be swapped with 2.31)"
+     },
+     {
+      "atoms": "N(CH3)2 (aryl ether chain)",
+      "nucleus": "13C",
+      "shift": "45.3"
+     },
+     {
+      "atoms": "CH-CH2-O (alkyl ether)",
+      "nucleus": "1H",
+      "shift": "3.57 (d, 2H)"
+     },
+     {
+      "atoms": "CH-CH2-O (alkyl ether)",
+      "nucleus": "13C",
+      "shift": "72.3"
+     },
+     {
+      "atoms": "alkyl-OCH2CH2N",
+      "nucleus": "1H",
+      "shift": "3.58 (t, 2H)"
+     },
+     {
+      "atoms": "alkyl-OCH2CH2N",
+      "nucleus": "13C",
+      "shift": "66.7"
+     },
+     {
+      "atoms": "alkyl-OCH2CH2N",
+      "nucleus": "1H",
+      "shift": "2.59 (t, 2H)"
+     },
+     {
+      "atoms": "alkyl-OCH2CH2N",
+      "nucleus": "13C",
+      "shift": "59.1"
+     },
+     {
+      "atoms": "N(CH3)2 (alkyl ether chain)",
+      "nucleus": "1H",
+      "shift": "2.31 (s, 6H)"
+     },
+     {
+      "atoms": "N(CH3)2 (alkyl ether chain)",
+      "nucleus": "13C",
+      "shift": "45.0"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "1H",
+      "shift": "4.92 (t, 1H)"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "nucleus": "13C",
+      "shift": "57.0"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "nucleus": "1H",
+      "shift": "3.17 (d, 2H)"
+     },
+     {
+      "atoms": "N-CH",
+      "nucleus": "1H",
+      "shift": "4.17 (m, 1H)"
+     },
+     {
+      "atoms": "N-CH",
+      "nucleus": "13C",
+      "shift": "52.9"
+     },
+     {
+      "atoms": "CH2Ph",
+      "nucleus": "1H",
+      "shift": "2.81 (d, 2H)"
+     },
+     {
+      "atoms": "benzamide ortho-H",
+      "nucleus": "1H",
+      "shift": "7.77-7.79 (m, 2H, overlapped)"
+     },
+     {
+      "atoms": "Tyr amide C=O",
+      "nucleus": "13C",
+      "shift": "170.6-171.9 (HMBC)"
+     }
+    ]
+   }
+  ]
+ }
+}

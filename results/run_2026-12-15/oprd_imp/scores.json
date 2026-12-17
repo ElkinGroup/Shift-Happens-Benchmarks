@@ -1,0 +1,46 @@
+{
+ "environment": {
+  "app": "1.0.0",
+  "python": "3.13.1",
+  "rdkit": "2026.03.6",
+  "numpy": "2.5.3",
+  "platform": "Windows"
+ },
+ "reactions": 229,
+ "reactions_asked": 136,
+ "formed_impurities": 341,
+ "arms": [
+  {
+   "arm": "Drawn species only",
+   "median_size": 0,
+   "exact": 11,
+   "connectivity": 29
+  },
+  {
+   "arm": "First-round templates",
+   "median_size": 17,
+   "exact": 130,
+   "connectivity": 144
+  },
+  {
+   "arm": "Fable 5.2 alone (scheme-only)",
+   "median_size": 8.0,
+   "exact": 182,
+   "connectivity": 195,
+   "dollars": 5.85
+  },
+  {
+   "arm": "Template bank",
+   "median_size": 745,
+   "exact": 188,
+   "connectivity": 210
+  },
+  {
+   "arm": "Template bank + Fable 5.2 (Shift Happens)",
+   "median_size": 745,
+   "exact": 228,
+   "connectivity": 247,
+   "dollars": 10.77
+  }
+ ]
+}

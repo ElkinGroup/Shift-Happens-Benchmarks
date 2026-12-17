@@ -1,0 +1,1858 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O17",
+ "seconds": 1857.7,
+ "dollars": 9.3225,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 55,
+ "tokens_detail": {
+  "input": 114,
+  "output": 157932,
+  "cache_write": 205665,
+  "cache_read": 4737991
+ },
+ "calls": [
+  {
+   "seconds": 1398.5,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    113358,
+    154629,
+    3711301
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 378.3,
+   "stop": "end_turn",
+   "tokens": [
+    12,
+    44574,
+    51036,
+    1026690
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains five aryl\u2011pyridine species: the product, the starting material, the ester\u2011hydrolysed but still O\u2011methylated acid, and two compounds with a Gly\u2011Gly side chain that the scheme does not explain. No DMAc is left. Amounts are molar ratios from \u00b9H line fits with product = 1.00; there is no internal standard of known mass, so no absolute yield.\n\n| Compound | Amount (product = 1) | mol % | Confidence |\n|---|---|---|---|\n| Product (3\u2011OH acid) | 1.000 | 56.8 | certain |\n| 3\u2011OMe acid (ester cleaved, not demethylated) | 0.343 | 19.5 | certain |\n| Gly\u2011Gly methyl ester, 3\u2011OH | 0.227 | 12.9 | probable |\n| Starting material | 0.141 | 8.0 | certain |\n| Gly\u2011Gly acid, 3\u2011OH | 0.051 | 2.9 | probable |\n\n- **Conversion:** of the material that can come from the drawn starting material, 67 % is product, 23 % is the methoxy acid and 10 % is unchanged. The demethylated methyl ester (ester intact) is absent (\u2264 0.002).\n- **Gly\u2011Gly ester:** one spin set has two different NCH\u2082, one ester OCH\u2083, two NH and one OH in an exact 2:2:3:1:1:1 ratio, and HMBC links them into a Gly\u2011Gly\u2011OMe chain. Its origin (a homologue already in the starting material) is my inference; there is no MS.\n- **Gly\u2011Gly acid:** this rests on resolved H6, H4, OH, one NH and one NCH\u2082. Its second NCH\u2082, second NH and CO\u2082H appear only as area surpluses under larger signals, and its chlorophenyl protons and \u00b9\u00b3C lines are not resolved.\n\nThings to know before relying on the assignments:\n- **Atom numbers not RDKit\u2011checked:** RDKit and nmrglue were not installed, so the spectra were processed with my own numpy code. Atom numbers were checked with a SMILES tokenizer that counts heavy atoms in written order, not with RDKit itself.\n- **Overlapped aromatic shifts:** minor\u2011species aromatic \u00b9H shifts under the product multiplets come from a spin\u2011system fit of the 1D spectrum.\n- **2D coordinates:** F1 resolution is coarse (HSQC 1.6 ppm, HMBC 1.8 ppm, COSY 0.1 ppm), so several cross\u2011peak positions come from time\u2011domain fits or deconvolution of the map rather than a resolved maximum.\n- **No coupling to NH:** NCH\u2082 signals are singlets and COSY shows no NH\u2013CH\u2082 cross\u2011peaks, so the two NH of the Gly\u2011Gly ester cannot be told apart.\n\n```json\n{\"unit\": \"product (N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycine) = 1.0; all amounts are mol per mol of product\", \"mass_balance\": \"Reference: product = 1.00. Five aryl-pyridine species account for all 1H intensity: product 1.00 (56.8 mol %), methoxy acid 0.343 (19.5 %), Gly-Gly methyl ester (3-OH) 0.227 (12.9 %), starting material 0.141 (8.0 %), Gly-Gly acid (3-OH) 0.051 (2.9 %); sum 1.762. Of the material that can come from the drawn starting material (1.484), 67 % is product, 23 % is hydrolysed but still O-methylated, 10 % is unchanged. Overall 72.5 % of all pyridines are demethylated and 79 % of all esters are cleaved; the hydroxy methyl ester (demethylated, ester intact) is not present (<= 0.002). 15.8 mol % of the aryl-pyridine material (0.278) carries a Gly-Gly side chain, which the scheme does not explain; it most likely entered with the starting material. Check: aromatic integral 7.285-7.87 = 27.30e6 found vs 27.36e6 calculated for the five species. DMAc is absent (<= 0.001); AlCl3, HCl and inorganic salts are not observable in these spectra. Also present: water 0.176, TMS 0.015, residual CHCl3 0.089. Amounts are molar ratios from 1H line fits (zg30, D1 10 s, 16 scans); no internal standard of known mass, so no absolute yield. Not assigned: no chromatogram, 19F or 31P data were supplied. Product: OH (12.49) and CO2H (10.71) are assigned by linewidth and could be swapped; COSY H5'/H4' and H6'/H4' are not resolved from the diagonal (F1 resolution 0.1 ppm). Methoxy acid: C5/C1' 13C (137.74/138.88) are tentative (S/N about 5); CO2H carbon seen only in HMBC; aryl HMBC of H4', H5', H6' and aryl COSY overlap product columns. Gly-Gly ester: 13C of ester C=O (about 170.5, under product 170.58), pyridine C=O (167.2), C3 (156.2), C2 (133.8), C5, C1', C3' are below the 1D noise (HMBC positions only where given); HSQC of H6' (about 7.585/125.1) is buried under product H4/H6'; aryl HMBC and COSY overlapped. Starting material: all seven quaternary 13C lines are below the 1D noise (expected S/N about 2); C2' (about 127.3) is under product C2'; HSQC of H4' (in the 7.444/127.9 peak of the methoxy acid) and H6' (under product H6') are not resolved; NCH2 -> ester C=O HMBC is a shoulder on the product peak; aryl HMBC and COSY overlapped. Gly-Gly acid: the four chlorophenyl 1H (0.16e6 each, hidden in 7.41-7.82), the second NH (about 5.97), CO2H (about 10.7), all 13C lines except a tentative C4, the Gly1 CH2 HSQC/HMBC and COSY (S/N < 7) are not assigned (below noise or overlapped). TMS 13C is below the noise.\", \"compounds\": [{\"name\": \"Product: N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycine (vadadustat)\", \"smiles\": \"O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"Reference. Lorentzian line fit of NCH2 singlet 4.026 (area/2H = 3.106e6); cross-checks: NH 6.087 (3.080e6), OH 12.49 (3.073e6), H6 doublet 8.277 (3.129e6). Precision about 1-2 %.\", \"confidence\": \"certain\", \"reason\": \"Scheme product. Only species with no OMe signal and one NCH2 (HSQC CH2 at 41.85) that shows HMBC to an acid C=O (170.58) and an amide C=O (168.05); phenol OH 12.49 and C3 at 156.07 (HMBC from H4) show the ring OMe is gone; full 14-line 13C set and complete 3-chlorophenyl/pyridine HMBC network.\", \"forms_by\": \"AlCl3 O-demethylation of the 3-methoxypyridine plus methyl ester cleavage (AlCl3/aqueous HCl work-up) of the starting material.\", \"assignments\": [{\"atoms\": \"3-OH (phenol)\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"12.49 (br s, 1H, w1/2 18 Hz)\"}, {\"atoms\": \"CO2H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"10.71 (br s, 1H, w1/2 67 Hz)\"}, {\"atoms\": \"pyridine H6\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.277 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H2'\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.805 (t, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H6'\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.612 (ddd, J = 7.8, 1.7, 1.6 Hz, 1H)\"}, {\"atoms\": \"pyridine H4\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.590 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H5'\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.524 (t, J = 7.8 Hz, 1H)\"}, {\"atoms\": \"aryl H4'\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"7.482 (ddd, J = 7.8, 1.7, 1.6 Hz, 1H)\"}, {\"atoms\": \"amide NH\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"6.087 (br s, 1H)\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.026 (s, 2H)\"}, {\"atoms\": \"CO2H\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"170.58\"}, {\"atoms\": \"amide C=O\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"168.05\"}, {\"atoms\": \"pyridine C3 (C-OH)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"156.07\"}, {\"atoms\": \"pyridine C5\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"138.66\"}, {\"atoms\": \"pyridine C6\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"138.10\"}, {\"atoms\": \"aryl C1'\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"137.82\"}, {\"atoms\": \"aryl C3' (C-Cl)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"133.94\"}, {\"atoms\": \"pyridine C2\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"133.20\"}, {\"atoms\": \"aryl C5'\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"130.27\"}, {\"atoms\": \"aryl C4'\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"128.45\"}, {\"atoms\": \"aryl C2'\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"127.23\"}, {\"atoms\": \"aryl C6'\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"125.22\"}, {\"atoms\": \"pyridine C4\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"124.83\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"41.85\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"8.277, 138.1\"}, {\"atoms\": \"H2'/C2'\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"7.803, 127.2\"}, {\"atoms\": \"H6'/C6'\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.611, 125.2\"}, {\"atoms\": \"H4/C4\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.590, 124.9\"}, {\"atoms\": \"H5'/C5'\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"7.523, 130.2\"}, {\"atoms\": \"H4'/C4'\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"7.481, 128.4\"}, {\"atoms\": \"NCH2 (CH2 phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"4.025, 41.85\"}, {\"atoms\": \"NCH2 -> CO2H\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.026, 170.6\"}, {\"atoms\": \"NCH2 -> amide C=O\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"4.026, 168.2\"}, {\"atoms\": \"H6 -> C5\", \"atom_numbers\": [10, 11], \"nucleus\": \"HMBC\", \"shift\": \"8.277, 138.6\"}, {\"atoms\": \"H6 -> C2\", \"atom_numbers\": [10, 8], \"nucleus\": \"HMBC\", \"shift\": \"8.277, 133.3\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [19, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.590, 156.0\"}, {\"atoms\": \"H4 -> C5\", \"atom_numbers\": [19, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.590, 138.6\"}, {\"atoms\": \"H4 -> C1'\", \"atom_numbers\": [19, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.590, 137.5\"}, {\"atoms\": \"H4 -> C2\", \"atom_numbers\": [19, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.590, 133.2\"}, {\"atoms\": \"H2' -> C3'\", \"atom_numbers\": [18, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.805, 133.9\"}, {\"atoms\": \"H2' -> C4'\", \"atom_numbers\": [18, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.805, 128.4\"}, {\"atoms\": \"H2' -> C6'\", \"atom_numbers\": [18, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.805, 125.1\"}, {\"atoms\": \"H6' -> C5\", \"atom_numbers\": [13, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.612, 138.6\"}, {\"atoms\": \"H6' -> C1'\", \"atom_numbers\": [13, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.612, 137.9\"}, {\"atoms\": \"H6' -> C5'\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.612, 130.2\"}, {\"atoms\": \"H6' -> C4'\", \"atom_numbers\": [13, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.612, 128.4\"}, {\"atoms\": \"H5' -> C1'\", \"atom_numbers\": [14, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.524, 137.9\"}, {\"atoms\": \"H5' -> C3'\", \"atom_numbers\": [14, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.524, 133.9\"}, {\"atoms\": \"H5' -> C4'\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.524, 128.4\"}, {\"atoms\": \"H5' -> C6'\", \"atom_numbers\": [14, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.524, 125.3\"}, {\"atoms\": \"H4' -> C3'\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.482, 133.9\"}, {\"atoms\": \"H4' -> C5'\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.482, 130.2\"}, {\"atoms\": \"H4' -> C2'\", \"atom_numbers\": [15, 18], \"nucleus\": \"HMBC\", \"shift\": \"7.482, 127.2\"}, {\"atoms\": \"H6/H4 (4J)\", \"atom_numbers\": [10, 19], \"nucleus\": \"COSY\", \"shift\": \"8.277, 7.59\"}, {\"atoms\": \"H4/H6 (4J)\", \"atom_numbers\": [19, 10], \"nucleus\": \"COSY\", \"shift\": \"7.590, 8.27\"}, {\"atoms\": \"H2'/H6' (shoulder on diagonal)\", \"atom_numbers\": [18, 13], \"nucleus\": \"COSY\", \"shift\": \"7.805, 7.61\"}, {\"atoms\": \"H6'/H2'\", \"atom_numbers\": [13, 18], \"nucleus\": \"COSY\", \"shift\": \"7.612, 7.80\"}, {\"atoms\": \"H2'/H4'\", \"atom_numbers\": [18, 15], \"nucleus\": \"COSY\", \"shift\": \"7.805, 7.47\"}, {\"atoms\": \"H4'/H2'\", \"atom_numbers\": [15, 18], \"nucleus\": \"COSY\", \"shift\": \"7.482, 7.79\"}, {\"atoms\": \"H6'/H5' (shoulder on diagonal)\", \"atom_numbers\": [13, 14], \"nucleus\": \"COSY\", \"shift\": \"7.612, 7.53\"}]}, {\"name\": \"N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycine (ester-hydrolysed, not demethylated)\", \"smiles\": \"O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC\", \"role\": \"intermediate / incompletely converted (O-methyl ether retained)\", \"amount\": 0.343, \"amount_basis\": \"Line fits: OCH3 4.039 (area/3H = 1.065e6), NCH2 3.971 (1.064e6), H6 doublet 8.439 (1.070e6), versus product 3.106e6 per H.\", \"confidence\": \"certain\", \"reason\": \"Aryl OCH3 (4.039/55.86, HMBC to C3 154.4), one NCH2 (HMBC to acid C=O 171.1), no ester OCH3 of matching area, CO2H at 12.28 (1.18e6, broad), no phenol OH; H6 at 8.44 like the starting material.\", \"forms_by\": \"Methyl ester cleavage of the starting material without O-demethylation.\", \"assignments\": [{\"atoms\": \"CO2H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"12.28 (br s, 1H, w1/2 58 Hz)\"}, {\"atoms\": \"pyridine H6\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.439 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H2'\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.780 (t, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"pyridine H4\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.559 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H6'\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.538 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H5'\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.467 (t, J = 7.8 Hz, 1H)\"}, {\"atoms\": \"aryl H4'\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"7.446 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)\"}, {\"atoms\": \"amide NH\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"5.973 (br s, 1H)\"}, {\"atoms\": \"3-OCH3\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"4.039 (s, 3H)\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"3.971 (s, 2H)\"}, {\"atoms\": \"CO2H (1D line only 2.8 sigma; position from HMBC)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"171.0\"}, {\"atoms\": \"amide C=O\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"163.73\"}, {\"atoms\": \"pyridine C3 (C-OMe)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"154.42\"}, {\"atoms\": \"pyridine C6\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"139.44\"}, {\"atoms\": \"aryl C1' (tentative, S/N 4; may swap with C5)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"138.88\"}, {\"atoms\": \"pyridine C5 (tentative, S/N 5; may swap with C1')\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"137.74\"}, {\"atoms\": \"aryl C3' (C-Cl)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"134.21\"}, {\"atoms\": \"pyridine C2\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"133.89\"}, {\"atoms\": \"aryl C5'\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"130.06\"}, {\"atoms\": \"aryl C4'\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"127.89\"}, {\"atoms\": \"aryl C2' (may swap with 127.39 of the Gly-Gly ester)\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"127.36\"}, {\"atoms\": \"aryl C6'\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"125.25\"}, {\"atoms\": \"pyridine C4\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"122.60\"}, {\"atoms\": \"3-OCH3 (coincident with OCH3 of starting material)\", \"atom_numbers\": [22], \"nucleus\": \"13C\", \"shift\": \"55.86\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"41.76\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"8.437, 139.5\"}, {\"atoms\": \"H4/C4\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.559, 122.6\"}, {\"atoms\": \"H6'/C6'\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.539, 125.2\"}, {\"atoms\": \"H5'/C5'\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"7.466, 130.1\"}, {\"atoms\": \"H4'/C4' (contains H4'/C4' of starting material)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"7.444, 127.9\"}, {\"atoms\": \"H2'/C2' (one unresolved peak with H2'/C2' of the Gly-Gly ester)\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"7.783, 127.3\"}, {\"atoms\": \"OCH3\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"4.039, 55.9\"}, {\"atoms\": \"NCH2 (CH2 phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"3.971, 41.8\"}, {\"atoms\": \"OCH3 -> C3\", \"atom_numbers\": [22, 20], \"nucleus\": \"HMBC\", \"shift\": \"4.039, 154.4\"}, {\"atoms\": \"NCH2 -> CO2H\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.971, 171.1\"}, {\"atoms\": \"H6 -> C5\", \"atom_numbers\": [10, 11], \"nucleus\": \"HMBC\", \"shift\": \"8.439, 137.3\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [10, 19], \"nucleus\": \"HMBC\", \"shift\": \"8.439, 122.5\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [19, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.559, 154.7\"}, {\"atoms\": \"H4 -> C6\", \"atom_numbers\": [19, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.559, 139.7\"}, {\"atoms\": \"H4 -> C5\", \"atom_numbers\": [19, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.559, 137.6\"}, {\"atoms\": \"H4 -> C2\", \"atom_numbers\": [19, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.559, 134.0\"}, {\"atoms\": \"H2' -> C1' (same column as H2' of the Gly-Gly ester)\", \"atom_numbers\": [18, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.780, 138.8\"}, {\"atoms\": \"H2' -> C3'\", \"atom_numbers\": [18, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.780, 134.3\"}, {\"atoms\": \"H2' -> C6'\", \"atom_numbers\": [18, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.780, 125.3\"}, {\"atoms\": \"H6/H4 (4J)\", \"atom_numbers\": [10, 19], \"nucleus\": \"COSY\", \"shift\": \"8.439, 7.55\"}, {\"atoms\": \"H4/H6 (4J)\", \"atom_numbers\": [19, 10], \"nucleus\": \"COSY\", \"shift\": \"7.559, 8.43\"}]}, {\"name\": \"Methyl N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycylglycinate (Gly-Gly homologue, demethylated)\", \"smiles\": \"COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\", \"role\": \"by-product / carried-through impurity (not derivable from the drawn starting material alone)\", \"amount\": 0.227, \"amount_basis\": \"Line fits: three singlets with equal per-H area, 4.128 (2H, 0.704e6/H), 3.768 (2H, 0.703e6/H), 3.605 (3H, 0.704e6/H); also H4 doublet 7.395 (0.702e6), two NH (0.693e6, 0.717e6), OH (0.706e6).\", \"confidence\": \"probable\", \"reason\": \"One spin set with exact 2:2:3:1:1:1 ratio: two different NCH2 (HSQC CH2 at 42.4 and 42.6), one ester OCH3 (52.3), two amide NH, one phenol OH and one aryl-pyridine. HMBC chains them: 4.128 -> 167.2 (pyridine C=O) and 169.0; 3.768 -> 169.0 and 170.5; OCH3 -> 170.5. That is a Gly-Gly-OMe side chain; no aryl OCH3 belongs to it. No MS to confirm the formula.\", \"forms_by\": \"Not from the scheme as drawn: most simply O-demethylation of a Gly-Gly-OMe homologue already present in the starting material (glycine methyl ester self-condensation in the preceding amide coupling); its ester survived. Origin is an inference.\", \"assignments\": [{\"atoms\": \"3-OH (phenol)\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"10.95 (br s, 1H, w1/2 31 Hz)\"}, {\"atoms\": \"pyridine H6 (0.8 Hz upfield of product H6; separated by line fitting)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"8.276 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H2'\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"7.789 (t, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H6' (under product H4; +/-0.005)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.585 (m, 1H)\"}, {\"atoms\": \"aryl H4' (strongly coupled with H5')\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"7.514 (m, 1H)\"}, {\"atoms\": \"aryl H5' (strongly coupled with H4')\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.513 (m, 1H)\"}, {\"atoms\": \"pyridine H4\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"7.395 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"NH (one of the two amide NH; interchangeable with 6.679)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"6.753 (br s, 1H)\"}, {\"atoms\": \"NH (interchangeable with 6.753)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"6.679 (br s, 1H)\"}, {\"atoms\": \"Gly1 NCH2 (next to pyridine carboxamide)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"4.128 (s, 2H)\"}, {\"atoms\": \"Gly2 NCH2 (next to ester)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"3.768 (s, 2H)\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.605 (s, 3H)\"}, {\"atoms\": \"Gly1 amide C=O (S/N 4, confirmed by HMBC)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"168.88\"}, {\"atoms\": \"pyridine C6 (coincident with product C6)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"138.10\"}, {\"atoms\": \"aryl C5'\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"129.94\"}, {\"atoms\": \"aryl C4' (coincident with product C4')\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"128.45\"}, {\"atoms\": \"aryl C2' (may swap with 127.36)\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"127.39\"}, {\"atoms\": \"aryl C6' (may swap with 125.49 of starting material)\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"125.13\"}, {\"atoms\": \"pyridine C4\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"123.94\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"52.30\"}, {\"atoms\": \"Gly2 NCH2\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"42.59\"}, {\"atoms\": \"Gly1 NCH2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"42.42\"}, {\"atoms\": \"H6/C6 (coincident with product peak)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"8.277, 138.1\"}, {\"atoms\": \"H4/C4\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"7.395, 123.9\"}, {\"atoms\": \"H4'/C4'\", \"atom_numbers\": [20, 20], \"nucleus\": \"HSQC\", \"shift\": \"7.514, 128.4\"}, {\"atoms\": \"H5'/C5'\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.514, 129.9\"}, {\"atoms\": \"H2'/C2' (one unresolved peak with the methoxy acid)\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"7.783, 127.3\"}, {\"atoms\": \"Gly1 NCH2 (CH2 phase)\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"4.128, 42.4\"}, {\"atoms\": \"Gly2 NCH2 (CH2 phase)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"3.768, 42.6\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.605, 52.3\"}, {\"atoms\": \"Gly1 NCH2 -> Gly1 C=O\", \"atom_numbers\": [9, 7], \"nucleus\": \"HMBC\", \"shift\": \"4.128, 169.0\"}, {\"atoms\": \"Gly1 NCH2 -> pyridine-2-C(=O)N\", \"atom_numbers\": [9, 11], \"nucleus\": \"HMBC\", \"shift\": \"4.128, 167.2\"}, {\"atoms\": \"Gly2 NCH2 -> ester C=O\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.768, 170.5\"}, {\"atoms\": \"Gly2 NCH2 -> Gly1 C=O\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.768, 169.0\"}, {\"atoms\": \"OCH3 -> ester C=O\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.605, 170.5\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [24, 25], \"nucleus\": \"HMBC\", \"shift\": \"7.395, 156.2\"}, {\"atoms\": \"H4 -> C6\", \"atom_numbers\": [24, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.395, 138.2\"}, {\"atoms\": \"H4 -> C2\", \"atom_numbers\": [24, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.395, 133.8\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [15, 24], \"nucleus\": \"HMBC\", \"shift\": \"8.276, 123.9\"}, {\"atoms\": \"H4/H6 (4J)\", \"atom_numbers\": [24, 15], \"nucleus\": \"COSY\", \"shift\": \"7.395, 8.27\"}, {\"atoms\": \"H6/H4 (4J)\", \"atom_numbers\": [15, 24], \"nucleus\": \"COSY\", \"shift\": \"8.276, 7.39\"}]}, {\"name\": \"Starting material: methyl N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycinate\", \"smiles\": \"COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC\", \"role\": \"starting material (unreacted)\", \"amount\": 0.141, \"amount_basis\": \"Line fits: NCH2 3.999 (area/2H = 0.440e6), CO2CH3 3.703 (area/3H = 0.438e6), H6 doublet 8.431 (0.439e6), NH 5.850 (0.443e6).\", \"confidence\": \"certain\", \"reason\": \"Only species with both an aryl OCH3 (3.966/55.86, HMBC to C3 154.3) and an ester OCH3 (3.703/52.55, HMBC to 170.3) in 3:3:2 ratio with one NCH2; no OH or CO2H of matching area.\", \"forms_by\": \"Unreacted starting material.\", \"assignments\": [{\"atoms\": \"pyridine H6\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"8.431 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H2'\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.640 (t, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H6' (under product H6'; from spin-system fit)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.606 (m, 1H)\"}, {\"atoms\": \"pyridine H4\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"7.501 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H4'\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.439 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)\"}, {\"atoms\": \"aryl H5'\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"7.426 (t, J = 7.8 Hz, 1H)\"}, {\"atoms\": \"amide NH\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"5.850 (br s, 1H)\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"3.999 (s, 2H)\"}, {\"atoms\": \"3-OCH3\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"3.966 (s, 3H)\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.703 (s, 3H)\"}, {\"atoms\": \"pyridine C6\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"139.69\"}, {\"atoms\": \"aryl C5'\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"129.85\"}, {\"atoms\": \"aryl C4'\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"128.07\"}, {\"atoms\": \"aryl C6' (may swap with 125.13 of the Gly-Gly ester)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"125.49\"}, {\"atoms\": \"pyridine C4\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"121.68\"}, {\"atoms\": \"3-OCH3 (coincident with OCH3 of the methoxy acid)\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"55.86\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"52.55\"}, {\"atoms\": \"NCH2\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"41.73\"}, {\"atoms\": \"H6/C6 (low-field partner of the 8.437/139.5 peak)\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"8.433, 139.6\"}, {\"atoms\": \"H2'/C2'\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.640, 127.3\"}, {\"atoms\": \"H4/C4\", \"atom_numbers\": [20, 20], \"nucleus\": \"HSQC\", \"shift\": \"7.501, 121.7\"}, {\"atoms\": \"H5'/C5'\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"7.427, 129.9\"}, {\"atoms\": \"NCH2 (CH2 phase; shoulder between product and methoxy-acid CH2, found by F2 deconvolution)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"3.999, 41.8\"}, {\"atoms\": \"3-OCH3\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"3.966, 55.85\"}, {\"atoms\": \"CO2CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.703, 52.55\"}, {\"atoms\": \"3-OCH3 -> C3\", \"atom_numbers\": [23, 21], \"nucleus\": \"HMBC\", \"shift\": \"3.966, 154.3\"}, {\"atoms\": \"CO2CH3 -> ester C=O\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.703, 170.3\"}, {\"atoms\": \"NCH2 -> amide C=O\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.999, 163.6\"}, {\"atoms\": \"H4 -> C3\", \"atom_numbers\": [20, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.501, 154.4\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [11, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.428, 122.1\"}, {\"atoms\": \"H4/H6 (4J)\", \"atom_numbers\": [20, 11], \"nucleus\": \"COSY\", \"shift\": \"7.503, 8.43\"}, {\"atoms\": \"H6/H4 (4J)\", \"atom_numbers\": [11, 20], \"nucleus\": \"COSY\", \"shift\": \"8.431, 7.49\"}]}, {\"name\": \"N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycylglycine (Gly-Gly homologue acid)\", \"smiles\": \"O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\", \"role\": \"by-product / carried-through impurity (hydrolysed Gly-Gly homologue)\", \"amount\": 0.051, \"amount_basis\": \"Line fits: NCH2 3.670 (area/2H = 0.158e6), H6 doublet 8.203 (0.155e6), H4 doublet 7.317 (0.154e6); OH 11.83 (0.177e6), NH 6.342 (0.138e6). About +/-10 %.\", \"confidence\": \"probable\", \"reason\": \"3-Hydroxypyridine pattern (OH 11.83, H6/H4 doublets, HMBC C3 155.4) with an NCH2 at 3.670 that shows the Gly2 HMBC pattern (171.0 and 169.4) but no OCH3. A second NCH2 (2H excess at 3.965), a second NH (1H excess at 5.97) and a CO2H (1H excess in the 10.71 hump) are seen only as area surpluses under larger signals. Structure follows by analogy with the Gly-Gly ester; no MS.\", \"forms_by\": \"Methyl ester cleavage of the Gly-Gly ester homologue (or demethylation plus hydrolysis of the same impurity in the starting material).\", \"assignments\": [{\"atoms\": \"3-OH (phenol)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"11.83 (br s, 1H, w1/2 18 Hz)\"}, {\"atoms\": \"pyridine H6\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"8.203 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"pyridine H4\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"7.317 (d, J = 1.6 Hz, 1H)\"}, {\"atoms\": \"amide NH (which of the two is not decided)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"6.342 (br s, 1H)\"}, {\"atoms\": \"Gly2 NCH2 (next to CO2H)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"3.670 (s, 2H)\"}, {\"atoms\": \"Gly1 NCH2 (hidden under OCH3 of starting material; from 2H area excess and a CH2-phase HSQC shoulder at 3.963/42.4)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"3.965 (s, 2H)\"}, {\"atoms\": \"pyridine C4 (4.8 sigma; tentative, matches HSQC)\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"124.66\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"8.203, 139.2\"}, {\"atoms\": \"H4/C4\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"7.318, 124.7\"}, {\"atoms\": \"Gly2 NCH2 (CH2 phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"3.670, 42.85\"}, {\"atoms\": \"Gly2 NCH2 -> CO2H\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.670, 171.0\"}, {\"atoms\": \"Gly2 NCH2 -> Gly1 C=O\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"3.670, 169.4\"}, {\"atoms\": \"H4 -> C3 (S/N 9)\", \"atom_numbers\": [23, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.317, 155.4\"}, {\"atoms\": \"H6 -> C5 (S/N 14)\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"8.203, 138.0\"}]}, {\"name\": \"Water\", \"smiles\": \"O\", \"role\": \"residual water in CDCl3\", \"amount\": 0.176, \"amount_basis\": \"Singlet 1.560 (w1/2 4 Hz), area 1.091e6 / 2H.\", \"confidence\": \"certain\", \"reason\": \"Characteristic H2O in CDCl3 at 1.56; no HSQC/COSY response.\", \"forms_by\": \"Work-up / solvent moisture.\", \"assignments\": [{\"atoms\": \"H2O\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560 (br s)\"}]}, {\"name\": \"Tetramethylsilane\", \"smiles\": \"C[Si](C)(C)C\", \"role\": \"shift reference in the NMR solvent\", \"amount\": 0.015, \"amount_basis\": \"Singlet 0.000, area 0.548e6 / 12H.\", \"confidence\": \"certain\", \"reason\": \"Sharp singlet at 0.000.\", \"forms_by\": \"Added with the NMR solvent.\", \"assignments\": [{\"atoms\": \"Si(CH3)4\", \"atom_numbers\": [1, 3, 4, 5], \"nucleus\": \"1H\", \"shift\": \"0.000 (s)\"}]}, {\"name\": \"Chloroform (residual CHCl3 in CDCl3)\", \"smiles\": \"ClC(Cl)Cl\", \"role\": \"NMR solvent\", \"amount\": 0.089, \"amount_basis\": \"Residual CHCl3 singlet 7.260, area 0.276e6 / 1H (protio fraction only).\", \"confidence\": \"certain\", \"reason\": \"1H 7.260, 13C 77.16 (1:1:1 triplet of CDCl3).\", \"forms_by\": \"NMR solvent.\", \"assignments\": [{\"atoms\": \"CHCl3\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"7.260 (s)\"}, {\"atoms\": \"CDCl3\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"77.16 (t)\"}, {\"atoms\": \"CHCl3\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"7.259, 77.2\"}]}], \"sets\": [], \"unknowns\": [], \"absent\": [{\"name\": \"N,N-Dimethylacetamide (reaction solvent)\", \"smiles\": \"CC(=O)N(C)C\", \"at_most\": 0.001, \"amount_basis\": \"No singlet above 5 sigma at 2.09, 2.94 or 3.02 ppm (1.7-3.5 ppm is empty); 5 sigma corresponds to about 0.0005 eq for a 3H singlet.\"}, {\"name\": \"Methyl N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycinate (demethylated, ester intact)\", \"smiles\": \"COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\", \"at_most\": 0.002, \"amount_basis\": \"All ten singlets between 3.55 and 4.20 ppm are accounted for; no further OCH3/NCH2 singlet above 5 sigma and no further H6/H4 doublet pair.\"}, {\"name\": \"Methyl N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycylglycinate (undemethylated Gly-Gly ester)\", \"smiles\": \"COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC\", \"at_most\": 0.002, \"amount_basis\": \"Only two aryl OCH3 signals (4.039, 3.966; HSQC 55.9), both fully accounted for by the methoxy acid and the starting material.\"}, {\"name\": \"Methanol\", \"smiles\": \"CO\", \"at_most\": 0.001, \"amount_basis\": \"No singlet above 5 sigma near 3.49 ppm.\"}]}\n```",
+ "report": {
+  "unit": "product (N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycine) = 1.0; all amounts are mol per mol of product",
+  "mass_balance": "Reference: product = 1.00. Five aryl-pyridine species account for all 1H intensity: product 1.00 (56.8 mol %), methoxy acid 0.343 (19.5 %), Gly-Gly methyl ester (3-OH) 0.227 (12.9 %), starting material 0.141 (8.0 %), Gly-Gly acid (3-OH) 0.051 (2.9 %); sum 1.762. Of the material that can come from the drawn starting material (1.484), 67 % is product, 23 % is hydrolysed but still O-methylated, 10 % is unchanged. Overall 72.5 % of all pyridines are demethylated and 79 % of all esters are cleaved; the hydroxy methyl ester (demethylated, ester intact) is not present (<= 0.002). 15.8 mol % of the aryl-pyridine material (0.278) carries a Gly-Gly side chain, which the scheme does not explain; it most likely entered with the starting material. Check: aromatic integral 7.285-7.87 = 27.30e6 found vs 27.36e6 calculated for the five species. DMAc is absent (<= 0.001); AlCl3, HCl and inorganic salts are not observable in these spectra. Also present: water 0.176, TMS 0.015, residual CHCl3 0.089. Amounts are molar ratios from 1H line fits (zg30, D1 10 s, 16 scans); no internal standard of known mass, so no absolute yield. Not assigned: no chromatogram, 19F or 31P data were supplied. Product: OH (12.49) and CO2H (10.71) are assigned by linewidth and could be swapped; COSY H5'/H4' and H6'/H4' are not resolved from the diagonal (F1 resolution 0.1 ppm). Methoxy acid: C5/C1' 13C (137.74/138.88) are tentative (S/N about 5); CO2H carbon seen only in HMBC; aryl HMBC of H4', H5', H6' and aryl COSY overlap product columns. Gly-Gly ester: 13C of ester C=O (about 170.5, under product 170.58), pyridine C=O (167.2), C3 (156.2), C2 (133.8), C5, C1', C3' are below the 1D noise (HMBC positions only where given); HSQC of H6' (about 7.585/125.1) is buried under product H4/H6'; aryl HMBC and COSY overlapped. Starting material: all seven quaternary 13C lines are below the 1D noise (expected S/N about 2); C2' (about 127.3) is under product C2'; HSQC of H4' (in the 7.444/127.9 peak of the methoxy acid) and H6' (under product H6') are not resolved; NCH2 -> ester C=O HMBC is a shoulder on the product peak; aryl HMBC and COSY overlapped. Gly-Gly acid: the four chlorophenyl 1H (0.16e6 each, hidden in 7.41-7.82), the second NH (about 5.97), CO2H (about 10.7), all 13C lines except a tentative C4, the Gly1 CH2 HSQC/HMBC and COSY (S/N < 7) are not assigned (below noise or overlapped). TMS 13C is below the noise.",
+  "compounds": [
+   {
+    "name": "Product: N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycine (vadadustat)",
+    "smiles": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "Reference. Lorentzian line fit of NCH2 singlet 4.026 (area/2H = 3.106e6); cross-checks: NH 6.087 (3.080e6), OH 12.49 (3.073e6), H6 doublet 8.277 (3.129e6). Precision about 1-2 %.",
+    "confidence": "certain",
+    "reason": "Scheme product. Only species with no OMe signal and one NCH2 (HSQC CH2 at 41.85) that shows HMBC to an acid C=O (170.58) and an amide C=O (168.05); phenol OH 12.49 and C3 at 156.07 (HMBC from H4) show the ring OMe is gone; full 14-line 13C set and complete 3-chlorophenyl/pyridine HMBC network.",
+    "forms_by": "AlCl3 O-demethylation of the 3-methoxypyridine plus methyl ester cleavage (AlCl3/aqueous HCl work-up) of the starting material.",
+    "assignments": [
+     {
+      "atoms": "3-OH (phenol)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "12.49 (br s, 1H, w1/2 18 Hz)"
+     },
+     {
+      "atoms": "CO2H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "10.71 (br s, 1H, w1/2 67 Hz)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.277 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H2'",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.805 (t, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H6'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.612 (ddd, J = 7.8, 1.7, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.590 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.524 (t, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H4'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.482 (ddd, J = 7.8, 1.7, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "6.087 (br s, 1H)"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.026 (s, 2H)"
+     },
+     {
+      "atoms": "CO2H",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "170.58"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "168.05"
+     },
+     {
+      "atoms": "pyridine C3 (C-OH)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "156.07"
+     },
+     {
+      "atoms": "pyridine C5",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "138.66"
+     },
+     {
+      "atoms": "pyridine C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "138.10"
+     },
+     {
+      "atoms": "aryl C1'",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "137.82"
+     },
+     {
+      "atoms": "aryl C3' (C-Cl)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "133.94"
+     },
+     {
+      "atoms": "pyridine C2",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "133.20"
+     },
+     {
+      "atoms": "aryl C5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "130.27"
+     },
+     {
+      "atoms": "aryl C4'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "128.45"
+     },
+     {
+      "atoms": "aryl C2'",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "127.23"
+     },
+     {
+      "atoms": "aryl C6'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "125.22"
+     },
+     {
+      "atoms": "pyridine C4",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "124.83"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "41.85"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.277, 138.1"
+     },
+     {
+      "atoms": "H2'/C2'",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.803, 127.2"
+     },
+     {
+      "atoms": "H6'/C6'",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.611, 125.2"
+     },
+     {
+      "atoms": "H4/C4",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.590, 124.9"
+     },
+     {
+      "atoms": "H5'/C5'",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.523, 130.2"
+     },
+     {
+      "atoms": "H4'/C4'",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.481, 128.4"
+     },
+     {
+      "atoms": "NCH2 (CH2 phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.025, 41.85"
+     },
+     {
+      "atoms": "NCH2 -> CO2H",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.026, 170.6"
+     },
+     {
+      "atoms": "NCH2 -> amide C=O",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.026, 168.2"
+     },
+     {
+      "atoms": "H6 -> C5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.277, 138.6"
+     },
+     {
+      "atoms": "H6 -> C2",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.277, 133.3"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.590, 156.0"
+     },
+     {
+      "atoms": "H4 -> C5",
+      "atom_numbers": [
+       19,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.590, 138.6"
+     },
+     {
+      "atoms": "H4 -> C1'",
+      "atom_numbers": [
+       19,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.590, 137.5"
+     },
+     {
+      "atoms": "H4 -> C2",
+      "atom_numbers": [
+       19,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.590, 133.2"
+     },
+     {
+      "atoms": "H2' -> C3'",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.805, 133.9"
+     },
+     {
+      "atoms": "H2' -> C4'",
+      "atom_numbers": [
+       18,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.805, 128.4"
+     },
+     {
+      "atoms": "H2' -> C6'",
+      "atom_numbers": [
+       18,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.805, 125.1"
+     },
+     {
+      "atoms": "H6' -> C5",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.612, 138.6"
+     },
+     {
+      "atoms": "H6' -> C1'",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.612, 137.9"
+     },
+     {
+      "atoms": "H6' -> C5'",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.612, 130.2"
+     },
+     {
+      "atoms": "H6' -> C4'",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.612, 128.4"
+     },
+     {
+      "atoms": "H5' -> C1'",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.524, 137.9"
+     },
+     {
+      "atoms": "H5' -> C3'",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.524, 133.9"
+     },
+     {
+      "atoms": "H5' -> C4'",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.524, 128.4"
+     },
+     {
+      "atoms": "H5' -> C6'",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.524, 125.3"
+     },
+     {
+      "atoms": "H4' -> C3'",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.482, 133.9"
+     },
+     {
+      "atoms": "H4' -> C5'",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.482, 130.2"
+     },
+     {
+      "atoms": "H4' -> C2'",
+      "atom_numbers": [
+       15,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.482, 127.2"
+     },
+     {
+      "atoms": "H6/H4 (4J)",
+      "atom_numbers": [
+       10,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "8.277, 7.59"
+     },
+     {
+      "atoms": "H4/H6 (4J)",
+      "atom_numbers": [
+       19,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "7.590, 8.27"
+     },
+     {
+      "atoms": "H2'/H6' (shoulder on diagonal)",
+      "atom_numbers": [
+       18,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "7.805, 7.61"
+     },
+     {
+      "atoms": "H6'/H2'",
+      "atom_numbers": [
+       13,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "7.612, 7.80"
+     },
+     {
+      "atoms": "H2'/H4'",
+      "atom_numbers": [
+       18,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.805, 7.47"
+     },
+     {
+      "atoms": "H4'/H2'",
+      "atom_numbers": [
+       15,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "7.482, 7.79"
+     },
+     {
+      "atoms": "H6'/H5' (shoulder on diagonal)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "7.612, 7.53"
+     }
+    ]
+   },
+   {
+    "name": "N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycine (ester-hydrolysed, not demethylated)",
+    "smiles": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "role": "intermediate / incompletely converted (O-methyl ether retained)",
+    "amount": 0.343,
+    "amount_basis": "Line fits: OCH3 4.039 (area/3H = 1.065e6), NCH2 3.971 (1.064e6), H6 doublet 8.439 (1.070e6), versus product 3.106e6 per H.",
+    "confidence": "certain",
+    "reason": "Aryl OCH3 (4.039/55.86, HMBC to C3 154.4), one NCH2 (HMBC to acid C=O 171.1), no ester OCH3 of matching area, CO2H at 12.28 (1.18e6, broad), no phenol OH; H6 at 8.44 like the starting material.",
+    "forms_by": "Methyl ester cleavage of the starting material without O-demethylation.",
+    "assignments": [
+     {
+      "atoms": "CO2H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "12.28 (br s, 1H, w1/2 58 Hz)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.439 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H2'",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.780 (t, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.559 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H6'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.538 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.467 (t, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H4'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.446 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "5.973 (br s, 1H)"
+     },
+     {
+      "atoms": "3-OCH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "4.039 (s, 3H)"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "3.971 (s, 2H)"
+     },
+     {
+      "atoms": "CO2H (1D line only 2.8 sigma; position from HMBC)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "171.0"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "163.73"
+     },
+     {
+      "atoms": "pyridine C3 (C-OMe)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "154.42"
+     },
+     {
+      "atoms": "pyridine C6",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "139.44"
+     },
+     {
+      "atoms": "aryl C1' (tentative, S/N 4; may swap with C5)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "138.88"
+     },
+     {
+      "atoms": "pyridine C5 (tentative, S/N 5; may swap with C1')",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "137.74"
+     },
+     {
+      "atoms": "aryl C3' (C-Cl)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "134.21"
+     },
+     {
+      "atoms": "pyridine C2",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "133.89"
+     },
+     {
+      "atoms": "aryl C5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "130.06"
+     },
+     {
+      "atoms": "aryl C4'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "127.89"
+     },
+     {
+      "atoms": "aryl C2' (may swap with 127.39 of the Gly-Gly ester)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "127.36"
+     },
+     {
+      "atoms": "aryl C6'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "125.25"
+     },
+     {
+      "atoms": "pyridine C4",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "122.60"
+     },
+     {
+      "atoms": "3-OCH3 (coincident with OCH3 of starting material)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "55.86"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "41.76"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.437, 139.5"
+     },
+     {
+      "atoms": "H4/C4",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.559, 122.6"
+     },
+     {
+      "atoms": "H6'/C6'",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.539, 125.2"
+     },
+     {
+      "atoms": "H5'/C5'",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.466, 130.1"
+     },
+     {
+      "atoms": "H4'/C4' (contains H4'/C4' of starting material)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.444, 127.9"
+     },
+     {
+      "atoms": "H2'/C2' (one unresolved peak with H2'/C2' of the Gly-Gly ester)",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.783, 127.3"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.039, 55.9"
+     },
+     {
+      "atoms": "NCH2 (CH2 phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.971, 41.8"
+     },
+     {
+      "atoms": "OCH3 -> C3",
+      "atom_numbers": [
+       22,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.039, 154.4"
+     },
+     {
+      "atoms": "NCH2 -> CO2H",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.971, 171.1"
+     },
+     {
+      "atoms": "H6 -> C5",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.439, 137.3"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       10,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.439, 122.5"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.559, 154.7"
+     },
+     {
+      "atoms": "H4 -> C6",
+      "atom_numbers": [
+       19,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.559, 139.7"
+     },
+     {
+      "atoms": "H4 -> C5",
+      "atom_numbers": [
+       19,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.559, 137.6"
+     },
+     {
+      "atoms": "H4 -> C2",
+      "atom_numbers": [
+       19,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.559, 134.0"
+     },
+     {
+      "atoms": "H2' -> C1' (same column as H2' of the Gly-Gly ester)",
+      "atom_numbers": [
+       18,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.780, 138.8"
+     },
+     {
+      "atoms": "H2' -> C3'",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.780, 134.3"
+     },
+     {
+      "atoms": "H2' -> C6'",
+      "atom_numbers": [
+       18,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.780, 125.3"
+     },
+     {
+      "atoms": "H6/H4 (4J)",
+      "atom_numbers": [
+       10,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "8.439, 7.55"
+     },
+     {
+      "atoms": "H4/H6 (4J)",
+      "atom_numbers": [
+       19,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "7.559, 8.43"
+     }
+    ]
+   },
+   {
+    "name": "Methyl N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycylglycinate (Gly-Gly homologue, demethylated)",
+    "smiles": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "role": "by-product / carried-through impurity (not derivable from the drawn starting material alone)",
+    "amount": 0.227,
+    "amount_basis": "Line fits: three singlets with equal per-H area, 4.128 (2H, 0.704e6/H), 3.768 (2H, 0.703e6/H), 3.605 (3H, 0.704e6/H); also H4 doublet 7.395 (0.702e6), two NH (0.693e6, 0.717e6), OH (0.706e6).",
+    "confidence": "probable",
+    "reason": "One spin set with exact 2:2:3:1:1:1 ratio: two different NCH2 (HSQC CH2 at 42.4 and 42.6), one ester OCH3 (52.3), two amide NH, one phenol OH and one aryl-pyridine. HMBC chains them: 4.128 -> 167.2 (pyridine C=O) and 169.0; 3.768 -> 169.0 and 170.5; OCH3 -> 170.5. That is a Gly-Gly-OMe side chain; no aryl OCH3 belongs to it. No MS to confirm the formula.",
+    "forms_by": "Not from the scheme as drawn: most simply O-demethylation of a Gly-Gly-OMe homologue already present in the starting material (glycine methyl ester self-condensation in the preceding amide coupling); its ester survived. Origin is an inference.",
+    "assignments": [
+     {
+      "atoms": "3-OH (phenol)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "10.95 (br s, 1H, w1/2 31 Hz)"
+     },
+     {
+      "atoms": "pyridine H6 (0.8 Hz upfield of product H6; separated by line fitting)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.276 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H2'",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.789 (t, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H6' (under product H4; +/-0.005)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.585 (m, 1H)"
+     },
+     {
+      "atoms": "aryl H4' (strongly coupled with H5')",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.514 (m, 1H)"
+     },
+     {
+      "atoms": "aryl H5' (strongly coupled with H4')",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.513 (m, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.395 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "NH (one of the two amide NH; interchangeable with 6.679)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "6.753 (br s, 1H)"
+     },
+     {
+      "atoms": "NH (interchangeable with 6.753)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "6.679 (br s, 1H)"
+     },
+     {
+      "atoms": "Gly1 NCH2 (next to pyridine carboxamide)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.128 (s, 2H)"
+     },
+     {
+      "atoms": "Gly2 NCH2 (next to ester)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.768 (s, 2H)"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.605 (s, 3H)"
+     },
+     {
+      "atoms": "Gly1 amide C=O (S/N 4, confirmed by HMBC)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "168.88"
+     },
+     {
+      "atoms": "pyridine C6 (coincident with product C6)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "138.10"
+     },
+     {
+      "atoms": "aryl C5'",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "129.94"
+     },
+     {
+      "atoms": "aryl C4' (coincident with product C4')",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "128.45"
+     },
+     {
+      "atoms": "aryl C2' (may swap with 127.36)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "127.39"
+     },
+     {
+      "atoms": "aryl C6' (may swap with 125.49 of starting material)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "125.13"
+     },
+     {
+      "atoms": "pyridine C4",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "123.94"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "52.30"
+     },
+     {
+      "atoms": "Gly2 NCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "42.59"
+     },
+     {
+      "atoms": "Gly1 NCH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "42.42"
+     },
+     {
+      "atoms": "H6/C6 (coincident with product peak)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.277, 138.1"
+     },
+     {
+      "atoms": "H4/C4",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.395, 123.9"
+     },
+     {
+      "atoms": "H4'/C4'",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.514, 128.4"
+     },
+     {
+      "atoms": "H5'/C5'",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.514, 129.9"
+     },
+     {
+      "atoms": "H2'/C2' (one unresolved peak with the methoxy acid)",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.783, 127.3"
+     },
+     {
+      "atoms": "Gly1 NCH2 (CH2 phase)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.128, 42.4"
+     },
+     {
+      "atoms": "Gly2 NCH2 (CH2 phase)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.768, 42.6"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.605, 52.3"
+     },
+     {
+      "atoms": "Gly1 NCH2 -> Gly1 C=O",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.128, 169.0"
+     },
+     {
+      "atoms": "Gly1 NCH2 -> pyridine-2-C(=O)N",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.128, 167.2"
+     },
+     {
+      "atoms": "Gly2 NCH2 -> ester C=O",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.768, 170.5"
+     },
+     {
+      "atoms": "Gly2 NCH2 -> Gly1 C=O",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.768, 169.0"
+     },
+     {
+      "atoms": "OCH3 -> ester C=O",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.605, 170.5"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.395, 156.2"
+     },
+     {
+      "atoms": "H4 -> C6",
+      "atom_numbers": [
+       24,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.395, 138.2"
+     },
+     {
+      "atoms": "H4 -> C2",
+      "atom_numbers": [
+       24,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.395, 133.8"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       15,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.276, 123.9"
+     },
+     {
+      "atoms": "H4/H6 (4J)",
+      "atom_numbers": [
+       24,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.395, 8.27"
+     },
+     {
+      "atoms": "H6/H4 (4J)",
+      "atom_numbers": [
+       15,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "8.276, 7.39"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: methyl N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycinate",
+    "smiles": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "role": "starting material (unreacted)",
+    "amount": 0.141,
+    "amount_basis": "Line fits: NCH2 3.999 (area/2H = 0.440e6), CO2CH3 3.703 (area/3H = 0.438e6), H6 doublet 8.431 (0.439e6), NH 5.850 (0.443e6).",
+    "confidence": "certain",
+    "reason": "Only species with both an aryl OCH3 (3.966/55.86, HMBC to C3 154.3) and an ester OCH3 (3.703/52.55, HMBC to 170.3) in 3:3:2 ratio with one NCH2; no OH or CO2H of matching area.",
+    "forms_by": "Unreacted starting material.",
+    "assignments": [
+     {
+      "atoms": "pyridine H6",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "8.431 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H2'",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.640 (t, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H6' (under product H6'; from spin-system fit)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.606 (m, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.501 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H4'",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.439 (ddd, J = 7.8, 1.6, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H5'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.426 (t, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "5.850 (br s, 1H)"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.999 (s, 2H)"
+     },
+     {
+      "atoms": "3-OCH3",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "3.966 (s, 3H)"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.703 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine C6",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "139.69"
+     },
+     {
+      "atoms": "aryl C5'",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "129.85"
+     },
+     {
+      "atoms": "aryl C4'",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "128.07"
+     },
+     {
+      "atoms": "aryl C6' (may swap with 125.13 of the Gly-Gly ester)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "125.49"
+     },
+     {
+      "atoms": "pyridine C4",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "121.68"
+     },
+     {
+      "atoms": "3-OCH3 (coincident with OCH3 of the methoxy acid)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "55.86"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "52.55"
+     },
+     {
+      "atoms": "NCH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "41.73"
+     },
+     {
+      "atoms": "H6/C6 (low-field partner of the 8.437/139.5 peak)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.433, 139.6"
+     },
+     {
+      "atoms": "H2'/C2'",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.640, 127.3"
+     },
+     {
+      "atoms": "H4/C4",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.501, 121.7"
+     },
+     {
+      "atoms": "H5'/C5'",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.427, 129.9"
+     },
+     {
+      "atoms": "NCH2 (CH2 phase; shoulder between product and methoxy-acid CH2, found by F2 deconvolution)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.999, 41.8"
+     },
+     {
+      "atoms": "3-OCH3",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.966, 55.85"
+     },
+     {
+      "atoms": "CO2CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.703, 52.55"
+     },
+     {
+      "atoms": "3-OCH3 -> C3",
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.966, 154.3"
+     },
+     {
+      "atoms": "CO2CH3 -> ester C=O",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.703, 170.3"
+     },
+     {
+      "atoms": "NCH2 -> amide C=O",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.999, 163.6"
+     },
+     {
+      "atoms": "H4 -> C3",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.501, 154.4"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       11,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.428, 122.1"
+     },
+     {
+      "atoms": "H4/H6 (4J)",
+      "atom_numbers": [
+       20,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.503, 8.43"
+     },
+     {
+      "atoms": "H6/H4 (4J)",
+      "atom_numbers": [
+       11,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "8.431, 7.49"
+     }
+    ]
+   },
+   {
+    "name": "N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycylglycine (Gly-Gly homologue acid)",
+    "smiles": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "role": "by-product / carried-through impurity (hydrolysed Gly-Gly homologue)",
+    "amount": 0.051,
+    "amount_basis": "Line fits: NCH2 3.670 (area/2H = 0.158e6), H6 doublet 8.203 (0.155e6), H4 doublet 7.317 (0.154e6); OH 11.83 (0.177e6), NH 6.342 (0.138e6). About +/-10 %.",
+    "confidence": "probable",
+    "reason": "3-Hydroxypyridine pattern (OH 11.83, H6/H4 doublets, HMBC C3 155.4) with an NCH2 at 3.670 that shows the Gly2 HMBC pattern (171.0 and 169.4) but no OCH3. A second NCH2 (2H excess at 3.965), a second NH (1H excess at 5.97) and a CO2H (1H excess in the 10.71 hump) are seen only as area surpluses under larger signals. Structure follows by analogy with the Gly-Gly ester; no MS.",
+    "forms_by": "Methyl ester cleavage of the Gly-Gly ester homologue (or demethylation plus hydrolysis of the same impurity in the starting material).",
+    "assignments": [
+     {
+      "atoms": "3-OH (phenol)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "11.83 (br s, 1H, w1/2 18 Hz)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "8.203 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.317 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH (which of the two is not decided)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "6.342 (br s, 1H)"
+     },
+     {
+      "atoms": "Gly2 NCH2 (next to CO2H)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "3.670 (s, 2H)"
+     },
+     {
+      "atoms": "Gly1 NCH2 (hidden under OCH3 of starting material; from 2H area excess and a CH2-phase HSQC shoulder at 3.963/42.4)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "3.965 (s, 2H)"
+     },
+     {
+      "atoms": "pyridine C4 (4.8 sigma; tentative, matches HSQC)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "124.66"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.203, 139.2"
+     },
+     {
+      "atoms": "H4/C4",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.318, 124.7"
+     },
+     {
+      "atoms": "Gly2 NCH2 (CH2 phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.670, 42.85"
+     },
+     {
+      "atoms": "Gly2 NCH2 -> CO2H",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.670, 171.0"
+     },
+     {
+      "atoms": "Gly2 NCH2 -> Gly1 C=O",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.670, 169.4"
+     },
+     {
+      "atoms": "H4 -> C3 (S/N 9)",
+      "atom_numbers": [
+       23,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.317, 155.4"
+     },
+     {
+      "atoms": "H6 -> C5 (S/N 14)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.203, 138.0"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "role": "residual water in CDCl3",
+    "amount": 0.176,
+    "amount_basis": "Singlet 1.560 (w1/2 4 Hz), area 1.091e6 / 2H.",
+    "confidence": "certain",
+    "reason": "Characteristic H2O in CDCl3 at 1.56; no HSQC/COSY response.",
+    "forms_by": "Work-up / solvent moisture.",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560 (br s)"
+     }
+    ]
+   },
+   {
+    "name": "Tetramethylsilane",
+    "smiles": "C[Si](C)(C)C",
+    "role": "shift reference in the NMR solvent",
+    "amount": 0.015,
+    "amount_basis": "Singlet 0.000, area 0.548e6 / 12H.",
+    "confidence": "certain",
+    "reason": "Sharp singlet at 0.000.",
+    "forms_by": "Added with the NMR solvent.",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000 (s)"
+     }
+    ]
+   },
+   {
+    "name": "Chloroform (residual CHCl3 in CDCl3)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent",
+    "amount": 0.089,
+    "amount_basis": "Residual CHCl3 singlet 7.260, area 0.276e6 / 1H (protio fraction only).",
+    "confidence": "certain",
+    "reason": "1H 7.260, 13C 77.16 (1:1:1 triplet of CDCl3).",
+    "forms_by": "NMR solvent.",
+    "assignments": [
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.260 (s)"
+     },
+     {
+      "atoms": "CDCl3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16 (t)"
+     },
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.259, 77.2"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "N,N-Dimethylacetamide (reaction solvent)",
+    "smiles": "CC(=O)N(C)C",
+    "at_most": 0.001,
+    "amount_basis": "No singlet above 5 sigma at 2.09, 2.94 or 3.02 ppm (1.7-3.5 ppm is empty); 5 sigma corresponds to about 0.0005 eq for a 3H singlet."
+   },
+   {
+    "name": "Methyl N-[5-(3-chlorophenyl)-3-hydroxypyridine-2-carbonyl]glycinate (demethylated, ester intact)",
+    "smiles": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "at_most": 0.002,
+    "amount_basis": "All ten singlets between 3.55 and 4.20 ppm are accounted for; no further OCH3/NCH2 singlet above 5 sigma and no further H6/H4 doublet pair."
+   },
+   {
+    "name": "Methyl N-[5-(3-chlorophenyl)-3-methoxypyridine-2-carbonyl]glycylglycinate (undemethylated Gly-Gly ester)",
+    "smiles": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "at_most": 0.002,
+    "amount_basis": "Only two aryl OCH3 signals (4.039, 3.966; HSQC 55.9), both fully accounted for by the methoxy acid and the starting material."
+   },
+   {
+    "name": "Methanol",
+    "smiles": "CO",
+    "at_most": 0.001,
+    "amount_basis": "No singlet above 5 sigma near 3.49 ppm."
+   }
+  ]
+ }
+}

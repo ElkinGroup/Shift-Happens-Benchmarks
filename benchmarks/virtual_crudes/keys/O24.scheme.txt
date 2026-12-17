@@ -1,0 +1,10 @@
+name: O24
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: O=C(N[C@@H]1CCOC1)c1cccc(Br)c1
+product: O=C(N[C@@H]1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1
+reagent: Oc1ccc2[nH]ncc2c1
+reagent: O=P([O-])([O-])[O-].[K+].[K+].[K+]
+reagent: O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.[Pd]
+reagent: CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1
+reagent: CC1CCOC1
+timepoint: crude (reaction): crude

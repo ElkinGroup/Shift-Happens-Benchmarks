@@ -1,0 +1,10 @@
+name: O18
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CN1CCC[C@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12
+product: CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12
+reagent: CS(=O)(=O)O
+reagent: [C].[Pd]
+reagent: [HH]
+reagent: CC(C)=O
+reagent: O
+timepoint: crude (reaction): crude

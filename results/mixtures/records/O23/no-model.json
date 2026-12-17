@@ -1,0 +1,95 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O23-tb",
+ "when": "2026-12-15 11:04:42",
+ "analysis_seconds": 361.0,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: Na+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Na; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/2 13C: The spectrum's chemical-shift scale appears offset: the 13 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by +0.82 ppm (\u00b9\u00b3C).",
+  "6 of 8 compounds predicted; 5 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5997 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.820 ppm 13C); phase fine; tallest point 113 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on TMS, residual chloroform (+0.000 ppm 1H, -0.820 ppm 13C); signs usable; tallest point 906 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 317 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4033 times the noise.",
+  "8 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C16H17NO3)",
+   "smiles": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H10O4)",
+   "smiles": "O=Cc1occc(=O)c1OCc1ccccc1",
+   "word": "Possibly",
+   "amount": 4.397358033521215,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Tetrahydrofuran",
+   "smiles": "C1CCOC1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Na+",
+   "smiles": "[Na+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Periodate ion",
+   "smiles": "[O-][I+3]([O-])([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Aldehyde oxidation product",
+   "smiles": "O=C(O)c1occc(=O)c1OCc1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,1324 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O13",
+ "seconds": 1084.3,
+ "dollars": 6.3027,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 50,
+ "tokens_detail": {
+  "input": 104,
+  "output": 93679,
+  "cache_write": 182218,
+  "cache_read": 3662314
+ },
+ "calls": [
+  {
+   "seconds": 865.9,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    77379,
+    179001,
+    3479358
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 133.2,
+   "stop": "end_turn",
+   "tokens": [
+    2,
+    16300,
+    3217,
+    182956
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "**Result.** The crude contains the N9 product (reference, 1.00), its N7 regioisomer (0.27), an N2\u2011alkylated isomer (0.22), an N2,N9\u2011bis\u2011alkylated product (0.05) and unreacted 2\u2011amino\u20116\u2011chloropurine (0.13). No chloromethylpyridine reagent, its alcohol, or DMAc is detectable.\n\n**How this was obtained.** The zip held only raw FIDs, so I processed all five experiments myself (1H, 13C, edited HSQC, HMBC, COSY). Amounts come from Lorentzian fitting of the 1H spectrum (relaxation delay 10 s); every compound's signals integrate in clean integer ratios.\n\n**Two things to know before using the JSON:**\n- **Atom numbers were not checked with RDKit.** RDKit is not installed in the sandbox. I verified the numbers with my own SMILES parser, counting heavy atoms in written order; please re\u2011check with RDKit if that matters.\n- **Some minor\u2011component 2D peaks are deconvolved, not directly picked.** The 2D maps resolve only about 6 Hz in 1H. Minor\u2011isomer peaks that sit as shoulders on product peaks were separated by fitting fixed 1H positions row by row in the map; these are flagged in the entries.\n\n| Compound | Amount (product = 1.00) | Share of purine | Key evidence |\n|---|---|---|---|\n| N9 product | 1.000 | 59.6 % | CH2 5.429 \u2192 C8 141.5; H8 8.243 \u2192 CH2 carbon 46.3 |\n| N7 isomer | 0.274 | 16.3 % | CH2 5.490 and H8 8.451 both \u2192 C5 at 113.3 |\n| N2\u2011alkyl isomer | 0.220 | 13.1 % | CH2 4.620 / 44.2; one NH at 4.70 (1H) and ring NH at 10.36 (1H) |\n| N2,N9\u2011bis product | 0.050 | 3.0 % | one H8, two H6, two CH2 (5.359 and 4.655), two OMe |\n| 2\u2011Amino\u20116\u2011chloropurine | 0.134 | 8.0 % | H8 8.731, NH2 4.80, NH 11.26 in 1:2:1 |\n| Water | 0.168 | \u2013 | 1.560 |\n\nThe N2\u2011alkyl isomer is \"probable\" rather than certain because no HMBC peak links its CH2 to the purine. The bis product is \"probable\" because, at 5 %, its 13C lines are below the noise.\n\n```json\n{\n  \"unit\": \"N9 product 6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine = 1.0 (molar ratio from 1H integrals, 34 800 area units per H)\",\n  \"mass_balance\": \"Crude in CDCl3: N9 product 1.000 : N7 regioisomer 0.274 : N2-alkyl isomer 0.220 : N2,N9-bis-alkyl product 0.050 : unreacted 2-amino-6-chloropurine 0.134 (water 0.168). Purine balance: 59.6 % N9 product, 16.3 % N7, 13.1 % N2, 3.0 % bis, 8.0 % starting material, i.e. 92 % conversion and N9:N7:N2:bis = 64.8:17.8:14.3:3.3 among alkylated purines. Approximate weight shares (water and solvent excluded): product 61 %, N7 17 %, N2 13 %, bis 4.5 %, starting material 4.3 %. Pyridylmethyl groups found: 1.59 per product; no chloromethylpyridine, no pyridylmethanol and no DMAc detected. Every 1H signal above 5 sigma is assigned; integrals within each compound agree to about 1 %. Also present: CHCl3 7.260 (13C 77.16 t; HSQC 7.261/77.22) and TMS 0.000. No chromatogram, 19F or 31P was recorded. Atom numbers were checked with an own SMILES parser (heavy atoms in written order), not with RDKit, which is not installed.\\nNot assigned: COSY - only diagonal peaks, all signals are singlets, so no cross-peaks for any compound. N9 product - nothing missing in 1H/13C/HSQC; HMBC CH2 to C4 and C2' not present above noise. N7 isomer - H6'/C6' HSQC and all H6' HMBC peaks coincide with the product's (8.073 vs 8.075; 149.20 vs 149.14), not resolved; C6 (C-Cl) not assigned (candidate lines 153.37 or 149.26, one of which belongs to the N2 isomer); OMe and 5'-CH3 HMBC peaks buried under product peaks; 13C C4', C2 and C5' are by elimination only. N2 isomer - C2 and C6 not assigned; C4, C4' and C5 hidden under product lines 150.69/163.30/122.25 in the 1D 13C and seen only through HMBC; 5'-CH3 HSQC and OMe/CH3 HMBC peaks not resolved from the product's. Bis product - all 1D 13C lines below the noise (expected 1-2.5 sigma); NH not located (expected about 2 sigma, broad); H8 HSQC (4 sigma) and H6 HMBC below threshold; which H6/OMe/CH3 belongs to which pyridyl unit is not determined (entries interchangeable between units); HMBC peak 2.367/125.6 not attributed. Starting material - C2 and C6 not observed; C4 and C5 only through HMBC.\",\n  \"compounds\": [\n    {\n      \"name\": \"6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N9 product)\",\n      \"smiles\": \"COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C\",\n      \"role\": \"product\",\n      \"amount\": 1.0,\n      \"amount_basis\": \"reference; mean of H8 8.244 (34824), H6' 8.075 (34696), CH2 5.429 (69592/2), OMe 3.781 (104475/3), 3'-CH3 2.475 (104522/3) = 34796 per H; NH2 4.40 gives 1.98 H\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Dominant set with 1:1:2:2:3:3:3 integrals. HMBC: CH2 5.429 to C8 141.46 and pyridine C3' 122.27; H8 8.243 to C4 152.77, C5 123.80 and the CH2 carbon 46.34; H6' 8.075 to C4', C2', C5' and the 5'-CH3 carbon. C5 at 123.8 and CH2 carbon at 46.3 are the N9 pattern (the N7 isomer has 113.4 and 49.6).\",\n      \"forms_by\": \"N9-alkylation of 2-amino-6-chloropurine by 2-(chloromethyl)-4-methoxy-3,5-dimethylpyridine (K2CO3, DMAc)\",\n      \"assignments\": [\n        {\"atoms\": \"purine H8\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"8.244 (s, 1H)\"},\n        {\"atoms\": \"pyridine H6'\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"8.075 (s, 1H)\"},\n        {\"atoms\": \"N9-CH2\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"5.429 (s, 2H)\"},\n        {\"atoms\": \"NH2\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"4.40 (br s, 22 Hz wide, 2H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.781 (s, 3H)\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"2.475 (s, 3H)\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"2.412 (s, 3H; overlaps N2-isomer 5'-CH3)\"},\n        {\"atoms\": \"pyridine C4'\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"163.30\"},\n        {\"atoms\": \"purine C2\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"158.02\"},\n        {\"atoms\": \"pyridine C2'\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"154.75\"},\n        {\"atoms\": \"purine C4\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"152.76\"},\n        {\"atoms\": \"purine C6 (C-Cl)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"150.69\"},\n        {\"atoms\": \"pyridine C6'\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"149.14\"},\n        {\"atoms\": \"purine C8\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"141.47\"},\n        {\"atoms\": \"purine C5\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"123.81\"},\n        {\"atoms\": \"pyridine C5'\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"123.39\"},\n        {\"atoms\": \"pyridine C3'\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"122.25\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"59.08\"},\n        {\"atoms\": \"N9-CH2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"46.32\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"13.18\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"13C\", \"shift\": \"11.07\"},\n        {\"atoms\": \"H8/C8\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"8.244, 141.47\"},\n        {\"atoms\": \"H6'/C6'\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"8.074, 149.15\"},\n        {\"atoms\": \"CH2\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"5.429, 46.32\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.781, 59.08\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"2.475, 11.07\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"2.412, 13.22\"},\n        {\"atoms\": \"H8 to C4\", \"atom_numbers\": [11, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.243, 152.77\"},\n        {\"atoms\": \"H8 to C5\", \"atom_numbers\": [11, 13], \"nucleus\": \"HMBC\", \"shift\": \"8.243, 123.80\"},\n        {\"atoms\": \"H8 to N9-CH2\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.243, 46.34\"},\n        {\"atoms\": \"H6' to C4'\", \"atom_numbers\": [6, 3], \"nucleus\": \"HMBC\", \"shift\": \"8.075, 163.25\"},\n        {\"atoms\": \"H6' to C2'\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"8.075, 154.75\"},\n        {\"atoms\": \"H6' to C5'\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"8.074, 123.42\"},\n        {\"atoms\": \"H6' to 5'-CH3\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.074, 13.21\"},\n        {\"atoms\": \"CH2 to C8\", \"atom_numbers\": [9, 11], \"nucleus\": \"HMBC\", \"shift\": \"5.429, 141.46\"},\n        {\"atoms\": \"CH2 to C3'\", \"atom_numbers\": [9, 21], \"nucleus\": \"HMBC\", \"shift\": \"5.428, 122.27\"},\n        {\"atoms\": \"OCH3 to C4'\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.782, 163.39\"},\n        {\"atoms\": \"3'-CH3 to C4'\", \"atom_numbers\": [22, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.475, 163.21\"},\n        {\"atoms\": \"3'-CH3 to C2'\", \"atom_numbers\": [22, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.474, 154.77\"},\n        {\"atoms\": \"3'-CH3 to C3'\", \"atom_numbers\": [22, 21], \"nucleus\": \"HMBC\", \"shift\": \"2.474, 122.26\"},\n        {\"atoms\": \"5'-CH3 to C4'\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.413, 163.44\"},\n        {\"atoms\": \"5'-CH3 to C6'\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.412, 149.11\"},\n        {\"atoms\": \"5'-CH3 to C5'\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"2.411, 123.61\"}\n      ]\n    },\n    {\n      \"name\": \"6-chloro-7-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-7H-purin-2-amine (N7 regioisomer)\",\n      \"smiles\": \"COc1c(C)cnc(Cn2cnc3nc(N)nc(Cl)c32)c1C\",\n      \"role\": \"byproduct (regioisomer)\",\n      \"amount\": 0.274,\n      \"amount_basis\": \"H8 8.451 (9545), CH2 5.490 (19125/2), OMe 3.793 (28662/3), 5'-CH3 2.462 (28574/3), 3'-CH3 2.425 (28637/3): mean 9547 per H against 34796; hidden H6' 8.073 fits 9681; NH2 5.46 gives 2.0 H\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Complete second pyridylmethyl-aminochloropurine set (all lines 1.43 Hz wide, integer ratios). HMBC: both CH2 5.490 and H8 8.451 correlate to a purine carbon at 113.3, which can only be C5 three bonds from an N7-CH2. H8 also sees the CH2 carbon 49.56. CH2 carbon (49.6) and C8 (145.6) are downfield of the N9 product's (46.3, 141.5), as expected for N7.\",\n      \"forms_by\": \"competing N7-alkylation of the ambident purine anion\",\n      \"assignments\": [\n        {\"atoms\": \"purine H8\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"8.451 (s, 1H)\"},\n        {\"atoms\": \"pyridine H6' (hidden under product H6'; from line fitting)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"8.073 (s, 1H)\"},\n        {\"atoms\": \"N7-CH2\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"5.490 (s, 2H)\"},\n        {\"atoms\": \"NH2\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"5.46 (br s, 32 Hz wide, 2H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.793 (s, 3H)\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"2.462 (s, 3H)\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"2.425 (s, 3H; 1 Hz from N2-isomer 3'-CH3)\"},\n        {\"atoms\": \"pyridine C4' (tentative, by elimination)\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"162.99\"},\n        {\"atoms\": \"purine C2 (tentative, by elimination)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"159.94\"},\n        {\"atoms\": \"pyridine C2'\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"153.76\"},\n        {\"atoms\": \"purine C4\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"151.90\"},\n        {\"atoms\": \"pyridine C6'\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"149.20\"},\n        {\"atoms\": \"purine C8\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"145.61\"},\n        {\"atoms\": \"pyridine C5' (tentative, by elimination)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"123.59\"},\n        {\"atoms\": \"pyridine C3'\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"122.13\"},\n        {\"atoms\": \"purine C5\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"113.39\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"59.20\"},\n        {\"atoms\": \"N7-CH2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"49.58\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"12.99\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"13C\", \"shift\": \"10.67\"},\n        {\"atoms\": \"H8/C8\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"8.451, 145.60\"},\n        {\"atoms\": \"CH2\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"5.490, 49.57\"},\n        {\"atoms\": \"OCH3 (shoulder of product peak, deconvolved in the map)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.793, 59.19\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"2.462, 13.00\"},\n        {\"atoms\": \"3'-CH3 (merged maximum 2.425/10.50 with N2 isomer; deconvolved component)\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"2.425, 10.7\"},\n        {\"atoms\": \"H8 to C4\", \"atom_numbers\": [11, 13], \"nucleus\": \"HMBC\", \"shift\": \"8.449, 151.81\"},\n        {\"atoms\": \"H8 to C5\", \"atom_numbers\": [11, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.450, 113.36\"},\n        {\"atoms\": \"H8 to N7-CH2\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.450, 49.56\"},\n        {\"atoms\": \"CH2 to C2'\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"5.489, 153.78\"},\n        {\"atoms\": \"CH2 to C5\", \"atom_numbers\": [9, 20], \"nucleus\": \"HMBC\", \"shift\": \"5.490, 113.28\"},\n        {\"atoms\": \"3'-CH3 to C2' (merged with the N2-isomer peak)\", \"atom_numbers\": [22, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.422, 154.19\"},\n        {\"atoms\": \"3'-CH3 to C3' (merged with the N2-isomer peak; shoulder of product 2.474/122.26)\", \"atom_numbers\": [22, 21], \"nucleus\": \"HMBC\", \"shift\": \"2.437, 121.98\"}\n      ]\n    },\n    {\n      \"name\": \"6-chloro-N-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2-alkylated isomer)\",\n      \"smiles\": \"COc1c(C)cnc(CNc2nc(Cl)c3nc[nH]c3n2)c1C\",\n      \"role\": \"byproduct (alkylation on the exocyclic amine)\",\n      \"amount\": 0.22,\n      \"amount_basis\": \"H8 8.394 (7672), H6' 8.014 (7639), CH2 4.620 (15317/2), OMe 3.770 (22916/3), 3'-CH3 2.427 (22996/3): mean 7655 per H against 34796; ring NH 10.36 gives 1.00 H, NHCH2 4.70 gives 0.90 H\",\n      \"confidence\": \"probable\",\n      \"reason\": \"Third complete set (lines 1.39 Hz wide): one purine CH (8.394/143.3; HMBC to 150.7 and 122.5), one pyridine H6 (8.014/147.9; HMBC to 163.2, 124.2 and the CH3 carbon 13.6), OMe, two CH3, and a CH2 at 4.620/44.2 - too high-field for a ring N-CH2 (5.4-5.5/46-50) but right for ArCH2-NH. It has two separate one-proton NH signals (10.36 purine NH, 4.70 exocyclic NH) instead of an NH2. Not 'certain' because no HMBC peak from the CH2 to purine C2 was found; the CH2 only shows pyridine C2' 154.67 and C3' 122.58.\",\n      \"forms_by\": \"alkylation of the exocyclic 2-NH2 instead of a ring nitrogen\",\n      \"assignments\": [\n        {\"atoms\": \"purine N9-H\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"10.36 (br s, 54 Hz wide, 1H)\"},\n        {\"atoms\": \"purine H8\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"8.394 (s, 1H)\"},\n        {\"atoms\": \"pyridine H6'\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"8.014 (s, 1H)\"},\n        {\"atoms\": \"N2-H\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"4.70 (br s, 42 Hz wide, 1H)\"},\n        {\"atoms\": \"NH-CH2\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"4.620 (s, 2H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.770 (s, 3H)\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"2.427 (s, 3H)\"},\n        {\"atoms\": \"5'-CH3 (under product 2.412; from line fitting)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"2.413 (s, 3H)\"},\n        {\"atoms\": \"pyridine C2'\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"154.64\"},\n        {\"atoms\": \"pyridine C6'\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"147.88\"},\n        {\"atoms\": \"purine C8\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"143.31\"},\n        {\"atoms\": \"pyridine C5'\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"124.05\"},\n        {\"atoms\": \"pyridine C3' (3 sigma line)\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"122.57\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"59.23\"},\n        {\"atoms\": \"NH-CH2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"44.19\"},\n        {\"atoms\": \"5'-CH3\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"13.41\"},\n        {\"atoms\": \"3'-CH3\", \"atom_numbers\": [22], \"nucleus\": \"13C\", \"shift\": \"10.08\"},\n        {\"atoms\": \"H8/C8\", \"atom_numbers\": [17, 17], \"nucleus\": \"HSQC\", \"shift\": \"8.394, 143.31\"},\n        {\"atoms\": \"H6'/C6'\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"8.014, 147.87\"},\n        {\"atoms\": \"CH2\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"4.620, 44.20\"},\n        {\"atoms\": \"OCH3 (shoulder of product peak, deconvolved in the map)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.770, 59.24\"},\n        {\"atoms\": \"3'-CH3 (merged maximum 2.425/10.50 with N7 isomer; deconvolved component)\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"2.427, 9.9\"},\n        {\"atoms\": \"H8 to C4\", \"atom_numbers\": [17, 19], \"nucleus\": \"HMBC\", \"shift\": \"8.393, 150.73\"},\n        {\"atoms\": \"H8 to C5 (weak, 7 sigma)\", \"atom_numbers\": [17, 15], \"nucleus\": \"HMBC\", \"shift\": \"8.391, 122.46\"},\n        {\"atoms\": \"H6' to C4'\", \"atom_numbers\": [6, 3], \"nucleus\": \"HMBC\", \"shift\": \"8.007, 163.20\"},\n        {\"atoms\": \"H6' to C5'\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"8.014, 124.17\"},\n        {\"atoms\": \"H6' to 5'-CH3\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.015, 13.64\"},\n        {\"atoms\": \"CH2 to C2'\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"4.620, 154.67\"},\n        {\"atoms\": \"CH2 to C3'\", \"atom_numbers\": [9, 21], \"nucleus\": \"HMBC\", \"shift\": \"4.622, 122.58\"},\n        {\"atoms\": \"3'-CH3 to C2' (merged with the N7-isomer peak)\", \"atom_numbers\": [22, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.422, 154.19\"},\n        {\"atoms\": \"3'-CH3 to C3' (merged with the N7-isomer peak)\", \"atom_numbers\": [22, 21], \"nucleus\": \"HMBC\", \"shift\": \"2.437, 121.98\"}\n      ]\n    },\n    {\n      \"name\": \"6-chloro-N,9-bis[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2,N9-bis-alkylated)\",\n      \"smiles\": \"COc1c(C)cnc(CNc2nc(Cl)c3ncn(Cc4ncc(C)c(OC)c4C)c3n2)c1C\",\n      \"role\": \"byproduct (over-alkylation)\",\n      \"amount\": 0.05,\n      \"amount_basis\": \"H8 8.256 (1770), H6 7.992 (1739) and 7.979 (1766), CH2 5.359 (3468/2) and 4.655 (3498/2), OMe 3.702 (5172/3) and 3.684 (5227/3): mean 1746 per H against 34796\",\n      \"confidence\": \"probable\",\n      \"reason\": \"Set of 1.55-1.58 Hz wide singlets in 1:1:1:2:2:3:3 ratio plus 12 H of CH3: one purine H8, two pyridine H6, two OMe and two different CH2 groups, so two pyridylmethyl units on one purine. CH2 5.359 (HSQC C 45.2) behaves like the product's N9-CH2 (HMBC to C4 152.2 and C8 141.2); CH2 4.655 (C 45.7) matches the NH-CH2 of the N2 isomer (HMBC to pyridine C2 154.6). An N7 attachment would put the CH2 near 5.49/49.6. Only 5 % of the product, so 13C lines are below noise and the unit-by-unit pairing is not proven.\",\n      \"forms_by\": \"second alkylation of the N9 product (or of the N2 isomer) by the chloromethylpyridine\",\n      \"assignments\": [\n        {\"atoms\": \"purine H8\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"8.256 (s, 1H)\"},\n        {\"atoms\": \"pyridine H6 (N9 unit; interchangeable with 7.979)\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"7.992 (s, 1H)\"},\n        {\"atoms\": \"pyridine H6 (N2 unit; interchangeable with 7.992)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.979 (s, 1H)\"},\n        {\"atoms\": \"N9-CH2\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"5.359 (s, 2H)\"},\n        {\"atoms\": \"NH-CH2\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"4.655 (s, 2H)\"},\n        {\"atoms\": \"OCH3 (N9 unit; interchangeable with 3.684)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"3.702 (s, 3H)\"},\n        {\"atoms\": \"OCH3 (N2 unit; interchangeable with 3.702)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.684 (s, 3H)\"},\n        {\"atoms\": \"3-CH3 (N9 unit, tentative; hidden between 2.425 and 2.412, from line fitting)\", \"atom_numbers\": [29], \"nucleus\": \"1H\", \"shift\": \"2.418 (s, 3H)\"},\n        {\"atoms\": \"5-CH3 of one unit + 3-CH3 of the other (6H; HSQC shows one carbon at 13.35 and one at 10.8)\", \"atom_numbers\": [24, 33], \"nucleus\": \"1H\", \"shift\": \"2.367 (s, 6H)\"},\n        {\"atoms\": \"5-CH3 (N2 unit, tentative)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"2.362 (s, 3H)\"},\n        {\"atoms\": \"N9-CH2\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"5.359, 45.24\"},\n        {\"atoms\": \"NH-CH2\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"4.655, 45.69\"},\n        {\"atoms\": \"OCH3 (unit interchangeable)\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"3.702, 60.39\"},\n        {\"atoms\": \"OCH3 (unit interchangeable)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.684, 59.61\"},\n        {\"atoms\": \"pyridine H6/C6 (weak, 9 sigma, deconvolved; unit interchangeable)\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"7.992, 149.1\"},\n        {\"atoms\": \"pyridine H6/C6 (weak, 6 sigma, deconvolved; unit interchangeable)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.979, 148.9\"},\n        {\"atoms\": \"3-CH3 (deconvolved)\", \"atom_numbers\": [33, 33], \"nucleus\": \"HSQC\", \"shift\": \"2.367, 10.8\"},\n        {\"atoms\": \"5-CH3 (deconvolved)\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"2.367, 13.35\"},\n        {\"atoms\": \"5-CH3 (deconvolved)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"2.362, 13.55\"},\n        {\"atoms\": \"N9-CH2 to C4 (9 sigma)\", \"atom_numbers\": [19, 30], \"nucleus\": \"HMBC\", \"shift\": \"5.359, 152.19\"},\n        {\"atoms\": \"N9-CH2 to C8 (weak, 6-7 sigma)\", \"atom_numbers\": [19, 17], \"nucleus\": \"HMBC\", \"shift\": \"5.36, 141.2\"},\n        {\"atoms\": \"N9-CH2 to pyridine C3 (weak, 7 sigma)\", \"atom_numbers\": [19, 28], \"nucleus\": \"HMBC\", \"shift\": \"5.36, 122.65\"},\n        {\"atoms\": \"NH-CH2 to pyridine C2 (shoulder on the N2-isomer peak)\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"4.66, 154.58\"},\n        {\"atoms\": \"both OCH3 to their C4 (one merged peak)\", \"atom_numbers\": [27, 25, 1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.699, 162.12\"},\n        {\"atoms\": \"5-CH3 to C4\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.361, 162.2\"}\n      ]\n    },\n    {\n      \"name\": \"2-amino-6-chloropurine (unreacted starting material)\",\n      \"smiles\": \"Nc1nc(Cl)c2nc[nH]c2n1\",\n      \"role\": \"starting material\",\n      \"amount\": 0.134,\n      \"amount_basis\": \"H8 8.731 (4649 against 34796); NH2 4.80 gives 9206/2 = 4603, NH 11.26 gives 4783\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Isolated purine CH singlet 8.731 (HSQC C8 143.5; HMBC to C4 152.6 and C5 121.0) with no pyridylmethyl partner, plus a 2H NH2 at 4.80 and a 1H ring NH at 11.26 in 1:2:1 ratio. 13C CH line 143.54 has the matching intensity (15 % of the product's C8).\",\n      \"forms_by\": \"left over; 8 % of the purine was not alkylated\",\n      \"assignments\": [\n        {\"atoms\": \"N9-H\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"11.26 (br s, 44 Hz wide, 1H)\"},\n        {\"atoms\": \"H8\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"8.731 (s, 1H)\"},\n        {\"atoms\": \"NH2\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"4.80 (br s, 44 Hz wide, 2H)\"},\n        {\"atoms\": \"C8\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"143.54\"},\n        {\"atoms\": \"H8/C8\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"8.731, 143.52\"},\n        {\"atoms\": \"H8 to C4\", \"atom_numbers\": [8, 10], \"nucleus\": \"HMBC\", \"shift\": \"8.732, 152.58\"},\n        {\"atoms\": \"H8 to C5\", \"atom_numbers\": [8, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.732, 121.05\"}\n      ]\n    },\n    {\n      \"name\": \"water\",\n      \"smiles\": \"O\",\n      \"role\": \"residual water in CDCl3 / from work-up\",\n      \"amount\": 0.168,\n      \"amount_basis\": \"1.560 singlet, area 11662 / 2 H against 34796\",\n      \"confidence\": \"certain\",\n      \"reason\": \"4 Hz wide singlet at the usual H2O-in-CDCl3 position; no HSQC or HMBC peak\",\n      \"forms_by\": \"not a reaction product\",\n      \"assignments\": [\n        {\"atoms\": \"H2O\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560 (s)\"}\n      ]\n    }\n  ],\n  \"sets\": [],\n  \"unknowns\": [],\n  \"absent\": [\n    {\n      \"name\": \"2-(chloromethyl)-4-methoxy-3,5-dimethylpyridine (alkylating reagent, free base or HCl salt)\",\n      \"smiles\": \"COc1c(C)cnc(CCl)c1C\",\n      \"at_most\": 0.005,\n      \"amount_basis\": \"no unassigned singlet above 5 sigma anywhere in the 1H spectrum (a 2H singlet at 5 sigma is about 0.0015); the only CH2 near 4.6-4.7 (4.620) integrates exactly 2.00 H against the H8 of the N2 isomer and has two NH partners, so it is not CH2Cl\"\n    },\n    {\n      \"name\": \"(4-methoxy-3,5-dimethylpyridin-2-yl)methanol (hydrolysed reagent)\",\n      \"smiles\": \"COc1c(C)cnc(CO)c1C\",\n      \"at_most\": 0.005,\n      \"amount_basis\": \"no extra CH2, OMe or H6 singlet above 5 sigma; no HSQC CH2 near 60-63 ppm\"\n    },\n    {\n      \"name\": \"N,N-dimethylacetamide (reaction solvent)\",\n      \"smiles\": \"CC(=O)N(C)C\",\n      \"at_most\": 0.002,\n      \"amount_basis\": \"nothing above 5 sigma at 3.02, 2.94 or 2.09 ppm (a 3H singlet at 5 sigma is about 0.001)\"\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "N9 product 6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine = 1.0 (molar ratio from 1H integrals, 34 800 area units per H)",
+  "mass_balance": "Crude in CDCl3: N9 product 1.000 : N7 regioisomer 0.274 : N2-alkyl isomer 0.220 : N2,N9-bis-alkyl product 0.050 : unreacted 2-amino-6-chloropurine 0.134 (water 0.168). Purine balance: 59.6 % N9 product, 16.3 % N7, 13.1 % N2, 3.0 % bis, 8.0 % starting material, i.e. 92 % conversion and N9:N7:N2:bis = 64.8:17.8:14.3:3.3 among alkylated purines. Approximate weight shares (water and solvent excluded): product 61 %, N7 17 %, N2 13 %, bis 4.5 %, starting material 4.3 %. Pyridylmethyl groups found: 1.59 per product; no chloromethylpyridine, no pyridylmethanol and no DMAc detected. Every 1H signal above 5 sigma is assigned; integrals within each compound agree to about 1 %. Also present: CHCl3 7.260 (13C 77.16 t; HSQC 7.261/77.22) and TMS 0.000. No chromatogram, 19F or 31P was recorded. Atom numbers were checked with an own SMILES parser (heavy atoms in written order), not with RDKit, which is not installed.\nNot assigned: COSY - only diagonal peaks, all signals are singlets, so no cross-peaks for any compound. N9 product - nothing missing in 1H/13C/HSQC; HMBC CH2 to C4 and C2' not present above noise. N7 isomer - H6'/C6' HSQC and all H6' HMBC peaks coincide with the product's (8.073 vs 8.075; 149.20 vs 149.14), not resolved; C6 (C-Cl) not assigned (candidate lines 153.37 or 149.26, one of which belongs to the N2 isomer); OMe and 5'-CH3 HMBC peaks buried under product peaks; 13C C4', C2 and C5' are by elimination only. N2 isomer - C2 and C6 not assigned; C4, C4' and C5 hidden under product lines 150.69/163.30/122.25 in the 1D 13C and seen only through HMBC; 5'-CH3 HSQC and OMe/CH3 HMBC peaks not resolved from the product's. Bis product - all 1D 13C lines below the noise (expected 1-2.5 sigma); NH not located (expected about 2 sigma, broad); H8 HSQC (4 sigma) and H6 HMBC below threshold; which H6/OMe/CH3 belongs to which pyridyl unit is not determined (entries interchangeable between units); HMBC peak 2.367/125.6 not attributed. Starting material - C2 and C6 not observed; C4 and C5 only through HMBC.",
+  "compounds": [
+   {
+    "name": "6-chloro-9-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N9 product)",
+    "smiles": "COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; mean of H8 8.244 (34824), H6' 8.075 (34696), CH2 5.429 (69592/2), OMe 3.781 (104475/3), 3'-CH3 2.475 (104522/3) = 34796 per H; NH2 4.40 gives 1.98 H",
+    "confidence": "certain",
+    "reason": "Dominant set with 1:1:2:2:3:3:3 integrals. HMBC: CH2 5.429 to C8 141.46 and pyridine C3' 122.27; H8 8.243 to C4 152.77, C5 123.80 and the CH2 carbon 46.34; H6' 8.075 to C4', C2', C5' and the 5'-CH3 carbon. C5 at 123.8 and CH2 carbon at 46.3 are the N9 pattern (the N7 isomer has 113.4 and 49.6).",
+    "forms_by": "N9-alkylation of 2-amino-6-chloropurine by 2-(chloromethyl)-4-methoxy-3,5-dimethylpyridine (K2CO3, DMAc)",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "8.244 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6'",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "8.075 (s, 1H)"
+     },
+     {
+      "atoms": "N9-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "5.429 (s, 2H)"
+     },
+     {
+      "atoms": "NH2",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "4.40 (br s, 22 Hz wide, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.781 (s, 3H)"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "2.475 (s, 3H)"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.412 (s, 3H; overlaps N2-isomer 5'-CH3)"
+     },
+     {
+      "atoms": "pyridine C4'",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "163.30"
+     },
+     {
+      "atoms": "purine C2",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "158.02"
+     },
+     {
+      "atoms": "pyridine C2'",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "154.75"
+     },
+     {
+      "atoms": "purine C4",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "152.76"
+     },
+     {
+      "atoms": "purine C6 (C-Cl)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "150.69"
+     },
+     {
+      "atoms": "pyridine C6'",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "149.14"
+     },
+     {
+      "atoms": "purine C8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "141.47"
+     },
+     {
+      "atoms": "purine C5",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.81"
+     },
+     {
+      "atoms": "pyridine C5'",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "123.39"
+     },
+     {
+      "atoms": "pyridine C3'",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "122.25"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "59.08"
+     },
+     {
+      "atoms": "N9-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "46.32"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "13.18"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "11.07"
+     },
+     {
+      "atoms": "H8/C8",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.244, 141.47"
+     },
+     {
+      "atoms": "H6'/C6'",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.074, 149.15"
+     },
+     {
+      "atoms": "CH2",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.429, 46.32"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.781, 59.08"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.475, 11.07"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.412, 13.22"
+     },
+     {
+      "atoms": "H8 to C4",
+      "atom_numbers": [
+       11,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.243, 152.77"
+     },
+     {
+      "atoms": "H8 to C5",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.243, 123.80"
+     },
+     {
+      "atoms": "H8 to N9-CH2",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.243, 46.34"
+     },
+     {
+      "atoms": "H6' to C4'",
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.075, 163.25"
+     },
+     {
+      "atoms": "H6' to C2'",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.075, 154.75"
+     },
+     {
+      "atoms": "H6' to C5'",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.074, 123.42"
+     },
+     {
+      "atoms": "H6' to 5'-CH3",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.074, 13.21"
+     },
+     {
+      "atoms": "CH2 to C8",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.429, 141.46"
+     },
+     {
+      "atoms": "CH2 to C3'",
+      "atom_numbers": [
+       9,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.428, 122.27"
+     },
+     {
+      "atoms": "OCH3 to C4'",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.782, 163.39"
+     },
+     {
+      "atoms": "3'-CH3 to C4'",
+      "atom_numbers": [
+       22,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.475, 163.21"
+     },
+     {
+      "atoms": "3'-CH3 to C2'",
+      "atom_numbers": [
+       22,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.474, 154.77"
+     },
+     {
+      "atoms": "3'-CH3 to C3'",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.474, 122.26"
+     },
+     {
+      "atoms": "5'-CH3 to C4'",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.413, 163.44"
+     },
+     {
+      "atoms": "5'-CH3 to C6'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.412, 149.11"
+     },
+     {
+      "atoms": "5'-CH3 to C5'",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.411, 123.61"
+     }
+    ]
+   },
+   {
+    "name": "6-chloro-7-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-7H-purin-2-amine (N7 regioisomer)",
+    "smiles": "COc1c(C)cnc(Cn2cnc3nc(N)nc(Cl)c32)c1C",
+    "role": "byproduct (regioisomer)",
+    "amount": 0.274,
+    "amount_basis": "H8 8.451 (9545), CH2 5.490 (19125/2), OMe 3.793 (28662/3), 5'-CH3 2.462 (28574/3), 3'-CH3 2.425 (28637/3): mean 9547 per H against 34796; hidden H6' 8.073 fits 9681; NH2 5.46 gives 2.0 H",
+    "confidence": "certain",
+    "reason": "Complete second pyridylmethyl-aminochloropurine set (all lines 1.43 Hz wide, integer ratios). HMBC: both CH2 5.490 and H8 8.451 correlate to a purine carbon at 113.3, which can only be C5 three bonds from an N7-CH2. H8 also sees the CH2 carbon 49.56. CH2 carbon (49.6) and C8 (145.6) are downfield of the N9 product's (46.3, 141.5), as expected for N7.",
+    "forms_by": "competing N7-alkylation of the ambident purine anion",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "8.451 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6' (hidden under product H6'; from line fitting)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "8.073 (s, 1H)"
+     },
+     {
+      "atoms": "N7-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "5.490 (s, 2H)"
+     },
+     {
+      "atoms": "NH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "5.46 (br s, 32 Hz wide, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.793 (s, 3H)"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.462 (s, 3H)"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "2.425 (s, 3H; 1 Hz from N2-isomer 3'-CH3)"
+     },
+     {
+      "atoms": "pyridine C4' (tentative, by elimination)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "162.99"
+     },
+     {
+      "atoms": "purine C2 (tentative, by elimination)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "159.94"
+     },
+     {
+      "atoms": "pyridine C2'",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "153.76"
+     },
+     {
+      "atoms": "purine C4",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "151.90"
+     },
+     {
+      "atoms": "pyridine C6'",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "149.20"
+     },
+     {
+      "atoms": "purine C8",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "145.61"
+     },
+     {
+      "atoms": "pyridine C5' (tentative, by elimination)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "123.59"
+     },
+     {
+      "atoms": "pyridine C3'",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "122.13"
+     },
+     {
+      "atoms": "purine C5",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "113.39"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "59.20"
+     },
+     {
+      "atoms": "N7-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "49.58"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "12.99"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "10.67"
+     },
+     {
+      "atoms": "H8/C8",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.451, 145.60"
+     },
+     {
+      "atoms": "CH2",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.490, 49.57"
+     },
+     {
+      "atoms": "OCH3 (shoulder of product peak, deconvolved in the map)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.793, 59.19"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.462, 13.00"
+     },
+     {
+      "atoms": "3'-CH3 (merged maximum 2.425/10.50 with N2 isomer; deconvolved component)",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.425, 10.7"
+     },
+     {
+      "atoms": "H8 to C4",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.449, 151.81"
+     },
+     {
+      "atoms": "H8 to C5",
+      "atom_numbers": [
+       11,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.450, 113.36"
+     },
+     {
+      "atoms": "H8 to N7-CH2",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.450, 49.56"
+     },
+     {
+      "atoms": "CH2 to C2'",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.489, 153.78"
+     },
+     {
+      "atoms": "CH2 to C5",
+      "atom_numbers": [
+       9,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.490, 113.28"
+     },
+     {
+      "atoms": "3'-CH3 to C2' (merged with the N2-isomer peak)",
+      "atom_numbers": [
+       22,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.422, 154.19"
+     },
+     {
+      "atoms": "3'-CH3 to C3' (merged with the N2-isomer peak; shoulder of product 2.474/122.26)",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.437, 121.98"
+     }
+    ]
+   },
+   {
+    "name": "6-chloro-N-[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2-alkylated isomer)",
+    "smiles": "COc1c(C)cnc(CNc2nc(Cl)c3nc[nH]c3n2)c1C",
+    "role": "byproduct (alkylation on the exocyclic amine)",
+    "amount": 0.22,
+    "amount_basis": "H8 8.394 (7672), H6' 8.014 (7639), CH2 4.620 (15317/2), OMe 3.770 (22916/3), 3'-CH3 2.427 (22996/3): mean 7655 per H against 34796; ring NH 10.36 gives 1.00 H, NHCH2 4.70 gives 0.90 H",
+    "confidence": "probable",
+    "reason": "Third complete set (lines 1.39 Hz wide): one purine CH (8.394/143.3; HMBC to 150.7 and 122.5), one pyridine H6 (8.014/147.9; HMBC to 163.2, 124.2 and the CH3 carbon 13.6), OMe, two CH3, and a CH2 at 4.620/44.2 - too high-field for a ring N-CH2 (5.4-5.5/46-50) but right for ArCH2-NH. It has two separate one-proton NH signals (10.36 purine NH, 4.70 exocyclic NH) instead of an NH2. Not 'certain' because no HMBC peak from the CH2 to purine C2 was found; the CH2 only shows pyridine C2' 154.67 and C3' 122.58.",
+    "forms_by": "alkylation of the exocyclic 2-NH2 instead of a ring nitrogen",
+    "assignments": [
+     {
+      "atoms": "purine N9-H",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "10.36 (br s, 54 Hz wide, 1H)"
+     },
+     {
+      "atoms": "purine H8",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "8.394 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6'",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "8.014 (s, 1H)"
+     },
+     {
+      "atoms": "N2-H",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "4.70 (br s, 42 Hz wide, 1H)"
+     },
+     {
+      "atoms": "NH-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.620 (s, 2H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.770 (s, 3H)"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "2.427 (s, 3H)"
+     },
+     {
+      "atoms": "5'-CH3 (under product 2.412; from line fitting)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.413 (s, 3H)"
+     },
+     {
+      "atoms": "pyridine C2'",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "154.64"
+     },
+     {
+      "atoms": "pyridine C6'",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "147.88"
+     },
+     {
+      "atoms": "purine C8",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "143.31"
+     },
+     {
+      "atoms": "pyridine C5'",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "124.05"
+     },
+     {
+      "atoms": "pyridine C3' (3 sigma line)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "122.57"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "59.23"
+     },
+     {
+      "atoms": "NH-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "44.19"
+     },
+     {
+      "atoms": "5'-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "13.41"
+     },
+     {
+      "atoms": "3'-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "10.08"
+     },
+     {
+      "atoms": "H8/C8",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.394, 143.31"
+     },
+     {
+      "atoms": "H6'/C6'",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.014, 147.87"
+     },
+     {
+      "atoms": "CH2",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.620, 44.20"
+     },
+     {
+      "atoms": "OCH3 (shoulder of product peak, deconvolved in the map)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.770, 59.24"
+     },
+     {
+      "atoms": "3'-CH3 (merged maximum 2.425/10.50 with N7 isomer; deconvolved component)",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.427, 9.9"
+     },
+     {
+      "atoms": "H8 to C4",
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.393, 150.73"
+     },
+     {
+      "atoms": "H8 to C5 (weak, 7 sigma)",
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.391, 122.46"
+     },
+     {
+      "atoms": "H6' to C4'",
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.007, 163.20"
+     },
+     {
+      "atoms": "H6' to C5'",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.014, 124.17"
+     },
+     {
+      "atoms": "H6' to 5'-CH3",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.015, 13.64"
+     },
+     {
+      "atoms": "CH2 to C2'",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.620, 154.67"
+     },
+     {
+      "atoms": "CH2 to C3'",
+      "atom_numbers": [
+       9,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.622, 122.58"
+     },
+     {
+      "atoms": "3'-CH3 to C2' (merged with the N7-isomer peak)",
+      "atom_numbers": [
+       22,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.422, 154.19"
+     },
+     {
+      "atoms": "3'-CH3 to C3' (merged with the N7-isomer peak)",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.437, 121.98"
+     }
+    ]
+   },
+   {
+    "name": "6-chloro-N,9-bis[(4-methoxy-3,5-dimethylpyridin-2-yl)methyl]-9H-purin-2-amine (N2,N9-bis-alkylated)",
+    "smiles": "COc1c(C)cnc(CNc2nc(Cl)c3ncn(Cc4ncc(C)c(OC)c4C)c3n2)c1C",
+    "role": "byproduct (over-alkylation)",
+    "amount": 0.05,
+    "amount_basis": "H8 8.256 (1770), H6 7.992 (1739) and 7.979 (1766), CH2 5.359 (3468/2) and 4.655 (3498/2), OMe 3.702 (5172/3) and 3.684 (5227/3): mean 1746 per H against 34796",
+    "confidence": "probable",
+    "reason": "Set of 1.55-1.58 Hz wide singlets in 1:1:1:2:2:3:3 ratio plus 12 H of CH3: one purine H8, two pyridine H6, two OMe and two different CH2 groups, so two pyridylmethyl units on one purine. CH2 5.359 (HSQC C 45.2) behaves like the product's N9-CH2 (HMBC to C4 152.2 and C8 141.2); CH2 4.655 (C 45.7) matches the NH-CH2 of the N2 isomer (HMBC to pyridine C2 154.6). An N7 attachment would put the CH2 near 5.49/49.6. Only 5 % of the product, so 13C lines are below noise and the unit-by-unit pairing is not proven.",
+    "forms_by": "second alkylation of the N9 product (or of the N2 isomer) by the chloromethylpyridine",
+    "assignments": [
+     {
+      "atoms": "purine H8",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "8.256 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6 (N9 unit; interchangeable with 7.979)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.992 (s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6 (N2 unit; interchangeable with 7.992)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.979 (s, 1H)"
+     },
+     {
+      "atoms": "N9-CH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "5.359 (s, 2H)"
+     },
+     {
+      "atoms": "NH-CH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.655 (s, 2H)"
+     },
+     {
+      "atoms": "OCH3 (N9 unit; interchangeable with 3.684)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "3.702 (s, 3H)"
+     },
+     {
+      "atoms": "OCH3 (N2 unit; interchangeable with 3.702)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.684 (s, 3H)"
+     },
+     {
+      "atoms": "3-CH3 (N9 unit, tentative; hidden between 2.425 and 2.412, from line fitting)",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "1H",
+      "shift": "2.418 (s, 3H)"
+     },
+     {
+      "atoms": "5-CH3 of one unit + 3-CH3 of the other (6H; HSQC shows one carbon at 13.35 and one at 10.8)",
+      "atom_numbers": [
+       24,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "2.367 (s, 6H)"
+     },
+     {
+      "atoms": "5-CH3 (N2 unit, tentative)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "2.362 (s, 3H)"
+     },
+     {
+      "atoms": "N9-CH2",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.359, 45.24"
+     },
+     {
+      "atoms": "NH-CH2",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.655, 45.69"
+     },
+     {
+      "atoms": "OCH3 (unit interchangeable)",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.702, 60.39"
+     },
+     {
+      "atoms": "OCH3 (unit interchangeable)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.684, 59.61"
+     },
+     {
+      "atoms": "pyridine H6/C6 (weak, 9 sigma, deconvolved; unit interchangeable)",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.992, 149.1"
+     },
+     {
+      "atoms": "pyridine H6/C6 (weak, 6 sigma, deconvolved; unit interchangeable)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.979, 148.9"
+     },
+     {
+      "atoms": "3-CH3 (deconvolved)",
+      "atom_numbers": [
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.367, 10.8"
+     },
+     {
+      "atoms": "5-CH3 (deconvolved)",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.367, 13.35"
+     },
+     {
+      "atoms": "5-CH3 (deconvolved)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.362, 13.55"
+     },
+     {
+      "atoms": "N9-CH2 to C4 (9 sigma)",
+      "atom_numbers": [
+       19,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.359, 152.19"
+     },
+     {
+      "atoms": "N9-CH2 to C8 (weak, 6-7 sigma)",
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.36, 141.2"
+     },
+     {
+      "atoms": "N9-CH2 to pyridine C3 (weak, 7 sigma)",
+      "atom_numbers": [
+       19,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.36, 122.65"
+     },
+     {
+      "atoms": "NH-CH2 to pyridine C2 (shoulder on the N2-isomer peak)",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.66, 154.58"
+     },
+     {
+      "atoms": "both OCH3 to their C4 (one merged peak)",
+      "atom_numbers": [
+       27,
+       25,
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.699, 162.12"
+     },
+     {
+      "atoms": "5-CH3 to C4",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.361, 162.2"
+     }
+    ]
+   },
+   {
+    "name": "2-amino-6-chloropurine (unreacted starting material)",
+    "smiles": "Nc1nc(Cl)c2nc[nH]c2n1",
+    "role": "starting material",
+    "amount": 0.134,
+    "amount_basis": "H8 8.731 (4649 against 34796); NH2 4.80 gives 9206/2 = 4603, NH 11.26 gives 4783",
+    "confidence": "certain",
+    "reason": "Isolated purine CH singlet 8.731 (HSQC C8 143.5; HMBC to C4 152.6 and C5 121.0) with no pyridylmethyl partner, plus a 2H NH2 at 4.80 and a 1H ring NH at 11.26 in 1:2:1 ratio. 13C CH line 143.54 has the matching intensity (15 % of the product's C8).",
+    "forms_by": "left over; 8 % of the purine was not alkylated",
+    "assignments": [
+     {
+      "atoms": "N9-H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "11.26 (br s, 44 Hz wide, 1H)"
+     },
+     {
+      "atoms": "H8",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "8.731 (s, 1H)"
+     },
+     {
+      "atoms": "NH2",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "4.80 (br s, 44 Hz wide, 2H)"
+     },
+     {
+      "atoms": "C8",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "143.54"
+     },
+     {
+      "atoms": "H8/C8",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.731, 143.52"
+     },
+     {
+      "atoms": "H8 to C4",
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.732, 152.58"
+     },
+     {
+      "atoms": "H8 to C5",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.732, 121.05"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "residual water in CDCl3 / from work-up",
+    "amount": 0.168,
+    "amount_basis": "1.560 singlet, area 11662 / 2 H against 34796",
+    "confidence": "certain",
+    "reason": "4 Hz wide singlet at the usual H2O-in-CDCl3 position; no HSQC or HMBC peak",
+    "forms_by": "not a reaction product",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560 (s)"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "2-(chloromethyl)-4-methoxy-3,5-dimethylpyridine (alkylating reagent, free base or HCl salt)",
+    "smiles": "COc1c(C)cnc(CCl)c1C",
+    "at_most": 0.005,
+    "amount_basis": "no unassigned singlet above 5 sigma anywhere in the 1H spectrum (a 2H singlet at 5 sigma is about 0.0015); the only CH2 near 4.6-4.7 (4.620) integrates exactly 2.00 H against the H8 of the N2 isomer and has two NH partners, so it is not CH2Cl"
+   },
+   {
+    "name": "(4-methoxy-3,5-dimethylpyridin-2-yl)methanol (hydrolysed reagent)",
+    "smiles": "COc1c(C)cnc(CO)c1C",
+    "at_most": 0.005,
+    "amount_basis": "no extra CH2, OMe or H6 singlet above 5 sigma; no HSQC CH2 near 60-63 ppm"
+   },
+   {
+    "name": "N,N-dimethylacetamide (reaction solvent)",
+    "smiles": "CC(=O)N(C)C",
+    "at_most": 0.002,
+    "amount_basis": "nothing above 5 sigma at 3.02, 2.94 or 2.09 ppm (a 3H singlet at 5 sigma is about 0.001)"
+   }
+  ]
+ }
+}

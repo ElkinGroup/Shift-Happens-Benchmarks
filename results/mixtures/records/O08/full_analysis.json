@@ -1,0 +1,1556 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O08",
+ "seconds": 229.1,
+ "dollars": 1.446,
+ "turns": 6,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 14,
+  "output": 21665,
+  "cache_write": 53562,
+  "cache_read": 218133
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 6 turns, ran its own code 5 times and made 1 other data request in 4 min, about $1.45. Its report is kept.",
+  "error": null,
+  "dollars": 1.4459586,
+  "turns": 6,
+  "seconds": 228.86788989999332,
+  "record_id": "33d86844-b87f-4374-94c7-76155a08c346",
+  "compounds": 6,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No line above 5 times the noise between 4.0 and 7.2 ppm, where its H-4 (about 6.7) would stand; the meloxicam H-4 singlet is 2050 times the noise. No free C-CH3 near 2.2-2.35.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-Amino-5-methyl-thiazole",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cnc(N)s1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Same clear region 4.0-7.2 ppm; the only thiazole H-4 singlets are those of meloxicam (7.43) and of the N-methylated amide (7.29), each tied to its own skeleton by HMBC.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Conjugate acid of the base (2-amino-5-methylthiazolium)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1c[nH+]c(N)s1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 2.31 (6 H) and no multiplets at 6.9-7.2 above 5 times the noise; no 13C line at 21.3.",
+    "at_most": 0.003,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "M-xylene",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cccc(C)c1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000, no offset. 13C on CDCl3 at 77.16. The HSQC carbon axis reads 0.2 to 0.9 ppm low against the 1D 13C lines; HSQC shifts given as measured.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. N-CH3 singlet 3.673 (3 H, 1.03e7), thiazole H-4 singlet 7.432 (1 H, 3.5e6) and C-CH3 2.470 (3 H, 1.0e7 by line fit) agree within 5 % per hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.470 s, 3 H",
+      "shows": "thiazole 5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.673 s, 3 H",
+      "shows": "N-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.432 s, 1 H",
+      "shows": "thiazole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.66-7.68 m, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.68-7.69 m, 1 H",
+      "shows": "H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.88 m (d-like, 7 Hz), 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.08 m (d-like, 7 Hz), 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.36 br, about 0.85 H",
+      "shows": "NH or OH (which is which not decided)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.82 br, about 0.85 H",
+      "shows": "OH or NH (which is which not decided)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "12.45",
+      "shows": "thiazole CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "37.36",
+      "shows": "N-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "117.00",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "124.24",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "125.79",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "126.86",
+      "shows": "C-4a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "128.26",
+      "shows": "thiazole C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "131.92",
+      "shows": "C-7 (or C-6)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "133.16",
+      "shows": "C-6 (or C-7)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "135.73",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "137.63",
+      "shows": "thiazole C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "150.24",
+      "shows": "C-4 (enol)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "155.45",
+      "shows": "thiazole C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "163.15",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.466, 11.6",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.672, 36.6",
+      "shows": "N-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.430, 137.1",
+      "shows": "thiazole H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14,
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.671, 132.2",
+      "shows": "H-6/H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.887, 125.2",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.077, 123.5",
+      "shows": "H-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.466, 137.8",
+      "shows": "CH3 to thiazole C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.430, 12.5",
+      "shows": "H-4 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.430, 155.3",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       10
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.887, 150.4",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.887, 136.0",
+      "shows": "H-5 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.077, 133.3",
+      "shows": "H-8 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.077, 127.0",
+      "shows": "H-8 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.658, 126.1",
+      "shows": "H-6 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.658, 123.0",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.684, 135.6",
+      "shows": "H-7 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.077, 7.684",
+      "shows": "H-8/H-7",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.887, 7.658",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Meloxicam (Product 1)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M4",
+     "M9",
+     "M13",
+     "M16",
+     "M17",
+     "M19",
+     "M22",
+     "M23",
+     "M5"
+    ],
+    "smiles": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+    "source": "report"
+   },
+   {
+    "amount": "0.25",
+    "amount_basis": "Per mole of meloxicam: thiazole N-CH3 3.876 (3 H, 2.8e6), ring N-CH3 3.609 (3 H, 2.65e6), CH3 2.452 (3 H, 2.4e6 by line fit) and H-4 7.289 (1 H, 0.83e6) give 0.23 to 0.27.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.452 s, 3 H",
+      "shows": "thiazole 5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.609 s, 3 H",
+      "shows": "benzothiazine N-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.876 s, 3 H",
+      "shows": "thiazole N-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.289 s, 1 H",
+      "shows": "thiazole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.70-7.73 m, 2 H",
+      "shows": "H-6, H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.96 d 7, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "8.09 m, 1 H",
+      "shows": "H-8 (under the meloxicam H-8)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "11.80",
+      "shows": "thiazole CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "33.65",
+      "shows": "thiazole N-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "37.62",
+      "shows": "benzothiazine N-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "124.76",
+      "shows": "thiazole C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "125.56",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "124.04",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "132.98, 133.61",
+      "shows": "C-6/C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "120.95",
+      "shows": "thiazole C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.875, 32.9",
+      "shows": "thiazole N-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.608, 37.0",
+      "shows": "benzothiazine N-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.290, 124.0",
+      "shows": "thiazole H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.963, 124.8",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.722, 132.2",
+      "shows": "H-6/H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.875, 124.8",
+      "shows": "N-CH3 to thiazole C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.875, 152.6",
+      "shows": "N-CH3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.290, 12.0",
+      "shows": "H-4 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.290, 33.6",
+      "shows": "H-4 to N-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.290, 120.7",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.303, 152.6",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "2.453, 124.8",
+      "shows": "CH3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       10
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "3.608, 115.8",
+      "shows": "N-CH3 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       11
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.950, 151.7",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.963, 7.709",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "7.734, 8.090",
+      "shows": "H-7/H-8",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "152.6",
+      "shows": "thiazole C-2 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "115.8",
+      "shows": "C-3 (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+      "observed": "151.7",
+      "shows": "C-4 (HMBC only)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M8",
+     "M11",
+     "M12",
+     "M18",
+     "M21",
+     "M4",
+     "M22"
+    ],
+    "smiles": "Cc1cn(C)c(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+    "source": "report"
+   },
+   {
+    "amount": "0.11",
+    "amount_basis": "Per mole of meloxicam: OCH3 3.844 (3 H, 1.07e6) and N-CH3 3.364 (3 H, 1.13e6) against the meloxicam N-CH3 (1.03e7 for 3 H).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.844 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.364 s, 3 H",
+      "shows": "N-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.59-7.63 m, 2 H",
+      "shows": "H-6, H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.93 d 7, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.85 d 7, 1 H",
+      "shows": "H-8 (on the foot of the meloxicam H-5)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "53.31",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.850, 52.6",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.367, 37.0",
+      "shows": "N-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.938, 123.1",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.595, 131.8",
+      "shows": "H-6/H-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.620, 132.2",
+      "shows": "H-7/H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.850, 165.7",
+      "shows": "OCH3 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "3.367, 113.5",
+      "shows": "N-CH3 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "7.938, 7.608",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "37.62",
+      "shows": "N-CH3 (coincides with the N-CH3 carbon of the N-methylated amide)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "123.1",
+      "shows": "C-5 (HSQC only, no 13C line above the noise)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "131.8",
+      "shows": "C-6 (HSQC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "132.2",
+      "shows": "C-7 (HSQC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "165.7",
+      "shows": "C=O (HMBC only)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+      "observed": "113.5",
+      "shows": "C-3 (HMBC only)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (methyl ester)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M6",
+     "M7",
+     "M10",
+     "M14",
+     "M15",
+     "M20",
+     "M19"
+    ],
+    "smiles": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+    "source": "report"
+   },
+   {
+    "amount": "0.11",
+    "amount_basis": "Singlet at 1.560 (2 H, 7.3e5) against the meloxicam N-CH3 (3 H).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "probable",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "O",
+      "observed": "1.560 s, 2 H",
+      "shows": "H2O",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2"
+    ],
+    "smiles": "O",
+    "source": "report"
+   },
+   {
+    "amount": "0.012",
+    "amount_basis": "Singlet at 0.000 (12 H, 4.8e5) against the meloxicam N-CH3 (3 H).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.3635,
+    "size": "22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.0781,
+    "size": "34 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.9476,
+    "size": "4.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.9475,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.8808,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.7067,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.6822,
+    "size": "66 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.675,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.6211,
+    "size": "5.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.6042,
+    "size": "5.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.4316,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2888,
+    "size": "8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.8599,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.856,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.673,
+    "size": "72 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6086,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.3644,
+    "size": "8.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (methyl ester)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.3599,
+    "size": "8.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.8226,
+    "size": "22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Meloxicam (Product 1)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.4658,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M3",
+    "note": "Unknown: A broad exchangeable-looking hump at 1.76 (about 40 Hz wide), no HSQC, HMBC or COSY peak.",
+    "pattern": "br",
+    "ppm": 1.7587,
+    "size": "2.1 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Water",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.5595,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0005,
+    "size": "3.5 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the expected amide, meloxicam, so the aminolysis was done. It carries about a quarter equivalent of a by-product methylated on the thiazole ring nitrogen and about a tenth equivalent of unreacted methyl ester.\nMain compound: meloxicam, 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: the thiazole N-methylated amide 0.25 mol; starting methyl ester 0.11 mol; water 0.11 mol; TMS 0.012 mol, each per mole of meloxicam.\nWhere the material went: of the benzothiazine charged, 74 % is meloxicam, 18 % the N-methylated amide and 8 % unreacted ester (mole fractions of the three N-CH3 singlets at 3.67, 3.61 and 3.36). Free 2-amino-5-methylthiazole, its salt and m-xylene are not seen (each below 0.005 mol per mole of meloxicam): the work-up and evaporation removed them.\nDo the integrals add up? The aromatic region 7.57-8.12 holds 1.97e7, against 1.87e7 expected for four benzo hydrogens of each of the three benzothiazines (5 % over, the foot of the 8.36 hump lies in it). The methyl singlets agree within 5 % per hydrogen inside meloxicam and within 10 % inside the N-methylated amide. The two broad humps at 8.36 and 2.82 each hold about 0.85 H of meloxicam and are taken as its NH and OH.\nStill unexplained: which of the humps 8.36 and 2.82 is NH and which OH (a D2O shake does not tell; a 1H-15N HSQC would). The amide link of the N-methylated by-product is inferred from equal amounts of its two halves, not from a cross-peak; LC-MS (expected M+H 366 against 352 for meloxicam) would settle it. A small broad hump at 1.76 (0.07-0.09 H) has no partner; the enol OH of the by-product is not located. All N-CH3 shifts of the benzothiazine ring (3.36-3.67) lie well above the 2.9-3.0 reported for these compounds in CDCl3; the assignments rest on HMBC and ratios, not on shift agreement.\nNot assigned: meloxicam C-6 and C-7 (133.16, 131.92) are not told apart, the HSQC does not resolve H-6 from H-7. For the N-methylated amide the carbons C=O, C-4a, C-8a have no 13C line above the noise, C-2 (152.6), C-3 (115.8) and C-4 (151.7) are seen only in the HMBC, and its H-8 lies under the meloxicam H-8. For the starting ester the aromatic and quaternary 13C lines are below the noise (only OCH3 53.3 is seen; C=O 165.7 and C-3 113.5 only in the HMBC) and its N-CH3 carbon coincides with 37.6.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the expected amide, meloxicam, so the aminolysis was done. It carries about a quarter equivalent of a by-product methylated on the thiazole ring nitrogen and about a tenth equivalent of unreacted methyl ester.\nMain compound: meloxicam, 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: the thiazole N-methylated amide 0.25 mol; starting methyl ester 0.11 mol; water 0.11 mol; TMS 0.012 mol, each per mole of meloxicam.\nWhere the material went: of the benzothiazine charged, 74 % is meloxicam, 18 % the N-methylated amide and 8 % unreacted ester (mole fractions of the three N-CH3 singlets at 3.67, 3.61 and 3.36). Free 2-amino-5-methylthiazole, its salt and m-xylene are not seen (each below 0.005 mol per mole of meloxicam): the work-up and evaporation removed them.\nDo the integrals add up? The aromatic region 7.57-8.12 holds 1.97e7, against 1.87e7 expected for four benzo hydrogens of each of the three benzothiazines (5 % over, the foot of the 8.36 hump lies in it). The methyl singlets agree within 5 % per hydrogen inside meloxicam and within 10 % inside the N-methylated amide. The two broad humps at 8.36 and 2.82 each hold about 0.85 H of meloxicam and are taken as its NH and OH.\nStill unexplained: which of the humps 8.36 and 2.82 is NH and which OH (a D2O shake does not tell; a 1H-15N HSQC would). The amide link of the N-methylated by-product is inferred from equal amounts of its two halves, not from a cross-peak; LC-MS (expected M+H 366 against 352 for meloxicam) would settle it. A small broad hump at 1.76 (0.07-0.09 H) has no partner; the enol OH of the by-product is not located. All N-CH3 shifts of the benzothiazine ring (3.36-3.67) lie well above the 2.9-3.0 reported for these compounds in CDCl3; the assignments rest on HMBC and ratios, not on shift agreement.\nNot assigned: meloxicam C-6 and C-7 (133.16, 131.92) are not told apart, the HSQC does not resolve H-6 from H-7. For the N-methylated amide the carbons C=O, C-4a, C-8a have no 13C line above the noise, C-2 (152.6), C-3 (115.8) and C-4 (151.7) are seen only in the HMBC, and its H-8 lies under the meloxicam H-8. For the starting ester the aromatic and quaternary 13C lines are below the noise (only OCH3 53.3 is seen; C=O 165.7 and C-3 113.5 only in the HMBC) and its N-CH3 carbon coincides with 37.6."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms meloxicam (M+H 352), the N-methylated amide (M+H 366) as one covalent molecule rather than a salt, and the ester (M+H 270)."
+    },
+    {
+     "settle_by": "",
+     "text": "1H-15N HSQC/HMBC, or 1H after a D2O shake: Which broad humps (8.36, 2.82, 1.76) are NH and OH and whose they are; an N-CH3 to 15N correlation would also fix the site of methylation."
+    },
+    {
+     "settle_by": "",
+     "text": "Spike the tube with authentic meloxicam and with the starting ester: Confirms both identities despite the unusual N-CH3 shifts."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the aminolysis of the benzothiazine methyl ester with 2-amino-5-methylthiazole in xylene (T1); 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000, no offset. 13C on CDCl3 at 77.16. The HSQC carbon axis reads 0.2 to 0.9 ppm low against the 1D 13C lines; HSQC shifts given as measured."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Meloxicam (Product 1)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "Starting material 1 (methyl ester)",
+   "M11": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+   "M12": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+   "M13": "Meloxicam (Product 1)",
+   "M14": "Starting material 1 (methyl ester)",
+   "M15": "Starting material 1 (methyl ester)",
+   "M16": "Meloxicam (Product 1)",
+   "M17": "Meloxicam (Product 1)",
+   "M18": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+   "M19": "Meloxicam (Product 1)",
+   "M2": "Water",
+   "M20": "Starting material 1 (methyl ester)",
+   "M21": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+   "M22": "Meloxicam (Product 1)",
+   "M23": "Meloxicam (Product 1)",
+   "M4": "Meloxicam (Product 1)",
+   "M5": "Meloxicam (Product 1)",
+   "M6": "Starting material 1 (methyl ester)",
+   "M7": "Starting material 1 (methyl ester)",
+   "M8": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+   "M9": "Meloxicam (Product 1)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the aminolysis of the benzothiazine methyl ester with 2-amino-5-methylthiazole in xylene (T1); 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the expected amide, meloxicam, so the aminolysis was done. It carries about a quarter equivalent of a by-product methylated on the thiazole ring nitrogen and about a tenth equivalent of unreacted methyl ester.\nMain compound: meloxicam, 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: the thiazole N-methylated amide 0.25 mol; starting methyl ester 0.11 mol; water 0.11 mol; TMS 0.012 mol, each per mole of meloxicam.\nWhere the material went: of the benzothiazine charged, 74 % is meloxicam, 18 % the N-methylated amide and 8 % unreacted ester (mole fractions of the three N-CH3 singlets at 3.67, 3.61 and 3.36). Free 2-amino-5-methylthiazole, its salt and m-xylene are not seen (each below 0.005 mol per mole of meloxicam): the work-up and evaporation removed them.\nDo the integrals add up? The aromatic region 7.57-8.12 holds 1.97e7, against 1.87e7 expected for four benzo hydrogens of each of the three benzothiazines (5 % over, the foot of the 8.36 hump lies in it). The methyl singlets agree within 5 % per hydrogen inside meloxicam and within 10 % inside the N-methylated amide. The two broad humps at 8.36 and 2.82 each hold about 0.85 H of meloxicam and are taken as its NH and OH.\nStill unexplained: which of the humps 8.36 and 2.82 is NH and which OH (a D2O shake does not tell; a 1H-15N HSQC would). The amide link of the N-methylated by-product is inferred from equal amounts of its two halves, not from a cross-peak; LC-MS (expected M+H 366 against 352 for meloxicam) would settle it. A small broad hump at 1.76 (0.07-0.09 H) has no partner; the enol OH of the by-product is not located. All N-CH3 shifts of the benzothiazine ring (3.36-3.67) lie well above the 2.9-3.0 reported for these compounds in CDCl3; the assignments rest on HMBC and ratios, not on shift agreement.\nNot assigned: meloxicam C-6 and C-7 (133.16, 131.92) are not told apart, the HSQC does not resolve H-6 from H-7. For the N-methylated amide the carbons C=O, C-4a, C-8a have no 13C line above the noise, C-2 (152.6), C-3 (115.8) and C-4 (151.7) are seen only in the HMBC, and its H-8 lies under the meloxicam H-8. For the starting ester the aromatic and quaternary 13C lines are below the noise (only OCH3 53.3 is seen; C=O 165.7 and C-3 113.5 only in the HMBC) and its N-CH3 carbon coincides with 37.6.",
+  "unexplained": [],
+  "unit": "Meloxicam (Product 1)",
+  "unknowns": [
+   {
+    "amount": "0.07 to 0.09",
+    "amount_basis": "Area 2.3e5 to 2.9e5, counted as 1 H, per mole of meloxicam.",
+    "assignments": [],
+    "candidates": [],
+    "fragment": "A broad exchangeable-looking hump at 1.76 (about 40 Hz wide), no HSQC, HMBC or COSY peak.",
+    "name": "Unknown broad hump at 1.76",
+    "named_by": "1H-15N HSQC/HMBC, or 1H after a D2O shake: Which broad humps (8.36, 2.82, 1.76) are NH and OH and whose they are; an N-CH3 to 15N correlation would also fix the site of methylation.",
+    "signals": [
+     "M3"
+    ],
+    "tried": "No carbon partner in the edited HSQC and no HMBC peak, so it is an OH or NH. Its size is close to one hydrogen of the starting ester (0.11), so it may be the enol OH of the ester, but nothing ties it there; the enol OH of the N-methylated amide (0.25 H expected) is also not located."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.11",
+    "candidate_id": "43571bf7-6f47-4f16-aa9b-ac509f2f5a7b",
+    "name": "Starting material 1 (C11H11NO5S)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "e5d5738e-9306-48a3-aad7-edf1e19aac99",
+    "name": "Product 1 (C14H13N3O4S2)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No line above 5 times the noise between 4.0 and 7.2 ppm, where its H-4 (about 6.7) would stand; the meloxicam H-4 singlet is 2050 times the noise. No free C-CH3 near 2.2-2.35.",
+    "candidate_id": "c61de5bd-bf8b-4d35-ac97-89199d953652",
+    "name": "2-Amino-5-methyl-thiazole",
+    "verdict": "absent"
+   },
+   "C32": {
+    "basis": "recorded by the report: certain, 0.25",
+    "candidate_id": "b44832cc-f1fd-4ecc-90d8-0f613eecea04",
+    "name": "N-(3,5-dimethylthiazol-2(3H)-ylidene) amide (thiazole N-methylated meloxicam)",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "No singlet at 2.31 (6 H) and no multiplets at 6.9-7.2 above 5 times the noise; no 13C line at 21.3.",
+    "candidate_id": "df699c73-a7b1-4309-82d3-26d85ace8b63",
+    "name": "M-xylene",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "Same clear region 4.0-7.2 ppm; the only thiazole H-4 singlets are those of meloxicam (7.43) and of the N-methylated amide (7.29), each tied to its own skeleton by HMBC.",
+    "candidate_id": "1266d48b-995c-4991-bbeb-96341e446d01",
+    "name": "Conjugate acid of the base",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "recorded by the report: probable, 0.11",
+    "candidate_id": "4d715c62-29f1-448b-81b1-41150b1404dc",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C7": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "50a185ee-ded6-4474-a136-dff631d54213",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C8": {
+    "basis": "recorded by the report: certain, 0.012",
+    "candidate_id": "c37220f4-8369-415a-ba38-1eb2225ab069",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.4459586,
+  "turns": 6,
+  "input_tokens": 14,
+  "output_tokens": 21665,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

@@ -1,0 +1,1551 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O11",
+ "seconds": 1551.5,
+ "dollars": 8.7603,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 56,
+ "tokens_detail": {
+  "input": 116,
+  "output": 141388,
+  "cache_write": 209604,
+  "cache_read": 5038947
+ },
+ "calls": [
+  {
+   "seconds": 1267.5,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    115782,
+    168574,
+    3762283
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 208.5,
+   "stop": "end_turn",
+   "tokens": [
+    14,
+    25606,
+    41030,
+    1276664
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude is mostly the desired product, but it still carries about 11 mol% Boc-protected sulfonamide intermediate and about 10 mol% unreacted starting material.\n\n| Compound | Role | Amount (product = 1.0) | Confidence |\n|---|---|---|---|\n| N-[4-(piperazine-1-carbonyl)phenyl]quinoline-8-sulfonamide, free base | product | 1.00 | certain |\n| tert-butyl 4-[4-(quinoline-8-sulfonamido)benzoyl]piperazine-1-carboxylate | intermediate, Boc not removed | 0.14 | certain |\n| tert-butyl 4-(4-aminobenzoyl)piperazine-1-carboxylate | unreacted starting material | 0.13 | certain |\n| water (1.56 ppm) | residual | 0.12 | probable |\n\n- **Conversion:** about 90% of the aniline was sulfonylated, and about 88% of the sulfonylated material lost its Boc group.\n- **Not seen:** N-methylmorpholine, acetonitrile, quinoline-8-sulfonyl chloride or sulfonic acid, Boc-free starting amine, and bis-sulfonylated material (limits are in the JSON).\n- **Intermediate amount is the least firm number:** its aromatic lines give 0.134, but its Boc singlet and BocN-CH2 triplet give 0.149\u20130.153. I report the midpoint; a hidden ~0.02 eq of another Boc-piperazine fragment cannot be excluded, though nothing else points to one.\n- **Atom numbers were not checked with RDKit:** it was not installed in the sandbox. I checked them with a small SMILES parser that numbers heavy atoms in written order, which is the order RDKit keeps.\n- **Processing:** only raw FIDs were supplied, so I processed them myself (referenced to TMS 0.00 / CDCl3 77.16). The 2D cross-peaks were measured by fitting lines in the maps.\n- **Gaps:** several intermediate and starting-material 13C lines (mostly quaternary) are below the noise, and some intermediate cross-peaks sit under the product's. These are listed on the \"Not assigned:\" line.\n\nThe same JSON is saved as `O11_nmr_report.json`.\n\n```json\n{\"unit\": \"product (quinoline-8-sulfonamide, free piperazine) = 1.0 mol\", \"mass_balance\": \"Three aminobenzoyl-piperazine species account for every sharp organic signal: product 1.00 : Boc-protected sulfonamide intermediate 0.14 : unreacted starting material 0.13 (about 79 : 11 : 10 mol%). So roughly 90% of the aniline was sulfonylated and roughly 88% of the sulfonylated material lost its Boc group; the crude is not clean product. The product is the free base (one piperazine NH at 1.72 ppm, CH2-NH at 3.14 ppm; no ammonium signal). Also present: water 0.12 (1.56 ppm), residual CHCl3 (7.26 ppm, 0.06) and TMS. No N-methylmorpholine, acetonitrile, quinoline-8-sulfonyl chloride/sulfonic acid, Boc-free starting amine or bis-sulfonylated material is visible. Caveat on the intermediate: its resolved aromatic lines give 0.134, but its Boc singlet (1.486) and BocN-CH2 triplet (3.252) integrate 10-15% higher (0.149-0.153); the starting material and product are self-consistent within 1-2%. 0.14 is the midpoint; an extra ~0.02 eq of a Boc-piperazine fragment hidden under the intermediate's aliphatic signals cannot be excluded, but nothing else in the spectra points to one. Data: only raw FIDs were supplied (1H, 13C{1H}, edited HSQC, HMBC, COSY; 500 MHz, CDCl3, 1H relaxation delay 10 s); I processed them myself and referenced to TMS 0.00 / CDCl3 77.16. 2D cross-peaks were measured by fitting 2D lines in the maps. No chromatogram, 19F or 31P data were recorded. RDKit was not installed in the sandbox, so atom_numbers were checked with a small SMILES parser that numbers heavy atoms in written order (the order RDKit keeps), not with RDKit itself. Not assigned: Product - nothing left unassigned; C-1' (129.11) rests on the strong H-3'/5' HMBC peak at 129.2 and elimination, not on a resolved correlation. Intermediate - 13C lines of the quaternary carbons (two C=O, OCMe3, C-1', C-4', C-8, C-8a, C-4a) and of C-3 and C-7 are below the 13C noise (HMBC places amide C=O 169.2, carbamate C=O 153.9, OCMe3 80.7, C-4' 139.1, C-8a 144.7, C-3 ~123.5); H-7 is buried under product H-7 (8.09); HSQC peaks of H-6/C-6, H-7/C-7 and H-2'/6', the HMBC peaks of H-2, H-3, H-5, H-6, H-7 and H-2'/6', and the COSY peaks H-6/H-7 and H-2/H-4 are not resolved from the 7-fold larger product peaks 5-10 Hz away; the piperazine CH2 -> CH2 HMBC peaks are under the product's. Starting material - quaternary 13C lines are below noise or hidden (amide C=O 170.1 and OCMe3 79.8 from HMBC, C-4 150.6 under product C-2, C-1 ~120.7 from HMBC; carbamate C=O not found). The two Boc/piperazine sets are split between intermediate and starting material by COSY (3.72-3.26 vs 3.62-3.25) and HMBC to the two amide carbonyls (170.1 vs 169.2); the Boc singlets are paired by matching integrals (1.459 = starting material), and the four piperazine 13C lines at 43.42-43.76 are only split into C(=O)N-CH2 (43.76, 43.69) and BocN-CH2 (43.57, 43.42) - which of each pair belongs to which compound is not resolved.\", \"compounds\": [{\"name\": \"N-[4-(piperazine-1-carbonyl)phenyl]quinoline-8-sulfonamide (product, free base)\", \"smiles\": \"O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference. 1H per-proton area 2.54e6 (arbitrary units) from the CH2-NH triplet 3.136 (4H), SO2NH 7.06 and the eight aromatic multiplets after subtracting the co-resonating intermediate\", \"confidence\": \"certain\", \"reason\": \"Complete quinolin-8-yl spin system (H-2/H-3/H-4 and H-5/H-6/H-7 by COSY, joined by HMBC H-4->C-5, H-5->C-4, H-2/H-4->C-8a), para-disubstituted benzamide (HMBC H-2'/6'->C=O 169.3 and C-4' 139.1), piperazine with one N-CH2 pair showing HMBC to the amide C=O and the other pair next to a free NH (1.72, 1H); no Boc signal of matching size; SO2NH at 7.06 (1H).\", \"forms_by\": \"sulfonylation of the aniline NH2 of the starting material with quinoline-8-sulfonyl chloride (NMM), then HCl removal of the Boc group and K2CO3 work-up to the free base\", \"assignments\": [{\"atoms\": \"quinoline H-2 (dd, J = 5.0, 1.6 Hz, 1H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"8.620\"}, {\"atoms\": \"quinoline H-4 (dd, J = 7.8, 1.6 Hz, 1H)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"8.408\"}, {\"atoms\": \"quinoline H-7 (dd, J = 7.8, 1.6 Hz, 1H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"8.091\"}, {\"atoms\": \"quinoline H-5 (dd, J = 7.8, 1.6 Hz, 1H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"8.031\"}, {\"atoms\": \"benzamide H-2'/6', ortho to C=O (d, J = 7.7 Hz, 2H)\", \"atom_numbers\": [4, 22], \"nucleus\": \"1H\", \"shift\": \"7.798\"}, {\"atoms\": \"quinoline H-6 (t, J = 7.8 Hz, 1H)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.658\"}, {\"atoms\": \"quinoline H-3 (dd, J = 7.9, 5.0 Hz, 1H)\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"7.462\"}, {\"atoms\": \"benzamide H-3'/5', ortho to NHSO2 (d, J = 7.7 Hz, 2H)\", \"atom_numbers\": [5, 21], \"nucleus\": \"1H\", \"shift\": \"7.433\"}, {\"atoms\": \"SO2NH (br s, 1H, w1/2 ~30 Hz)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"7.06\"}, {\"atoms\": \"piperazine C(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H)\", \"atom_numbers\": [24, 28], \"nucleus\": \"1H\", \"shift\": \"3.630\"}, {\"atoms\": \"piperazine CH2-NH x2 (t, J = 7.0 Hz, 4H)\", \"atom_numbers\": [25, 27], \"nucleus\": \"1H\", \"shift\": \"3.136\"}, {\"atoms\": \"piperazine NH (br s, 1H, w1/2 ~46 Hz)\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"1.72\"}, {\"atoms\": \"amide C=O\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"169.27\"}, {\"atoms\": \"quinoline C-2 (CH)\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"150.49\"}, {\"atoms\": \"quinoline C-8a\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"144.82\"}, {\"atoms\": \"benzamide C-4' (C-N)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"139.08\"}, {\"atoms\": \"quinoline C-8 (C-SO2)\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"137.33\"}, {\"atoms\": \"quinoline C-4 (CH)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"136.04\"}, {\"atoms\": \"quinoline C-5 (CH)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"132.52\"}, {\"atoms\": \"quinoline C-7 (CH)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"130.84\"}, {\"atoms\": \"benzamide C-2'/6' (CH)\", \"atom_numbers\": [4, 22], \"nucleus\": \"13C\", \"shift\": \"129.19\"}, {\"atoms\": \"benzamide C-1' (C-C=O); quaternary line on the flank of 129.19, placed by the strong HMBC from H-3'/5'\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"129.11\"}, {\"atoms\": \"quinoline C-4a\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"128.42\"}, {\"atoms\": \"quinoline C-6 (CH)\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"125.22\"}, {\"atoms\": \"quinoline C-3 (CH)\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"123.12\"}, {\"atoms\": \"benzamide C-3'/5' (CH)\", \"atom_numbers\": [5, 21], \"nucleus\": \"13C\", \"shift\": \"119.85\"}, {\"atoms\": \"piperazine CH2-NH\", \"atom_numbers\": [25, 27], \"nucleus\": \"13C\", \"shift\": \"45.71\"}, {\"atoms\": \"piperazine C(=O)N-CH2\", \"atom_numbers\": [24, 28], \"nucleus\": \"13C\", \"shift\": \"45.02\"}, {\"atoms\": \"H-2/C-2\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"8.620, 150.5\"}, {\"atoms\": \"H-4/C-4\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"8.408, 136.0\"}, {\"atoms\": \"H-7/C-7\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"8.090, 130.9\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"8.029, 132.5\"}, {\"atoms\": \"H-2'/6' / C-2'/6'\", \"atom_numbers\": [4, 4, 22, 22], \"nucleus\": \"HSQC\", \"shift\": \"7.797, 129.2\"}, {\"atoms\": \"H-6/C-6\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.657, 125.2\"}, {\"atoms\": \"H-3/C-3\", \"atom_numbers\": [17, 17], \"nucleus\": \"HSQC\", \"shift\": \"7.462, 123.1\"}, {\"atoms\": \"H-3'/5' / C-3'/5'\", \"atom_numbers\": [5, 5, 21, 21], \"nucleus\": \"HSQC\", \"shift\": \"7.432, 119.8\"}, {\"atoms\": \"C(=O)N-CH2 (CH2 phase)\", \"atom_numbers\": [24, 24, 28, 28], \"nucleus\": \"HSQC\", \"shift\": \"3.630, 45.0\"}, {\"atoms\": \"CH2-NH (CH2 phase)\", \"atom_numbers\": [25, 25, 27, 27], \"nucleus\": \"HSQC\", \"shift\": \"3.135, 45.7\"}, {\"atoms\": \"H-2 -> C-8a (3J)\", \"atom_numbers\": [18, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.62, 144.8\"}, {\"atoms\": \"H-2 -> C-4 (3J)\", \"atom_numbers\": [18, 16], \"nucleus\": \"HMBC\", \"shift\": \"8.62, 136.0\"}, {\"atoms\": \"H-2 -> C-3 (2J)\", \"atom_numbers\": [18, 17], \"nucleus\": \"HMBC\", \"shift\": \"8.62, 123.2\"}, {\"atoms\": \"H-4 -> C-8a (3J)\", \"atom_numbers\": [16, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.41, 144.8\"}, {\"atoms\": \"H-4 -> C-5 (3J, peri; fixes C-5/H-5)\", \"atom_numbers\": [16, 14], \"nucleus\": \"HMBC\", \"shift\": \"8.41, 132.6\"}, {\"atoms\": \"H-4 -> C-4a (2J)\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"8.41, 128.4\"}, {\"atoms\": \"H-4 -> C-3 (2J)\", \"atom_numbers\": [16, 17], \"nucleus\": \"HMBC\", \"shift\": \"8.41, 123.1\"}, {\"atoms\": \"H-7 -> C-8 (2J)\", \"atom_numbers\": [12, 11], \"nucleus\": \"HMBC\", \"shift\": \"8.09, 137.2\"}, {\"atoms\": \"H-7 -> C-5 (3J)\", \"atom_numbers\": [12, 14], \"nucleus\": \"HMBC\", \"shift\": \"8.09, 132.5\"}, {\"atoms\": \"H-7 -> C-6 (2J)\", \"atom_numbers\": [12, 13], \"nucleus\": \"HMBC\", \"shift\": \"8.09, 125.2\"}, {\"atoms\": \"H-5 -> C-4 (3J, peri)\", \"atom_numbers\": [14, 16], \"nucleus\": \"HMBC\", \"shift\": \"8.03, 136.0\"}, {\"atoms\": \"H-5 -> C-7 (3J)\", \"atom_numbers\": [14, 12], \"nucleus\": \"HMBC\", \"shift\": \"8.03, 131.0\"}, {\"atoms\": \"H-5 -> C-4a (2J)\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"8.03, 128.3\"}, {\"atoms\": \"H-5 -> C-6 (2J)\", \"atom_numbers\": [14, 13], \"nucleus\": \"HMBC\", \"shift\": \"8.03, 125.2\"}, {\"atoms\": \"H-2'/6' -> amide C=O (3J)\", \"atom_numbers\": [4, 2, 22, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.80, 169.3\"}, {\"atoms\": \"H-2'/6' -> C-4' (3J)\", \"atom_numbers\": [4, 6, 22, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.80, 139.0\"}, {\"atoms\": \"H-2'/6' -> C-6'/2' (3J; C-1' 2J not resolved from it)\", \"atom_numbers\": [4, 22, 22, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.80, 129.2\"}, {\"atoms\": \"H-2'/6' -> C-3'/5' (2J)\", \"atom_numbers\": [4, 5, 22, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.80, 119.8\"}, {\"atoms\": \"H-6 -> C-5 (2J)\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.66, 132.7\"}, {\"atoms\": \"H-6 -> C-7 (2J)\", \"atom_numbers\": [13, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.66, 130.5\"}, {\"atoms\": \"H-6 -> C-4a (3J)\", \"atom_numbers\": [13, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.66, 128.3\"}, {\"atoms\": \"H-3 -> C-2 (2J)\", \"atom_numbers\": [17, 18], \"nucleus\": \"HMBC\", \"shift\": \"7.46, 150.5\"}, {\"atoms\": \"H-3 -> C-4a (3J)\", \"atom_numbers\": [17, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.46, 128.4\"}, {\"atoms\": \"H-3'/5' -> C-4' (2J)\", \"atom_numbers\": [5, 6, 21, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.43, 139.1\"}, {\"atoms\": \"H-3'/5' -> C-1' (3J; C-2'/6' 2J not resolved from it)\", \"atom_numbers\": [5, 3, 21, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.43, 129.2\"}, {\"atoms\": \"H-3'/5' -> C-5'/3' (3J)\", \"atom_numbers\": [5, 21, 21, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.43, 119.9\"}, {\"atoms\": \"C(=O)N-CH2 -> amide C=O (3J)\", \"atom_numbers\": [24, 2, 28, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.63, 169.3\"}, {\"atoms\": \"C(=O)N-CH2 -> piperazine CH2 (one unresolved peak: 3J across N to the other N-CH2 at 45.0 and 2J to CH2-NH at 45.7)\", \"atom_numbers\": [24, 28, 28, 24, 24, 25, 28, 27], \"nucleus\": \"HMBC\", \"shift\": \"3.63, 45.3\"}, {\"atoms\": \"CH2-NH -> piperazine CH2 (one unresolved peak: 3J across NH to 45.7 and 2J to 45.0)\", \"atom_numbers\": [25, 27, 27, 25, 25, 24, 27, 28], \"nucleus\": \"HMBC\", \"shift\": \"3.14, 45.1\"}, {\"atoms\": \"H-2/H-3\", \"atom_numbers\": [18, 17], \"nucleus\": \"COSY\", \"shift\": \"8.62, 7.46\"}, {\"atoms\": \"H-4/H-3\", \"atom_numbers\": [16, 17], \"nucleus\": \"COSY\", \"shift\": \"8.41, 7.46\"}, {\"atoms\": \"H-2/H-4 (4J, weak)\", \"atom_numbers\": [18, 16], \"nucleus\": \"COSY\", \"shift\": \"8.62, 8.41\"}, {\"atoms\": \"H-7/H-6\", \"atom_numbers\": [12, 13], \"nucleus\": \"COSY\", \"shift\": \"8.09, 7.66\"}, {\"atoms\": \"H-5/H-6\", \"atom_numbers\": [14, 13], \"nucleus\": \"COSY\", \"shift\": \"8.03, 7.66\"}, {\"atoms\": \"H-7/H-5 (4J, weak)\", \"atom_numbers\": [12, 14], \"nucleus\": \"COSY\", \"shift\": \"8.09, 8.03\"}, {\"atoms\": \"H-2'/6' / H-3'/5'\", \"atom_numbers\": [4, 5, 22, 21], \"nucleus\": \"COSY\", \"shift\": \"7.80, 7.43\"}, {\"atoms\": \"C(=O)N-CH2 / CH2-NH\", \"atom_numbers\": [24, 25, 28, 27], \"nucleus\": \"COSY\", \"shift\": \"3.63, 3.14\"}]}, {\"name\": \"tert-butyl 4-[4-(quinoline-8-sulfonamido)benzoyl]piperazine-1-carboxylate (Boc-protected intermediate)\", \"smiles\": \"CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1\", \"role\": \"intermediate (incomplete Boc removal)\", \"amount\": 0.14, \"amount_basis\": \"resolved aromatic lines (H-2, H-4, H-5 half-multiplets, H-3'/5' doublet) give 0.134; Boc singlet 1.486 (9H) gives 0.149 and the 3.252 triplet 0.153; reported value is the midpoint, uncertainty about +/-0.01\", \"confidence\": \"certain\", \"reason\": \"Second, 7-fold weaker quinoline-8-sulfonamide/benzamide set shifted 0.01-0.04 ppm from the product's (own SO2NH at 6.66), together with a Boc singlet (1.486, HMBC to 80.7) and Boc-piperazine triplets 3.62/3.25 (COSY pair; HMBC 3.62->amide C=O 169.2, 3.25->carbamate C=O 153.9) in matching amount.\", \"forms_by\": \"sulfonylation of the starting material; survives because the HCl deprotection did not go to completion\", \"assignments\": [{\"atoms\": \"quinoline H-2 (dd, J = 5.0, 1.6 Hz, 1H)\", \"atom_numbers\": [29], \"nucleus\": \"1H\", \"shift\": \"8.602\"}, {\"atoms\": \"quinoline H-4 (dd, J = 7.8, 1.6 Hz, 1H)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"8.386\"}, {\"atoms\": \"quinoline H-7 (dd, 1H; buried under product H-7, seen only as excess intensity on its lines)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"8.089\"}, {\"atoms\": \"quinoline H-5 (dd, J = 7.8, 1.6 Hz, 1H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"8.016\"}, {\"atoms\": \"benzamide H-2'/6', ortho to C=O (d, J = 7.7 Hz, 2H; low-field line under product 7.798)\", \"atom_numbers\": [15, 33], \"nucleus\": \"1H\", \"shift\": \"7.788\"}, {\"atoms\": \"quinoline H-6 (t, J = 7.8 Hz, 1H)\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"7.648\"}, {\"atoms\": \"quinoline H-3 (dd, J = 7.9, 5.0 Hz, 1H; partly under product H-3)\", \"atom_numbers\": [28], \"nucleus\": \"1H\", \"shift\": \"7.474\"}, {\"atoms\": \"benzamide H-3'/5', ortho to NHSO2 (d, J = 7.7 Hz, 2H)\", \"atom_numbers\": [16, 32], \"nucleus\": \"1H\", \"shift\": \"7.397\"}, {\"atoms\": \"SO2NH (br s, 1H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"6.66\"}, {\"atoms\": \"piperazine ArC(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H; under the product 3.630 triplet)\", \"atom_numbers\": [10, 34], \"nucleus\": \"1H\", \"shift\": \"3.616\"}, {\"atoms\": \"piperazine BocN-CH2 x2 (t, J = 7.0 Hz, 4H)\", \"atom_numbers\": [9, 35], \"nucleus\": \"1H\", \"shift\": \"3.252\"}, {\"atoms\": \"C(CH3)3 (s, 9H)\", \"atom_numbers\": [1, 3, 4], \"nucleus\": \"1H\", \"shift\": \"1.486\"}, {\"atoms\": \"quinoline C-2 (CH; ~3 sigma line, position confirmed by HSQC)\", \"atom_numbers\": [29], \"nucleus\": \"13C\", \"shift\": \"150.80\"}, {\"atoms\": \"quinoline C-4 (CH; ~3.5 sigma line, confirmed by HSQC)\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"135.67\"}, {\"atoms\": \"quinoline C-5 (CH)\", \"atom_numbers\": [25], \"nucleus\": \"13C\", \"shift\": \"133.00\"}, {\"atoms\": \"benzamide C-2'/6' (CH; shoulder on product 129.19)\", \"atom_numbers\": [15, 33], \"nucleus\": \"13C\", \"shift\": \"129.22\"}, {\"atoms\": \"quinoline C-6 (CH; by elimination, HSQC not resolved from product)\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"125.56\"}, {\"atoms\": \"benzamide C-3'/5' (CH)\", \"atom_numbers\": [16, 32], \"nucleus\": \"13C\", \"shift\": \"120.28\"}, {\"atoms\": \"piperazine ArC(=O)N-CH2 (interchangeable with SM 43.76)\", \"atom_numbers\": [10, 34], \"nucleus\": \"13C\", \"shift\": \"43.69\"}, {\"atoms\": \"piperazine BocN-CH2 (interchangeable with SM 43.42)\", \"atom_numbers\": [9, 35], \"nucleus\": \"13C\", \"shift\": \"43.57\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [1, 3, 4], \"nucleus\": \"13C\", \"shift\": \"28.27\"}, {\"atoms\": \"H-2/C-2\", \"atom_numbers\": [29, 29], \"nucleus\": \"HSQC\", \"shift\": \"8.603, 150.8\"}, {\"atoms\": \"H-4/C-4\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"8.383, 135.6\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [25, 25], \"nucleus\": \"HSQC\", \"shift\": \"8.019, 133.1\"}, {\"atoms\": \"H-3/C-3 (weak)\", \"atom_numbers\": [28, 28], \"nucleus\": \"HSQC\", \"shift\": \"7.477, 123.6\"}, {\"atoms\": \"H-3'/5' / C-3'/5'\", \"atom_numbers\": [16, 16, 32, 32], \"nucleus\": \"HSQC\", \"shift\": \"7.397, 120.3\"}, {\"atoms\": \"ArC(=O)N-CH2 (CH2 phase)\", \"atom_numbers\": [10, 10, 34, 34], \"nucleus\": \"HSQC\", \"shift\": \"3.617, 43.7\"}, {\"atoms\": \"BocN-CH2 (CH2 phase)\", \"atom_numbers\": [9, 9, 35, 35], \"nucleus\": \"HSQC\", \"shift\": \"3.251, 43.5\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [1, 1, 3, 3, 4, 4], \"nucleus\": \"HSQC\", \"shift\": \"1.486, 28.3\"}, {\"atoms\": \"H-4 -> C-2 (3J)\", \"atom_numbers\": [27, 29], \"nucleus\": \"HMBC\", \"shift\": \"8.39, 150.8\"}, {\"atoms\": \"H-4 -> C-8a (3J)\", \"atom_numbers\": [27, 31], \"nucleus\": \"HMBC\", \"shift\": \"8.39, 144.7\"}, {\"atoms\": \"H-4 -> C-5 (3J)\", \"atom_numbers\": [27, 25], \"nucleus\": \"HMBC\", \"shift\": \"8.39, 132.9\"}, {\"atoms\": \"H-4 -> C-3 (2J)\", \"atom_numbers\": [27, 28], \"nucleus\": \"HMBC\", \"shift\": \"8.38, 123.5\"}, {\"atoms\": \"H-3'/5' -> C-4' (2J)\", \"atom_numbers\": [16, 17, 32, 17], \"nucleus\": \"HMBC\", \"shift\": \"7.40, 139.1\"}, {\"atoms\": \"H-3'/5' -> C-1' (3J; C-2'/6' not resolved from it)\", \"atom_numbers\": [16, 14, 32, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.40, 129.3\"}, {\"atoms\": \"H-3'/5' -> C-5'/3' (3J)\", \"atom_numbers\": [16, 32, 32, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.40, 120.3\"}, {\"atoms\": \"ArC(=O)N-CH2 -> amide C=O (3J)\", \"atom_numbers\": [10, 12, 34, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.62, 169.2\"}, {\"atoms\": \"BocN-CH2 -> carbamate C=O (3J)\", \"atom_numbers\": [9, 6, 35, 6], \"nucleus\": \"HMBC\", \"shift\": \"3.25, 153.9\"}, {\"atoms\": \"C(CH3)3 -> OC(CH3)3 (2J)\", \"atom_numbers\": [1, 2, 3, 2, 4, 2], \"nucleus\": \"HMBC\", \"shift\": \"1.485, 80.7\"}, {\"atoms\": \"C(CH3)3 -> other CH3 (3J)\", \"atom_numbers\": [1, 3, 1, 4, 3, 1, 3, 4, 4, 1, 4, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.485, 28.3\"}, {\"atoms\": \"H-2/H-3\", \"atom_numbers\": [29, 28], \"nucleus\": \"COSY\", \"shift\": \"8.60, 7.48\"}, {\"atoms\": \"H-4/H-3\", \"atom_numbers\": [27, 28], \"nucleus\": \"COSY\", \"shift\": \"8.39, 7.48\"}, {\"atoms\": \"H-5/H-6\", \"atom_numbers\": [25, 24], \"nucleus\": \"COSY\", \"shift\": \"8.02, 7.65\"}, {\"atoms\": \"H-2'/6' / H-3'/5'\", \"atom_numbers\": [15, 16, 33, 32], \"nucleus\": \"COSY\", \"shift\": \"7.79, 7.40\"}, {\"atoms\": \"ArC(=O)N-CH2 / BocN-CH2\", \"atom_numbers\": [10, 9, 34, 35], \"nucleus\": \"COSY\", \"shift\": \"3.62, 3.25\"}]}, {\"name\": \"tert-butyl 4-(4-aminobenzoyl)piperazine-1-carboxylate (starting material)\", \"smiles\": \"CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1\", \"role\": \"starting material (unreacted)\", \"amount\": 0.13, \"amount_basis\": \"aryl doublets 7.584 and 6.515 (2H each), Boc singlet 1.459 (9H), N-CH2 triplet 3.720 (4H) and NH2 4.12 (2H) all give 0.128-0.130\", \"confidence\": \"certain\", \"reason\": \"4-aminobenzoyl AA'BB' pair 7.58/6.52 (C 129.97/113.58; HMBC to C-NH2 150.6 and C=O 170.1), NH2 at 4.12 (2H), and a Boc-piperazine set (1.459; 3.72/3.26 COSY pair, HMBC 3.72->170.1) in the same amount; no free-piperazine signals of this size.\", \"forms_by\": \"unreacted starting material carried through; its Boc group also survived the HCl step\", \"assignments\": [{\"atoms\": \"aryl H-2/6, ortho to C=O (d, J = 7.7 Hz, 2H)\", \"atom_numbers\": [15, 20], \"nucleus\": \"1H\", \"shift\": \"7.584\"}, {\"atoms\": \"aryl H-3/5, ortho to NH2 (d, J = 7.7 Hz, 2H)\", \"atom_numbers\": [16, 19], \"nucleus\": \"1H\", \"shift\": \"6.515\"}, {\"atoms\": \"NH2 (br s, 2H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"4.12\"}, {\"atoms\": \"piperazine ArC(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H)\", \"atom_numbers\": [10, 21], \"nucleus\": \"1H\", \"shift\": \"3.720\"}, {\"atoms\": \"piperazine BocN-CH2 x2 (t, J = 7.0 Hz, 4H)\", \"atom_numbers\": [9, 22], \"nucleus\": \"1H\", \"shift\": \"3.262\"}, {\"atoms\": \"C(CH3)3 (s, 9H)\", \"atom_numbers\": [1, 3, 4], \"nucleus\": \"1H\", \"shift\": \"1.459\"}, {\"atoms\": \"aryl C-2/6 (CH)\", \"atom_numbers\": [15, 20], \"nucleus\": \"13C\", \"shift\": \"129.97\"}, {\"atoms\": \"aryl C-3/5 (CH)\", \"atom_numbers\": [16, 19], \"nucleus\": \"13C\", \"shift\": \"113.58\"}, {\"atoms\": \"piperazine ArC(=O)N-CH2 (interchangeable with intermediate 43.69)\", \"atom_numbers\": [10, 21], \"nucleus\": \"13C\", \"shift\": \"43.76\"}, {\"atoms\": \"piperazine BocN-CH2 (interchangeable with intermediate 43.57)\", \"atom_numbers\": [9, 22], \"nucleus\": \"13C\", \"shift\": \"43.42\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [1, 3, 4], \"nucleus\": \"13C\", \"shift\": \"28.23\"}, {\"atoms\": \"H-2/6 / C-2/6\", \"atom_numbers\": [15, 15, 20, 20], \"nucleus\": \"HSQC\", \"shift\": \"7.581, 129.8\"}, {\"atoms\": \"H-3/5 / C-3/5\", \"atom_numbers\": [16, 16, 19, 19], \"nucleus\": \"HSQC\", \"shift\": \"6.514, 113.7\"}, {\"atoms\": \"ArC(=O)N-CH2 (CH2 phase)\", \"atom_numbers\": [10, 10, 21, 21], \"nucleus\": \"HSQC\", \"shift\": \"3.721, 43.8\"}, {\"atoms\": \"BocN-CH2 (CH2 phase)\", \"atom_numbers\": [9, 9, 22, 22], \"nucleus\": \"HSQC\", \"shift\": \"3.260, 43.5\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [1, 1, 3, 3, 4, 4], \"nucleus\": \"HSQC\", \"shift\": \"1.459, 28.2\"}, {\"atoms\": \"H-2/6 -> C-4 (C-NH2, 3J)\", \"atom_numbers\": [15, 17, 20, 17], \"nucleus\": \"HMBC\", \"shift\": \"7.59, 150.6\"}, {\"atoms\": \"H-2/6 -> C-6/2 (3J)\", \"atom_numbers\": [15, 20, 20, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.59, 129.8\"}, {\"atoms\": \"H-2/6 -> C-1 (2J)\", \"atom_numbers\": [15, 14, 20, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.59, 120.6\"}, {\"atoms\": \"H-3/5 -> C-4 (2J)\", \"atom_numbers\": [16, 17, 19, 17], \"nucleus\": \"HMBC\", \"shift\": \"6.52, 150.6\"}, {\"atoms\": \"H-3/5 -> C-1 (3J)\", \"atom_numbers\": [16, 14, 19, 14], \"nucleus\": \"HMBC\", \"shift\": \"6.52, 120.8\"}, {\"atoms\": \"ArC(=O)N-CH2 -> amide C=O (3J)\", \"atom_numbers\": [10, 12, 21, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.72, 170.1\"}, {\"atoms\": \"C(CH3)3 -> OC(CH3)3 (2J)\", \"atom_numbers\": [1, 2, 3, 2, 4, 2], \"nucleus\": \"HMBC\", \"shift\": \"1.458, 79.8\"}, {\"atoms\": \"C(CH3)3 -> other CH3 (3J)\", \"atom_numbers\": [1, 3, 1, 4, 3, 1, 3, 4, 4, 1, 4, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.459, 28.3\"}, {\"atoms\": \"H-2/6 / H-3/5\", \"atom_numbers\": [15, 16, 20, 19], \"nucleus\": \"COSY\", \"shift\": \"7.58, 6.52\"}, {\"atoms\": \"ArC(=O)N-CH2 / BocN-CH2\", \"atom_numbers\": [10, 9, 21, 22], \"nucleus\": \"COSY\", \"shift\": \"3.72, 3.26\"}]}, {\"name\": \"water\", \"smiles\": \"O\", \"role\": \"residual water from work-up / CDCl3\", \"amount\": 0.12, \"amount_basis\": \"slightly broad singlet at 1.56 ppm, area/2 against the product per-proton area\", \"confidence\": \"probable\", \"reason\": \"singlet at the usual position of H2O in CDCl3 (1.56), no HSQC/COSY/HMBC partner\", \"forms_by\": \"aqueous K2CO3 work-up / wet solvent\", \"assignments\": [{\"atoms\": \"H2O (s, slightly broad)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.56\"}]}], \"sets\": [], \"unknowns\": [], \"absent\": [{\"name\": \"quinoline-8-sulfonyl chloride\", \"smiles\": \"O=S(=O)(Cl)c1cccc2cccnc12\", \"at_most\": 0.01, \"amount_basis\": \"no third quinoline spin system; no unassigned aromatic line above about 5x noise in 1H\"}, {\"name\": \"quinoline-8-sulfonic acid (hydrolysed reagent)\", \"smiles\": \"O=S(=O)(O)c1cccc2cccnc12\", \"at_most\": 0.01, \"amount_basis\": \"same: no third quinoline spin system in 1H or COSY\"}, {\"name\": \"N-methylmorpholine\", \"smiles\": \"CN1CCOCC1\", \"at_most\": 0.002, \"amount_basis\": \"no N-CH3 singlet or N-CH2 multiplet at 2.2-2.6 ppm above noise\"}, {\"name\": \"acetonitrile\", \"smiles\": \"CC#N\", \"at_most\": 0.002, \"amount_basis\": \"no singlet at about 2.0 ppm above noise\"}, {\"name\": \"(4-aminophenyl)(piperazin-1-yl)methanone (Boc-free starting amine)\", \"smiles\": \"Nc1ccc(C(=O)N2CCNCC2)cc1\", \"at_most\": 0.01, \"amount_basis\": \"only one 4-aminobenzoyl AA'BB' set, and it matches the Boc singlet 1.459 one-to-one\"}, {\"name\": \"N-sulfonylated-piperazine / bis-sulfonylated by-product\", \"smiles\": \"O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCN(S(=O)(=O)c2cccc3cccnc23)CC1\", \"at_most\": 0.01, \"amount_basis\": \"no further quinoline or benzamide multiplets; quinoline : benzamide integrals are 1 : 1 in both sulfonamides\"}]}\n```",
+ "report": {
+  "unit": "product (quinoline-8-sulfonamide, free piperazine) = 1.0 mol",
+  "mass_balance": "Three aminobenzoyl-piperazine species account for every sharp organic signal: product 1.00 : Boc-protected sulfonamide intermediate 0.14 : unreacted starting material 0.13 (about 79 : 11 : 10 mol%). So roughly 90% of the aniline was sulfonylated and roughly 88% of the sulfonylated material lost its Boc group; the crude is not clean product. The product is the free base (one piperazine NH at 1.72 ppm, CH2-NH at 3.14 ppm; no ammonium signal). Also present: water 0.12 (1.56 ppm), residual CHCl3 (7.26 ppm, 0.06) and TMS. No N-methylmorpholine, acetonitrile, quinoline-8-sulfonyl chloride/sulfonic acid, Boc-free starting amine or bis-sulfonylated material is visible. Caveat on the intermediate: its resolved aromatic lines give 0.134, but its Boc singlet (1.486) and BocN-CH2 triplet (3.252) integrate 10-15% higher (0.149-0.153); the starting material and product are self-consistent within 1-2%. 0.14 is the midpoint; an extra ~0.02 eq of a Boc-piperazine fragment hidden under the intermediate's aliphatic signals cannot be excluded, but nothing else in the spectra points to one. Data: only raw FIDs were supplied (1H, 13C{1H}, edited HSQC, HMBC, COSY; 500 MHz, CDCl3, 1H relaxation delay 10 s); I processed them myself and referenced to TMS 0.00 / CDCl3 77.16. 2D cross-peaks were measured by fitting 2D lines in the maps. No chromatogram, 19F or 31P data were recorded. RDKit was not installed in the sandbox, so atom_numbers were checked with a small SMILES parser that numbers heavy atoms in written order (the order RDKit keeps), not with RDKit itself. Not assigned: Product - nothing left unassigned; C-1' (129.11) rests on the strong H-3'/5' HMBC peak at 129.2 and elimination, not on a resolved correlation. Intermediate - 13C lines of the quaternary carbons (two C=O, OCMe3, C-1', C-4', C-8, C-8a, C-4a) and of C-3 and C-7 are below the 13C noise (HMBC places amide C=O 169.2, carbamate C=O 153.9, OCMe3 80.7, C-4' 139.1, C-8a 144.7, C-3 ~123.5); H-7 is buried under product H-7 (8.09); HSQC peaks of H-6/C-6, H-7/C-7 and H-2'/6', the HMBC peaks of H-2, H-3, H-5, H-6, H-7 and H-2'/6', and the COSY peaks H-6/H-7 and H-2/H-4 are not resolved from the 7-fold larger product peaks 5-10 Hz away; the piperazine CH2 -> CH2 HMBC peaks are under the product's. Starting material - quaternary 13C lines are below noise or hidden (amide C=O 170.1 and OCMe3 79.8 from HMBC, C-4 150.6 under product C-2, C-1 ~120.7 from HMBC; carbamate C=O not found). The two Boc/piperazine sets are split between intermediate and starting material by COSY (3.72-3.26 vs 3.62-3.25) and HMBC to the two amide carbonyls (170.1 vs 169.2); the Boc singlets are paired by matching integrals (1.459 = starting material), and the four piperazine 13C lines at 43.42-43.76 are only split into C(=O)N-CH2 (43.76, 43.69) and BocN-CH2 (43.57, 43.42) - which of each pair belongs to which compound is not resolved.",
+  "compounds": [
+   {
+    "name": "N-[4-(piperazine-1-carbonyl)phenyl]quinoline-8-sulfonamide (product, free base)",
+    "smiles": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference. 1H per-proton area 2.54e6 (arbitrary units) from the CH2-NH triplet 3.136 (4H), SO2NH 7.06 and the eight aromatic multiplets after subtracting the co-resonating intermediate",
+    "confidence": "certain",
+    "reason": "Complete quinolin-8-yl spin system (H-2/H-3/H-4 and H-5/H-6/H-7 by COSY, joined by HMBC H-4->C-5, H-5->C-4, H-2/H-4->C-8a), para-disubstituted benzamide (HMBC H-2'/6'->C=O 169.3 and C-4' 139.1), piperazine with one N-CH2 pair showing HMBC to the amide C=O and the other pair next to a free NH (1.72, 1H); no Boc signal of matching size; SO2NH at 7.06 (1H).",
+    "forms_by": "sulfonylation of the aniline NH2 of the starting material with quinoline-8-sulfonyl chloride (NMM), then HCl removal of the Boc group and K2CO3 work-up to the free base",
+    "assignments": [
+     {
+      "atoms": "quinoline H-2 (dd, J = 5.0, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "8.620"
+     },
+     {
+      "atoms": "quinoline H-4 (dd, J = 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "8.408"
+     },
+     {
+      "atoms": "quinoline H-7 (dd, J = 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "8.091"
+     },
+     {
+      "atoms": "quinoline H-5 (dd, J = 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "8.031"
+     },
+     {
+      "atoms": "benzamide H-2'/6', ortho to C=O (d, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       4,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.798"
+     },
+     {
+      "atoms": "quinoline H-6 (t, J = 7.8 Hz, 1H)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.658"
+     },
+     {
+      "atoms": "quinoline H-3 (dd, J = 7.9, 5.0 Hz, 1H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.462"
+     },
+     {
+      "atoms": "benzamide H-3'/5', ortho to NHSO2 (d, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       5,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.433"
+     },
+     {
+      "atoms": "SO2NH (br s, 1H, w1/2 ~30 Hz)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "7.06"
+     },
+     {
+      "atoms": "piperazine C(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       24,
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "3.630"
+     },
+     {
+      "atoms": "piperazine CH2-NH x2 (t, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       25,
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "3.136"
+     },
+     {
+      "atoms": "piperazine NH (br s, 1H, w1/2 ~46 Hz)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "1.72"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "169.27"
+     },
+     {
+      "atoms": "quinoline C-2 (CH)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "150.49"
+     },
+     {
+      "atoms": "quinoline C-8a",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "144.82"
+     },
+     {
+      "atoms": "benzamide C-4' (C-N)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "139.08"
+     },
+     {
+      "atoms": "quinoline C-8 (C-SO2)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "137.33"
+     },
+     {
+      "atoms": "quinoline C-4 (CH)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "136.04"
+     },
+     {
+      "atoms": "quinoline C-5 (CH)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "132.52"
+     },
+     {
+      "atoms": "quinoline C-7 (CH)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "130.84"
+     },
+     {
+      "atoms": "benzamide C-2'/6' (CH)",
+      "atom_numbers": [
+       4,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "129.19"
+     },
+     {
+      "atoms": "benzamide C-1' (C-C=O); quaternary line on the flank of 129.19, placed by the strong HMBC from H-3'/5'",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "129.11"
+     },
+     {
+      "atoms": "quinoline C-4a",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "128.42"
+     },
+     {
+      "atoms": "quinoline C-6 (CH)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "125.22"
+     },
+     {
+      "atoms": "quinoline C-3 (CH)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "123.12"
+     },
+     {
+      "atoms": "benzamide C-3'/5' (CH)",
+      "atom_numbers": [
+       5,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "119.85"
+     },
+     {
+      "atoms": "piperazine CH2-NH",
+      "atom_numbers": [
+       25,
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "45.71"
+     },
+     {
+      "atoms": "piperazine C(=O)N-CH2",
+      "atom_numbers": [
+       24,
+       28
+      ],
+      "nucleus": "13C",
+      "shift": "45.02"
+     },
+     {
+      "atoms": "H-2/C-2",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.620, 150.5"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.408, 136.0"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.090, 130.9"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.029, 132.5"
+     },
+     {
+      "atoms": "H-2'/6' / C-2'/6'",
+      "atom_numbers": [
+       4,
+       4,
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.797, 129.2"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.657, 125.2"
+     },
+     {
+      "atoms": "H-3/C-3",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.462, 123.1"
+     },
+     {
+      "atoms": "H-3'/5' / C-3'/5'",
+      "atom_numbers": [
+       5,
+       5,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.432, 119.8"
+     },
+     {
+      "atoms": "C(=O)N-CH2 (CH2 phase)",
+      "atom_numbers": [
+       24,
+       24,
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.630, 45.0"
+     },
+     {
+      "atoms": "CH2-NH (CH2 phase)",
+      "atom_numbers": [
+       25,
+       25,
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.135, 45.7"
+     },
+     {
+      "atoms": "H-2 -> C-8a (3J)",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.62, 144.8"
+     },
+     {
+      "atoms": "H-2 -> C-4 (3J)",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.62, 136.0"
+     },
+     {
+      "atoms": "H-2 -> C-3 (2J)",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.62, 123.2"
+     },
+     {
+      "atoms": "H-4 -> C-8a (3J)",
+      "atom_numbers": [
+       16,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.41, 144.8"
+     },
+     {
+      "atoms": "H-4 -> C-5 (3J, peri; fixes C-5/H-5)",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.41, 132.6"
+     },
+     {
+      "atoms": "H-4 -> C-4a (2J)",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.41, 128.4"
+     },
+     {
+      "atoms": "H-4 -> C-3 (2J)",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.41, 123.1"
+     },
+     {
+      "atoms": "H-7 -> C-8 (2J)",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.09, 137.2"
+     },
+     {
+      "atoms": "H-7 -> C-5 (3J)",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.09, 132.5"
+     },
+     {
+      "atoms": "H-7 -> C-6 (2J)",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.09, 125.2"
+     },
+     {
+      "atoms": "H-5 -> C-4 (3J, peri)",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.03, 136.0"
+     },
+     {
+      "atoms": "H-5 -> C-7 (3J)",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.03, 131.0"
+     },
+     {
+      "atoms": "H-5 -> C-4a (2J)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.03, 128.3"
+     },
+     {
+      "atoms": "H-5 -> C-6 (2J)",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.03, 125.2"
+     },
+     {
+      "atoms": "H-2'/6' -> amide C=O (3J)",
+      "atom_numbers": [
+       4,
+       2,
+       22,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.80, 169.3"
+     },
+     {
+      "atoms": "H-2'/6' -> C-4' (3J)",
+      "atom_numbers": [
+       4,
+       6,
+       22,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.80, 139.0"
+     },
+     {
+      "atoms": "H-2'/6' -> C-6'/2' (3J; C-1' 2J not resolved from it)",
+      "atom_numbers": [
+       4,
+       22,
+       22,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.80, 129.2"
+     },
+     {
+      "atoms": "H-2'/6' -> C-3'/5' (2J)",
+      "atom_numbers": [
+       4,
+       5,
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.80, 119.8"
+     },
+     {
+      "atoms": "H-6 -> C-5 (2J)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.66, 132.7"
+     },
+     {
+      "atoms": "H-6 -> C-7 (2J)",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.66, 130.5"
+     },
+     {
+      "atoms": "H-6 -> C-4a (3J)",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.66, 128.3"
+     },
+     {
+      "atoms": "H-3 -> C-2 (2J)",
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.46, 150.5"
+     },
+     {
+      "atoms": "H-3 -> C-4a (3J)",
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.46, 128.4"
+     },
+     {
+      "atoms": "H-3'/5' -> C-4' (2J)",
+      "atom_numbers": [
+       5,
+       6,
+       21,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.43, 139.1"
+     },
+     {
+      "atoms": "H-3'/5' -> C-1' (3J; C-2'/6' 2J not resolved from it)",
+      "atom_numbers": [
+       5,
+       3,
+       21,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.43, 129.2"
+     },
+     {
+      "atoms": "H-3'/5' -> C-5'/3' (3J)",
+      "atom_numbers": [
+       5,
+       21,
+       21,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.43, 119.9"
+     },
+     {
+      "atoms": "C(=O)N-CH2 -> amide C=O (3J)",
+      "atom_numbers": [
+       24,
+       2,
+       28,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.63, 169.3"
+     },
+     {
+      "atoms": "C(=O)N-CH2 -> piperazine CH2 (one unresolved peak: 3J across N to the other N-CH2 at 45.0 and 2J to CH2-NH at 45.7)",
+      "atom_numbers": [
+       24,
+       28,
+       28,
+       24,
+       24,
+       25,
+       28,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.63, 45.3"
+     },
+     {
+      "atoms": "CH2-NH -> piperazine CH2 (one unresolved peak: 3J across NH to 45.7 and 2J to 45.0)",
+      "atom_numbers": [
+       25,
+       27,
+       27,
+       25,
+       25,
+       24,
+       27,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.14, 45.1"
+     },
+     {
+      "atoms": "H-2/H-3",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "8.62, 7.46"
+     },
+     {
+      "atoms": "H-4/H-3",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "8.41, 7.46"
+     },
+     {
+      "atoms": "H-2/H-4 (4J, weak)",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "8.62, 8.41"
+     },
+     {
+      "atoms": "H-7/H-6",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "8.09, 7.66"
+     },
+     {
+      "atoms": "H-5/H-6",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "8.03, 7.66"
+     },
+     {
+      "atoms": "H-7/H-5 (4J, weak)",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "8.09, 8.03"
+     },
+     {
+      "atoms": "H-2'/6' / H-3'/5'",
+      "atom_numbers": [
+       4,
+       5,
+       22,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "7.80, 7.43"
+     },
+     {
+      "atoms": "C(=O)N-CH2 / CH2-NH",
+      "atom_numbers": [
+       24,
+       25,
+       28,
+       27
+      ],
+      "nucleus": "COSY",
+      "shift": "3.63, 3.14"
+     }
+    ]
+   },
+   {
+    "name": "tert-butyl 4-[4-(quinoline-8-sulfonamido)benzoyl]piperazine-1-carboxylate (Boc-protected intermediate)",
+    "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+    "role": "intermediate (incomplete Boc removal)",
+    "amount": 0.14,
+    "amount_basis": "resolved aromatic lines (H-2, H-4, H-5 half-multiplets, H-3'/5' doublet) give 0.134; Boc singlet 1.486 (9H) gives 0.149 and the 3.252 triplet 0.153; reported value is the midpoint, uncertainty about +/-0.01",
+    "confidence": "certain",
+    "reason": "Second, 7-fold weaker quinoline-8-sulfonamide/benzamide set shifted 0.01-0.04 ppm from the product's (own SO2NH at 6.66), together with a Boc singlet (1.486, HMBC to 80.7) and Boc-piperazine triplets 3.62/3.25 (COSY pair; HMBC 3.62->amide C=O 169.2, 3.25->carbamate C=O 153.9) in matching amount.",
+    "forms_by": "sulfonylation of the starting material; survives because the HCl deprotection did not go to completion",
+    "assignments": [
+     {
+      "atoms": "quinoline H-2 (dd, J = 5.0, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "1H",
+      "shift": "8.602"
+     },
+     {
+      "atoms": "quinoline H-4 (dd, J = 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "8.386"
+     },
+     {
+      "atoms": "quinoline H-7 (dd, 1H; buried under product H-7, seen only as excess intensity on its lines)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "8.089"
+     },
+     {
+      "atoms": "quinoline H-5 (dd, J = 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "8.016"
+     },
+     {
+      "atoms": "benzamide H-2'/6', ortho to C=O (d, J = 7.7 Hz, 2H; low-field line under product 7.798)",
+      "atom_numbers": [
+       15,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.788"
+     },
+     {
+      "atoms": "quinoline H-6 (t, J = 7.8 Hz, 1H)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.648"
+     },
+     {
+      "atoms": "quinoline H-3 (dd, J = 7.9, 5.0 Hz, 1H; partly under product H-3)",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "7.474"
+     },
+     {
+      "atoms": "benzamide H-3'/5', ortho to NHSO2 (d, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       16,
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "7.397"
+     },
+     {
+      "atoms": "SO2NH (br s, 1H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "6.66"
+     },
+     {
+      "atoms": "piperazine ArC(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H; under the product 3.630 triplet)",
+      "atom_numbers": [
+       10,
+       34
+      ],
+      "nucleus": "1H",
+      "shift": "3.616"
+     },
+     {
+      "atoms": "piperazine BocN-CH2 x2 (t, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "3.252"
+     },
+     {
+      "atoms": "C(CH3)3 (s, 9H)",
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.486"
+     },
+     {
+      "atoms": "quinoline C-2 (CH; ~3 sigma line, position confirmed by HSQC)",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "13C",
+      "shift": "150.80"
+     },
+     {
+      "atoms": "quinoline C-4 (CH; ~3.5 sigma line, confirmed by HSQC)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "135.67"
+     },
+     {
+      "atoms": "quinoline C-5 (CH)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "133.00"
+     },
+     {
+      "atoms": "benzamide C-2'/6' (CH; shoulder on product 129.19)",
+      "atom_numbers": [
+       15,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "129.22"
+     },
+     {
+      "atoms": "quinoline C-6 (CH; by elimination, HSQC not resolved from product)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "125.56"
+     },
+     {
+      "atoms": "benzamide C-3'/5' (CH)",
+      "atom_numbers": [
+       16,
+       32
+      ],
+      "nucleus": "13C",
+      "shift": "120.28"
+     },
+     {
+      "atoms": "piperazine ArC(=O)N-CH2 (interchangeable with SM 43.76)",
+      "atom_numbers": [
+       10,
+       34
+      ],
+      "nucleus": "13C",
+      "shift": "43.69"
+     },
+     {
+      "atoms": "piperazine BocN-CH2 (interchangeable with SM 43.42)",
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "43.57"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.27"
+     },
+     {
+      "atoms": "H-2/C-2",
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.603, 150.8"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.383, 135.6"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.019, 133.1"
+     },
+     {
+      "atoms": "H-3/C-3 (weak)",
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.477, 123.6"
+     },
+     {
+      "atoms": "H-3'/5' / C-3'/5'",
+      "atom_numbers": [
+       16,
+       16,
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.397, 120.3"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 (CH2 phase)",
+      "atom_numbers": [
+       10,
+       10,
+       34,
+       34
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.617, 43.7"
+     },
+     {
+      "atoms": "BocN-CH2 (CH2 phase)",
+      "atom_numbers": [
+       9,
+       9,
+       35,
+       35
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.251, 43.5"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3,
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.486, 28.3"
+     },
+     {
+      "atoms": "H-4 -> C-2 (3J)",
+      "atom_numbers": [
+       27,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.39, 150.8"
+     },
+     {
+      "atoms": "H-4 -> C-8a (3J)",
+      "atom_numbers": [
+       27,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.39, 144.7"
+     },
+     {
+      "atoms": "H-4 -> C-5 (3J)",
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.39, 132.9"
+     },
+     {
+      "atoms": "H-4 -> C-3 (2J)",
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.38, 123.5"
+     },
+     {
+      "atoms": "H-3'/5' -> C-4' (2J)",
+      "atom_numbers": [
+       16,
+       17,
+       32,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.40, 139.1"
+     },
+     {
+      "atoms": "H-3'/5' -> C-1' (3J; C-2'/6' not resolved from it)",
+      "atom_numbers": [
+       16,
+       14,
+       32,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.40, 129.3"
+     },
+     {
+      "atoms": "H-3'/5' -> C-5'/3' (3J)",
+      "atom_numbers": [
+       16,
+       32,
+       32,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.40, 120.3"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 -> amide C=O (3J)",
+      "atom_numbers": [
+       10,
+       12,
+       34,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.62, 169.2"
+     },
+     {
+      "atoms": "BocN-CH2 -> carbamate C=O (3J)",
+      "atom_numbers": [
+       9,
+       6,
+       35,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.25, 153.9"
+     },
+     {
+      "atoms": "C(CH3)3 -> OC(CH3)3 (2J)",
+      "atom_numbers": [
+       1,
+       2,
+       3,
+       2,
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.485, 80.7"
+     },
+     {
+      "atoms": "C(CH3)3 -> other CH3 (3J)",
+      "atom_numbers": [
+       1,
+       3,
+       1,
+       4,
+       3,
+       1,
+       3,
+       4,
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.485, 28.3"
+     },
+     {
+      "atoms": "H-2/H-3",
+      "atom_numbers": [
+       29,
+       28
+      ],
+      "nucleus": "COSY",
+      "shift": "8.60, 7.48"
+     },
+     {
+      "atoms": "H-4/H-3",
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "nucleus": "COSY",
+      "shift": "8.39, 7.48"
+     },
+     {
+      "atoms": "H-5/H-6",
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "8.02, 7.65"
+     },
+     {
+      "atoms": "H-2'/6' / H-3'/5'",
+      "atom_numbers": [
+       15,
+       16,
+       33,
+       32
+      ],
+      "nucleus": "COSY",
+      "shift": "7.79, 7.40"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 / BocN-CH2",
+      "atom_numbers": [
+       10,
+       9,
+       34,
+       35
+      ],
+      "nucleus": "COSY",
+      "shift": "3.62, 3.25"
+     }
+    ]
+   },
+   {
+    "name": "tert-butyl 4-(4-aminobenzoyl)piperazine-1-carboxylate (starting material)",
+    "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+    "role": "starting material (unreacted)",
+    "amount": 0.13,
+    "amount_basis": "aryl doublets 7.584 and 6.515 (2H each), Boc singlet 1.459 (9H), N-CH2 triplet 3.720 (4H) and NH2 4.12 (2H) all give 0.128-0.130",
+    "confidence": "certain",
+    "reason": "4-aminobenzoyl AA'BB' pair 7.58/6.52 (C 129.97/113.58; HMBC to C-NH2 150.6 and C=O 170.1), NH2 at 4.12 (2H), and a Boc-piperazine set (1.459; 3.72/3.26 COSY pair, HMBC 3.72->170.1) in the same amount; no free-piperazine signals of this size.",
+    "forms_by": "unreacted starting material carried through; its Boc group also survived the HCl step",
+    "assignments": [
+     {
+      "atoms": "aryl H-2/6, ortho to C=O (d, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       15,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.584"
+     },
+     {
+      "atoms": "aryl H-3/5, ortho to NH2 (d, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "6.515"
+     },
+     {
+      "atoms": "NH2 (br s, 2H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "4.12"
+     },
+     {
+      "atoms": "piperazine ArC(=O)N-CH2 x2 (t, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       10,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "3.720"
+     },
+     {
+      "atoms": "piperazine BocN-CH2 x2 (t, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       9,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "3.262"
+     },
+     {
+      "atoms": "C(CH3)3 (s, 9H)",
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.459"
+     },
+     {
+      "atoms": "aryl C-2/6 (CH)",
+      "atom_numbers": [
+       15,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "129.97"
+     },
+     {
+      "atoms": "aryl C-3/5 (CH)",
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "113.58"
+     },
+     {
+      "atoms": "piperazine ArC(=O)N-CH2 (interchangeable with intermediate 43.69)",
+      "atom_numbers": [
+       10,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "43.76"
+     },
+     {
+      "atoms": "piperazine BocN-CH2 (interchangeable with intermediate 43.57)",
+      "atom_numbers": [
+       9,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "43.42"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.23"
+     },
+     {
+      "atoms": "H-2/6 / C-2/6",
+      "atom_numbers": [
+       15,
+       15,
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.581, 129.8"
+     },
+     {
+      "atoms": "H-3/5 / C-3/5",
+      "atom_numbers": [
+       16,
+       16,
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.514, 113.7"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 (CH2 phase)",
+      "atom_numbers": [
+       10,
+       10,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.721, 43.8"
+     },
+     {
+      "atoms": "BocN-CH2 (CH2 phase)",
+      "atom_numbers": [
+       9,
+       9,
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.260, 43.5"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3,
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.459, 28.2"
+     },
+     {
+      "atoms": "H-2/6 -> C-4 (C-NH2, 3J)",
+      "atom_numbers": [
+       15,
+       17,
+       20,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.59, 150.6"
+     },
+     {
+      "atoms": "H-2/6 -> C-6/2 (3J)",
+      "atom_numbers": [
+       15,
+       20,
+       20,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.59, 129.8"
+     },
+     {
+      "atoms": "H-2/6 -> C-1 (2J)",
+      "atom_numbers": [
+       15,
+       14,
+       20,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.59, 120.6"
+     },
+     {
+      "atoms": "H-3/5 -> C-4 (2J)",
+      "atom_numbers": [
+       16,
+       17,
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.52, 150.6"
+     },
+     {
+      "atoms": "H-3/5 -> C-1 (3J)",
+      "atom_numbers": [
+       16,
+       14,
+       19,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.52, 120.8"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 -> amide C=O (3J)",
+      "atom_numbers": [
+       10,
+       12,
+       21,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.72, 170.1"
+     },
+     {
+      "atoms": "C(CH3)3 -> OC(CH3)3 (2J)",
+      "atom_numbers": [
+       1,
+       2,
+       3,
+       2,
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.458, 79.8"
+     },
+     {
+      "atoms": "C(CH3)3 -> other CH3 (3J)",
+      "atom_numbers": [
+       1,
+       3,
+       1,
+       4,
+       3,
+       1,
+       3,
+       4,
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.459, 28.3"
+     },
+     {
+      "atoms": "H-2/6 / H-3/5",
+      "atom_numbers": [
+       15,
+       16,
+       20,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "7.58, 6.52"
+     },
+     {
+      "atoms": "ArC(=O)N-CH2 / BocN-CH2",
+      "atom_numbers": [
+       10,
+       9,
+       21,
+       22
+      ],
+      "nucleus": "COSY",
+      "shift": "3.72, 3.26"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "residual water from work-up / CDCl3",
+    "amount": 0.12,
+    "amount_basis": "slightly broad singlet at 1.56 ppm, area/2 against the product per-proton area",
+    "confidence": "probable",
+    "reason": "singlet at the usual position of H2O in CDCl3 (1.56), no HSQC/COSY/HMBC partner",
+    "forms_by": "aqueous K2CO3 work-up / wet solvent",
+    "assignments": [
+     {
+      "atoms": "H2O (s, slightly broad)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.56"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "quinoline-8-sulfonyl chloride",
+    "smiles": "O=S(=O)(Cl)c1cccc2cccnc12",
+    "at_most": 0.01,
+    "amount_basis": "no third quinoline spin system; no unassigned aromatic line above about 5x noise in 1H"
+   },
+   {
+    "name": "quinoline-8-sulfonic acid (hydrolysed reagent)",
+    "smiles": "O=S(=O)(O)c1cccc2cccnc12",
+    "at_most": 0.01,
+    "amount_basis": "same: no third quinoline spin system in 1H or COSY"
+   },
+   {
+    "name": "N-methylmorpholine",
+    "smiles": "CN1CCOCC1",
+    "at_most": 0.002,
+    "amount_basis": "no N-CH3 singlet or N-CH2 multiplet at 2.2-2.6 ppm above noise"
+   },
+   {
+    "name": "acetonitrile",
+    "smiles": "CC#N",
+    "at_most": 0.002,
+    "amount_basis": "no singlet at about 2.0 ppm above noise"
+   },
+   {
+    "name": "(4-aminophenyl)(piperazin-1-yl)methanone (Boc-free starting amine)",
+    "smiles": "Nc1ccc(C(=O)N2CCNCC2)cc1",
+    "at_most": 0.01,
+    "amount_basis": "only one 4-aminobenzoyl AA'BB' set, and it matches the Boc singlet 1.459 one-to-one"
+   },
+   {
+    "name": "N-sulfonylated-piperazine / bis-sulfonylated by-product",
+    "smiles": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCN(S(=O)(=O)c2cccc3cccnc23)CC1",
+    "at_most": 0.01,
+    "amount_basis": "no further quinoline or benzamide multiplets; quinoline : benzamide integrals are 1 : 1 in both sulfonamides"
+   }
+  ]
+ }
+}

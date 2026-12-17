@@ -1,0 +1,1254 @@
+{
+  "dataset": "OPRD-25 (O01..O25)",
+  "bundles_dir": "data/bundles/oprd25",
+  "keys_dir": "benchmarks/virtual_crudes/keys",
+  "total_tubes": 25,
+  "total_spectra": 125,
+  "batch_ready_count": 25,
+  "total_species": 114,
+  "total_side_products": 63,
+  "distinct_papers": 25,
+  "problems": [],
+  "tubes": [
+    {
+      "id": "O01",
+      "source_id": "1_2",
+      "paper_id": 1,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6467.5,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 503.0,
+          "target": 500.0,
+          "ridge_over_peak": 0.0024
+        },
+        "HMBC": {
+          "snr": 431.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0032
+        },
+        "COSY": {
+          "snr": 5458.9,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0014
+        }
+      },
+      "worst_1h_region_err_pct": 0.13,
+      "side_integrals": [
+        {
+          "amount": 0.2113,
+          "integral_over_key": 0.93,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.0946,
+          "integral_over_key": 0.91,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.0223,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O02",
+      "source_id": "2_3",
+      "paper_id": 2,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 6569.4,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 492.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0019
+        },
+        "HMBC": {
+          "snr": 480.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0049
+        },
+        "COSY": {
+          "snr": 5868.9,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0018
+        }
+      },
+      "worst_1h_region_err_pct": 2.79,
+      "side_integrals": [
+        {
+          "amount": 0.2192,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0462,
+          "integral_over_key": 1.0,
+          "alone_signals": 1
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O03",
+      "source_id": "4_3",
+      "paper_id": 4,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6598.6,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 52.6,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 520.9,
+          "target": 500.0,
+          "ridge_over_peak": 0.0021
+        },
+        "HMBC": {
+          "snr": 461.0,
+          "target": 500.0,
+          "ridge_over_peak": 0.0031
+        },
+        "COSY": {
+          "snr": 6115.3,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 5.5,
+      "side_integrals": [
+        {
+          "amount": 0.1534,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1079,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0327,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O04",
+      "source_id": "5_1",
+      "paper_id": 5,
+      "species_count": 6,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 6259.3,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 55.0,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 479.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.0027
+        },
+        "HMBC": {
+          "snr": 357.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.004
+        },
+        "COSY": {
+          "snr": 5463.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 8.55,
+      "side_integrals": [
+        {
+          "amount": 0.1519,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1035,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0867,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0354,
+          "integral_over_key": 0.92,
+          "alone_signals": 3
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O05",
+      "source_id": "9_2",
+      "paper_id": 9,
+      "species_count": 6,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 6035.8,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 470.0,
+          "target": 500.0,
+          "ridge_over_peak": 0.0032
+        },
+        "HMBC": {
+          "snr": 409.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0068
+        },
+        "COSY": {
+          "snr": 4490.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0018
+        }
+      },
+      "worst_1h_region_err_pct": 58.76,
+      "side_integrals": [
+        {
+          "amount": 0.1716,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1354,
+          "integral_over_key": 1.05,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.0869,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0165,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O06",
+      "source_id": "11_1",
+      "paper_id": 11,
+      "species_count": 6,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 5081.2,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 54.5,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 530.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0021
+        },
+        "HMBC": {
+          "snr": 423.2,
+          "target": 500.0,
+          "ridge_over_peak": 0.0046
+        },
+        "COSY": {
+          "snr": 4602.4,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0021
+        }
+      },
+      "worst_1h_region_err_pct": 3.32,
+      "side_integrals": [
+        {
+          "amount": 0.1472,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1441,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0624,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0422,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O07",
+      "source_id": "12_4",
+      "paper_id": 12,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6620.0,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 52.6,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 481.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.0026
+        },
+        "HMBC": {
+          "snr": 343.2,
+          "target": 500.0,
+          "ridge_over_peak": 0.0036
+        },
+        "COSY": {
+          "snr": 5277.5,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0019
+        }
+      },
+      "worst_1h_region_err_pct": 0.0,
+      "side_integrals": [
+        {
+          "amount": 0.1919,
+          "integral_over_key": 1.02,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.1045,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0663,
+          "integral_over_key": 0.88,
+          "alone_signals": 1
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O08",
+      "source_id": "14_1",
+      "paper_id": 14,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6528.5,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 54.4,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 524.8,
+          "target": 500.0,
+          "ridge_over_peak": 0.0016
+        },
+        "HMBC": {
+          "snr": 484.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0034
+        },
+        "COSY": {
+          "snr": 5868.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0017
+        }
+      },
+      "worst_1h_region_err_pct": 0.72,
+      "side_integrals": [
+        {
+          "amount": 0.198,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O09",
+      "source_id": "15_6",
+      "paper_id": 15,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6760.1,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 53.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 430.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0017
+        },
+        "HMBC": {
+          "snr": 380.6,
+          "target": 500.0,
+          "ridge_over_peak": 0.0042
+        },
+        "COSY": {
+          "snr": 5327.2,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0016
+        }
+      },
+      "worst_1h_region_err_pct": 197.24,
+      "side_integrals": [
+        {
+          "amount": 0.1901,
+          "integral_over_key": 1.07,
+          "alone_signals": 2
+        },
+        {
+          "amount": 0.082,
+          "integral_over_key": 1.04,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.0769,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O10",
+      "source_id": "16_2",
+      "paper_id": 16,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6481.3,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.5,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 591.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.002
+        },
+        "HMBC": {
+          "snr": 337.9,
+          "target": 500.0,
+          "ridge_over_peak": 0.0033
+        },
+        "COSY": {
+          "snr": 4573.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0012
+        }
+      },
+      "worst_1h_region_err_pct": 4.19,
+      "side_integrals": [
+        {
+          "amount": 0.2509,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O11",
+      "source_id": "17_3",
+      "paper_id": 17,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6149.2,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 49.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 494.2,
+          "target": 500.0,
+          "ridge_over_peak": 0.0021
+        },
+        "HMBC": {
+          "snr": 424.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0026
+        },
+        "COSY": {
+          "snr": 5684.1,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 0.0,
+      "side_integrals": [
+        {
+          "amount": 0.1165,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O12",
+      "source_id": "18_1",
+      "paper_id": 18,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6169.2,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 52.7,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 498.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0019
+        },
+        "HMBC": {
+          "snr": 456.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0028
+        },
+        "COSY": {
+          "snr": 5060.6,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0016
+        }
+      },
+      "worst_1h_region_err_pct": 0.0,
+      "side_integrals": [
+        {
+          "amount": 0.1569,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1399,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0367,
+          "integral_over_key": 0.81,
+          "alone_signals": 1
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O13",
+      "source_id": "19_1",
+      "paper_id": 19,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6185.4,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 54.1,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 482.8,
+          "target": 500.0,
+          "ridge_over_peak": 0.0013
+        },
+        "HMBC": {
+          "snr": 502.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0021
+        },
+        "COSY": {
+          "snr": 5475.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0014
+        }
+      },
+      "worst_1h_region_err_pct": 15.9,
+      "side_integrals": [
+        {
+          "amount": 0.1633,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1311,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0299,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O14",
+      "source_id": "21_2",
+      "paper_id": 21,
+      "species_count": 6,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 6094.2,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 57.2,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 555.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0016
+        },
+        "HMBC": {
+          "snr": 452.9,
+          "target": 500.0,
+          "ridge_over_peak": 0.0042
+        },
+        "COSY": {
+          "snr": 5131.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 4.61,
+      "side_integrals": [
+        {
+          "amount": 0.1861,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1243,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.062,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0265,
+          "integral_over_key": 1.02,
+          "alone_signals": 1
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O15",
+      "source_id": "24_3",
+      "paper_id": 24,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 6467.4,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 58.6,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 514.6,
+          "target": 500.0,
+          "ridge_over_peak": 0.0023
+        },
+        "HMBC": {
+          "snr": 378.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.004
+        },
+        "COSY": {
+          "snr": 5137.1,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0014
+        }
+      },
+      "worst_1h_region_err_pct": 2.06,
+      "side_integrals": [
+        {
+          "amount": 0.2169,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0834,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O16",
+      "source_id": "27_5",
+      "paper_id": 27,
+      "species_count": 7,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 6231.4,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 54.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 518.6,
+          "target": 500.0,
+          "ridge_over_peak": 0.002
+        },
+        "HMBC": {
+          "snr": 428.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0025
+        },
+        "COSY": {
+          "snr": 5726.3,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0017
+        }
+      },
+      "worst_1h_region_err_pct": 6.9,
+      "side_integrals": [
+        {
+          "amount": 0.1226,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0629,
+          "integral_over_key": 0.99,
+          "alone_signals": 2
+        },
+        {
+          "amount": 0.0358,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0266,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O17",
+      "source_id": "29_3",
+      "paper_id": 29,
+      "species_count": 5,
+      "side_count": 3,
+      "spectra": {
+        "1H": {
+          "snr": 6108.7,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.2,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 551.1,
+          "target": 500.0,
+          "ridge_over_peak": 0.0017
+        },
+        "HMBC": {
+          "snr": 477.6,
+          "target": 500.0,
+          "ridge_over_peak": 0.0032
+        },
+        "COSY": {
+          "snr": 5481.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0012
+        }
+      },
+      "worst_1h_region_err_pct": 0.52,
+      "side_integrals": [
+        {
+          "amount": 0.1953,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.1287,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0289,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O18",
+      "source_id": "32_3",
+      "paper_id": 32,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6519.4,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 52.4,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 474.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.0022
+        },
+        "HMBC": {
+          "snr": 325.1,
+          "target": 500.0,
+          "ridge_over_peak": 0.0057
+        },
+        "COSY": {
+          "snr": 5095.5,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0016
+        }
+      },
+      "worst_1h_region_err_pct": 0.19,
+      "side_integrals": [
+        {
+          "amount": 0.0208,
+          "integral_over_key": 1.02,
+          "alone_signals": 2
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O19",
+      "source_id": "33_1",
+      "paper_id": 33,
+      "species_count": 6,
+      "side_count": 4,
+      "spectra": {
+        "1H": {
+          "snr": 6253.8,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 55.1,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 493.1,
+          "target": 500.0,
+          "ridge_over_peak": 0.0022
+        },
+        "HMBC": {
+          "snr": 387.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.0032
+        },
+        "COSY": {
+          "snr": 5530.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0019
+        }
+      },
+      "worst_1h_region_err_pct": 44.82,
+      "side_integrals": [
+        {
+          "amount": 0.1917,
+          "integral_over_key": 1.0,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.1278,
+          "integral_over_key": 1.0,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.0726,
+          "integral_over_key": 0.96,
+          "alone_signals": 3
+        },
+        {
+          "amount": 0.0165,
+          "integral_over_key": 0.98,
+          "alone_signals": 2
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O20",
+      "source_id": "37_2",
+      "paper_id": 37,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 2060.1,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 55.9,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 513.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0024
+        },
+        "HMBC": {
+          "snr": 487.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0048
+        },
+        "COSY": {
+          "snr": 5637.0,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0016
+        }
+      },
+      "worst_1h_region_err_pct": 11.72,
+      "side_integrals": [
+        {
+          "amount": 0.2586,
+          "integral_over_key": 0.87,
+          "alone_signals": 1
+        },
+        {
+          "amount": 0.032,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O21",
+      "source_id": "41_14",
+      "paper_id": 41,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6076.0,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 49.4,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 523.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.0023
+        },
+        "HMBC": {
+          "snr": 271.4,
+          "target": 500.0,
+          "ridge_over_peak": 0.0047
+        },
+        "COSY": {
+          "snr": 4163.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 1.53,
+      "side_integrals": [
+        {
+          "amount": 0.1024,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O22",
+      "source_id": "42_1",
+      "paper_id": 42,
+      "species_count": 3,
+      "side_count": 1,
+      "spectra": {
+        "1H": {
+          "snr": 6155.3,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 51.1,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 497.6,
+          "target": 500.0,
+          "ridge_over_peak": 0.002
+        },
+        "HMBC": {
+          "snr": 414.5,
+          "target": 500.0,
+          "ridge_over_peak": 0.006
+        },
+        "COSY": {
+          "snr": 5288.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 8.47,
+      "side_integrals": [
+        {
+          "amount": 0.0248,
+          "integral_over_key": 0.95,
+          "alone_signals": 2
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O23",
+      "source_id": "49_3",
+      "paper_id": 49,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 6020.9,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 57.0,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 574.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0023
+        },
+        "HMBC": {
+          "snr": 340.3,
+          "target": 500.0,
+          "ridge_over_peak": 0.0028
+        },
+        "COSY": {
+          "snr": 4463.8,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0015
+        }
+      },
+      "worst_1h_region_err_pct": 4.98,
+      "side_integrals": [
+        {
+          "amount": 0.2056,
+          "integral_over_key": 1.0,
+          "alone_signals": 3
+        },
+        {
+          "amount": 0.1035,
+          "integral_over_key": 0.99,
+          "alone_signals": 2
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O24",
+      "source_id": "50_2",
+      "paper_id": 50,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 5228.6,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 54.4,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 516.7,
+          "target": 500.0,
+          "ridge_over_peak": 0.0021
+        },
+        "HMBC": {
+          "snr": 459.9,
+          "target": 500.0,
+          "ridge_over_peak": 0.004
+        },
+        "COSY": {
+          "snr": 6179.9,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0024
+        }
+      },
+      "worst_1h_region_err_pct": 1.36,
+      "side_integrals": [
+        {
+          "amount": 0.1734,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0938,
+          "integral_over_key": null,
+          "alone_signals": 0
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    },
+    {
+      "id": "O25",
+      "source_id": "59_3",
+      "paper_id": 59,
+      "species_count": 4,
+      "side_count": 2,
+      "spectra": {
+        "1H": {
+          "snr": 6555.0,
+          "target": 6000.0
+        },
+        "13C": {
+          "snr": 50.2,
+          "target": 50.0
+        },
+        "HSQC": {
+          "snr": 537.8,
+          "target": 500.0,
+          "ridge_over_peak": 0.0019
+        },
+        "HMBC": {
+          "snr": 518.8,
+          "target": 500.0,
+          "ridge_over_peak": 0.0034
+        },
+        "COSY": {
+          "snr": 6090.7,
+          "target": 6000.0,
+          "ridge_over_peak": 0.0019
+        }
+      },
+      "worst_1h_region_err_pct": 1.21,
+      "side_integrals": [
+        {
+          "amount": 0.1703,
+          "integral_over_key": null,
+          "alone_signals": 0
+        },
+        {
+          "amount": 0.0358,
+          "integral_over_key": 0.92,
+          "alone_signals": 1
+        }
+      ],
+      "batch_ready": true,
+      "batch_notes": []
+    }
+  ]
+}

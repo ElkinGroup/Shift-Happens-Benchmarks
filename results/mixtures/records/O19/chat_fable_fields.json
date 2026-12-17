@@ -1,0 +1,2911 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O19",
+ "seconds": 1776.2,
+ "dollars": 9.4315,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 52,
+ "tokens_detail": {
+  "input": 108,
+  "output": 158203,
+  "cache_write": 230259,
+  "cache_read": 3999634
+ },
+ "calls": [
+  {
+   "seconds": 1496.3,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    130084,
+    193915,
+    3361018
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 206.5,
+   "stop": "end_turn",
+   "tokens": [
+    6,
+    28119,
+    36344,
+    638616
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude is product-rich but only about 55 % of the pyranone-derived material is filibuvir; the rest is mostly two ring-opened species that are not in your scheme.\n\n**Atom numbers were not checked with RDKit.** RDKit is not installed in the sandbox and could not be added. I generated the numbers with my own SMILES-order parser and checked that every 1H/HSQC atom carries H and every HMBC pair is 2\u20133 bonds apart. Please re-run them through RDKit before relying on them.\n\n| Compound | Amount (product = 1.0) | Confidence | Key evidence |\n|---|---|---|---|\n| Product (filibuvir) | 1.00 | certain | C3\u2013CH2 singlet 3.662/21.8; ring CH2 2.806/36.6; HMBC to C-3 101.2, C-6 85.8 |\n| Ring-opened, decarboxylated enone | 0.375 | probable | =CH 5.785/125.2 and a CH2CH2 pair (3.010, 2.818), all with HMBC to a ketone at 197.7 |\n| Ring-opened dienol acid | 0.25 | probable | =CH 6.027/119.5; triazolopyrimidine\u2013CH2 still a singlet (3.647/25.4); broad OH at 12.47 |\n| Unreacted starting material | 0.157 | certain | enol CH 5.530/91.9; own pyridine singlet 7.202 |\n| Styryl product (aldehyde + Hantzsch pyridine methyl) | 0.141 | probable | H-4 singlet 8.674; trans CH=CH, J = 16.0 Hz; two inequivalent OEt |\n| Minor unknown | 0.033 | \u2014 | CH triplet 5.017 coupled to CH2 doublet 3.415; second triazolopyrimidine H-6 |\n\n- **Structure proposals:** the enone, acid and styryl structures rest on NMR alone; there is no MS. For the acid, the central C(OH)=C carbons are not observed, so that core is inferred.\n- **Geometry:** the C=C geometry of the enone and of the acid is not proven. The enone's cyclopentyl CH at 3.64 suggests it sits cis to the C=O, but there is no NOE data.\n- **Not detected:** free aldehyde, Hantzsch ester, symmetric Hantzsch pyridine, the reduced alcohol, the Knoevenagel alkylidene, THF, MeOH and AcOH.\n- **Unexplained:** about 0.1 H-equivalent of extra intensity under each of the 3.010 and 2.886 triplets, and a 13C line at 168.05 as strong as a product quaternary carbon.\n- **Tentative product assignments:** the lactone C=O is either 166.82 (used) or 168.05. The enol OH is placed on the broad 2.30 signal only because its integral is about 1H.\n\nThe same JSON is saved as `O19_crude_nmr_assignment.json`.\n\n```json\n{\n \"unit\": \"product (filibuvir) = 1.0; all amounts are mol per mol of product from the quantitative 1H spectrum (zg30, D1 = 10 s)\",\n \"mass_balance\": \"Product is the main species but only ~55% of the pyranone-derived material. Pyranone skeleton: product 1.00, ring-opened decarboxylated enone 0.375, ring-opened dienol acid 0.25, unreacted starting material 0.157, minor unknown 0.033 (sum 1.82; 91% of the starting pyranone is consumed, 34% of it sits in the two ring-opened species). Triazolopyrimidine units: product 1.00 + enone 0.375 + acid 0.25 + styryl condensation product with Hantzsch pyridine 0.141 + unknown ~0.07 (two units) = ~1.83; no free aldehyde. Hantzsch ester, symmetric Hantzsch pyridine, the reduced alcohol, THF, MeOH and AcOH are not detected. CHCl3 (7.260) and TMS (0.000) are the only other sharp signals. The enone, the acid and the styryl compound are not in the scheme; they are structure proposals from the NMR alone (no MS). Unexplained intensity: about 0.1 H-equivalent extra under each of the 3.010 and 2.886 triplets; a 13C line at 168.05 (as strong as a product quaternary carbon). Not assigned: product - lactone C=O is either 166.82 (used) or 168.05; enol OH placed on the broad 2.30 signal only by its integral; the H-18 HMBC to C-2(tzp)/C-4/C=O is one unresolved envelope; cyclopentyl CH2/CH2 COSY too close to the diagonal. Starting material - OH not located; ethyl CH2 quartet (about 2.70) and its HSQC/COSY peaks are under the product quartet; ArCH2 carbon and all quaternary carbons (C-2/6, C-4 of pyridine, C-6, C-4, C=O) are below the 13C noise or overlapped. Enone - triazolopyrimidine C-2, C-3a, C-5, C-7 give no 1D 13C line (C-7 seen only by HMBC at 148.4); 5-CH3 HSQC peak coincides with the product's; ArCH2/allylic CH2 COSY peak hidden in the t1 ridge of the product quartet. Acid - second OH not located; pyridine C-2/6 (HMBC 162.4), C-4, C-8 (HMBC 155.3), C-15, C-17, C-30 and triazolopyrimidine C-2, C-3a, C-5, C-7 give no 1D 13C line; ethyl CH3/CH2 and pyridine CH HSQC and COSY peaks are not resolved from the product's. Styryl compound (0.14 equiv) - all quaternary carbons, the second vinyl CH, second OCH2, the CH3 carbons are below the 13C noise (seen only in HSQC); no HMBC peaks above noise; vinyl AB COSY peak not resolved from the diagonal; the two vinyl CH and the two OEt groups cannot be told apart. No 19F, 31P or chromatographic data were supplied.\",\n \"compounds\": [\n  {\n   \"name\": \"Product (filibuvir): 6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-3-[(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-4-hydroxy-5,6-dihydro-2H-pyran-2-one\",\n   \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1\",\n   \"role\": \"product\",\n   \"amount\": 1.0,\n   \"amount_basis\": \"reference. Fitted 1H areas per H: 7.105 (2H) 0.984, 6.821 (1H) 0.985, 2.615 (3H) 0.982, 2.006 (2H) 0.979; mean 0.983 = 1.00\",\n   \"confidence\": \"certain\",\n   \"reason\": \"Scheme product. C3-CH2 singlet 3.662/21.8 with HMBC to C-3 (101.3) and the 166-167 carbons; ring CH2 singlet 2.806/36.6 with HMBC to C-6 (85.8), C-3 and C-4 (167.0); triazolopyrimidine H-6 6.821/109.9 and both CH3 with HMBC to C-5/C-6/C-7; no pyranone H-3. Integrals fit 2:1:2:2:3:3.\",\n   \"forms_by\": \"Knoevenagel condensation of the starting pyranone with the aldehyde followed by Hantzsch-ester reduction of the alkylidene\",\n   \"assignments\": [\n    {\"atoms\": \"pyridine CH2CH3 (t, J 7.0 Hz, 6H)\", \"atom_numbers\": [1, 36], \"nucleus\": \"1H\", \"shift\": \"1.302\"},\n    {\"atoms\": \"pyridine CH2CH3 (q, J 7.0 Hz, 4H)\", \"atom_numbers\": [2, 35], \"nucleus\": \"1H\", \"shift\": \"2.707\"},\n    {\"atoms\": \"pyridine H-3/H-5 (s, 2H)\", \"atom_numbers\": [4, 33], \"nucleus\": \"1H\", \"shift\": \"7.105\"},\n    {\"atoms\": \"ArCH2 of the CH2CH2 linker (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"2.651\"},\n    {\"atoms\": \"CH2 next to C-6 of the pyranone (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"2.006\"},\n    {\"atoms\": \"cyclopentyl CH (m, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"2.146\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 (m, 4H)\", \"atom_numbers\": [10, 13], \"nucleus\": \"1H\", \"shift\": \"1.545\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 (m, 4H)\", \"atom_numbers\": [11, 12], \"nucleus\": \"1H\", \"shift\": \"1.505\"},\n    {\"atoms\": \"pyranone C5-H2 (s, 2H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"2.806\"},\n    {\"atoms\": \"enol OH (broad, ~19 Hz wide, ~1H; exchange-averaged, tentative)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"2.30\"},\n    {\"atoms\": \"C3-CH2-triazolopyrimidine (s, 2H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"3.662\"},\n    {\"atoms\": \"triazolopyrimidine 5-CH3 (s, 3H; the ring-opened enone 5-CH3 lies under it)\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"2.482\"},\n    {\"atoms\": \"triazolopyrimidine H-6 (s, 1H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"6.821\"},\n    {\"atoms\": \"triazolopyrimidine 7-CH3 (s, 3H)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"2.615\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [1, 36], \"nucleus\": \"13C\", \"shift\": \"13.66\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [2, 35], \"nucleus\": \"13C\", \"shift\": \"30.79\"},\n    {\"atoms\": \"pyridine C-2/C-6\", \"atom_numbers\": [3, 34], \"nucleus\": \"13C\", \"shift\": \"162.01\"},\n    {\"atoms\": \"pyridine C-3/C-5\", \"atom_numbers\": [4, 33], \"nucleus\": \"13C\", \"shift\": \"118.71\"},\n    {\"atoms\": \"pyridine C-4\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"155.04\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"31.18\"},\n    {\"atoms\": \"CH2 next to pyranone C-6\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"34.89\"},\n    {\"atoms\": \"pyranone C-6 (quaternary C-O)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"85.78\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"45.01\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 13], \"nucleus\": \"13C\", \"shift\": \"26.08\"},\n    {\"atoms\": \"cyclopentyl beta-CH2\", \"atom_numbers\": [11, 12], \"nucleus\": \"13C\", \"shift\": \"25.71\"},\n    {\"atoms\": \"pyranone C-5 (CH2)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"36.57\"},\n    {\"atoms\": \"pyranone C-4 (enol C-OH)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"167.03\"},\n    {\"atoms\": \"pyranone C-3\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"101.24\"},\n    {\"atoms\": \"C3-CH2-triazolopyrimidine\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"21.78\"},\n    {\"atoms\": \"triazolopyrimidine C-2\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"165.93\"},\n    {\"atoms\": \"triazolopyrimidine C-3a\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"157.05\"},\n    {\"atoms\": \"triazolopyrimidine C-5\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"160.44\"},\n    {\"atoms\": \"5-CH3\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"23.23\"},\n    {\"atoms\": \"triazolopyrimidine C-6\", \"atom_numbers\": [25], \"nucleus\": \"13C\", \"shift\": \"110.05\"},\n    {\"atoms\": \"triazolopyrimidine C-7\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"147.16\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"17.66\"},\n    {\"atoms\": \"lactone C=O (C-2); tentative - could instead be the line at 168.05\", \"atom_numbers\": [30], \"nucleus\": \"13C\", \"shift\": \"166.82\"},\n    {\"atoms\": \"ethyl CH3\", \"atom_numbers\": [1, 1, 36, 36], \"nucleus\": \"HSQC\", \"shift\": \"1.302, 13.66\"},\n    {\"atoms\": \"ethyl CH2\", \"atom_numbers\": [2, 2, 35, 35], \"nucleus\": \"HSQC\", \"shift\": \"2.708, 30.81\"},\n    {\"atoms\": \"pyridine CH\", \"atom_numbers\": [4, 4, 33, 33], \"nucleus\": \"HSQC\", \"shift\": \"7.106, 118.71\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"2.651, 31.16\"},\n    {\"atoms\": \"CH2 next to C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"2.006, 34.89\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"2.146, 45.01\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 10, 13, 13], \"nucleus\": \"HSQC\", \"shift\": \"1.542, 26.06\"},\n    {\"atoms\": \"cyclopentyl beta-CH2\", \"atom_numbers\": [11, 11, 12, 12], \"nucleus\": \"HSQC\", \"shift\": \"1.506, 25.75\"},\n    {\"atoms\": \"pyranone C5-H2\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"2.806, 36.56\"},\n    {\"atoms\": \"CH2-triazolopyrimidine\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"3.661, 21.80\"},\n    {\"atoms\": \"5-CH3 (ring-opened enone 5-CH3 coincident)\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"2.482, 23.33\"},\n    {\"atoms\": \"triazolopyrimidine CH-6\", \"atom_numbers\": [25, 25], \"nucleus\": \"HSQC\", \"shift\": \"6.821, 109.93\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"2.615, 17.67\"},\n    {\"atoms\": \"ethyl CH3 -> ethyl CH2\", \"atom_numbers\": [1, 2, 36, 35], \"nucleus\": \"HMBC\", \"shift\": \"1.299, 30.91\"},\n    {\"atoms\": \"ethyl CH3 -> pyridine C-2/6\", \"atom_numbers\": [1, 3, 36, 34], \"nucleus\": \"HMBC\", \"shift\": \"1.304, 162.05\"},\n    {\"atoms\": \"ethyl CH2 -> ethyl CH3\", \"atom_numbers\": [2, 1, 35, 36], \"nucleus\": \"HMBC\", \"shift\": \"2.707, 13.67\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-2/6\", \"atom_numbers\": [2, 3, 35, 34], \"nucleus\": \"HMBC\", \"shift\": \"2.707, 162.12\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-3/5\", \"atom_numbers\": [2, 4, 35, 33], \"nucleus\": \"HMBC\", \"shift\": \"2.705, 118.71\"},\n    {\"atoms\": \"pyridine H-3/5 -> ethyl CH2 (ArCH2 31.18 not resolved from it)\", \"atom_numbers\": [4, 2, 33, 35], \"nucleus\": \"HMBC\", \"shift\": \"7.105, 30.99\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-5/3\", \"atom_numbers\": [4, 33, 33, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.104, 118.68\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-4\", \"atom_numbers\": [4, 5, 33, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.105, 155.03\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-2/6\", \"atom_numbers\": [4, 3, 33, 34], \"nucleus\": \"HMBC\", \"shift\": \"7.104, 162.02\"},\n    {\"atoms\": \"ArCH2 -> neighbouring CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"2.651, 34.87\"},\n    {\"atoms\": \"ArCH2 -> pyranone C-6\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.651, 85.80\"},\n    {\"atoms\": \"ArCH2 -> pyridine C-3/5\", \"atom_numbers\": [6, 4, 6, 33], \"nucleus\": \"HMBC\", \"shift\": \"2.651, 118.69\"},\n    {\"atoms\": \"ArCH2 -> pyridine C-4\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.651, 155.01\"},\n    {\"atoms\": \"C7-H2 -> ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.006, 31.21\"},\n    {\"atoms\": \"C7-H2 -> pyranone C-6\", \"atom_numbers\": [7, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.006, 85.75\"},\n    {\"atoms\": \"C7-H2 -> pyridine C-4\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.006, 155.15\"},\n    {\"atoms\": \"C7-H2 -> cyclopentyl CH\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"2.004, 44.97\"},\n    {\"atoms\": \"C7-H2 -> pyranone C-5\", \"atom_numbers\": [7, 14], \"nucleus\": \"HMBC\", \"shift\": \"2.007, 36.75\"},\n    {\"atoms\": \"cyclopentyl CH -> cyclopentyl CH2 (alpha and beta carbons unresolved in F1)\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"HMBC\", \"shift\": \"2.146, 25.93\"},\n    {\"atoms\": \"cyclopentyl CH -> pyranone C-6\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.145, 85.59\"},\n    {\"atoms\": \"cyclopentyl CH -> pyranone C-5\", \"atom_numbers\": [9, 14], \"nucleus\": \"HMBC\", \"shift\": \"2.145, 37.06\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> beta-CH2\", \"atom_numbers\": [10, 11, 13, 12], \"nucleus\": \"HMBC\", \"shift\": \"1.544, 25.83\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.543, 44.99\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> pyranone C-6\", \"atom_numbers\": [10, 8, 13, 8], \"nucleus\": \"HMBC\", \"shift\": \"1.542, 85.56\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 -> alpha-CH2\", \"atom_numbers\": [11, 10, 12, 13], \"nucleus\": \"HMBC\", \"shift\": \"1.504, 25.97\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 -> CH\", \"atom_numbers\": [11, 9, 12, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.503, 44.92\"},\n    {\"atoms\": \"pyranone C5-H2 -> linker CH2 (C-7)\", \"atom_numbers\": [14, 7], \"nucleus\": \"HMBC\", \"shift\": \"2.807, 34.91\"},\n    {\"atoms\": \"pyranone C5-H2 -> cyclopentyl CH\", \"atom_numbers\": [14, 9], \"nucleus\": \"HMBC\", \"shift\": \"2.806, 44.99\"},\n    {\"atoms\": \"pyranone C5-H2 -> C-6\", \"atom_numbers\": [14, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.806, 85.79\"},\n    {\"atoms\": \"pyranone C5-H2 -> C-3\", \"atom_numbers\": [14, 17], \"nucleus\": \"HMBC\", \"shift\": \"2.807, 101.22\"},\n    {\"atoms\": \"pyranone C5-H2 -> C-4\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"2.808, 167.01\"},\n    {\"atoms\": \"CH2-triazolopyrimidine -> pyranone C-3\", \"atom_numbers\": [18, 17], \"nucleus\": \"HMBC\", \"shift\": \"3.661, 101.31\"},\n    {\"atoms\": \"CH2-triazolopyrimidine -> triazolopyrimidine C-2 (one unresolved envelope 165.9-167.0 that also holds C-4 and the lactone C=O)\", \"atom_numbers\": [18, 19], \"nucleus\": \"HMBC\", \"shift\": \"3.662, 166.45\"},\n    {\"atoms\": \"5-CH3 -> C-6\", \"atom_numbers\": [24, 25], \"nucleus\": \"HMBC\", \"shift\": \"2.482, 110.02\"},\n    {\"atoms\": \"5-CH3 -> C-5 (pulled downfield by the coincident ring-opened enone 5-CH3 peak)\", \"atom_numbers\": [24, 23], \"nucleus\": \"HMBC\", \"shift\": \"2.483, 161.10\"},\n    {\"atoms\": \"7-CH3 -> C-6\", \"atom_numbers\": [27, 25], \"nucleus\": \"HMBC\", \"shift\": \"2.615, 110.01\"},\n    {\"atoms\": \"7-CH3 -> C-7\", \"atom_numbers\": [27, 26], \"nucleus\": \"HMBC\", \"shift\": \"2.615, 147.15\"},\n    {\"atoms\": \"H-6 -> 5-CH3\", \"atom_numbers\": [25, 24], \"nucleus\": \"HMBC\", \"shift\": \"6.823, 23.24\"},\n    {\"atoms\": \"H-6 -> C-5\", \"atom_numbers\": [25, 23], \"nucleus\": \"HMBC\", \"shift\": \"6.821, 160.54\"},\n    {\"atoms\": \"ethyl CH3 / CH2\", \"atom_numbers\": [1, 2, 36, 35], \"nucleus\": \"COSY\", \"shift\": \"1.301, 2.709\"},\n    {\"atoms\": \"ethyl CH2 / CH3\", \"atom_numbers\": [2, 1, 35, 36], \"nucleus\": \"COSY\", \"shift\": \"2.706, 1.301\"},\n    {\"atoms\": \"C7-H2 / ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"2.006, 2.652\"},\n    {\"atoms\": \"ArCH2 / C7-H2\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"2.651, 2.005\"},\n    {\"atoms\": \"cyclopentyl CH / alpha-CH2\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"COSY\", \"shift\": \"2.146, 1.543\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 / CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"COSY\", \"shift\": \"1.543, 2.148\"}\n   ]\n  },\n  {\n   \"name\": \"Starting material: 6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-4-hydroxy-5,6-dihydro-2H-pyran-2-one (enol form)\",\n   \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1\",\n   \"role\": \"starting material (unreacted)\",\n   \"amount\": 0.157,\n   \"amount_basis\": \"5.530 (H-3, 1H) area 0.1545; 7.202 (2H) 0.307/2; 2.126 (2H) 0.294/2; ethyl CH3 triplet 1.296 0.95/6; divided by 0.983\",\n   \"confidence\": \"certain\",\n   \"reason\": \"Scheme compound. Enol CH 5.530/91.9 (only pyranone H-3 in the mixture), own pyridine singlet 7.202/119.7, linker triplet 2.126/34.4 with COSY to 2.76 and HMBC to C-6 near 85.\",\n   \"forms_by\": \"unreacted\",\n   \"assignments\": [\n    {\"atoms\": \"pyridine CH2CH3 (t, J 7.0 Hz, 6H)\", \"atom_numbers\": [1, 24], \"nucleus\": \"1H\", \"shift\": \"1.296\"},\n    {\"atoms\": \"pyridine H-3/H-5 (s, 2H)\", \"atom_numbers\": [4, 21], \"nucleus\": \"1H\", \"shift\": \"7.202\"},\n    {\"atoms\": \"ArCH2 (m, 2H; hidden under the 2.7-2.8 envelope, located through COSY)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"2.76\"},\n    {\"atoms\": \"CH2 next to C-6 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"2.126\"},\n    {\"atoms\": \"cyclopentyl CH (m, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"2.250\"},\n    {\"atoms\": \"cyclopentyl CH2 (8H, under the product cyclopentyl envelope; located through COSY from 2.25)\", \"atom_numbers\": [10, 11, 12, 13], \"nucleus\": \"1H\", \"shift\": \"1.53\"},\n    {\"atoms\": \"pyranone C5-H2 (2H, lines at 2.496/2.508 beside the 2.516 triplet of the ring-opened acid; tentative)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"2.50\"},\n    {\"atoms\": \"pyranone H-3 (enol CH, s, 1H)\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"5.530\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [1, 24], \"nucleus\": \"13C\", \"shift\": \"13.39\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [2, 23], \"nucleus\": \"13C\", \"shift\": \"31.08\"},\n    {\"atoms\": \"pyridine C-3/C-5\", \"atom_numbers\": [4, 21], \"nucleus\": \"13C\", \"shift\": \"119.76\"},\n    {\"atoms\": \"CH2 next to C-6\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"34.35\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"43.04\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 (alpha/beta order tentative)\", \"atom_numbers\": [10, 13], \"nucleus\": \"13C\", \"shift\": \"26.14\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 (alpha/beta order tentative)\", \"atom_numbers\": [11, 12], \"nucleus\": \"13C\", \"shift\": \"25.97\"},\n    {\"atoms\": \"pyranone C-5 (CH2; weak, tentative)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"39.22\"},\n    {\"atoms\": \"pyranone C-3 (enol CH)\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"91.89\"},\n    {\"atoms\": \"pyridine CH\", \"atom_numbers\": [4, 4, 21, 21], \"nucleus\": \"HSQC\", \"shift\": \"7.202, 119.67\"},\n    {\"atoms\": \"pyranone CH-3\", \"atom_numbers\": [17, 17], \"nucleus\": \"HSQC\", \"shift\": \"5.529, 91.87\"},\n    {\"atoms\": \"CH2 next to C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"2.126, 34.40\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"2.249, 42.97\"},\n    {\"atoms\": \"pyridine H-3/5 -> ethyl CH2\", \"atom_numbers\": [4, 2, 21, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.205, 31.10\"},\n    {\"atoms\": \"ArCH2 -> pyranone C-6 (weak)\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.761, 84.79\"},\n    {\"atoms\": \"C7-H2 -> pyranone C-6 (weak)\", \"atom_numbers\": [7, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.129, 85.01\"},\n    {\"atoms\": \"C7-H2 / ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"2.126, 2.760\"},\n    {\"atoms\": \"ArCH2 / C7-H2\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"2.760, 2.119\"},\n    {\"atoms\": \"cyclopentyl CH / alpha-CH2\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"COSY\", \"shift\": \"2.249, 1.532\"}\n   ]\n  },\n  {\n   \"name\": \"Ring-opened decarboxylated enone: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-1-(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)hept-4-en-3-one (C=C geometry not proven)\",\n   \"smiles\": \"CCc1cc(CCC(C2CCCC2)=CC(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1\",\n   \"role\": \"byproduct (degradation of product)\",\n   \"amount\": 0.375,\n   \"amount_basis\": \"5.785 (=CH, 1H) area 0.369; 6.795 (1H) 0.369; 7.007 (2H) 0.738/2; 3.644 quintet (1H) 0.377; 2.569 (3H) 1.158/3; divided by 0.983\",\n   \"confidence\": \"probable\",\n   \"reason\": \"Not in the scheme. One set of signals at equal integral: =CH 5.785/125.2 with HMBC to a ketone at 197.7 and to C= 160.3; CH2CH2 pair 3.010/21.3 and 2.818/38.3 (COSY) both with HMBC to 197.7; cyclopentyl CH 3.644/46.8 on the C= (HMBC 1.850 to 160.4); ArCH2 2.886 with HMBC to pyridine C-3/5, C-4 and to 160.4; no C-6 (85) and no ring CH2 singlet. Cyclopentyl CH at 3.64 suggests it is cis to the C=O, but there is no NOE data.\",\n   \"forms_by\": \"lactone opening of the product by beta-elimination (C6-O), then decarboxylation of the resulting beta-keto acid\",\n   \"assignments\": [\n    {\"atoms\": \"pyridine CH2CH3 (t, J 7.0 Hz, 6H)\", \"atom_numbers\": [1, 33], \"nucleus\": \"1H\", \"shift\": \"1.343\"},\n    {\"atoms\": \"pyridine CH2CH3 (q, J 7.0 Hz, 4H)\", \"atom_numbers\": [2, 32], \"nucleus\": \"1H\", \"shift\": \"2.777\"},\n    {\"atoms\": \"pyridine H-3/H-5 (s, 2H)\", \"atom_numbers\": [4, 30], \"nucleus\": \"1H\", \"shift\": \"7.007\"},\n    {\"atoms\": \"ArCH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"2.886\"},\n    {\"atoms\": \"allylic CH2 (m, 2H; under the product ethyl quartet, located through HSQC)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"2.71\"},\n    {\"atoms\": \"cyclopentyl CH (quintet, J 6.9 Hz, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"3.644\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 (m, 4H)\", \"atom_numbers\": [10, 13], \"nucleus\": \"1H\", \"shift\": \"1.850\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 (m, 4H)\", \"atom_numbers\": [11, 12], \"nucleus\": \"1H\", \"shift\": \"1.73\"},\n    {\"atoms\": \"enone =CH (s, 1H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"5.785\"},\n    {\"atoms\": \"C(=O)CH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"2.818\"},\n    {\"atoms\": \"CH2-triazolopyrimidine (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"3.010\"},\n    {\"atoms\": \"triazolopyrimidine 5-CH3 (s, 3H; coincident with the product 5-CH3, seen as 1.12 excess area)\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"2.482\"},\n    {\"atoms\": \"triazolopyrimidine H-6 (s, 1H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"6.795\"},\n    {\"atoms\": \"triazolopyrimidine 7-CH3 (s, 3H)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"2.569\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [1, 33], \"nucleus\": \"13C\", \"shift\": \"13.98\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [2, 32], \"nucleus\": \"13C\", \"shift\": \"31.73\"},\n    {\"atoms\": \"pyridine C-2/C-6\", \"atom_numbers\": [3, 31], \"nucleus\": \"13C\", \"shift\": \"161.55\"},\n    {\"atoms\": \"pyridine C-3/C-5\", \"atom_numbers\": [4, 30], \"nucleus\": \"13C\", \"shift\": \"119.17\"},\n    {\"atoms\": \"pyridine C-4 (weak line, confirmed by HMBC)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"151.13\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"36.97\"},\n    {\"atoms\": \"allylic CH2 (shoulder on the product 36.57 line)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"36.48\"},\n    {\"atoms\": \"C= bearing cyclopentyl (weak line, confirmed by HMBC)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"160.37\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"46.81\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 13], \"nucleus\": \"13C\", \"shift\": \"32.01\"},\n    {\"atoms\": \"cyclopentyl beta-CH2\", \"atom_numbers\": [11, 12], \"nucleus\": \"13C\", \"shift\": \"26.71\"},\n    {\"atoms\": \"enone =CH\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"125.24\"},\n    {\"atoms\": \"ketone C=O (weak line, confirmed by HMBC at 197.7)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"198.08\"},\n    {\"atoms\": \"C(=O)CH2\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"38.43\"},\n    {\"atoms\": \"CH2-triazolopyrimidine\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"21.32\"},\n    {\"atoms\": \"5-CH3\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"23.58\"},\n    {\"atoms\": \"triazolopyrimidine C-6\", \"atom_numbers\": [25], \"nucleus\": \"13C\", \"shift\": \"109.92\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"18.18\"},\n    {\"atoms\": \"ethyl CH3\", \"atom_numbers\": [1, 1, 33, 33], \"nucleus\": \"HSQC\", \"shift\": \"1.341, 13.93\"},\n    {\"atoms\": \"ethyl CH2\", \"atom_numbers\": [2, 2, 32, 32], \"nucleus\": \"HSQC\", \"shift\": \"2.778, 31.65\"},\n    {\"atoms\": \"pyridine CH\", \"atom_numbers\": [4, 4, 30, 30], \"nucleus\": \"HSQC\", \"shift\": \"7.007, 119.15\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"2.885, 37.00\"},\n    {\"atoms\": \"allylic CH2\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"2.709, 36.52\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"3.643, 46.83\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 10, 13, 13], \"nucleus\": \"HSQC\", \"shift\": \"1.850, 32.02\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 (the acid's beta-CH2 overlaps)\", \"atom_numbers\": [11, 11, 12, 12], \"nucleus\": \"HSQC\", \"shift\": \"1.729, 26.62\"},\n    {\"atoms\": \"enone =CH\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"5.786, 125.26\"},\n    {\"atoms\": \"C(=O)CH2\", \"atom_numbers\": [17, 17], \"nucleus\": \"HSQC\", \"shift\": \"2.818, 38.27\"},\n    {\"atoms\": \"CH2-triazolopyrimidine\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"3.010, 21.34\"},\n    {\"atoms\": \"triazolopyrimidine CH-6 (shoulder on the product cross-peak)\", \"atom_numbers\": [25, 25], \"nucleus\": \"HSQC\", \"shift\": \"6.798, 109.9\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"2.569, 18.13\"},\n    {\"atoms\": \"ethyl CH3 -> ethyl CH2\", \"atom_numbers\": [1, 2, 33, 32], \"nucleus\": \"HMBC\", \"shift\": \"1.344, 31.61\"},\n    {\"atoms\": \"ethyl CH3 -> pyridine C-2/6\", \"atom_numbers\": [1, 3, 33, 31], \"nucleus\": \"HMBC\", \"shift\": \"1.342, 161.52\"},\n    {\"atoms\": \"ethyl CH2 -> ethyl CH3\", \"atom_numbers\": [2, 1, 32, 33], \"nucleus\": \"HMBC\", \"shift\": \"2.781, 14.02\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-2/6\", \"atom_numbers\": [2, 3, 32, 31], \"nucleus\": \"HMBC\", \"shift\": \"2.778, 161.53\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-3/5\", \"atom_numbers\": [2, 4, 32, 30], \"nucleus\": \"HMBC\", \"shift\": \"2.784, 119.02\"},\n    {\"atoms\": \"pyridine H-3/5 -> ArCH2\", \"atom_numbers\": [4, 6, 30, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.007, 36.94\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-4\", \"atom_numbers\": [4, 5, 30, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.007, 151.06\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-5/3 (weak)\", \"atom_numbers\": [4, 30, 30, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.006, 119.34\"},\n    {\"atoms\": \"ArCH2 -> allylic CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"2.885, 36.56\"},\n    {\"atoms\": \"ArCH2 -> pyridine C-3/5\", \"atom_numbers\": [6, 4, 6, 30], \"nucleus\": \"HMBC\", \"shift\": \"2.886, 119.19\"},\n    {\"atoms\": \"ArCH2 -> pyridine C-4\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.885, 151.12\"},\n    {\"atoms\": \"ArCH2 -> C= (C-8)\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.885, 160.39\"},\n    {\"atoms\": \"allylic CH2 -> ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.710, 37.17\"},\n    {\"atoms\": \"allylic CH2 -> cyclopentyl CH\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"2.707, 46.78\"},\n    {\"atoms\": \"cyclopentyl CH -> alpha-CH2\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"HMBC\", \"shift\": \"3.642, 32.13\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> beta-CH2\", \"atom_numbers\": [10, 11, 13, 12], \"nucleus\": \"HMBC\", \"shift\": \"1.850, 26.70\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> other alpha-CH2\", \"atom_numbers\": [10, 13, 13, 10], \"nucleus\": \"HMBC\", \"shift\": \"1.850, 32.08\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.849, 46.84\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> C= (C-8)\", \"atom_numbers\": [10, 8, 13, 8], \"nucleus\": \"HMBC\", \"shift\": \"1.850, 160.38\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 -> alpha-CH2\", \"atom_numbers\": [11, 10, 12, 13], \"nucleus\": \"HMBC\", \"shift\": \"1.736, 32.00\"},\n    {\"atoms\": \"=CH -> C= (C-8) (weak)\", \"atom_numbers\": [14, 8], \"nucleus\": \"HMBC\", \"shift\": \"5.788, 160.27\"},\n    {\"atoms\": \"=CH -> ketone C=O\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"5.787, 197.70\"},\n    {\"atoms\": \"=CH -> C(=O)CH2 (weak)\", \"atom_numbers\": [14, 17], \"nucleus\": \"HMBC\", \"shift\": \"5.785, 38.85\"},\n    {\"atoms\": \"C(=O)CH2 -> CH2-triazolopyrimidine\", \"atom_numbers\": [17, 18], \"nucleus\": \"HMBC\", \"shift\": \"2.817, 21.29\"},\n    {\"atoms\": \"C(=O)CH2 -> ketone C=O\", \"atom_numbers\": [17, 15], \"nucleus\": \"HMBC\", \"shift\": \"2.817, 197.74\"},\n    {\"atoms\": \"CH2-triazolopyrimidine -> C(=O)CH2\", \"atom_numbers\": [18, 17], \"nucleus\": \"HMBC\", \"shift\": \"3.010, 38.31\"},\n    {\"atoms\": \"CH2-triazolopyrimidine -> ketone C=O\", \"atom_numbers\": [18, 15], \"nucleus\": \"HMBC\", \"shift\": \"3.009, 197.79\"},\n    {\"atoms\": \"7-CH3 -> C-6\", \"atom_numbers\": [27, 25], \"nucleus\": \"HMBC\", \"shift\": \"2.567, 109.98\"},\n    {\"atoms\": \"7-CH3 -> C-7\", \"atom_numbers\": [27, 26], \"nucleus\": \"HMBC\", \"shift\": \"2.571, 148.41\"},\n    {\"atoms\": \"H-6 -> 7-CH3 (weak)\", \"atom_numbers\": [25, 27], \"nucleus\": \"HMBC\", \"shift\": \"6.794, 17.97\"},\n    {\"atoms\": \"H-6 -> C-7 (weak)\", \"atom_numbers\": [25, 26], \"nucleus\": \"HMBC\", \"shift\": \"6.795, 148.58\"},\n    {\"atoms\": \"ethyl CH3 / CH2\", \"atom_numbers\": [1, 2, 33, 32], \"nucleus\": \"COSY\", \"shift\": \"1.344, 2.768\"},\n    {\"atoms\": \"ethyl CH2 / CH3\", \"atom_numbers\": [2, 1, 32, 33], \"nucleus\": \"COSY\", \"shift\": \"2.780, 1.343\"},\n    {\"atoms\": \"cyclopentyl CH / alpha-CH2\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"COSY\", \"shift\": \"3.644, 1.849\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 / CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"COSY\", \"shift\": \"1.849, 3.643\"},\n    {\"atoms\": \"CH2-triazolopyrimidine / C(=O)CH2\", \"atom_numbers\": [18, 17], \"nucleus\": \"COSY\", \"shift\": \"3.010, 2.793\"},\n    {\"atoms\": \"C(=O)CH2 / CH2-triazolopyrimidine\", \"atom_numbers\": [17, 18], \"nucleus\": \"COSY\", \"shift\": \"2.814, 3.010\"}\n   ]\n  },\n  {\n   \"name\": \"Ring-opened dienol acid: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-2-[(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-3-hydroxyhepta-2,4-dienoic acid (enol form of the beta-keto acid; geometry not determined)\",\n   \"smiles\": \"CCc1cc(CCC(C2CCCC2)=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1\",\n   \"role\": \"byproduct (degradation of product, precursor of the enone)\",\n   \"amount\": 0.25,\n   \"amount_basis\": \"6.027 (=CH, 1H) area 0.2455; 6.827 (1H) 0.243; 7.123 (2H) 0.488/2; 3.647 (2H) 0.50/2; 2.451 and 2.461 (3H each) 0.740/3 and 0.738/3; divided by 0.983\",\n   \"confidence\": \"probable\",\n   \"reason\": \"Not in the scheme. Signals at equal integral: =CH 6.027/119.5 with HMBC to cyclopentyl CH (48.3) and C= 155.3; triazolopyrimidine-CH2 still a singlet (3.647/25.4, weak HMBC to 173.1); broad acid/enol OH at 12.47 (1H); allylic CH2 triplet 2.516/38.9; no C-6 near 85. The two central carbons C(OH)=C are not observed, so the acid/enol core is inferred, not seen.\",\n   \"forms_by\": \"lactone opening of the product by beta-elimination (C6-O) without decarboxylation\",\n   \"assignments\": [\n    {\"atoms\": \"pyridine CH2CH3 (t, J 7.0 Hz, 6H)\", \"atom_numbers\": [1, 36], \"nucleus\": \"1H\", \"shift\": \"1.316\"},\n    {\"atoms\": \"pyridine CH2CH3 (q, 4H; overlapped, lines 2.721-2.763)\", \"atom_numbers\": [2, 35], \"nucleus\": \"1H\", \"shift\": \"2.742\"},\n    {\"atoms\": \"pyridine H-3/H-5 (s, 2H)\", \"atom_numbers\": [4, 33], \"nucleus\": \"1H\", \"shift\": \"7.123\"},\n    {\"atoms\": \"ArCH2 (m, 2H; overlapped, located through HSQC/COSY)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"2.74\"},\n    {\"atoms\": \"allylic CH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"2.516\"},\n    {\"atoms\": \"cyclopentyl CH (m, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"2.926\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 (m, 4H)\", \"atom_numbers\": [10, 13], \"nucleus\": \"1H\", \"shift\": \"1.653\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 (m, 4H; under the enone 1.73 multiplet, located through HMBC to 48.2)\", \"atom_numbers\": [11, 12], \"nucleus\": \"1H\", \"shift\": \"1.72\"},\n    {\"atoms\": \"=CH (s, 1H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"6.027\"},\n    {\"atoms\": \"=C-CH2-triazolopyrimidine (s, 2H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"3.647\"},\n    {\"atoms\": \"triazolopyrimidine 5-CH3 (s, 3H)\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"2.451\"},\n    {\"atoms\": \"triazolopyrimidine H-6 (s, 1H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"6.827\"},\n    {\"atoms\": \"triazolopyrimidine 7-CH3 (s, 3H)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"2.461\"},\n    {\"atoms\": \"CO2H (broad, ~77 Hz, ~1H; could equally be the chelated enol OH)\", \"atom_numbers\": [32], \"nucleus\": \"1H\", \"shift\": \"12.47\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [1, 36], \"nucleus\": \"13C\", \"shift\": \"13.79\"},\n    {\"atoms\": \"pyridine CH2CH3\", \"atom_numbers\": [2, 35], \"nucleus\": \"13C\", \"shift\": \"30.73\"},\n    {\"atoms\": \"pyridine C-3/C-5 (coincident with the product line; HSQC shoulder at 7.12)\", \"atom_numbers\": [4, 33], \"nucleus\": \"13C\", \"shift\": \"118.71\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"35.37\"},\n    {\"atoms\": \"allylic CH2\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"38.93\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"48.08\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 13], \"nucleus\": \"13C\", \"shift\": \"32.05\"},\n    {\"atoms\": \"cyclopentyl beta-CH2\", \"atom_numbers\": [11, 12], \"nucleus\": \"13C\", \"shift\": \"26.32\"},\n    {\"atoms\": \"=CH (weak line)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"119.55\"},\n    {\"atoms\": \"=C-CH2-triazolopyrimidine\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"25.36\"},\n    {\"atoms\": \"5-CH3\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"23.00\"},\n    {\"atoms\": \"triazolopyrimidine C-6 (tentative)\", \"atom_numbers\": [25], \"nucleus\": \"13C\", \"shift\": \"109.28\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"17.37\"},\n    {\"atoms\": \"ArCH2\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"2.742, 35.48\"},\n    {\"atoms\": \"allylic CH2\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"2.517, 38.94\"},\n    {\"atoms\": \"cyclopentyl CH\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"2.926, 48.12\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2\", \"atom_numbers\": [10, 10, 13, 13], \"nucleus\": \"HSQC\", \"shift\": \"1.655, 32.05\"},\n    {\"atoms\": \"=CH\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"6.025, 119.53\"},\n    {\"atoms\": \"=C-CH2-triazolopyrimidine\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"3.647, 25.36\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"2.461, 17.40\"},\n    {\"atoms\": \"5-CH3 (shoulder beside the product 2.482/23.3 peak)\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"2.453, 23.1\"},\n    {\"atoms\": \"ethyl CH3 -> pyridine C-2/6\", \"atom_numbers\": [1, 3, 36, 34], \"nucleus\": \"HMBC\", \"shift\": \"1.319, 162.39\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-2/6\", \"atom_numbers\": [2, 3, 35, 34], \"nucleus\": \"HMBC\", \"shift\": \"2.742, 162.39\"},\n    {\"atoms\": \"ethyl CH2 -> pyridine C-3/5\", \"atom_numbers\": [2, 4, 35, 33], \"nucleus\": \"HMBC\", \"shift\": \"2.746, 118.64\"},\n    {\"atoms\": \"pyridine H-3/5 -> ArCH2 (weak)\", \"atom_numbers\": [4, 6, 33, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.122, 35.83\"},\n    {\"atoms\": \"pyridine H-3/5 -> C-2/6\", \"atom_numbers\": [4, 3, 33, 34], \"nucleus\": \"HMBC\", \"shift\": \"7.120, 162.45\"},\n    {\"atoms\": \"allylic CH2 -> ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.518, 35.37\"},\n    {\"atoms\": \"cyclopentyl CH -> alpha-CH2 (weak)\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"HMBC\", \"shift\": \"2.925, 31.97\"},\n    {\"atoms\": \"cyclopentyl CH -> beta-CH2\", \"atom_numbers\": [9, 11, 9, 12], \"nucleus\": \"HMBC\", \"shift\": \"2.922, 26.41\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> beta-CH2\", \"atom_numbers\": [10, 11, 13, 12], \"nucleus\": \"HMBC\", \"shift\": \"1.656, 26.28\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.654, 48.21\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 -> C= (C-8)\", \"atom_numbers\": [10, 8, 13, 8], \"nucleus\": \"HMBC\", \"shift\": \"1.656, 155.32\"},\n    {\"atoms\": \"cyclopentyl beta-CH2 -> CH\", \"atom_numbers\": [11, 9, 12, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.718, 48.23\"},\n    {\"atoms\": \"=CH -> cyclopentyl CH (weak)\", \"atom_numbers\": [14, 9], \"nucleus\": \"HMBC\", \"shift\": \"6.026, 48.35\"},\n    {\"atoms\": \"=CH -> C= (C-8)\", \"atom_numbers\": [14, 8], \"nucleus\": \"HMBC\", \"shift\": \"6.026, 155.27\"},\n    {\"atoms\": \"=C-CH2 -> CO2H (or the enol C-OH, C-15; weak)\", \"atom_numbers\": [18, 30], \"nucleus\": \"HMBC\", \"shift\": \"3.646, 173.05\"},\n    {\"atoms\": \"5-CH3 -> C-5\", \"atom_numbers\": [24, 23], \"nucleus\": \"HMBC\", \"shift\": \"2.450, 160.79\"},\n    {\"atoms\": \"7-CH3 -> C-7\", \"atom_numbers\": [27, 26], \"nucleus\": \"HMBC\", \"shift\": \"2.461, 147.07\"},\n    {\"atoms\": \"cyclopentyl CH / alpha-CH2\", \"atom_numbers\": [9, 10, 9, 13], \"nucleus\": \"COSY\", \"shift\": \"2.926, 1.654\"},\n    {\"atoms\": \"cyclopentyl alpha-CH2 / CH\", \"atom_numbers\": [10, 9, 13, 9], \"nucleus\": \"COSY\", \"shift\": \"1.655, 2.925\"},\n    {\"atoms\": \"allylic CH2 / ArCH2\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"2.520, 2.758\"},\n    {\"atoms\": \"ArCH2 / allylic CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"2.736, 2.517\"}\n   ]\n  },\n  {\n   \"name\": \"Styryl condensation product: diethyl 2-[(E)-2-(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)ethenyl]-6-methylpyridine-3,5-dicarboxylate\",\n   \"smiles\": \"CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C\",\n   \"role\": \"byproduct (aldehyde + Hantzsch pyridine)\",\n   \"amount\": 0.141,\n   \"amount_basis\": \"8.674 (1H) area 0.139; vinyl AB 8.134/8.084 (2H) 0.280/2; OCH2 quartets 4.410 + 4.371 (4H) 0.542/4; 7.030 (1H) 0.140; 2.595 (3H) 0.4175/3; divided by 0.983\",\n   \"confidence\": \"probable\",\n   \"reason\": \"Not in the scheme. Hantzsch-pyridine H-4 singlet 8.674/139.6 but two different OEt groups (2H + 2H quartets) so the pyridine is unsymmetrical; trans CH=CH AB system (J 16.0 Hz, 8.134/127.0 and 8.084/132.8); triazolopyrimidine H-6 7.030/110.8 and three CH3 singlets (23.3, 18.1, 26.3 by HSQC), all at 0.14 equiv. No HMBC support at this level.\",\n   \"forms_by\": \"acid-catalysed condensation of the aldehyde with a 2-methyl group of the Hantzsch pyridine (oxidised Hantzsch ester)\",\n   \"assignments\": [\n    {\"atoms\": \"pyridine H-4 (s, 1H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.674\"},\n    {\"atoms\": \"vinyl CH (d, J 16.0 Hz, 1H; AB with 8.084, the two vinyl positions are interchangeable)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"8.134\"},\n    {\"atoms\": \"vinyl CH (d, J 16.0 Hz, 1H; AB with 8.134, interchangeable)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"8.084\"},\n    {\"atoms\": \"triazolopyrimidine H-6 (s, 1H)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"7.030\"},\n    {\"atoms\": \"OCH2 (q, J 7.0 Hz, 2H; the two ethyl esters are interchangeable)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"4.410\"},\n    {\"atoms\": \"OCH2 (q, J 7.0 Hz, 2H; interchangeable)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"4.371\"},\n    {\"atoms\": \"OCH2CH3 (t, J 7.0 Hz, 3H; partner of 4.410)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.378\"},\n    {\"atoms\": \"OCH2CH3 (t, J 7.0 Hz, 3H; partner of 4.371)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"1.402\"},\n    {\"atoms\": \"triazolopyrimidine 5-CH3 (s, 3H)\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"2.595\"},\n    {\"atoms\": \"triazolopyrimidine 7-CH3 (s, 3H; under the product 2.651 triplet, located through HSQC and 0.45 excess area)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"2.650\"},\n    {\"atoms\": \"pyridine 2-CH3 (s, 3H; under the 2.80 envelope, located through HSQC)\", \"atom_numbers\": [30], \"nucleus\": \"1H\", \"shift\": \"2.802\"},\n    {\"atoms\": \"pyridine C-4 (weak line)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"139.66\"},\n    {\"atoms\": \"vinyl CH (weak line; interchangeable)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"132.83\"},\n    {\"atoms\": \"triazolopyrimidine C-6 (weak line)\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"110.95\"},\n    {\"atoms\": \"OCH2 (weak line)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"61.96\"},\n    {\"atoms\": \"pyridine CH-4\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.673, 139.58\"},\n    {\"atoms\": \"vinyl CH (interchangeable)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"8.135, 126.96\"},\n    {\"atoms\": \"vinyl CH (interchangeable)\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"8.083, 132.79\"},\n    {\"atoms\": \"triazolopyrimidine CH-6\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"7.031, 110.83\"},\n    {\"atoms\": \"OCH2\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"4.410, 61.91\"},\n    {\"atoms\": \"OCH2\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"4.371, 61.12\"},\n    {\"atoms\": \"OCH2CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"1.377, 14.28\"},\n    {\"atoms\": \"OCH2CH3\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"1.399, 14.31\"},\n    {\"atoms\": \"5-CH3\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"2.595, 23.32\"},\n    {\"atoms\": \"7-CH3\", \"atom_numbers\": [25, 25], \"nucleus\": \"HSQC\", \"shift\": \"2.650, 18.14\"},\n    {\"atoms\": \"pyridine 2-CH3\", \"atom_numbers\": [30, 30], \"nucleus\": \"HSQC\", \"shift\": \"2.802, 26.32\"},\n    {\"atoms\": \"OCH2 / CH3\", \"atom_numbers\": [2, 1], \"nucleus\": \"COSY\", \"shift\": \"4.411, 1.378\"},\n    {\"atoms\": \"CH3 / OCH2\", \"atom_numbers\": [1, 2], \"nucleus\": \"COSY\", \"shift\": \"1.376, 4.418\"},\n    {\"atoms\": \"OCH2 / CH3\", \"atom_numbers\": [12, 13], \"nucleus\": \"COSY\", \"shift\": \"4.372, 1.405\"},\n    {\"atoms\": \"CH3 / OCH2\", \"atom_numbers\": [13, 12], \"nucleus\": \"COSY\", \"shift\": \"1.402, 4.368\"}\n   ]\n  }\n ],\n \"sets\": [\n  {\n   \"name\": \"C=C geometry of the ring-opened enone - one isomer is present; this is the same material as the enone compound entry, not additional\",\n   \"members\": [\n    {\"smiles\": \"CCc1cc(CC/C(C2CCCC2)=C/C(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1\"},\n    {\"smiles\": \"CCc1cc(CC/C(C2CCCC2)=C\\\\C(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1\"}\n   ],\n   \"confidence\": \"probable\",\n   \"amount\": 0.375\n  },\n  {\n   \"name\": \"C4=C5 geometry of the ring-opened dienol acid - one isomer is present; same material as the acid compound entry, not additional\",\n   \"members\": [\n    {\"smiles\": \"CCc1cc(CC/C(C2CCCC2)=C/C(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1\"},\n    {\"smiles\": \"CCc1cc(CC/C(C2CCCC2)=C\\\\C(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1\"}\n   ],\n   \"confidence\": \"probable\",\n   \"amount\": 0.25\n  }\n ],\n \"unknowns\": [\n  {\n   \"name\": \"Minor product-like species carrying a second triazolopyrimidine and a CH-CH2 unit\",\n   \"amount\": \"0.033\",\n   \"amount_basis\": \"5.017 (1H) area 0.031; 3.415 (2H) 0.0615/2; 3.507 (2H) 0.0625/2; 7.054 (2H) 0.066/2; 6.784 (1H) 0.033; divided by 0.983\",\n   \"tried\": \"Not MeOH (3.507 has a CH2-phase HSQC peak at 22.3, like the product C3-CH2); not the reduced alcohol or the Knoevenagel alkylidene (no CH2 or vinyl singlet); not the keto form of the ring-opened acid (CH would be near 4.2). Too weak for 13C, HSQC of the CH/CH2, or HMBC.\",\n   \"candidates\": [\n    {\"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(CC(O)c5nc6nc(C)cc(C)n6n5)n4n3)C(=O)O2)cc(CC)n1\", \"settles\": \"LC-MS (product + 176) and HMBC from the 3.415 CH2 into triazolopyrimidine C-6/C-7 on an enriched sample\"},\n    {\"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(CC(O)c5nc6nc(C)cc(C)n6n5)cc(C)n4n3)C(=O)O2)cc(CC)n1\", \"settles\": \"same experiments; HMBC from the 3.415 CH2 into C-5/C-6 instead\"}\n   ],\n   \"assignments\": [\n    {\"atoms\": \"CH (t, J 6.9 Hz, 1H), COSY to 3.415\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"5.017\"},\n    {\"atoms\": \"CH2 (d, J 6.9 Hz, 2H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"3.415\"},\n    {\"atoms\": \"CH2 singlet (2H), HSQC carbon 22.3\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"3.507\"},\n    {\"atoms\": \"diethylpyridine H-3/5 (s, 2H), HSQC carbon ~118.9\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"7.054\"},\n    {\"atoms\": \"triazolopyrimidine-type H-6 (s, 1H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"6.784\"},\n    {\"atoms\": \"second triazolopyrimidine-type H-6 (s, 1H), partly under 7.030\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"7.040\"},\n    {\"atoms\": \"CH2 singlet\", \"atom_numbers\": [], \"nucleus\": \"HSQC\", \"shift\": \"3.506, 22.29\"},\n    {\"atoms\": \"CH / CH2 (weak)\", \"atom_numbers\": [], \"nucleus\": \"COSY\", \"shift\": \"3.414, 5.025\"}\n   ]\n  }\n ],\n \"absent\": [\n  {\n   \"name\": \"5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidine-2-carbaldehyde (reagent)\",\n   \"smiles\": \"Cc1cc(C)n2nc(C=O)nc2n1\",\n   \"at_most\": 0.005,\n   \"amount_basis\": \"no CHO singlet between 9.0 and 11.5 ppm above 4x noise (a 1H singlet at 4x noise = 0.003)\"\n  },\n  {\n   \"name\": \"Hantzsch ester (reagent)\",\n   \"smiles\": \"CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1\",\n   \"at_most\": 0.005,\n   \"amount_basis\": \"no C4-H2 singlet at 3.2-3.35 and no OCH2 quartet at 4.0-4.3 above noise\"\n  },\n  {\n   \"name\": \"Hantzsch pyridine, diethyl 2,6-dimethylpyridine-3,5-dicarboxylate (expected co-product)\",\n   \"smiles\": \"CCOC(=O)c1cc(C(=O)OCC)c(C)nc1C\",\n   \"at_most\": 0.01,\n   \"amount_basis\": \"the only H-4 type singlet (8.674, 0.139) is matched 1:2:2:2 by the styryl compound's vinyl and two inequivalent OCH2 signals; no other singlet 8.2-9.5\"\n  },\n  {\n   \"name\": \"(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methanol (aldehyde reduction)\",\n   \"smiles\": \"Cc1cc(C)n2nc(CO)nc2n1\",\n   \"at_most\": 0.005,\n   \"amount_basis\": \"no CH2 singlet between 4.5 and 5.0 ppm above noise\"\n  },\n  {\n   \"name\": \"Knoevenagel alkylidene intermediate\",\n   \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(=Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1\",\n   \"at_most\": 0.005,\n   \"amount_basis\": \"no unassigned vinyl singlet between 7.3 and 8.6 ppm above noise\"\n  },\n  {\n   \"name\": \"THF\",\n   \"smiles\": \"C1CCOC1\",\n   \"at_most\": 0.01,\n   \"amount_basis\": \"no OCH2 multiplet at 3.70-3.80 (integral 0.011 for 4H is within noise)\"\n  },\n  {\n   \"name\": \"methanol\",\n   \"smiles\": \"CO\",\n   \"at_most\": 0.01,\n   \"amount_basis\": \"no CH3 singlet at 3.45-3.50; the 3.507 singlet is a CH2 (HSQC 22.3) of the minor unknown\"\n  },\n  {\n   \"name\": \"acetic acid\",\n   \"smiles\": \"CC(=O)O\",\n   \"at_most\": 0.01,\n   \"amount_basis\": \"no CH3 singlet near 2.10; residual area 2.06-2.105 is 0.034 (3H) and is multiplet tail\"\n  }\n ]\n}\n```",
+ "report": {
+  "unit": "product (filibuvir) = 1.0; all amounts are mol per mol of product from the quantitative 1H spectrum (zg30, D1 = 10 s)",
+  "mass_balance": "Product is the main species but only ~55% of the pyranone-derived material. Pyranone skeleton: product 1.00, ring-opened decarboxylated enone 0.375, ring-opened dienol acid 0.25, unreacted starting material 0.157, minor unknown 0.033 (sum 1.82; 91% of the starting pyranone is consumed, 34% of it sits in the two ring-opened species). Triazolopyrimidine units: product 1.00 + enone 0.375 + acid 0.25 + styryl condensation product with Hantzsch pyridine 0.141 + unknown ~0.07 (two units) = ~1.83; no free aldehyde. Hantzsch ester, symmetric Hantzsch pyridine, the reduced alcohol, THF, MeOH and AcOH are not detected. CHCl3 (7.260) and TMS (0.000) are the only other sharp signals. The enone, the acid and the styryl compound are not in the scheme; they are structure proposals from the NMR alone (no MS). Unexplained intensity: about 0.1 H-equivalent extra under each of the 3.010 and 2.886 triplets; a 13C line at 168.05 (as strong as a product quaternary carbon). Not assigned: product - lactone C=O is either 166.82 (used) or 168.05; enol OH placed on the broad 2.30 signal only by its integral; the H-18 HMBC to C-2(tzp)/C-4/C=O is one unresolved envelope; cyclopentyl CH2/CH2 COSY too close to the diagonal. Starting material - OH not located; ethyl CH2 quartet (about 2.70) and its HSQC/COSY peaks are under the product quartet; ArCH2 carbon and all quaternary carbons (C-2/6, C-4 of pyridine, C-6, C-4, C=O) are below the 13C noise or overlapped. Enone - triazolopyrimidine C-2, C-3a, C-5, C-7 give no 1D 13C line (C-7 seen only by HMBC at 148.4); 5-CH3 HSQC peak coincides with the product's; ArCH2/allylic CH2 COSY peak hidden in the t1 ridge of the product quartet. Acid - second OH not located; pyridine C-2/6 (HMBC 162.4), C-4, C-8 (HMBC 155.3), C-15, C-17, C-30 and triazolopyrimidine C-2, C-3a, C-5, C-7 give no 1D 13C line; ethyl CH3/CH2 and pyridine CH HSQC and COSY peaks are not resolved from the product's. Styryl compound (0.14 equiv) - all quaternary carbons, the second vinyl CH, second OCH2, the CH3 carbons are below the 13C noise (seen only in HSQC); no HMBC peaks above noise; vinyl AB COSY peak not resolved from the diagonal; the two vinyl CH and the two OEt groups cannot be told apart. No 19F, 31P or chromatographic data were supplied.",
+  "compounds": [
+   {
+    "name": "Product (filibuvir): 6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-3-[(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-4-hydroxy-5,6-dihydro-2H-pyran-2-one",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference. Fitted 1H areas per H: 7.105 (2H) 0.984, 6.821 (1H) 0.985, 2.615 (3H) 0.982, 2.006 (2H) 0.979; mean 0.983 = 1.00",
+    "confidence": "certain",
+    "reason": "Scheme product. C3-CH2 singlet 3.662/21.8 with HMBC to C-3 (101.3) and the 166-167 carbons; ring CH2 singlet 2.806/36.6 with HMBC to C-6 (85.8), C-3 and C-4 (167.0); triazolopyrimidine H-6 6.821/109.9 and both CH3 with HMBC to C-5/C-6/C-7; no pyranone H-3. Integrals fit 2:1:2:2:3:3.",
+    "forms_by": "Knoevenagel condensation of the starting pyranone with the aldehyde followed by Hantzsch-ester reduction of the alkylidene",
+    "assignments": [
+     {
+      "atoms": "pyridine CH2CH3 (t, J 7.0 Hz, 6H)",
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "nucleus": "1H",
+      "shift": "1.302"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (q, J 7.0 Hz, 4H)",
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "2.707"
+     },
+     {
+      "atoms": "pyridine H-3/H-5 (s, 2H)",
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.105"
+     },
+     {
+      "atoms": "ArCH2 of the CH2CH2 linker (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "2.651"
+     },
+     {
+      "atoms": "CH2 next to C-6 of the pyranone (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "2.006"
+     },
+     {
+      "atoms": "cyclopentyl CH (m, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "2.146"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 (m, 4H)",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "1.545"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 (m, 4H)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.505"
+     },
+     {
+      "atoms": "pyranone C5-H2 (s, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "2.806"
+     },
+     {
+      "atoms": "enol OH (broad, ~19 Hz wide, ~1H; exchange-averaged, tentative)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "2.30"
+     },
+     {
+      "atoms": "C3-CH2-triazolopyrimidine (s, 2H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.662"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (s, 3H; the ring-opened enone 5-CH3 lies under it)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "2.482"
+     },
+     {
+      "atoms": "triazolopyrimidine H-6 (s, 1H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "6.821"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (s, 3H)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "2.615"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "nucleus": "13C",
+      "shift": "13.66"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "30.79"
+     },
+     {
+      "atoms": "pyridine C-2/C-6",
+      "atom_numbers": [
+       3,
+       34
+      ],
+      "nucleus": "13C",
+      "shift": "162.01"
+     },
+     {
+      "atoms": "pyridine C-3/C-5",
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "118.71"
+     },
+     {
+      "atoms": "pyridine C-4",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "155.04"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "31.18"
+     },
+     {
+      "atoms": "CH2 next to pyranone C-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "34.89"
+     },
+     {
+      "atoms": "pyranone C-6 (quaternary C-O)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "85.78"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "45.01"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "26.08"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "25.71"
+     },
+     {
+      "atoms": "pyranone C-5 (CH2)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "36.57"
+     },
+     {
+      "atoms": "pyranone C-4 (enol C-OH)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "167.03"
+     },
+     {
+      "atoms": "pyranone C-3",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "101.24"
+     },
+     {
+      "atoms": "C3-CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "21.78"
+     },
+     {
+      "atoms": "triazolopyrimidine C-2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "165.93"
+     },
+     {
+      "atoms": "triazolopyrimidine C-3a",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "157.05"
+     },
+     {
+      "atoms": "triazolopyrimidine C-5",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "160.44"
+     },
+     {
+      "atoms": "5-CH3",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "23.23"
+     },
+     {
+      "atoms": "triazolopyrimidine C-6",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "110.05"
+     },
+     {
+      "atoms": "triazolopyrimidine C-7",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "147.16"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "17.66"
+     },
+     {
+      "atoms": "lactone C=O (C-2); tentative - could instead be the line at 168.05",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "13C",
+      "shift": "166.82"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "atom_numbers": [
+       1,
+       1,
+       36,
+       36
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.302, 13.66"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "atom_numbers": [
+       2,
+       2,
+       35,
+       35
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.708, 30.81"
+     },
+     {
+      "atoms": "pyridine CH",
+      "atom_numbers": [
+       4,
+       4,
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.106, 118.71"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.651, 31.16"
+     },
+     {
+      "atoms": "CH2 next to C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.006, 34.89"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.146, 45.01"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       10,
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.542, 26.06"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2",
+      "atom_numbers": [
+       11,
+       11,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.506, 25.75"
+     },
+     {
+      "atoms": "pyranone C5-H2",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.806, 36.56"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.661, 21.80"
+     },
+     {
+      "atoms": "5-CH3 (ring-opened enone 5-CH3 coincident)",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.482, 23.33"
+     },
+     {
+      "atoms": "triazolopyrimidine CH-6",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.821, 109.93"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.615, 17.67"
+     },
+     {
+      "atoms": "ethyl CH3 -> ethyl CH2",
+      "atom_numbers": [
+       1,
+       2,
+       36,
+       35
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.299, 30.91"
+     },
+     {
+      "atoms": "ethyl CH3 -> pyridine C-2/6",
+      "atom_numbers": [
+       1,
+       3,
+       36,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.304, 162.05"
+     },
+     {
+      "atoms": "ethyl CH2 -> ethyl CH3",
+      "atom_numbers": [
+       2,
+       1,
+       35,
+       36
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.707, 13.67"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-2/6",
+      "atom_numbers": [
+       2,
+       3,
+       35,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.707, 162.12"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-3/5",
+      "atom_numbers": [
+       2,
+       4,
+       35,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.705, 118.71"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> ethyl CH2 (ArCH2 31.18 not resolved from it)",
+      "atom_numbers": [
+       4,
+       2,
+       33,
+       35
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.105, 30.99"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-5/3",
+      "atom_numbers": [
+       4,
+       33,
+       33,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.104, 118.68"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-4",
+      "atom_numbers": [
+       4,
+       5,
+       33,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.105, 155.03"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-2/6",
+      "atom_numbers": [
+       4,
+       3,
+       33,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.104, 162.02"
+     },
+     {
+      "atoms": "ArCH2 -> neighbouring CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.651, 34.87"
+     },
+     {
+      "atoms": "ArCH2 -> pyranone C-6",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.651, 85.80"
+     },
+     {
+      "atoms": "ArCH2 -> pyridine C-3/5",
+      "atom_numbers": [
+       6,
+       4,
+       6,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.651, 118.69"
+     },
+     {
+      "atoms": "ArCH2 -> pyridine C-4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.651, 155.01"
+     },
+     {
+      "atoms": "C7-H2 -> ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.006, 31.21"
+     },
+     {
+      "atoms": "C7-H2 -> pyranone C-6",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.006, 85.75"
+     },
+     {
+      "atoms": "C7-H2 -> pyridine C-4",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.006, 155.15"
+     },
+     {
+      "atoms": "C7-H2 -> cyclopentyl CH",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.004, 44.97"
+     },
+     {
+      "atoms": "C7-H2 -> pyranone C-5",
+      "atom_numbers": [
+       7,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.007, 36.75"
+     },
+     {
+      "atoms": "cyclopentyl CH -> cyclopentyl CH2 (alpha and beta carbons unresolved in F1)",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.146, 25.93"
+     },
+     {
+      "atoms": "cyclopentyl CH -> pyranone C-6",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.145, 85.59"
+     },
+     {
+      "atoms": "cyclopentyl CH -> pyranone C-5",
+      "atom_numbers": [
+       9,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.145, 37.06"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> beta-CH2",
+      "atom_numbers": [
+       10,
+       11,
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.544, 25.83"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.543, 44.99"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> pyranone C-6",
+      "atom_numbers": [
+       10,
+       8,
+       13,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.542, 85.56"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 -> alpha-CH2",
+      "atom_numbers": [
+       11,
+       10,
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.504, 25.97"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 -> CH",
+      "atom_numbers": [
+       11,
+       9,
+       12,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.503, 44.92"
+     },
+     {
+      "atoms": "pyranone C5-H2 -> linker CH2 (C-7)",
+      "atom_numbers": [
+       14,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.807, 34.91"
+     },
+     {
+      "atoms": "pyranone C5-H2 -> cyclopentyl CH",
+      "atom_numbers": [
+       14,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.806, 44.99"
+     },
+     {
+      "atoms": "pyranone C5-H2 -> C-6",
+      "atom_numbers": [
+       14,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.806, 85.79"
+     },
+     {
+      "atoms": "pyranone C5-H2 -> C-3",
+      "atom_numbers": [
+       14,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.807, 101.22"
+     },
+     {
+      "atoms": "pyranone C5-H2 -> C-4",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.808, 167.01"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine -> pyranone C-3",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.661, 101.31"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine -> triazolopyrimidine C-2 (one unresolved envelope 165.9-167.0 that also holds C-4 and the lactone C=O)",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.662, 166.45"
+     },
+     {
+      "atoms": "5-CH3 -> C-6",
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.482, 110.02"
+     },
+     {
+      "atoms": "5-CH3 -> C-5 (pulled downfield by the coincident ring-opened enone 5-CH3 peak)",
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.483, 161.10"
+     },
+     {
+      "atoms": "7-CH3 -> C-6",
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.615, 110.01"
+     },
+     {
+      "atoms": "7-CH3 -> C-7",
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.615, 147.15"
+     },
+     {
+      "atoms": "H-6 -> 5-CH3",
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.823, 23.24"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       25,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.821, 160.54"
+     },
+     {
+      "atoms": "ethyl CH3 / CH2",
+      "atom_numbers": [
+       1,
+       2,
+       36,
+       35
+      ],
+      "nucleus": "COSY",
+      "shift": "1.301, 2.709"
+     },
+     {
+      "atoms": "ethyl CH2 / CH3",
+      "atom_numbers": [
+       2,
+       1,
+       35,
+       36
+      ],
+      "nucleus": "COSY",
+      "shift": "2.706, 1.301"
+     },
+     {
+      "atoms": "C7-H2 / ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.006, 2.652"
+     },
+     {
+      "atoms": "ArCH2 / C7-H2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "2.651, 2.005"
+     },
+     {
+      "atoms": "cyclopentyl CH / alpha-CH2",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "2.146, 1.543"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 / CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "1.543, 2.148"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: 6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-4-hydroxy-5,6-dihydro-2H-pyran-2-one (enol form)",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+    "role": "starting material (unreacted)",
+    "amount": 0.157,
+    "amount_basis": "5.530 (H-3, 1H) area 0.1545; 7.202 (2H) 0.307/2; 2.126 (2H) 0.294/2; ethyl CH3 triplet 1.296 0.95/6; divided by 0.983",
+    "confidence": "certain",
+    "reason": "Scheme compound. Enol CH 5.530/91.9 (only pyranone H-3 in the mixture), own pyridine singlet 7.202/119.7, linker triplet 2.126/34.4 with COSY to 2.76 and HMBC to C-6 near 85.",
+    "forms_by": "unreacted",
+    "assignments": [
+     {
+      "atoms": "pyridine CH2CH3 (t, J 7.0 Hz, 6H)",
+      "atom_numbers": [
+       1,
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "1.296"
+     },
+     {
+      "atoms": "pyridine H-3/H-5 (s, 2H)",
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.202"
+     },
+     {
+      "atoms": "ArCH2 (m, 2H; hidden under the 2.7-2.8 envelope, located through COSY)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "2.76"
+     },
+     {
+      "atoms": "CH2 next to C-6 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "2.126"
+     },
+     {
+      "atoms": "cyclopentyl CH (m, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "2.250"
+     },
+     {
+      "atoms": "cyclopentyl CH2 (8H, under the product cyclopentyl envelope; located through COSY from 2.25)",
+      "atom_numbers": [
+       10,
+       11,
+       12,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "1.53"
+     },
+     {
+      "atoms": "pyranone C5-H2 (2H, lines at 2.496/2.508 beside the 2.516 triplet of the ring-opened acid; tentative)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "2.50"
+     },
+     {
+      "atoms": "pyranone H-3 (enol CH, s, 1H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "5.530"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       1,
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "13.39"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       2,
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "31.08"
+     },
+     {
+      "atoms": "pyridine C-3/C-5",
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "119.76"
+     },
+     {
+      "atoms": "CH2 next to C-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "34.35"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "43.04"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 (alpha/beta order tentative)",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "26.14"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 (alpha/beta order tentative)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "25.97"
+     },
+     {
+      "atoms": "pyranone C-5 (CH2; weak, tentative)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "39.22"
+     },
+     {
+      "atoms": "pyranone C-3 (enol CH)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "91.89"
+     },
+     {
+      "atoms": "pyridine CH",
+      "atom_numbers": [
+       4,
+       4,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.202, 119.67"
+     },
+     {
+      "atoms": "pyranone CH-3",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.529, 91.87"
+     },
+     {
+      "atoms": "CH2 next to C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.126, 34.40"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.249, 42.97"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> ethyl CH2",
+      "atom_numbers": [
+       4,
+       2,
+       21,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.205, 31.10"
+     },
+     {
+      "atoms": "ArCH2 -> pyranone C-6 (weak)",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.761, 84.79"
+     },
+     {
+      "atoms": "C7-H2 -> pyranone C-6 (weak)",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.129, 85.01"
+     },
+     {
+      "atoms": "C7-H2 / ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.126, 2.760"
+     },
+     {
+      "atoms": "ArCH2 / C7-H2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "2.760, 2.119"
+     },
+     {
+      "atoms": "cyclopentyl CH / alpha-CH2",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "2.249, 1.532"
+     }
+    ]
+   },
+   {
+    "name": "Ring-opened decarboxylated enone: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-1-(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)hept-4-en-3-one (C=C geometry not proven)",
+    "smiles": "CCc1cc(CCC(C2CCCC2)=CC(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1",
+    "role": "byproduct (degradation of product)",
+    "amount": 0.375,
+    "amount_basis": "5.785 (=CH, 1H) area 0.369; 6.795 (1H) 0.369; 7.007 (2H) 0.738/2; 3.644 quintet (1H) 0.377; 2.569 (3H) 1.158/3; divided by 0.983",
+    "confidence": "probable",
+    "reason": "Not in the scheme. One set of signals at equal integral: =CH 5.785/125.2 with HMBC to a ketone at 197.7 and to C= 160.3; CH2CH2 pair 3.010/21.3 and 2.818/38.3 (COSY) both with HMBC to 197.7; cyclopentyl CH 3.644/46.8 on the C= (HMBC 1.850 to 160.4); ArCH2 2.886 with HMBC to pyridine C-3/5, C-4 and to 160.4; no C-6 (85) and no ring CH2 singlet. Cyclopentyl CH at 3.64 suggests it is cis to the C=O, but there is no NOE data.",
+    "forms_by": "lactone opening of the product by beta-elimination (C6-O), then decarboxylation of the resulting beta-keto acid",
+    "assignments": [
+     {
+      "atoms": "pyridine CH2CH3 (t, J 7.0 Hz, 6H)",
+      "atom_numbers": [
+       1,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "1.343"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (q, J 7.0 Hz, 4H)",
+      "atom_numbers": [
+       2,
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "2.777"
+     },
+     {
+      "atoms": "pyridine H-3/H-5 (s, 2H)",
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "7.007"
+     },
+     {
+      "atoms": "ArCH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "2.886"
+     },
+     {
+      "atoms": "allylic CH2 (m, 2H; under the product ethyl quartet, located through HSQC)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "2.71"
+     },
+     {
+      "atoms": "cyclopentyl CH (quintet, J 6.9 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.644"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 (m, 4H)",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "1.850"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 (m, 4H)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.73"
+     },
+     {
+      "atoms": "enone =CH (s, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "5.785"
+     },
+     {
+      "atoms": "C(=O)CH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "2.818"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.010"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (s, 3H; coincident with the product 5-CH3, seen as 1.12 excess area)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "2.482"
+     },
+     {
+      "atoms": "triazolopyrimidine H-6 (s, 1H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "6.795"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (s, 3H)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "2.569"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       1,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "13.98"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       2,
+       32
+      ],
+      "nucleus": "13C",
+      "shift": "31.73"
+     },
+     {
+      "atoms": "pyridine C-2/C-6",
+      "atom_numbers": [
+       3,
+       31
+      ],
+      "nucleus": "13C",
+      "shift": "161.55"
+     },
+     {
+      "atoms": "pyridine C-3/C-5",
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "nucleus": "13C",
+      "shift": "119.17"
+     },
+     {
+      "atoms": "pyridine C-4 (weak line, confirmed by HMBC)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "151.13"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "36.97"
+     },
+     {
+      "atoms": "allylic CH2 (shoulder on the product 36.57 line)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "36.48"
+     },
+     {
+      "atoms": "C= bearing cyclopentyl (weak line, confirmed by HMBC)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "160.37"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "46.81"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "32.01"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "26.71"
+     },
+     {
+      "atoms": "enone =CH",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "125.24"
+     },
+     {
+      "atoms": "ketone C=O (weak line, confirmed by HMBC at 197.7)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "198.08"
+     },
+     {
+      "atoms": "C(=O)CH2",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "38.43"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "21.32"
+     },
+     {
+      "atoms": "5-CH3",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "23.58"
+     },
+     {
+      "atoms": "triazolopyrimidine C-6",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "109.92"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "18.18"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "atom_numbers": [
+       1,
+       1,
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.341, 13.93"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "atom_numbers": [
+       2,
+       2,
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.778, 31.65"
+     },
+     {
+      "atoms": "pyridine CH",
+      "atom_numbers": [
+       4,
+       4,
+       30,
+       30
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.007, 119.15"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.885, 37.00"
+     },
+     {
+      "atoms": "allylic CH2",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.709, 36.52"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.643, 46.83"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       10,
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.850, 32.02"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 (the acid's beta-CH2 overlaps)",
+      "atom_numbers": [
+       11,
+       11,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.729, 26.62"
+     },
+     {
+      "atoms": "enone =CH",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.786, 125.26"
+     },
+     {
+      "atoms": "C(=O)CH2",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.818, 38.27"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.010, 21.34"
+     },
+     {
+      "atoms": "triazolopyrimidine CH-6 (shoulder on the product cross-peak)",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.798, 109.9"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.569, 18.13"
+     },
+     {
+      "atoms": "ethyl CH3 -> ethyl CH2",
+      "atom_numbers": [
+       1,
+       2,
+       33,
+       32
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.344, 31.61"
+     },
+     {
+      "atoms": "ethyl CH3 -> pyridine C-2/6",
+      "atom_numbers": [
+       1,
+       3,
+       33,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.342, 161.52"
+     },
+     {
+      "atoms": "ethyl CH2 -> ethyl CH3",
+      "atom_numbers": [
+       2,
+       1,
+       32,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.781, 14.02"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-2/6",
+      "atom_numbers": [
+       2,
+       3,
+       32,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.778, 161.53"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-3/5",
+      "atom_numbers": [
+       2,
+       4,
+       32,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.784, 119.02"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> ArCH2",
+      "atom_numbers": [
+       4,
+       6,
+       30,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.007, 36.94"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-4",
+      "atom_numbers": [
+       4,
+       5,
+       30,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.007, 151.06"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-5/3 (weak)",
+      "atom_numbers": [
+       4,
+       30,
+       30,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.006, 119.34"
+     },
+     {
+      "atoms": "ArCH2 -> allylic CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.885, 36.56"
+     },
+     {
+      "atoms": "ArCH2 -> pyridine C-3/5",
+      "atom_numbers": [
+       6,
+       4,
+       6,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.886, 119.19"
+     },
+     {
+      "atoms": "ArCH2 -> pyridine C-4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.885, 151.12"
+     },
+     {
+      "atoms": "ArCH2 -> C= (C-8)",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.885, 160.39"
+     },
+     {
+      "atoms": "allylic CH2 -> ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.710, 37.17"
+     },
+     {
+      "atoms": "allylic CH2 -> cyclopentyl CH",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.707, 46.78"
+     },
+     {
+      "atoms": "cyclopentyl CH -> alpha-CH2",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.642, 32.13"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> beta-CH2",
+      "atom_numbers": [
+       10,
+       11,
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.850, 26.70"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> other alpha-CH2",
+      "atom_numbers": [
+       10,
+       13,
+       13,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.850, 32.08"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.849, 46.84"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> C= (C-8)",
+      "atom_numbers": [
+       10,
+       8,
+       13,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.850, 160.38"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 -> alpha-CH2",
+      "atom_numbers": [
+       11,
+       10,
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.736, 32.00"
+     },
+     {
+      "atoms": "=CH -> C= (C-8) (weak)",
+      "atom_numbers": [
+       14,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.788, 160.27"
+     },
+     {
+      "atoms": "=CH -> ketone C=O",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.787, 197.70"
+     },
+     {
+      "atoms": "=CH -> C(=O)CH2 (weak)",
+      "atom_numbers": [
+       14,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.785, 38.85"
+     },
+     {
+      "atoms": "C(=O)CH2 -> CH2-triazolopyrimidine",
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.817, 21.29"
+     },
+     {
+      "atoms": "C(=O)CH2 -> ketone C=O",
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.817, 197.74"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine -> C(=O)CH2",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.010, 38.31"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine -> ketone C=O",
+      "atom_numbers": [
+       18,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.009, 197.79"
+     },
+     {
+      "atoms": "7-CH3 -> C-6",
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.567, 109.98"
+     },
+     {
+      "atoms": "7-CH3 -> C-7",
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.571, 148.41"
+     },
+     {
+      "atoms": "H-6 -> 7-CH3 (weak)",
+      "atom_numbers": [
+       25,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.794, 17.97"
+     },
+     {
+      "atoms": "H-6 -> C-7 (weak)",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.795, 148.58"
+     },
+     {
+      "atoms": "ethyl CH3 / CH2",
+      "atom_numbers": [
+       1,
+       2,
+       33,
+       32
+      ],
+      "nucleus": "COSY",
+      "shift": "1.344, 2.768"
+     },
+     {
+      "atoms": "ethyl CH2 / CH3",
+      "atom_numbers": [
+       2,
+       1,
+       32,
+       33
+      ],
+      "nucleus": "COSY",
+      "shift": "2.780, 1.343"
+     },
+     {
+      "atoms": "cyclopentyl CH / alpha-CH2",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "3.644, 1.849"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 / CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "1.849, 3.643"
+     },
+     {
+      "atoms": "CH2-triazolopyrimidine / C(=O)CH2",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "3.010, 2.793"
+     },
+     {
+      "atoms": "C(=O)CH2 / CH2-triazolopyrimidine",
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "2.814, 3.010"
+     }
+    ]
+   },
+   {
+    "name": "Ring-opened dienol acid: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-2-[(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-3-hydroxyhepta-2,4-dienoic acid (enol form of the beta-keto acid; geometry not determined)",
+    "smiles": "CCc1cc(CCC(C2CCCC2)=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1",
+    "role": "byproduct (degradation of product, precursor of the enone)",
+    "amount": 0.25,
+    "amount_basis": "6.027 (=CH, 1H) area 0.2455; 6.827 (1H) 0.243; 7.123 (2H) 0.488/2; 3.647 (2H) 0.50/2; 2.451 and 2.461 (3H each) 0.740/3 and 0.738/3; divided by 0.983",
+    "confidence": "probable",
+    "reason": "Not in the scheme. Signals at equal integral: =CH 6.027/119.5 with HMBC to cyclopentyl CH (48.3) and C= 155.3; triazolopyrimidine-CH2 still a singlet (3.647/25.4, weak HMBC to 173.1); broad acid/enol OH at 12.47 (1H); allylic CH2 triplet 2.516/38.9; no C-6 near 85. The two central carbons C(OH)=C are not observed, so the acid/enol core is inferred, not seen.",
+    "forms_by": "lactone opening of the product by beta-elimination (C6-O) without decarboxylation",
+    "assignments": [
+     {
+      "atoms": "pyridine CH2CH3 (t, J 7.0 Hz, 6H)",
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "nucleus": "1H",
+      "shift": "1.316"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (q, 4H; overlapped, lines 2.721-2.763)",
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "2.742"
+     },
+     {
+      "atoms": "pyridine H-3/H-5 (s, 2H)",
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.123"
+     },
+     {
+      "atoms": "ArCH2 (m, 2H; overlapped, located through HSQC/COSY)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "2.74"
+     },
+     {
+      "atoms": "allylic CH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "2.516"
+     },
+     {
+      "atoms": "cyclopentyl CH (m, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "2.926"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 (m, 4H)",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "1.653"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 (m, 4H; under the enone 1.73 multiplet, located through HMBC to 48.2)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.72"
+     },
+     {
+      "atoms": "=CH (s, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "6.027"
+     },
+     {
+      "atoms": "=C-CH2-triazolopyrimidine (s, 2H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.647"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (s, 3H)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "2.451"
+     },
+     {
+      "atoms": "triazolopyrimidine H-6 (s, 1H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "6.827"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (s, 3H)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "2.461"
+     },
+     {
+      "atoms": "CO2H (broad, ~77 Hz, ~1H; could equally be the chelated enol OH)",
+      "atom_numbers": [
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "12.47"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "nucleus": "13C",
+      "shift": "13.79"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "30.73"
+     },
+     {
+      "atoms": "pyridine C-3/C-5 (coincident with the product line; HSQC shoulder at 7.12)",
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "118.71"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "35.37"
+     },
+     {
+      "atoms": "allylic CH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "38.93"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "48.08"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "32.05"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "26.32"
+     },
+     {
+      "atoms": "=CH (weak line)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "119.55"
+     },
+     {
+      "atoms": "=C-CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "25.36"
+     },
+     {
+      "atoms": "5-CH3",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "23.00"
+     },
+     {
+      "atoms": "triazolopyrimidine C-6 (tentative)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "109.28"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "17.37"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.742, 35.48"
+     },
+     {
+      "atoms": "allylic CH2",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.517, 38.94"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.926, 48.12"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2",
+      "atom_numbers": [
+       10,
+       10,
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.655, 32.05"
+     },
+     {
+      "atoms": "=CH",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.025, 119.53"
+     },
+     {
+      "atoms": "=C-CH2-triazolopyrimidine",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.647, 25.36"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.461, 17.40"
+     },
+     {
+      "atoms": "5-CH3 (shoulder beside the product 2.482/23.3 peak)",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.453, 23.1"
+     },
+     {
+      "atoms": "ethyl CH3 -> pyridine C-2/6",
+      "atom_numbers": [
+       1,
+       3,
+       36,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.319, 162.39"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-2/6",
+      "atom_numbers": [
+       2,
+       3,
+       35,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.742, 162.39"
+     },
+     {
+      "atoms": "ethyl CH2 -> pyridine C-3/5",
+      "atom_numbers": [
+       2,
+       4,
+       35,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.746, 118.64"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> ArCH2 (weak)",
+      "atom_numbers": [
+       4,
+       6,
+       33,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.122, 35.83"
+     },
+     {
+      "atoms": "pyridine H-3/5 -> C-2/6",
+      "atom_numbers": [
+       4,
+       3,
+       33,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.120, 162.45"
+     },
+     {
+      "atoms": "allylic CH2 -> ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.518, 35.37"
+     },
+     {
+      "atoms": "cyclopentyl CH -> alpha-CH2 (weak)",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.925, 31.97"
+     },
+     {
+      "atoms": "cyclopentyl CH -> beta-CH2",
+      "atom_numbers": [
+       9,
+       11,
+       9,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.922, 26.41"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> beta-CH2",
+      "atom_numbers": [
+       10,
+       11,
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.656, 26.28"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.654, 48.21"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 -> C= (C-8)",
+      "atom_numbers": [
+       10,
+       8,
+       13,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.656, 155.32"
+     },
+     {
+      "atoms": "cyclopentyl beta-CH2 -> CH",
+      "atom_numbers": [
+       11,
+       9,
+       12,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.718, 48.23"
+     },
+     {
+      "atoms": "=CH -> cyclopentyl CH (weak)",
+      "atom_numbers": [
+       14,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.026, 48.35"
+     },
+     {
+      "atoms": "=CH -> C= (C-8)",
+      "atom_numbers": [
+       14,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.026, 155.27"
+     },
+     {
+      "atoms": "=C-CH2 -> CO2H (or the enol C-OH, C-15; weak)",
+      "atom_numbers": [
+       18,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.646, 173.05"
+     },
+     {
+      "atoms": "5-CH3 -> C-5",
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.450, 160.79"
+     },
+     {
+      "atoms": "7-CH3 -> C-7",
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.461, 147.07"
+     },
+     {
+      "atoms": "cyclopentyl CH / alpha-CH2",
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "2.926, 1.654"
+     },
+     {
+      "atoms": "cyclopentyl alpha-CH2 / CH",
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "1.655, 2.925"
+     },
+     {
+      "atoms": "allylic CH2 / ArCH2",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.520, 2.758"
+     },
+     {
+      "atoms": "ArCH2 / allylic CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "2.736, 2.517"
+     }
+    ]
+   },
+   {
+    "name": "Styryl condensation product: diethyl 2-[(E)-2-(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)ethenyl]-6-methylpyridine-3,5-dicarboxylate",
+    "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+    "role": "byproduct (aldehyde + Hantzsch pyridine)",
+    "amount": 0.141,
+    "amount_basis": "8.674 (1H) area 0.139; vinyl AB 8.134/8.084 (2H) 0.280/2; OCH2 quartets 4.410 + 4.371 (4H) 0.542/4; 7.030 (1H) 0.140; 2.595 (3H) 0.4175/3; divided by 0.983",
+    "confidence": "probable",
+    "reason": "Not in the scheme. Hantzsch-pyridine H-4 singlet 8.674/139.6 but two different OEt groups (2H + 2H quartets) so the pyridine is unsymmetrical; trans CH=CH AB system (J 16.0 Hz, 8.134/127.0 and 8.084/132.8); triazolopyrimidine H-6 7.030/110.8 and three CH3 singlets (23.3, 18.1, 26.3 by HSQC), all at 0.14 equiv. No HMBC support at this level.",
+    "forms_by": "acid-catalysed condensation of the aldehyde with a 2-methyl group of the Hantzsch pyridine (oxidised Hantzsch ester)",
+    "assignments": [
+     {
+      "atoms": "pyridine H-4 (s, 1H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.674"
+     },
+     {
+      "atoms": "vinyl CH (d, J 16.0 Hz, 1H; AB with 8.084, the two vinyl positions are interchangeable)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "8.134"
+     },
+     {
+      "atoms": "vinyl CH (d, J 16.0 Hz, 1H; AB with 8.134, interchangeable)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "8.084"
+     },
+     {
+      "atoms": "triazolopyrimidine H-6 (s, 1H)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.030"
+     },
+     {
+      "atoms": "OCH2 (q, J 7.0 Hz, 2H; the two ethyl esters are interchangeable)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "4.410"
+     },
+     {
+      "atoms": "OCH2 (q, J 7.0 Hz, 2H; interchangeable)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "4.371"
+     },
+     {
+      "atoms": "OCH2CH3 (t, J 7.0 Hz, 3H; partner of 4.410)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.378"
+     },
+     {
+      "atoms": "OCH2CH3 (t, J 7.0 Hz, 3H; partner of 4.371)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "1.402"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (s, 3H)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "2.595"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (s, 3H; under the product 2.651 triplet, located through HSQC and 0.45 excess area)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "2.650"
+     },
+     {
+      "atoms": "pyridine 2-CH3 (s, 3H; under the 2.80 envelope, located through HSQC)",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "2.802"
+     },
+     {
+      "atoms": "pyridine C-4 (weak line)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "139.66"
+     },
+     {
+      "atoms": "vinyl CH (weak line; interchangeable)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "132.83"
+     },
+     {
+      "atoms": "triazolopyrimidine C-6 (weak line)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "110.95"
+     },
+     {
+      "atoms": "OCH2 (weak line)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "61.96"
+     },
+     {
+      "atoms": "pyridine CH-4",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.673, 139.58"
+     },
+     {
+      "atoms": "vinyl CH (interchangeable)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.135, 126.96"
+     },
+     {
+      "atoms": "vinyl CH (interchangeable)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.083, 132.79"
+     },
+     {
+      "atoms": "triazolopyrimidine CH-6",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.031, 110.83"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.410, 61.91"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.371, 61.12"
+     },
+     {
+      "atoms": "OCH2CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.377, 14.28"
+     },
+     {
+      "atoms": "OCH2CH3",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.399, 14.31"
+     },
+     {
+      "atoms": "5-CH3",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.595, 23.32"
+     },
+     {
+      "atoms": "7-CH3",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.650, 18.14"
+     },
+     {
+      "atoms": "pyridine 2-CH3",
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.802, 26.32"
+     },
+     {
+      "atoms": "OCH2 / CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "4.411, 1.378"
+     },
+     {
+      "atoms": "CH3 / OCH2",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.376, 4.418"
+     },
+     {
+      "atoms": "OCH2 / CH3",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "4.372, 1.405"
+     },
+     {
+      "atoms": "CH3 / OCH2",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "1.402, 4.368"
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "name": "C=C geometry of the ring-opened enone - one isomer is present; this is the same material as the enone compound entry, not additional",
+    "members": [
+     {
+      "smiles": "CCc1cc(CC/C(C2CCCC2)=C/C(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1"
+     },
+     {
+      "smiles": "CCc1cc(CC/C(C2CCCC2)=C\\C(=O)CCc2nc3nc(C)cc(C)n3n2)cc(CC)n1"
+     }
+    ],
+    "confidence": "probable",
+    "amount": 0.375
+   },
+   {
+    "name": "C4=C5 geometry of the ring-opened dienol acid - one isomer is present; same material as the acid compound entry, not additional",
+    "members": [
+     {
+      "smiles": "CCc1cc(CC/C(C2CCCC2)=C/C(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1"
+     },
+     {
+      "smiles": "CCc1cc(CC/C(C2CCCC2)=C\\C(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)cc(CC)n1"
+     }
+    ],
+    "confidence": "probable",
+    "amount": 0.25
+   }
+  ],
+  "unknowns": [
+   {
+    "name": "Minor product-like species carrying a second triazolopyrimidine and a CH-CH2 unit",
+    "amount": "0.033",
+    "amount_basis": "5.017 (1H) area 0.031; 3.415 (2H) 0.0615/2; 3.507 (2H) 0.0625/2; 7.054 (2H) 0.066/2; 6.784 (1H) 0.033; divided by 0.983",
+    "tried": "Not MeOH (3.507 has a CH2-phase HSQC peak at 22.3, like the product C3-CH2); not the reduced alcohol or the Knoevenagel alkylidene (no CH2 or vinyl singlet); not the keto form of the ring-opened acid (CH would be near 4.2). Too weak for 13C, HSQC of the CH/CH2, or HMBC.",
+    "candidates": [
+     {
+      "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(CC(O)c5nc6nc(C)cc(C)n6n5)n4n3)C(=O)O2)cc(CC)n1",
+      "settles": "LC-MS (product + 176) and HMBC from the 3.415 CH2 into triazolopyrimidine C-6/C-7 on an enriched sample"
+     },
+     {
+      "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(CC(O)c5nc6nc(C)cc(C)n6n5)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "settles": "same experiments; HMBC from the 3.415 CH2 into C-5/C-6 instead"
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "CH (t, J 6.9 Hz, 1H), COSY to 3.415",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "5.017"
+     },
+     {
+      "atoms": "CH2 (d, J 6.9 Hz, 2H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "3.415"
+     },
+     {
+      "atoms": "CH2 singlet (2H), HSQC carbon 22.3",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "3.507"
+     },
+     {
+      "atoms": "diethylpyridine H-3/5 (s, 2H), HSQC carbon ~118.9",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "7.054"
+     },
+     {
+      "atoms": "triazolopyrimidine-type H-6 (s, 1H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "6.784"
+     },
+     {
+      "atoms": "second triazolopyrimidine-type H-6 (s, 1H), partly under 7.030",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "7.040"
+     },
+     {
+      "atoms": "CH2 singlet",
+      "atom_numbers": [],
+      "nucleus": "HSQC",
+      "shift": "3.506, 22.29"
+     },
+     {
+      "atoms": "CH / CH2 (weak)",
+      "atom_numbers": [],
+      "nucleus": "COSY",
+      "shift": "3.414, 5.025"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidine-2-carbaldehyde (reagent)",
+    "smiles": "Cc1cc(C)n2nc(C=O)nc2n1",
+    "at_most": 0.005,
+    "amount_basis": "no CHO singlet between 9.0 and 11.5 ppm above 4x noise (a 1H singlet at 4x noise = 0.003)"
+   },
+   {
+    "name": "Hantzsch ester (reagent)",
+    "smiles": "CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1",
+    "at_most": 0.005,
+    "amount_basis": "no C4-H2 singlet at 3.2-3.35 and no OCH2 quartet at 4.0-4.3 above noise"
+   },
+   {
+    "name": "Hantzsch pyridine, diethyl 2,6-dimethylpyridine-3,5-dicarboxylate (expected co-product)",
+    "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(C)nc1C",
+    "at_most": 0.01,
+    "amount_basis": "the only H-4 type singlet (8.674, 0.139) is matched 1:2:2:2 by the styryl compound's vinyl and two inequivalent OCH2 signals; no other singlet 8.2-9.5"
+   },
+   {
+    "name": "(5,7-dimethyl[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methanol (aldehyde reduction)",
+    "smiles": "Cc1cc(C)n2nc(CO)nc2n1",
+    "at_most": 0.005,
+    "amount_basis": "no CH2 singlet between 4.5 and 5.0 ppm above noise"
+   },
+   {
+    "name": "Knoevenagel alkylidene intermediate",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(=Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "at_most": 0.005,
+    "amount_basis": "no unassigned vinyl singlet between 7.3 and 8.6 ppm above noise"
+   },
+   {
+    "name": "THF",
+    "smiles": "C1CCOC1",
+    "at_most": 0.01,
+    "amount_basis": "no OCH2 multiplet at 3.70-3.80 (integral 0.011 for 4H is within noise)"
+   },
+   {
+    "name": "methanol",
+    "smiles": "CO",
+    "at_most": 0.01,
+    "amount_basis": "no CH3 singlet at 3.45-3.50; the 3.507 singlet is a CH2 (HSQC 22.3) of the minor unknown"
+   },
+   {
+    "name": "acetic acid",
+    "smiles": "CC(=O)O",
+    "at_most": 0.01,
+    "amount_basis": "no CH3 singlet near 2.10; residual area 2.06-2.105 is 0.034 (3H) and is multiplet tail"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3780 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O24",
+ "seconds": 871.5,
+ "dollars": 5.9107,
+ "turns": 23,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 18,
+  "output": 14469,
+  "cache_write": 70742,
+  "cache_read": 422894
+ },
+ "dollars_second_pass": 1.3709,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 8 turns, ran its own code 10 times and made 1 other data request in a second pass on what the first pass of 15 turns left open; both took 15 min, about $5.91. Its report is kept.",
+  "error": null,
+  "dollars": 5.910745800000001,
+  "turns": 23,
+  "seconds": 870.4220849999692,
+  "record_id": "05384e91-8fb6-4ca3-8b4a-80f45e87514f",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No 16 Hz vinyl doublet near 7.08 or 7.74; the free window 6.7-7.08 ppm is empty at 5 times the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "(E,E)-dibenzalacetone",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(/C=C/c1ccccc1)/C=C/c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No tert-butyl or isopropyl signal between 0.3 and 1.5 ppm above 18 times the noise (the product 1 H singlet is 5200 times the noise).",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Biaryl phosphine ligand (C30H47P)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Same empty alkyl window 0.3-1.5 ppm.",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Phosphine oxide of the ligand",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(=O)(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No methyl doublet near 1.05 ppm; window 0.3-1.5 ppm empty.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "3-Methyltetrahydrofuran (reaction solvent)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC1CCOC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No N-CH signal between 4.55 and 5.2 ppm (empty at 5 times the noise) and no C=O near 170 in HMBC.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-aryl tertiary amide from arylation of the amide N-H of the bromide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(NC1CCOC1)c1cccc(N(C(=O)c2cccc(Br)c2)C2CCOC2)c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Same empty window 4.55-5.2 ppm.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-aryl tertiary amide from arylation of the amide N-H of the product",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(NC1CCOC1)c1cccc(N(C(=O)c2cccc(-n3ncc4cc(O)ccc43)c2)C2CCOC2)c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No 13C line near 131.7 (para CH) or 127.3/128.6 (2 C each) and no fifth THF set in HSQC; its 1H region 7.4-7.8 is crowded, so the bound is loose.",
+    "at_most": 0.05,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Protodehalogenation product (N-(tetrahydrofuran-3-yl)benzamide)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(NC1CCOC1)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH signal of a fourth indazole: the 500 MHz 1H has no line above 4 times the noise between 6.70 and 7.09 ppm (H-4 and H-6 expected there) and no extra singlet between 7.98 and 8.44 ppm; the edited HSQC and the 13C spectrum have no cross-peak or line left without a compound. The weakest assigned HSQC peaks (0.10 mol of bromide per mole of product) stand 31 to 37 times the noise, so 5 times the noise is about 0.02. The broad rise at 12.99 ppm is not its N-H: it is the edge of the spectral window (see owners).",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1H-Indazol-5-ol (unreacted)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Oc1ccc2[nH]ncc2c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No fourth indazole H-3 singlet between 7.98 and 8.44 ppm beside those of the product (8.083), the N2 isomer (8.241) and the bis-arylated compound (8.184); no unassigned HSQC cross-peak (H-4/C-4 expected near 7.3/110) and no unassigned 13C line; 5 times the HSQC noise is about 0.02 mol per mole of product. A signal exactly under a product signal would escape this bound.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "5-Aryloxy-1H-indazole (O-arylation only, free N-H)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(NC1CCOC1)c1cccc(Oc2ccc3[nH]ncc3c2)c1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; the HSQC and HMBC carbon axes read 0.2 to 0.45 ppm high against the 13C lines (coarse digitisation); shifts given as recorded in each spectrum.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. Indazole H-3 singlet at 8.083 (1 H) and H-5' triplet at 7.597 (1 H); the THF signals at 4.27, 3.96, 3.90 and 2.02 carry 1 : 2 : 2 : 2 H once the hidden signals of the two minor indazoles are taken off.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "The NMR data do not show the configuration of the THF stereocentre; it is presumed kept from the starting amide.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.468 br s (t, J<2), 1 H",
+      "shows": "H-2' (benzamide, between C=O and N)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.083 s, 1 H",
+      "shows": "indazole H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.894 d, J 7.8, 1 H",
+      "shows": "H-4' (ortho to N)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.869 d, J 7.8, 1 H",
+      "shows": "H-6' (ortho to C=O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.791 d, J 7.9, 1 H",
+      "shows": "indazole H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.597 t, J 7.8, 1 H",
+      "shows": "H-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417 d, J 1.5, 1 H",
+      "shows": "indazole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.205 dd, J 7.9, 1.5, 1 H",
+      "shows": "indazole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "6.093 br, 1 H",
+      "shows": "amide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "5.697 br, 1 H",
+      "shows": "OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.272 quint, J 7.0, 1 H",
+      "shows": "NCH (THF C-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.959 t, J 7.2, 2 H",
+      "shows": "OCH2CH2 (THF C-5)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.898 d, J 7.0, 2 H",
+      "shows": "OCH2CH (THF C-2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.019 q, J 7.0, 2 H",
+      "shows": "CH2 (THF C-4)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "166.91",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "152.34",
+      "shows": "C-5 (C-OH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "139.89",
+      "shows": "C-3' (C-N)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "135.74",
+      "shows": "C-1' (C-C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "135.60",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "134.58",
+      "shows": "C-7a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "129.43",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "125.95",
+      "shows": "C-6'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "125.43",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "125.17",
+      "shows": "C-3a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "121.80",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "116.46",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "111.36",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "105.61",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "73.04",
+      "shows": "THF C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "67.93",
+      "shows": "THF C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "52.54",
+      "shows": "THF C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "32.44",
+      "shows": "THF C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 122.00",
+      "shows": "HSQC [24, 24]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.077, 136.00",
+      "shows": "HSQC [16, 16]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10,
+       12,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.874, 126.10",
+      "shows": "HSQC [10, 10, 12, 12]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.785, 111.80",
+      "shows": "HSQC [22, 22]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.595, 129.80",
+      "shows": "HSQC [11, 11]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417, 106.00",
+      "shows": "HSQC [18, 18]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.201, 116.70",
+      "shows": "HSQC [21, 21]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 52.70",
+      "shows": "HSQC [4, 4]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.964, 68.30",
+      "shows": "HSQC [6, 6]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.900, 73.20",
+      "shows": "HSQC [8, 8]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 32.60",
+      "shows": "HSQC [5, 5]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 167.00",
+      "shows": "HMBC [24, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 139.60",
+      "shows": "HMBC [24, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 135.60",
+      "shows": "HMBC [24, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       10,
+       24,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 125.70",
+      "shows": "HMBC [24, 10, 24, 12]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       23
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.077, 134.70",
+      "shows": "HMBC [16, 23]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.077, 125.20",
+      "shows": "HMBC [16, 17]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.077, 105.50",
+      "shows": "HMBC [16, 18]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.900, 126.10",
+      "shows": "HMBC [12, 10]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.900, 129.70",
+      "shows": "HMBC [12, 11]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.887, 140.00",
+      "shows": "HMBC [12, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.874, 167.00",
+      "shows": "HMBC [10, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.874, 135.60",
+      "shows": "HMBC [10, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.861, 121.60",
+      "shows": "HMBC [10, 24]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.785, 152.60",
+      "shows": "HMBC [22, 19]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.785, 116.20",
+      "shows": "HMBC [22, 21]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.595, 140.00",
+      "shows": "HMBC [11, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.595, 135.60",
+      "shows": "HMBC [11, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417, 152.20",
+      "shows": "HMBC [18, 19]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417, 135.60",
+      "shows": "HMBC [18, 16]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417, 125.20",
+      "shows": "HMBC [18, 17]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.417, 116.70",
+      "shows": "HMBC [18, 21]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.201, 134.70",
+      "shows": "HMBC [21, 23]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.201, 111.30",
+      "shows": "HMBC [21, 22]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.201, 105.50",
+      "shows": "HMBC [21, 18]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 167.00",
+      "shows": "HMBC [4, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 73.10",
+      "shows": "HMBC [4, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 68.20",
+      "shows": "HMBC [4, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 32.20",
+      "shows": "HMBC [4, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.964, 73.10",
+      "shows": "HMBC [6, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.964, 52.40",
+      "shows": "HMBC [6, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.964, 32.70",
+      "shows": "HMBC [6, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.900, 67.70",
+      "shows": "HMBC [8, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.900, 32.20",
+      "shows": "HMBC [8, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 73.10",
+      "shows": "HMBC [5, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 68.20",
+      "shows": "HMBC [5, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 52.40",
+      "shows": "HMBC [5, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "8.471, 7.887",
+      "shows": "COSY [24, 12]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.900, 7.608",
+      "shows": "COSY [12, 11]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.861, 7.608",
+      "shows": "COSY [10, 11]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.595, 7.887",
+      "shows": "COSY [11, 12]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.785, 7.201",
+      "shows": "COSY [22, 21]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "7.201, 7.785",
+      "shows": "COSY [21, 22]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 2.022",
+      "shows": "COSY [4, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "4.269, 3.900",
+      "shows": "COSY [4, 8]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.964, 2.022",
+      "shows": "COSY [6, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "3.900, 4.281",
+      "shows": "COSY [8, 4]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 3.951",
+      "shows": "COSY [5, 6]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+      "observed": "2.022, 4.256",
+      "shows": "COSY [5, 4]",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "N1-arylated product (Product 1)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M40",
+     "M34",
+     "M23",
+     "M19",
+     "M43",
+     "M37",
+     "M36",
+     "M30",
+     "M27",
+     "M14",
+     "M11",
+     "M10",
+     "M7"
+    ],
+    "smiles": "O=C(NC1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+    "source": "report"
+   },
+   {
+    "amount": "0.24 to 0.28",
+    "amount_basis": "H-3 singlet at 8.241 (1 H) against the product H-3 singlet at 8.083 by line fit (0.28); NCH quintet at 4.400 (1 H) and OCH2 triplet at 4.092 (2 H) against the product NCH and OCH2 (0.24 to 0.28).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "The THF stereocentre is not addressed by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.458 br s, 1 H (under the product H-2')",
+      "shows": "H-2'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.241 s, 1 H",
+      "shows": "indazole H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.972 m, 1 H",
+      "shows": "H-4' (ortho to N); one br d, J 7.8, centre 7.964, 1 H in all, given by its two halves",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.956 m, 1 H",
+      "shows": "H-4' (ortho to N); one br d, J 7.8, centre 7.964, 1 H in all, given by its two halves",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.757 d, J 7.8, 1 H",
+      "shows": "H-6' (ortho to C=O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.723 d, J 7.8, 1 H",
+      "shows": "indazole H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.507 t, J 7.8, 1 H",
+      "shows": "H-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.428 d, J 1.5, 1 H",
+      "shows": "indazole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.120 dd, J 7.8, 1.5, 1 H",
+      "shows": "indazole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "6.59 br, 1 H",
+      "shows": "amide NH (or OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "5.343 br, 1 H",
+      "shows": "OH (or amide NH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.400 quint, J 7.0, 1 H",
+      "shows": "NCH (THF C-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.092 t, J 7.0, 2 H",
+      "shows": "OCH2CH2 (THF C-5)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "3.968 d, J 7.0, 2 H",
+      "shows": "OCH2CH (THF C-2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "2.01-2.02 q, 2 H (under the product CH2)",
+      "shows": "CH2 (THF C-4)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "167.36",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "154.4 (HMBC only)",
+      "shows": "C-5 (C-OH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "145.4 (HMBC only)",
+      "shows": "C-7a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "141.2 (HMBC only)",
+      "shows": "C-3' (C-N)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "136.0 (HMBC only)",
+      "shows": "C-1'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "129.37",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "125.17",
+      "shows": "C-6'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "124.69",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "124.8 (HMBC only)",
+      "shows": "C-3a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "121.56",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "119.66",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "118.67",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "116.74",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "104.15",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "72.97",
+      "shows": "THF C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "68.59",
+      "shows": "THF C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "52.17",
+      "shows": "THF C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "32.78",
+      "shows": "THF C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.458, 119.20",
+      "shows": "HSQC [24, 24]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.242, 124.90",
+      "shows": "HSQC [15, 15]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.963, 122.00",
+      "shows": "HSQC [12, 12]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 125.30",
+      "shows": "HSQC [10, 10]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 120.00",
+      "shows": "HSQC [21, 21]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.506, 129.80",
+      "shows": "HSQC [11, 11]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.125, 117.10",
+      "shows": "HSQC [20, 20]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 52.30",
+      "shows": "HSQC [4, 4]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.091, 68.70",
+      "shows": "HSQC [6, 6]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "3.964, 73.20",
+      "shows": "HSQC [8, 8]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.242, 141.40",
+      "shows": "HMBC [15, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.242, 104.10",
+      "shows": "HMBC [15, 17]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "8.242, 124.80",
+      "shows": "HMBC [15, 16]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.963, 118.50",
+      "shows": "HMBC [12, 24]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 167.40",
+      "shows": "HMBC [10, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 118.50",
+      "shows": "HMBC [10, 24]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 136.00",
+      "shows": "HMBC [10, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 129.70",
+      "shows": "HMBC [10, 11]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 154.40",
+      "shows": "HMBC [21, 18]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 145.40",
+      "shows": "HMBC [21, 22]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 124.80",
+      "shows": "HMBC [21, 16]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 117.10",
+      "shows": "HMBC [21, 20]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.506, 140.90",
+      "shows": "HMBC [11, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.506, 124.80",
+      "shows": "HMBC [11, 10]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.506, 121.60",
+      "shows": "HMBC [11, 12]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.430, 154.90",
+      "shows": "HMBC [17, 18]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.430, 145.40",
+      "shows": "HMBC [17, 22]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       18
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.125, 154.40",
+      "shows": "HMBC [20, 18]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.125, 104.10",
+      "shows": "HMBC [20, 17]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       22
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.112, 145.40",
+      "shows": "HMBC [20, 22]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 167.40",
+      "shows": "HMBC [4, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 73.10",
+      "shows": "HMBC [4, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 68.60",
+      "shows": "HMBC [4, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.091, 73.10",
+      "shows": "HMBC [6, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.091, 32.70",
+      "shows": "HMBC [6, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.963, 7.506",
+      "shows": "COSY [12, 11]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.506, 7.963",
+      "shows": "COSY [11, 12]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.760, 7.481",
+      "shows": "COSY [10, 11]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.722, 7.125",
+      "shows": "COSY [21, 20]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "7.125, 7.709",
+      "shows": "COSY [20, 21]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 3.977",
+      "shows": "COSY [4, 8]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.396, 2.022",
+      "shows": "COSY [4, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "4.091, 2.022",
+      "shows": "COSY [6, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+      "observed": "3.964, 4.408",
+      "shows": "COSY [8, 4]",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "N2-arylated regioisomer (2H-indazole)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M42",
+     "M32",
+     "M26",
+     "M15",
+     "M12",
+     "M25",
+     "M17",
+     "M6",
+     "M38",
+     "M43",
+     "M36",
+     "M30",
+     "M11"
+    ],
+    "smiles": "O=C(NC1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+    "source": "report"
+   },
+   {
+    "amount": "0.12 to 0.16",
+    "amount_basis": "H-3 singlet at 8.184 (1 H) and H-4 doublet at 7.665 (1 H) against the product H-3 singlet at 8.083, by line fit and by window integrals.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "The two THF stereocentres are not addressed by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       37
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "ca. 8.46, 1 H (under the product H-2')",
+      "shows": "H-2'' (N-aryl ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "8.184 s, 1 H",
+      "shows": "indazole H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.972 d, J 7.8, 1 H (low-field part of the 7.95-7.98 multiplet)",
+      "shows": "H-4'' (N-aryl ring, ortho to N)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.85-7.90, 1 H (under the product doublets)",
+      "shows": "H-6'' (N-aryl ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.796 d, J 7.8, 1 H",
+      "shows": "indazole H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.665 d, J 1.5, 1 H",
+      "shows": "indazole H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.622 t, J 7.8, 1 H",
+      "shows": "H-5'' (N-aryl ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       38,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.54 m, 2 H",
+      "shows": "H-2' and H-6' (aryloxy ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.427 dd, J 9, 1.5, 1 H",
+      "shows": "indazole H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.400 t, J 7.9, 1 H",
+      "shows": "H-5' (aryloxy ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.245 br d, J 8, 1 H",
+      "shows": "H-4' (aryloxy ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       31
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "5.870 br, 2 H",
+      "shows": "two amide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "4.256 m, 2 H (under the product NCH)",
+      "shows": "two NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6,
+       34
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.888, 4 H (under the product OCH2)",
+      "shows": "two OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.850 apparent t, J 7.0, 4 H",
+      "shows": "two OCH2CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.963 q, J 7.1, 2 H",
+      "shows": "CH2 of one THF ring",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       33
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "ca. 2.00, 2 H (under the product CH2)",
+      "shows": "CH2 of the other THF ring",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "135.90",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "129.72",
+      "shows": "C-5''",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "129.10",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "126.35",
+      "shows": "C-4''",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "125.66",
+      "shows": "C-6''",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       37
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "123.00",
+      "shows": "C-2''",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "121.15",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "120.77",
+      "shows": "C-6'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "119.16",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       38
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "116.63",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "111.51",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "107.42",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "73.30, 73.19",
+      "shows": "THF C-2 (two rings)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       34
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "68.45, 68.31",
+      "shows": "THF C-5 (two rings)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "51.57, 51.42",
+      "shows": "THF C-3 (two rings)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "31.68",
+      "shows": "THF C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "164.8 (HMBC only)",
+      "shows": "C=O of the aryloxy benzamide",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "155.8 (HMBC only)",
+      "shows": "C-3' (C-O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "149.5 (HMBC only)",
+      "shows": "C-5 (C-O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "124.8 (HMBC only)",
+      "shows": "C-3a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "140.0 (HMBC only)",
+      "shows": "C-1'' (C-N)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "8.179, 135.60",
+      "shows": "HSQC [21, 21]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.976, 126.60",
+      "shows": "HSQC [25, 25]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.658, 107.70",
+      "shows": "HSQC [20, 20]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.430, 119.60",
+      "shows": "HSQC [16, 16]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.544, 121.60",
+      "shows": "HSQC [10, 10]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       38,
+       38
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.544, 117.10",
+      "shows": "HSQC [38, 38]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.404, 129.40",
+      "shows": "HSQC [11, 11]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.239, 121.20",
+      "shows": "HSQC [12, 12]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.958, 32.20",
+      "shows": "HSQC [5, 5]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6,
+       34,
+       34
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.888, 68.70",
+      "shows": "HSQC [6, 6, 34, 34]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "8.179, 124.80",
+      "shows": "HMBC [21, 19]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "8.179, 107.20",
+      "shows": "HMBC [21, 20]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.976, 140.00",
+      "shows": "HMBC [25, 24]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       37
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.976, 123.00",
+      "shows": "HMBC [25, 37]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.798, 149.50",
+      "shows": "HMBC [17, 15]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.798, 119.80",
+      "shows": "HMBC [17, 16]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       20
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.430, 107.20",
+      "shows": "HMBC [16, 20]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.544, 164.80",
+      "shows": "HMBC [10, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       38
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.544, 116.70",
+      "shows": "HMBC [10, 38]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.239, 155.80",
+      "shows": "HMBC [12, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.239, 129.30",
+      "shows": "HMBC [12, 11]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.888, 51.50",
+      "shows": "HMBC [6, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.837, 68.60",
+      "shows": "HMBC [8, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.958, 73.60",
+      "shows": "HMBC [5, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.971, 68.60",
+      "shows": "HMBC [5, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.958, 52.00",
+      "shows": "HMBC [5, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.430, 7.811",
+      "shows": "COSY [16, 17]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "7.976, 7.658",
+      "shows": "COSY [25, 26]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.837, 4.256",
+      "shows": "COSY [8, 4]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.958, 3.900",
+      "shows": "COSY [5, 6]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "1.958, 4.256",
+      "shows": "COSY [5, 4]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       34,
+       33
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(c2)cnn3-c2cccc(C(=O)NC3CCOC3)c2)c1",
+      "observed": "3.888, 1.996",
+      "shows": "COSY [34, 33]",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "N1,O-bis-arylated indazole",
+    "reason": "",
+    "rests_on": [
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines",
+     "own_1h_multiplets"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M41",
+     "M31",
+     "M29",
+     "M33",
+     "M21",
+     "M9",
+     "M5",
+     "M43",
+     "M38",
+     "M37",
+     "M36",
+     "M35",
+     "M27",
+     "M14",
+     "M10",
+     "M7"
+    ],
+    "smiles": "O=C(NC1CCOC1)c1cccc(Oc2ccc3c(cnn3-c3cccc(C(=O)NC4CCOC4)c3)c2)c1",
+    "source": "report"
+   },
+   {
+    "amount": "0.08 to 0.12",
+    "amount_basis": "CH2 quartet at 2.161 (2 H) and NCH quintet at 4.476 (1 H) against the product H-3 singlet and NCH quintet.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not addressed by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "8.067 br s, 1 H",
+      "shows": "H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.61 br d, J 7.8, 1 H (under the product H-5' triplet)",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.346 t, J 7.8, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "ca. 7.77, 1 H (under the 7.71-7.80 group, from COSY)",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "6.537 br, 1 H",
+      "shows": "amide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.476 quint, J 7.0, 1 H",
+      "shows": "NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.200 t, J 7.0, 2 H",
+      "shows": "OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.177 d, J 7.0, 2 H",
+      "shows": "OCH2CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161 q, J 7.0, 2 H",
+      "shows": "CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "133.89",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "130.06",
+      "shows": "C-2 and C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "51.14",
+      "shows": "THF C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "33.35",
+      "shows": "THF C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "165.7 (HMBC only)",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "137.4 (HMBC only)",
+      "shows": "C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "121.6 (HMBC only)",
+      "shows": "C-3 (C-Br)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "68.6 (HMBC and HSQC only, 13C line under the regioisomer line at 68.59)",
+      "shows": "THF C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "73.6 (HMBC and HSQC only)",
+      "shows": "THF C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "8.065, 130.20",
+      "shows": "HSQC [15, 15]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.595, 134.40",
+      "shows": "HSQC [12, 12]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.341, 130.20",
+      "shows": "HSQC [11, 11]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.472, 51.50",
+      "shows": "HSQC [4, 4]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.205, 68.70",
+      "shows": "HSQC [6, 6]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.180, 73.60",
+      "shows": "HSQC [8, 8]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 33.40",
+      "shows": "HSQC [5, 5]",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "8.065, 165.70",
+      "shows": "HMBC [15, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "8.065, 137.30",
+      "shows": "HMBC [15, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.354, 137.80",
+      "shows": "HMBC [11, 9]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.341, 121.60",
+      "shows": "HMBC [11, 13]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.472, 165.70",
+      "shows": "HMBC [4, 2]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.472, 33.10",
+      "shows": "HMBC [4, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.205, 73.10",
+      "shows": "HMBC [6, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.205, 51.10",
+      "shows": "HMBC [6, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.180, 68.60",
+      "shows": "HMBC [8, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.180, 33.10",
+      "shows": "HMBC [8, 5]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 73.60",
+      "shows": "HMBC [5, 8]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 68.60",
+      "shows": "HMBC [5, 6]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 51.10",
+      "shows": "HMBC [5, 4]",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.354, 7.608",
+      "shows": "COSY [11, 12]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "7.341, 7.760",
+      "shows": "COSY [11, 10]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.472, 4.180",
+      "shows": "COSY [4, 8]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.472, 2.149",
+      "shows": "COSY [4, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "4.205, 2.149",
+      "shows": "COSY [6, 5]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 4.205",
+      "shows": "COSY [5, 6]",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC1CCOC1)c1cccc(Br)c1",
+      "observed": "2.161, 4.484",
+      "shows": "COSY [5, 4]",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting aryl bromide",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M39",
+     "M28",
+     "M16",
+     "M13",
+     "M8",
+     "M24",
+     "M35",
+     "M36"
+    ],
+    "smiles": "O=C(NC1CCOC1)c1cccc(Br)c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Reference line at 0.000; not quantified.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M44",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.9893,
+    "size": "8.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.4642,
+    "size": "48 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.2413,
+    "size": "9.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.1845,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.0826,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.0671,
+    "size": "4.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.9669,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.8818,
+    "size": "77 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.7774,
+    "size": "59 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.6303,
+    "size": "50 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5969,
+    "size": "34 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.5424,
+    "size": "9.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5074,
+    "size": "9.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.4352,
+    "size": "3.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.4168,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.3921,
+    "size": "0.98 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3459,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2138,
+    "size": "41 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.1198,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.5934,
+    "size": "9.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.537,
+    "size": "0.87 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.093,
+    "size": "30 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M22",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 6.0731,
+    "size": "5.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.8698,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M20",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 5.72,
+    "size": "6.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.6971,
+    "size": "33 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M18",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 5.6795,
+    "size": "7.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.3431,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.4756,
+    "size": "3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.4003,
+    "size": "8.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.2716,
+    "size": "45 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.1875,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.0924,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.9592,
+    "size": "90 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 3.887,
+    "size": "95 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.8497,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting aryl bromide",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.1614,
+    "size": "6.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1-arylated product (Product 1)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.0195,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N2-arylated regioisomer (2H-indazole)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.008,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N1,O-bis-arylated indazole",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.9629,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (known: Water)",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5594,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M3",
+    "note": "owned by the report",
+    "pattern": "d",
+    "ppm": 1.5432,
+    "size": "6.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0007,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9737,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended N1-arylated indazole (Product 1). It comes with its N2-arylated regioisomer, a doubly arylated (N1 and O) indazole, and a little unreacted aryl bromide; no internal standard was added, so all amounts are per mole of the product.\nMain compound: N1-arylated product, 1 (the unit).\nMinor: N2-arylated regioisomer 0.24 to 0.28; N1,O-bis-arylated indazole 0.12 to 0.16 (probable; it carries two aryl units); starting aryl bromide 0.08 to 0.12.\nWhere the material went: of the aryl bromide units found (about 1.7 per mole of product), about 60 % are in the product, 16 % in the N2 isomer, 18 % in the bis-arylated compound and 6 % are unreacted bromide, so conversion is about 94 %. The N1 : N2 selectivity is about 3.7 : 1. Free 1H-indazol-5-ol and the mono O-aryl ether with a free N-H are not seen (each at most 0.02 per mole of product, from their missing CH signals). Ligand, its oxide, dibenzalacetone and 3-methyl-THF are not detectable, so the work-up removed them. The C-N coupling step is shown by the data; the base and catalyst leave no signal.\nDo the integrals add up? Yes within about 10 %. Counted in product hydrogens (windows read 0.73 per product H because the lines have broad feet): 2.02 ppm holds 2.9 H (2 product + 0.5 N2 isomer + 0.3 bis-arylated), 4.24-4.31 holds 1.3 H (1 product NCH + 2 x 0.15 bis-arylated NCH), 3.94-3.99 holds 2.6 H (2 product + 0.5 N2 isomer), 8.44-8.50 holds 1.2 to 1.4 H (three H-2' signals, 1.4 expected).\nStill unexplained: no resolved line is left without an owner; what remains (0.6 % of the 1H area) is baseline lift 6 to 12 times the noise on the feet of the water line (1.2-1.7 ppm), beside the 8.47 ppm signal (8.8-8.9) and in the roll near 12.2 ppm. The broad rise at 12.99 ppm, which the first pass kept as an unknown N-H, is not a signal: the 1H window ends at 13.00 ppm, the rise has its top within 0.05 ppm of that edge, and the other edge (-1.00 ppm) shows the mirror image (dip 0.33 ppm inside each edge, 12 and 18 times the noise deep; the two edge profiles correlate 0.98 over 0.75 ppm). It is a baseline artifact of the window edges, like the broad feature at -0.97 ppm. A real indazole N-H broader than about 300 Hz and below 0.1 H could still hide in the baseline roll between 9 and 12.5 ppm; the missing CH signals are the tighter bound. The bis-arylated structure rests on carbon shifts and partly hidden hydrogens; LC-MS (m/z 513 for [M+H]+) would confirm it. Which broad signal is NH and which OH (6.09/5.70 for the product, 6.59/5.34 for the N2 isomer) is not proven; a D2O shake does not separate them, a 1H-15N HSQC would.\nNot assigned: quaternary carbons of the N2 isomer, of the bis-arylated compound and of the bromide are given from HMBC only (too weak in the 13C spectrum). For the bis-arylated compound H-2'', H-6'', both NCH, one CH2 and the second C=O lie under product signals and are placed only approximately; its two THF rings are not told apart. The bromide H-6 (about 7.77) and H-4 (7.61) lie under larger signals. The THF stereocentre is not addressed by any of these spectra.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [
+    {
+     "settle_by": "",
+     "text": "N1-arylated product (Product 1) : N2-arylated regioisomer (2H-indazole): 3.7 : 1, read from Indazole H-3 singlets at 8.083 (N-1) and 8.241 (N-2), line fit; NCH quintets at 4.272 and 4.400 agree (about 4 : 1 after the hidden NCH of the bis-arylated compound is taken off)."
+    }
+   ],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended N1-arylated indazole (Product 1). It comes with its N2-arylated regioisomer, a doubly arylated (N1 and O) indazole, and a little unreacted aryl bromide; no internal standard was added, so all amounts are per mole of the product.\nMain compound: N1-arylated product, 1 (the unit).\nMinor: N2-arylated regioisomer 0.24 to 0.28; N1,O-bis-arylated indazole 0.12 to 0.16 (probable; it carries two aryl units); starting aryl bromide 0.08 to 0.12.\nWhere the material went: of the aryl bromide units found (about 1.7 per mole of product), about 60 % are in the product, 16 % in the N2 isomer, 18 % in the bis-arylated compound and 6 % are unreacted bromide, so conversion is about 94 %. The N1 : N2 selectivity is about 3.7 : 1. Free 1H-indazol-5-ol and the mono O-aryl ether with a free N-H are not seen (each at most 0.02 per mole of product, from their missing CH signals). Ligand, its oxide, dibenzalacetone and 3-methyl-THF are not detectable, so the work-up removed them. The C-N coupling step is shown by the data; the base and catalyst leave no signal.\nDo the integrals add up? Yes within about 10 %. Counted in product hydrogens (windows read 0.73 per product H because the lines have broad feet): 2.02 ppm holds 2.9 H (2 product + 0.5 N2 isomer + 0.3 bis-arylated), 4.24-4.31 holds 1.3 H (1 product NCH + 2 x 0.15 bis-arylated NCH), 3.94-3.99 holds 2.6 H (2 product + 0.5 N2 isomer), 8.44-8.50 holds 1.2 to 1.4 H (three H-2' signals, 1.4 expected).\nStill unexplained: no resolved line is left without an owner; what remains (0.6 % of the 1H area) is baseline lift 6 to 12 times the noise on the feet of the water line (1.2-1.7 ppm), beside the 8.47 ppm signal (8.8-8.9) and in the roll near 12.2 ppm. The broad rise at 12.99 ppm, which the first pass kept as an unknown N-H, is not a signal: the 1H window ends at 13.00 ppm, the rise has its top within 0.05 ppm of that edge, and the other edge (-1.00 ppm) shows the mirror image (dip 0.33 ppm inside each edge, 12 and 18 times the noise deep; the two edge profiles correlate 0.98 over 0.75 ppm). It is a baseline artifact of the window edges, like the broad feature at -0.97 ppm. A real indazole N-H broader than about 300 Hz and below 0.1 H could still hide in the baseline roll between 9 and 12.5 ppm; the missing CH signals are the tighter bound. The bis-arylated structure rests on carbon shifts and partly hidden hydrogens; LC-MS (m/z 513 for [M+H]+) would confirm it. Which broad signal is NH and which OH (6.09/5.70 for the product, 6.59/5.34 for the N2 isomer) is not proven; a D2O shake does not separate them, a 1H-15N HSQC would.\nNot assigned: quaternary carbons of the N2 isomer, of the bis-arylated compound and of the bromide are given from HMBC only (too weak in the 13C spectrum). For the bis-arylated compound H-2'', H-6'', both NCH, one CH2 and the second C=O lie under product signals and are placed only approximately; its two THF rings are not told apart. The bromide H-6 (about 7.77) and H-4 (7.61) lie under larger signals. The THF stereocentre is not addressed by any of these spectra."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms the bis-arylated compound (m/z 513), separates the two m/z 324 isomers (N1 and N2), and would show any trace of free indazol-5-ol (m/z 135) or of a mono O-aryl ether below the NMR bound of 0.02 per mole of product."
+    },
+    {
+     "settle_by": "",
+     "text": "1H NMR with a weighed internal standard (e.g. 1,3,5-trimethoxybenzene): Absolute yield of the product and of each side product; here only ratios are known."
+    },
+    {
+     "settle_by": "",
+     "text": "1H-15N HMBC or NOESY on the crude or the isolated isomers: Independent proof of N-1 versus N-2 arylation (NOE from the aryl H-2'/H-4' to indazole H-7 for N-1, to H-3 for N-2) and the NH/OH assignment."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the Pd-catalysed N-arylation of 1H-indazol-5-ol with 3-bromo-N-(tetrahydrofuran-3-yl)benzamide (timepoint T1); 1H, 13C, edited HSQC, HMBC and COSY in CDCl3 at 500 MHz; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; the HSQC and HMBC carbon axes read 0.2 to 0.45 ppm high against the 13C lines (coarse digitisation); shifts given as recorded in each spectrum."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of N1-arylated product (Product 1)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "N1-arylated product (Product 1)",
+   "M11": "N1-arylated product (Product 1)",
+   "M12": "N2-arylated regioisomer (2H-indazole)",
+   "M13": "Starting aryl bromide",
+   "M14": "N1-arylated product (Product 1)",
+   "M15": "N2-arylated regioisomer (2H-indazole)",
+   "M16": "Starting aryl bromide",
+   "M17": "N2-arylated regioisomer (2H-indazole)",
+   "M18": "artifact",
+   "M19": "N1-arylated product (Product 1)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "artifact",
+   "M21": "N1,O-bis-arylated indazole",
+   "M22": "artifact",
+   "M23": "N1-arylated product (Product 1)",
+   "M24": "Starting aryl bromide",
+   "M25": "N2-arylated regioisomer (2H-indazole)",
+   "M26": "N2-arylated regioisomer (2H-indazole)",
+   "M27": "N1-arylated product (Product 1)",
+   "M28": "Starting aryl bromide",
+   "M29": "N1,O-bis-arylated indazole",
+   "M3": "residue",
+   "M30": "N1-arylated product (Product 1)",
+   "M31": "N1,O-bis-arylated indazole",
+   "M32": "N2-arylated regioisomer (2H-indazole)",
+   "M33": "N1,O-bis-arylated indazole",
+   "M34": "N1-arylated product (Product 1)",
+   "M35": "N1,O-bis-arylated indazole",
+   "M36": "N1-arylated product (Product 1)",
+   "M37": "N1-arylated product (Product 1)",
+   "M38": "N2-arylated regioisomer (2H-indazole)",
+   "M39": "Starting aryl bromide",
+   "M4": "solvent",
+   "M40": "N1-arylated product (Product 1)",
+   "M41": "N1,O-bis-arylated indazole",
+   "M42": "N2-arylated regioisomer (2H-indazole)",
+   "M43": "N1-arylated product (Product 1)",
+   "M44": "artifact",
+   "M5": "N1,O-bis-arylated indazole",
+   "M6": "N2-arylated regioisomer (2H-indazole)",
+   "M7": "N1-arylated product (Product 1)",
+   "M8": "Starting aryl bromide",
+   "M9": "N1,O-bis-arylated indazole"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the Pd-catalysed N-arylation of 1H-indazol-5-ol with 3-bromo-N-(tetrahydrofuran-3-yl)benzamide (timepoint T1); 1H, 13C, edited HSQC, HMBC and COSY in CDCl3 at 500 MHz; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended N1-arylated indazole (Product 1). It comes with its N2-arylated regioisomer, a doubly arylated (N1 and O) indazole, and a little unreacted aryl bromide; no internal standard was added, so all amounts are per mole of the product.\nMain compound: N1-arylated product, 1 (the unit).\nMinor: N2-arylated regioisomer 0.24 to 0.28; N1,O-bis-arylated indazole 0.12 to 0.16 (probable; it carries two aryl units); starting aryl bromide 0.08 to 0.12.\nWhere the material went: of the aryl bromide units found (about 1.7 per mole of product), about 60 % are in the product, 16 % in the N2 isomer, 18 % in the bis-arylated compound and 6 % are unreacted bromide, so conversion is about 94 %. The N1 : N2 selectivity is about 3.7 : 1. Free 1H-indazol-5-ol and the mono O-aryl ether with a free N-H are not seen (each at most 0.02 per mole of product, from their missing CH signals). Ligand, its oxide, dibenzalacetone and 3-methyl-THF are not detectable, so the work-up removed them. The C-N coupling step is shown by the data; the base and catalyst leave no signal.\nDo the integrals add up? Yes within about 10 %. Counted in product hydrogens (windows read 0.73 per product H because the lines have broad feet): 2.02 ppm holds 2.9 H (2 product + 0.5 N2 isomer + 0.3 bis-arylated), 4.24-4.31 holds 1.3 H (1 product NCH + 2 x 0.15 bis-arylated NCH), 3.94-3.99 holds 2.6 H (2 product + 0.5 N2 isomer), 8.44-8.50 holds 1.2 to 1.4 H (three H-2' signals, 1.4 expected).\nStill unexplained: no resolved line is left without an owner; what remains (0.6 % of the 1H area) is baseline lift 6 to 12 times the noise on the feet of the water line (1.2-1.7 ppm), beside the 8.47 ppm signal (8.8-8.9) and in the roll near 12.2 ppm. The broad rise at 12.99 ppm, which the first pass kept as an unknown N-H, is not a signal: the 1H window ends at 13.00 ppm, the rise has its top within 0.05 ppm of that edge, and the other edge (-1.00 ppm) shows the mirror image (dip 0.33 ppm inside each edge, 12 and 18 times the noise deep; the two edge profiles correlate 0.98 over 0.75 ppm). It is a baseline artifact of the window edges, like the broad feature at -0.97 ppm. A real indazole N-H broader than about 300 Hz and below 0.1 H could still hide in the baseline roll between 9 and 12.5 ppm; the missing CH signals are the tighter bound. The bis-arylated structure rests on carbon shifts and partly hidden hydrogens; LC-MS (m/z 513 for [M+H]+) would confirm it. Which broad signal is NH and which OH (6.09/5.70 for the product, 6.59/5.34 for the N2 isomer) is not proven; a D2O shake does not separate them, a 1H-15N HSQC would.\nNot assigned: quaternary carbons of the N2 isomer, of the bis-arylated compound and of the bromide are given from HMBC only (too weak in the 13C spectrum). For the bis-arylated compound H-2'', H-6'', both NCH, one CH2 and the second C=O lie under product signals and are placed only approximately; its two THF rings are not told apart. The bromide H-6 (about 7.77) and H-4 (7.61) lie under larger signals. The THF stereocentre is not addressed by any of these spectra.",
+  "unexplained": [],
+  "unit": "N1-arylated product (Product 1)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.08 to 0.12",
+    "candidate_id": "2e57c2a3-b9b9-4c91-8eda-747d0e1eb59b",
+    "name": "Starting material 1 (C11H12BrNO2)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "Same empty alkyl window 0.3-1.5 ppm.",
+    "candidate_id": "6c265897-623c-4eaa-9be8-765ba48e1028",
+    "name": "Phosphine oxide",
+    "verdict": "absent"
+   },
+   "C11": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "f361490b-2f67-46af-9476-0557db1ff90f",
+    "name": "Conjugate acid of the base",
+    "verdict": "not examined"
+   },
+   "C12": {
+    "basis": "No N-CH signal between 4.55 and 5.2 ppm (empty at 5 times the noise) and no C=O near 170 in HMBC.",
+    "candidate_id": "7eb6be5a-d126-4365-bdea-b320271325b6",
+    "name": "N-Arylation again (C22H23BrN2O4)",
+    "verdict": "absent"
+   },
+   "C13": {
+    "basis": "recorded by the report: certain, 0.24 to 0.28",
+    "candidate_id": "a52ded38-e7bf-4706-9ff3-06c955023008",
+    "name": "N-Arylation again (C18H17N3O3)",
+    "verdict": "present"
+   },
+   "C14": {
+    "basis": "Same empty window 4.55-5.2 ppm.",
+    "candidate_id": "f781b0a8-98b4-41cb-8e90-8b435f78a719",
+    "name": "N-Arylation again (C29H28N4O5)",
+    "verdict": "absent"
+   },
+   "C15": {
+    "basis": "No 13C line near 131.7 (para CH) or 127.3/128.6 (2 C each) and no fifth THF set in HSQC; its 1H region 7.4-7.8 is crowded, so the bound is loose.",
+    "candidate_id": "66726ac0-f1f9-4440-a1f1-cf733ddbddfa",
+    "name": "Protodehalogenation product",
+    "verdict": "absent"
+   },
+   "C16": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "6fb1d8f6-04ba-48dc-a438-ca6397a5985a",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C17": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "c2c46d6c-7f24-4154-9c16-c87e27acee5b",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "recorded by the report: certain",
+    "candidate_id": "acef2bf7-e99f-4be2-9b54-81c52d3c5ba9",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "60fbaa3e-de3e-4584-ada4-130b1753517d",
+    "name": "Product 1 (C18H17N3O3)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No CH signal of a fourth indazole: the 500 MHz 1H has no line above 4 times the noise between 6.70 and 7.09 ppm (H-4 and H-6 expected there) and no extra singlet between 7.98 and 8.44 ppm; the edited HSQC and the 13C spectrum have no cross-peak or line left without a compound. The weakest assigned HSQC peaks (0.10 mol of bromide per mole of product) stand 31 to 37 times the noise, so 5 times the noise is about 0.02. The broad rise at 12.99 ppm is not its N-H: it is the edge of the spectral window (see owners).",
+    "candidate_id": "4ede9f17-a330-42a3-a256-925c645fbae6",
+    "name": "1H-Indazol-5-ol",
+    "verdict": "absent"
+   },
+   "C35": {
+    "basis": "recorded by the report: certain, 0.12 to 0.16",
+    "candidate_id": "2de43ebb-cb42-4981-a8e4-a74b7e6f6d1f",
+    "name": "N1,O-bis-arylated indazole",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a8d4126b-388e-43a0-ace0-cbc0818b290f",
+    "name": "Phosphate(3\u2212) ion",
+    "verdict": "not examined"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "0bedb90e-2f8c-4561-8651-e5a70d91e970",
+    "name": "K+",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "No 16 Hz vinyl doublet near 7.08 or 7.74; the free window 6.7-7.08 ppm is empty at 5 times the noise.",
+    "candidate_id": "aa115c8b-4535-4cb2-a97e-8f9fe36c92d2",
+    "name": "(E,E)-dibenzalacetone",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "d82b4e8a-67c3-43d1-b138-9d92db2acfea",
+    "name": "Palladium",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "No tert-butyl or isopropyl signal between 0.3 and 1.5 ppm above 18 times the noise (the product 1 H singlet is 5200 times the noise).",
+    "candidate_id": "c3573912-9ced-4c1b-a6e9-a61f73cbd89c",
+    "name": "C30H47P",
+    "verdict": "absent"
+   },
+   "C9": {
+    "basis": "No methyl doublet near 1.05 ppm; window 0.3-1.5 ppm empty.",
+    "candidate_id": "f5265155-5945-4593-97ca-37db429649d6",
+    "name": "C5H10O",
+    "verdict": "absent"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.3709028,
+  "turns": 8,
+  "input_tokens": 18,
+  "output_tokens": 14469,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

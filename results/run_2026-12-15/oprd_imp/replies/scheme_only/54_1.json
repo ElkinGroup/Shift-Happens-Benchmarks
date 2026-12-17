@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: O=C(COc1ccccc1)NC1C(=O)N2C(C(=O)OCc3ccc([N+](=O)[O-])cc3)=C(O)CCC12\nReagents: c1ccncc1 . ClCl . c1ccc(OP(Oc2ccccc2)Oc2ccccc2)cc1\nIntended product: O=C(OCc1ccc([N+](=O)[O-])cc1)C1=C(Cl)CCC2C(/N=C(\\Cl)COc3ccccc3)C(=O)N12\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"O=P(Oc1ccccc1)(Oc1ccccc1)Oc1ccccc1\", \"O=C(COc1ccccc1)NC1C(=O)N2C(C(=O)OCc3ccc([N+](=O)[O-])cc3)=C(Cl)CCC12\", \"O=C(OCc1ccc([N+](=O)[O-])cc1)C1=C(O)CCC2C(/N=C(\\\\Cl)COc3ccccc3)C(=O)N12\", \"Cl.c1ccncc1\", \"Oc1ccccc1\", \"O=C(OCc1ccc([N+](=O)[O-])cc1)C1=C(Cl)CCC2C(/N=C(\\\\Cl)COc3ccc(Cl)cc3)C(=O)N12\", \"O=P(Cl)(Oc1ccccc1)Oc1ccccc1\", \"O=C(COc1ccccc1)NC1C(=O)N2C(C(=O)OCc3ccc([N+](=O)[O-])cc3)=C(OP(=O)(Oc3ccccc3)Oc3ccccc3)CCC12\", \"Oc1ccc(Cl)cc1\"]",
+ "input_tokens": 279,
+ "output_tokens": 1246
+}

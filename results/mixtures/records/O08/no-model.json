@@ -1,0 +1,87 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O08-tb",
+ "when": "2026-12-15 10:46:44",
+ "analysis_seconds": 639.7,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "crude/3 HSQC: The spectrum's chemical-shift scale appears offset: the 6 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -0.96 ppm (\u00b9\u00b3C).",
+  "5 of 6 compounds predicted; 5 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6150 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.004 ppm 13C); phase fine; tallest point 203 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.987 ppm 13C); signs usable; tallest point 832 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 448 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5283 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "23 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C11H11NO5S)",
+   "smiles": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+   "word": "Found",
+   "amount": 0.9999999999999999,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C14H13N3O4S2)",
+   "smiles": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+   "word": "Possibly",
+   "amount": 1.7887600241232227,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "2-Amino-5-methyl-thiazole",
+   "smiles": "Cc1cnc(N)s1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "M-xylene",
+   "smiles": "Cc1cccc(C)c1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base",
+   "smiles": "Cc1c[nH+]c(N)s1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

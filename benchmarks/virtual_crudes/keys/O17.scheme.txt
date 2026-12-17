@@ -1,0 +1,9 @@
+name: O17
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC
+product: O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O
+reagent: [Cl][Al]([Cl])[Cl]
+reagent: Cl
+reagent: O
+reagent: CC(=O)N(C)C
+timepoint: crude (reaction): crude

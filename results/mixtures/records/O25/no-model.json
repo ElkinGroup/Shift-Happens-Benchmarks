@@ -1,0 +1,137 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O25-tb",
+ "when": "2026-12-15 11:11:24",
+ "analysis_seconds": 384.2,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "Not checked: Na+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Na; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/2 13C: The spectrum's chemical-shift scale appears offset: the 11 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -1.21 ppm (\u00b9\u00b3C).",
+  "10 of 13 compounds predicted; 9 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6106 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+1.213 ppm 13C); phase fine; tallest point 111 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.019 ppm 13C); signs usable; tallest point 853 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 481 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5485 times the noise.",
+  "1 structure is suggested for what the list leaves unexplained.",
+  "27 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C12H12BrClO)",
+   "smiles": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H16ClNO)",
+   "smiles": "C/N=C(/c1ccccc1Cl)C1(O)CCCC1",
+   "word": "Found",
+   "amount": 8.324257040017528,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Ethyl acetate",
+   "smiles": "CCOC(C)=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Ethanol",
+   "smiles": "CCO",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Methylamine",
+   "smiles": "CN",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Sulfate ion",
+   "smiles": "O=S(=O)([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Na+",
+   "smiles": "[Na+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen chloride",
+   "smiles": "Cl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Alcohol dehydration product",
+   "smiles": "C/N=C(\\C1=CCCC1)c1ccccc1Cl",
+   "word": "Possibly",
+   "amount": 0.03219423719796217,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O17",
+ "seconds": 2327.1,
+ "dollars": 10.3689,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 59,
+ "tokens_detail": {
+  "input": 120,
+  "output": 105684,
+  "cache_write": 434721,
+  "cache_read": 8967145
+ },
+ "calls": [
+  {
+   "seconds": 1942.7,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    75224,
+    407030,
+    6905838
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 382.9,
+   "stop": "end_turn",
+   "tokens": [
+    18,
+    30460,
+    27691,
+    2061307
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.71,
+ "reply": "**Result:** the crude contains five aryl\u2011picolinamide species plus residual water. The product (vadadustat) is the main component at about 57 mol %, and no DMAc is detectable. Amounts below are relative to the product = 1.00.\n\n| # | Compound | Amount (product = 1.00) | mol % of aryl species | Diagnostic \u00b9H signals used |\n|---|---|---|---|---|\n| 1 | Product (3\u2011OH acid, vadadustat) | 1.00 | 56.6 | CH2 4.026, OH 12.49, NH 6.09 |\n| 2 | 3\u2011OMe acid (ester hydrolysed, ether intact) | 0.346 | 19.6 | H6 8.439, ArOMe 4.039, CH2 3.971 |\n| 3 | 3\u2011OH Gly\u2011Gly methyl ester | 0.228 | 12.9 | CH2 4.128 and 3.768, CO2Me 3.605, two NH, H4 7.395 |\n| 4 | Starting material | 0.142 | 8.0 | H6 8.431, CO2Me 3.703, CH2 3.999, NH 5.85 |\n| 5 | 3\u2011OH Gly\u2011Gly acid (tentative) | 0.050 | 2.9 | H6 8.202, H4 7.317, CH2 3.670, OH 11.83 |\n| \u2013 | Water (residual, 1.56 ppm) | 0.18 | \u2013 | 2H singlet |\n\n**How the amounts were obtained.** I processed the raw FIDs myself (the \u00b9H experiment has a 10 s relaxation delay) and fitted the isolated singlets and doublets with Lorentzians. Independent signals of each species agree to within about 2 %. The total aromatic integral (7.28\u20138.5 ppm) corresponds to 5.45 aryl units against 5.46 for the sum of the five species, so no further aryl compound is hidden.\n\n**Identification notes.**\n- **Compound 3** is one molecule, not two: both CH2 groups and the OMe give the same per\u2011H integral, and it shows two amide NH (6.75, 6.68) and one OH (10.95). In HMBC both CH2 groups see a common C=O at about 169.2; the 4.128 CH2 also sees the aryl C=O (167.2) and the 3.768 CH2 the ester C=O (170.6). That fits Ar\u2011CO\u2011NH\u2011CH2\u2011CO\u2011NH\u2011CH2\u2011CO2Me.\n- **Compound 5** is the least secure. Its second CH2 is hidden under the starting\u2011material ArOMe at 3.965 (a three\u2011line fit recovers about 2H with this species' linewidth), and its second NH is inferred from excess area under the 5.97 signal.\n- **Not detected:** the simple 3\u2011OH methyl ester intermediate, and DMAc (no signals at 2.0\u20133.1 ppm; below about 0.1 mol % of product).\n- CHCl3 (7.26) and TMS (0.00) are present as solvent/reference only.\n\n**Assignment caveats.** The glycine CH2 groups appear as singlets and NH/OH as broad singlets. Phenyl protons of the minor species overlap heavily between 7.42 and 7.62 ppm; those shifts come from a second\u2011order multiplet fit guided by HSQC and are approximate. \u00b9\u00b3C shifts for the minor species are taken from the 1D \u00b9\u00b3C where visible and otherwise from HSQC/HMBC (marked \"approx.\").\n\n```json\n{\n  \"unit\": \"mol relative to product (vadadustat) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycine (vadadustat)\",\n      \"smiles\": \"O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"3-OH\", \"nucleus\": \"1H\", \"shift\": \"12.49 (br s, 1H)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"1H\", \"shift\": \"10.71 (very br s, 1H)\"},\n        {\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.277 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H2'\", \"nucleus\": \"1H\", \"shift\": \"7.805 (t, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H6'\", \"nucleus\": \"1H\", \"shift\": \"7.612 (dt, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"pyridine H4\", \"nucleus\": \"1H\", \"shift\": \"7.590 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H5'\", \"nucleus\": \"1H\", \"shift\": \"7.524 (t, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H4'\", \"nucleus\": \"1H\", \"shift\": \"7.482 (dt, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"amide NH\", \"nucleus\": \"1H\", \"shift\": \"6.09 (br s, 1H)\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"4.026 (s, 2H)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"13C\", \"shift\": \"170.58\"},\n        {\"atoms\": \"amide C=O\", \"nucleus\": \"13C\", \"shift\": \"168.05\"},\n        {\"atoms\": \"pyridine C3 (C-OH)\", \"nucleus\": \"13C\", \"shift\": \"156.07\"},\n        {\"atoms\": \"pyridine C5\", \"nucleus\": \"13C\", \"shift\": \"138.66\"},\n        {\"atoms\": \"pyridine C6\", \"nucleus\": \"13C\", \"shift\": \"138.10\"},\n        {\"atoms\": \"phenyl C1'\", \"nucleus\": \"13C\", \"shift\": \"137.82\"},\n        {\"atoms\": \"phenyl C3' (C-Cl)\", \"nucleus\": \"13C\", \"shift\": \"133.94\"},\n        {\"atoms\": \"pyridine C2\", \"nucleus\": \"13C\", \"shift\": \"133.20\"},\n        {\"atoms\": \"phenyl C5'\", \"nucleus\": \"13C\", \"shift\": \"130.27\"},\n        {\"atoms\": \"phenyl C4'\", \"nucleus\": \"13C\", \"shift\": \"128.45\"},\n        {\"atoms\": \"phenyl C2'\", \"nucleus\": \"13C\", \"shift\": \"127.22\"},\n        {\"atoms\": \"phenyl C6'\", \"nucleus\": \"13C\", \"shift\": \"125.22\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"124.82\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"41.85\"}\n      ]\n    },\n    {\n      \"name\": \"O-methyl acid intermediate: N-[5-(3-chlorophenyl)-3-methoxypicolinoyl]glycine (ester hydrolysed, ether intact)\",\n      \"smiles\": \"O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC\",\n      \"amount\": 0.346,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"COOH\", \"nucleus\": \"1H\", \"shift\": \"12.28 (very br s, 1H)\"},\n        {\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.439 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H2'\", \"nucleus\": \"1H\", \"shift\": \"7.780 (t, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H6'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.594 (dt, overlapped with product, 1H)\"},\n        {\"atoms\": \"pyridine H4\", \"nucleus\": \"1H\", \"shift\": \"7.559 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H5'\", \"nucleus\": \"1H\", \"shift\": \"7.467 (t, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H4'\", \"nucleus\": \"1H\", \"shift\": \"7.446 (dt, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"amide NH\", \"nucleus\": \"1H\", \"shift\": \"5.97 (br s, 1H)\"},\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"1H\", \"shift\": \"4.039 (s, 3H)\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"3.971 (s, 2H)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"13C\", \"shift\": \"170.9 (approx., from HMBC)\"},\n        {\"atoms\": \"amide C=O\", \"nucleus\": \"13C\", \"shift\": \"167.7 (approx., from HMBC)\"},\n        {\"atoms\": \"pyridine C3 (C-OMe)\", \"nucleus\": \"13C\", \"shift\": \"154.42\"},\n        {\"atoms\": \"pyridine C6\", \"nucleus\": \"13C\", \"shift\": \"139.44\"},\n        {\"atoms\": \"phenyl C5'\", \"nucleus\": \"13C\", \"shift\": \"130.06\"},\n        {\"atoms\": \"phenyl C4'\", \"nucleus\": \"13C\", \"shift\": \"127.89\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"122.60\"},\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"13C\", \"shift\": \"55.85\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"41.76\"}\n      ]\n    },\n    {\n      \"name\": \"Gly-Gly methyl ester by-product: methyl N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycinate\",\n      \"smiles\": \"COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\",\n      \"amount\": 0.228,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"3-OH\", \"nucleus\": \"1H\", \"shift\": \"10.95 (br s, 1H)\"},\n        {\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.278 (d, overlapped with product H6, 1H)\"},\n        {\"atoms\": \"phenyl H2'\", \"nucleus\": \"1H\", \"shift\": \"7.789 (t-like, 1H)\"},\n        {\"atoms\": \"phenyl H6'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.54 (m, 1H)\"},\n        {\"atoms\": \"phenyl H4', H5'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.51-7.52 (strongly coupled m, 2H)\"},\n        {\"atoms\": \"pyridine H4\", \"nucleus\": \"1H\", \"shift\": \"7.395 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"two amide NH (ArCONH and Gly-CONH)\", \"nucleus\": \"1H\", \"shift\": \"6.75 (br s, 1H) and 6.68 (br s, 1H)\"},\n        {\"atoms\": \"ArCONH-CH2 (Gly-1)\", \"nucleus\": \"1H\", \"shift\": \"4.128 (s, 2H)\"},\n        {\"atoms\": \"NH-CH2-CO2Me (Gly-2)\", \"nucleus\": \"1H\", \"shift\": \"3.768 (s, 2H)\"},\n        {\"atoms\": \"CO2CH3\", \"nucleus\": \"1H\", \"shift\": \"3.605 (s, 3H)\"},\n        {\"atoms\": \"ester C=O\", \"nucleus\": \"13C\", \"shift\": \"170.6 (approx., from HMBC)\"},\n        {\"atoms\": \"Gly-1 amide C=O\", \"nucleus\": \"13C\", \"shift\": \"169.2 (approx., from HMBC)\"},\n        {\"atoms\": \"aryl amide C=O\", \"nucleus\": \"13C\", \"shift\": \"167.2 (approx., from HMBC)\"},\n        {\"atoms\": \"pyridine C3 (C-OH)\", \"nucleus\": \"13C\", \"shift\": \"156.2 (approx., from HMBC)\"},\n        {\"atoms\": \"phenyl C5'\", \"nucleus\": \"13C\", \"shift\": \"129.94\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"123.94\"},\n        {\"atoms\": \"CO2CH3\", \"nucleus\": \"13C\", \"shift\": \"52.31\"},\n        {\"atoms\": \"Gly-1 CH2\", \"nucleus\": \"13C\", \"shift\": \"42.59\"},\n        {\"atoms\": \"Gly-2 CH2\", \"nucleus\": \"13C\", \"shift\": \"42.42\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: methyl N-[5-(3-chlorophenyl)-3-methoxypicolinoyl]glycinate\",\n      \"smiles\": \"COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC\",\n      \"amount\": 0.142,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.431 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H2'\", \"nucleus\": \"1H\", \"shift\": \"7.640 (t-like, 1H)\"},\n        {\"atoms\": \"phenyl H6'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.538 (dt, overlapped, 1H)\"},\n        {\"atoms\": \"pyridine H4\", \"nucleus\": \"1H\", \"shift\": \"7.501 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H4'\", \"nucleus\": \"1H\", \"shift\": \"7.439 (dt, 1H)\"},\n        {\"atoms\": \"phenyl H5'\", \"nucleus\": \"1H\", \"shift\": \"7.427 (t, J=7.9 Hz, 1H)\"},\n        {\"atoms\": \"amide NH\", \"nucleus\": \"1H\", \"shift\": \"5.85 (br s, 1H)\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"3.999 (s, 2H)\"},\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"1H\", \"shift\": \"3.966 (s, 3H)\"},\n        {\"atoms\": \"CO2CH3\", \"nucleus\": \"1H\", \"shift\": \"3.703 (s, 3H)\"},\n        {\"atoms\": \"ester C=O\", \"nucleus\": \"13C\", \"shift\": \"170.4 (approx., from HMBC)\"},\n        {\"atoms\": \"amide C=O\", \"nucleus\": \"13C\", \"shift\": \"163.73\"},\n        {\"atoms\": \"pyridine C3 (C-OMe)\", \"nucleus\": \"13C\", \"shift\": \"154.4 (approx., from HMBC)\"},\n        {\"atoms\": \"pyridine C6\", \"nucleus\": \"13C\", \"shift\": \"139.69\"},\n        {\"atoms\": \"phenyl C5'\", \"nucleus\": \"13C\", \"shift\": \"129.85\"},\n        {\"atoms\": \"phenyl C2'\", \"nucleus\": \"13C\", \"shift\": \"128.07\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"121.68\"},\n        {\"atoms\": \"ArOCH3\", \"nucleus\": \"13C\", \"shift\": \"ca. 55.9 (overlapped)\"},\n        {\"atoms\": \"CO2CH3\", \"nucleus\": \"13C\", \"shift\": \"52.55\"},\n        {\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"41.73\"}\n      ]\n    },\n    {\n      \"name\": \"Gly-Gly acid by-product (tentative): N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine\",\n      \"smiles\": \"O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O\",\n      \"amount\": 0.05,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"3-OH\", \"nucleus\": \"1H\", \"shift\": \"11.83 (br s, 1H)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"1H\", \"shift\": \"ca. 10.5-10.7 (br, under product COOH; tentative)\"},\n        {\"atoms\": \"pyridine H6\", \"nucleus\": \"1H\", \"shift\": \"8.202 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"phenyl H2'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.805 (coincident with product H2'; tentative)\"},\n        {\"atoms\": \"phenyl H4', H5', H6'\", \"nucleus\": \"1H\", \"shift\": \"ca. 7.50-7.58 (m, 3H, overlapped; tentative)\"},\n        {\"atoms\": \"pyridine H4\", \"nucleus\": \"1H\", \"shift\": \"7.317 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"amide NH (x2)\", \"nucleus\": \"1H\", \"shift\": \"6.34 (br s, 1H) and ca. 5.97 (br, under the 3-OMe acid NH; tentative)\"},\n        {\"atoms\": \"ArCONH-CH2 (Gly-1)\", \"nucleus\": \"1H\", \"shift\": \"ca. 3.965 (s, 2H, hidden under starting-material OCH3)\"},\n        {\"atoms\": \"NH-CH2-COOH (Gly-2)\", \"nucleus\": \"1H\", \"shift\": \"3.670 (s, 2H)\"},\n        {\"atoms\": \"COOH / Gly-1 C=O\", \"nucleus\": \"13C\", \"shift\": \"170.4 / 169.3 (approx., from HMBC)\"},\n        {\"atoms\": \"pyridine C6\", \"nucleus\": \"13C\", \"shift\": \"ca. 139.6 (approx., from HSQC)\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"ca. 124.7\"},\n        {\"atoms\": \"Gly-2 CH2\", \"nucleus\": \"13C\", \"shift\": \"ca. 43.2 (approx., from HSQC)\"}\n      ]\n    },\n    {\n      \"name\": \"Water (residual work-up/adventitious H2O in CDCl3)\",\n      \"smiles\": \"O\",\n      \"amount\": 0.18,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H2O\", \"nucleus\": \"1H\", \"shift\": \"1.56 (br s, 2H)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "mol relative to product (vadadustat) = 1.0",
+  "compounds": [
+   {
+    "name": "Product: N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycine (vadadustat)",
+    "smiles": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "3-OH",
+      "nucleus": "1H",
+      "shift": "12.49 (br s, 1H)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "1H",
+      "shift": "10.71 (very br s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.277 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H2'",
+      "nucleus": "1H",
+      "shift": "7.805 (t, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H6'",
+      "nucleus": "1H",
+      "shift": "7.612 (dt, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "nucleus": "1H",
+      "shift": "7.590 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H5'",
+      "nucleus": "1H",
+      "shift": "7.524 (t, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H4'",
+      "nucleus": "1H",
+      "shift": "7.482 (dt, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "nucleus": "1H",
+      "shift": "6.09 (br s, 1H)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "4.026 (s, 2H)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "13C",
+      "shift": "170.58"
+     },
+     {
+      "atoms": "amide C=O",
+      "nucleus": "13C",
+      "shift": "168.05"
+     },
+     {
+      "atoms": "pyridine C3 (C-OH)",
+      "nucleus": "13C",
+      "shift": "156.07"
+     },
+     {
+      "atoms": "pyridine C5",
+      "nucleus": "13C",
+      "shift": "138.66"
+     },
+     {
+      "atoms": "pyridine C6",
+      "nucleus": "13C",
+      "shift": "138.10"
+     },
+     {
+      "atoms": "phenyl C1'",
+      "nucleus": "13C",
+      "shift": "137.82"
+     },
+     {
+      "atoms": "phenyl C3' (C-Cl)",
+      "nucleus": "13C",
+      "shift": "133.94"
+     },
+     {
+      "atoms": "pyridine C2",
+      "nucleus": "13C",
+      "shift": "133.20"
+     },
+     {
+      "atoms": "phenyl C5'",
+      "nucleus": "13C",
+      "shift": "130.27"
+     },
+     {
+      "atoms": "phenyl C4'",
+      "nucleus": "13C",
+      "shift": "128.45"
+     },
+     {
+      "atoms": "phenyl C2'",
+      "nucleus": "13C",
+      "shift": "127.22"
+     },
+     {
+      "atoms": "phenyl C6'",
+      "nucleus": "13C",
+      "shift": "125.22"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "124.82"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "41.85"
+     }
+    ]
+   },
+   {
+    "name": "O-methyl acid intermediate: N-[5-(3-chlorophenyl)-3-methoxypicolinoyl]glycine (ester hydrolysed, ether intact)",
+    "smiles": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "amount": 0.346,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "COOH",
+      "nucleus": "1H",
+      "shift": "12.28 (very br s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.439 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H2'",
+      "nucleus": "1H",
+      "shift": "7.780 (t, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H6'",
+      "nucleus": "1H",
+      "shift": "ca. 7.594 (dt, overlapped with product, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "nucleus": "1H",
+      "shift": "7.559 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H5'",
+      "nucleus": "1H",
+      "shift": "7.467 (t, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H4'",
+      "nucleus": "1H",
+      "shift": "7.446 (dt, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "nucleus": "1H",
+      "shift": "5.97 (br s, 1H)"
+     },
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "1H",
+      "shift": "4.039 (s, 3H)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "3.971 (s, 2H)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "13C",
+      "shift": "170.9 (approx., from HMBC)"
+     },
+     {
+      "atoms": "amide C=O",
+      "nucleus": "13C",
+      "shift": "167.7 (approx., from HMBC)"
+     },
+     {
+      "atoms": "pyridine C3 (C-OMe)",
+      "nucleus": "13C",
+      "shift": "154.42"
+     },
+     {
+      "atoms": "pyridine C6",
+      "nucleus": "13C",
+      "shift": "139.44"
+     },
+     {
+      "atoms": "phenyl C5'",
+      "nucleus": "13C",
+      "shift": "130.06"
+     },
+     {
+      "atoms": "phenyl C4'",
+      "nucleus": "13C",
+      "shift": "127.89"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "122.60"
+     },
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "13C",
+      "shift": "55.85"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "41.76"
+     }
+    ]
+   },
+   {
+    "name": "Gly-Gly methyl ester by-product: methyl N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycinate",
+    "smiles": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "amount": 0.228,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "3-OH",
+      "nucleus": "1H",
+      "shift": "10.95 (br s, 1H)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.278 (d, overlapped with product H6, 1H)"
+     },
+     {
+      "atoms": "phenyl H2'",
+      "nucleus": "1H",
+      "shift": "7.789 (t-like, 1H)"
+     },
+     {
+      "atoms": "phenyl H6'",
+      "nucleus": "1H",
+      "shift": "ca. 7.54 (m, 1H)"
+     },
+     {
+      "atoms": "phenyl H4', H5'",
+      "nucleus": "1H",
+      "shift": "ca. 7.51-7.52 (strongly coupled m, 2H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "nucleus": "1H",
+      "shift": "7.395 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "two amide NH (ArCONH and Gly-CONH)",
+      "nucleus": "1H",
+      "shift": "6.75 (br s, 1H) and 6.68 (br s, 1H)"
+     },
+     {
+      "atoms": "ArCONH-CH2 (Gly-1)",
+      "nucleus": "1H",
+      "shift": "4.128 (s, 2H)"
+     },
+     {
+      "atoms": "NH-CH2-CO2Me (Gly-2)",
+      "nucleus": "1H",
+      "shift": "3.768 (s, 2H)"
+     },
+     {
+      "atoms": "CO2CH3",
+      "nucleus": "1H",
+      "shift": "3.605 (s, 3H)"
+     },
+     {
+      "atoms": "ester C=O",
+      "nucleus": "13C",
+      "shift": "170.6 (approx., from HMBC)"
+     },
+     {
+      "atoms": "Gly-1 amide C=O",
+      "nucleus": "13C",
+      "shift": "169.2 (approx., from HMBC)"
+     },
+     {
+      "atoms": "aryl amide C=O",
+      "nucleus": "13C",
+      "shift": "167.2 (approx., from HMBC)"
+     },
+     {
+      "atoms": "pyridine C3 (C-OH)",
+      "nucleus": "13C",
+      "shift": "156.2 (approx., from HMBC)"
+     },
+     {
+      "atoms": "phenyl C5'",
+      "nucleus": "13C",
+      "shift": "129.94"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "123.94"
+     },
+     {
+      "atoms": "CO2CH3",
+      "nucleus": "13C",
+      "shift": "52.31"
+     },
+     {
+      "atoms": "Gly-1 CH2",
+      "nucleus": "13C",
+      "shift": "42.59"
+     },
+     {
+      "atoms": "Gly-2 CH2",
+      "nucleus": "13C",
+      "shift": "42.42"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: methyl N-[5-(3-chlorophenyl)-3-methoxypicolinoyl]glycinate",
+    "smiles": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "amount": 0.142,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.431 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H2'",
+      "nucleus": "1H",
+      "shift": "7.640 (t-like, 1H)"
+     },
+     {
+      "atoms": "phenyl H6'",
+      "nucleus": "1H",
+      "shift": "ca. 7.538 (dt, overlapped, 1H)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "nucleus": "1H",
+      "shift": "7.501 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H4'",
+      "nucleus": "1H",
+      "shift": "7.439 (dt, 1H)"
+     },
+     {
+      "atoms": "phenyl H5'",
+      "nucleus": "1H",
+      "shift": "7.427 (t, J=7.9 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "nucleus": "1H",
+      "shift": "5.85 (br s, 1H)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "3.999 (s, 2H)"
+     },
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "1H",
+      "shift": "3.966 (s, 3H)"
+     },
+     {
+      "atoms": "CO2CH3",
+      "nucleus": "1H",
+      "shift": "3.703 (s, 3H)"
+     },
+     {
+      "atoms": "ester C=O",
+      "nucleus": "13C",
+      "shift": "170.4 (approx., from HMBC)"
+     },
+     {
+      "atoms": "amide C=O",
+      "nucleus": "13C",
+      "shift": "163.73"
+     },
+     {
+      "atoms": "pyridine C3 (C-OMe)",
+      "nucleus": "13C",
+      "shift": "154.4 (approx., from HMBC)"
+     },
+     {
+      "atoms": "pyridine C6",
+      "nucleus": "13C",
+      "shift": "139.69"
+     },
+     {
+      "atoms": "phenyl C5'",
+      "nucleus": "13C",
+      "shift": "129.85"
+     },
+     {
+      "atoms": "phenyl C2'",
+      "nucleus": "13C",
+      "shift": "128.07"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "121.68"
+     },
+     {
+      "atoms": "ArOCH3",
+      "nucleus": "13C",
+      "shift": "ca. 55.9 (overlapped)"
+     },
+     {
+      "atoms": "CO2CH3",
+      "nucleus": "13C",
+      "shift": "52.55"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "41.73"
+     }
+    ]
+   },
+   {
+    "name": "Gly-Gly acid by-product (tentative): N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine",
+    "smiles": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "amount": 0.05,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "3-OH",
+      "nucleus": "1H",
+      "shift": "11.83 (br s, 1H)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "1H",
+      "shift": "ca. 10.5-10.7 (br, under product COOH; tentative)"
+     },
+     {
+      "atoms": "pyridine H6",
+      "nucleus": "1H",
+      "shift": "8.202 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "phenyl H2'",
+      "nucleus": "1H",
+      "shift": "ca. 7.805 (coincident with product H2'; tentative)"
+     },
+     {
+      "atoms": "phenyl H4', H5', H6'",
+      "nucleus": "1H",
+      "shift": "ca. 7.50-7.58 (m, 3H, overlapped; tentative)"
+     },
+     {
+      "atoms": "pyridine H4",
+      "nucleus": "1H",
+      "shift": "7.317 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "amide NH (x2)",
+      "nucleus": "1H",
+      "shift": "6.34 (br s, 1H) and ca. 5.97 (br, under the 3-OMe acid NH; tentative)"
+     },
+     {
+      "atoms": "ArCONH-CH2 (Gly-1)",
+      "nucleus": "1H",
+      "shift": "ca. 3.965 (s, 2H, hidden under starting-material OCH3)"
+     },
+     {
+      "atoms": "NH-CH2-COOH (Gly-2)",
+      "nucleus": "1H",
+      "shift": "3.670 (s, 2H)"
+     },
+     {
+      "atoms": "COOH / Gly-1 C=O",
+      "nucleus": "13C",
+      "shift": "170.4 / 169.3 (approx., from HMBC)"
+     },
+     {
+      "atoms": "pyridine C6",
+      "nucleus": "13C",
+      "shift": "ca. 139.6 (approx., from HSQC)"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "ca. 124.7"
+     },
+     {
+      "atoms": "Gly-2 CH2",
+      "nucleus": "13C",
+      "shift": "ca. 43.2 (approx., from HSQC)"
+     }
+    ]
+   },
+   {
+    "name": "Water (residual work-up/adventitious H2O in CDCl3)",
+    "smiles": "O",
+    "amount": 0.18,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "nucleus": "1H",
+      "shift": "1.56 (br s, 2H)"
+     }
+    ]
+   }
+  ]
+ }
+}

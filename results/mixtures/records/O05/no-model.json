@@ -1,0 +1,136 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O05-tb",
+ "when": "2026-12-15 10:35:29",
+ "analysis_seconds": 1167.8,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Conjugate acid of the base is drawn without its 1 stereocentres: its 2 diastereomers are listed ((R*,S*,S*,R*,S*,S*), (R*,S*,S*,R*,R*,S*)), each with its stereocentres marked.",
+  "crude/2 13C: The spectrum's chemical-shift scale appears offset: the 36 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by +0.77 ppm (\u00b9\u00b3C).",
+  "11 of 12 compounds predicted; 11 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5924 times the noise, 0.21 Hz a point; 3.3 Hz at half height on the residual chloroform line, shouldered; quantitative (repetition 12.3 s, 30\u00b0 pulse). Caution: The lines are broad or shouldered (the tube's field is not homogeneous): window integrals can read low by up to 30 %, and small couplings are not resolved. Unreliable: the amounts.",
+  "13C: referenced on residual chloroform (-1.029 ppm 13C); phase fine; tallest point 107 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.034 ppm 13C); signs usable; tallest point 743 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 376 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4019 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "39 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C16H17NO4)",
+   "smiles": "O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3)[C@H]1O5",
+   "word": "Found",
+   "amount": 0.9999999999999999,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Nalbuphine",
+   "smiles": "Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Dimethyl sulfoxide",
+   "smiles": "CS(C)=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "C5H8O",
+   "smiles": "O=CC1CCC1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "C6H10BO6-",
+   "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O",
+   "word": "Not checked",
+   "amount": 2.6520432693702864,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Tetramethylammonium",
+   "smiles": "C[N+](C)(C)C",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Acetic acid",
+   "smiles": "CC(=O)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Alcohol dehydration product (C16H15NO3)",
+   "smiles": "O=C1CC=C2[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3)[C@H]1O5",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Alcohol dehydration product (C21H25NO3)",
+   "smiles": "Oc1ccc2c3c1O[C@H]1[C@@H](O)CC=C4[C@@H](C2)N(CC2CCC2)CC[C@]431",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base, (R*,S*,S*,R*,S*,S*)",
+   "smiles": "Oc1ccc2c3c1O[C@@H]1[C@H](O)CC[C@]4(O)[C@H](C2)[N@@H+](CC2CCC2)CC[C@@]314",
+   "word": "Possibly",
+   "amount": 0.2618559967607993,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base, (R*,S*,S*,R*,R*,S*)",
+   "smiles": "Oc1ccc2c3c1O[C@@H]1[C@H](O)CC[C@]4(O)[C@H](C2)[N@H+](CC2CCC2)CC[C@@]314",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": 0.24751467070370387,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

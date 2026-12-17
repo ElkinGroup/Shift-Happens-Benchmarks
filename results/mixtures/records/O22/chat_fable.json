@@ -1,0 +1,381 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O22",
+ "seconds": 289.0,
+ "dollars": 1.7288,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 21,
+ "tokens_detail": {
+  "input": 46,
+  "output": 28565,
+  "cache_write": 49972,
+  "cache_read": 430317
+ },
+ "calls": [
+  {
+   "seconds": 287.8,
+   "stop": "end_turn",
+   "tokens": [
+    46,
+    28565,
+    49972,
+    430317
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.75,
+ "reply": "**Result:** the crude contains the tetrahydropyridine product, unreacted starting indole, and a small amount of what I assign as the tertiary carbinol (aldol-type) intermediate. The molar ratio is 1.00 : 0.48 : 0.037, i.e. about 66 : 32 : 2 mol %, or roughly 68 % conversion of the starting material. No N\u2011methyl\u20114\u2011piperidone or methanol is detectable.\n\nI processed the raw FIDs for the \u00b9H (500 MHz, D1 = 10 s), \u00b9\u00b3C, HSQC, HMBC and COSY spectra; \u00b9H is referenced to TMS at 0.000 ppm and \u00b9\u00b3C to CDCl3 at 77.16 ppm.\n\n**Quantification** (Lorentzian line fits, product =CH triplet at 6.148 ppm set to 1H = 1.000):\n\n| Compound | Signals used (area per H) | Amount |\n|---|---|---|\n| Product | 7.717 (1.000), 7.213 (1.000), 3.455 (0.998), 2.460 (0.999), 2.677 (0.999) | 1.00 |\n| Starting material | 6.492 (0.481), 7.498 (0.478), 7.398 (0.479), 7.280 (0.478), 2.702 (0.479) | 0.48 |\n| Carbinol intermediate | 2.316 (0.038), 2.787 (0.037), 2.149 (0.037), 2.688 (0.037), 7.660 (0.036) | 0.037 |\n\nAs a cross-check, the overlapped ArCH2CH2SO2 region (3.13\u20133.34 ppm) integrates to 6.00 H against 6.06 H expected from these amounts.\n\n**How the assignments were made**\n\n- **Product:** COSY links the olefinic triplet at 6.148 to the doublet at 3.455. In HMBC, 3.455 correlates to carbons at 130.4, 117.9, 54.2 and 45.8, and indole H2 (7.213) correlates to 135.4, 124.9 and 115.9. The edited HSQC gives the CH2/CH3 multiplicities.\n- **Starting material:** the H2/H3 pair at 7.280/6.492 (J = 3.3 Hz, COSY) with C3 at 103.7 is diagnostic of a 3\u2011unsubstituted indole.\n- **Carbinol intermediate:** the two triplets at 2.787 and 2.149 are coupled in COSY. HSQC puts the 2.149 protons on a CH2 at 36.6 and the N\u2011methyl (2.316) on 46.0. HMBC from 2.149 and 2.787 reaches a quaternary carbon at about 68.6 (C\u2013OH), and 2.149 also reaches an aromatic carbon near 124 (indole C3). The 36.6 CH2 and absence of a ketone correlation rule out free N\u2011methylpiperidone. This species is too dilute to see in the 1D \u00b9\u00b3C, so its carbon shifts come from the 2D spectra and are approximate (\u00b10.5 ppm for HSQC, \u00b12 ppm for HMBC); I rate it \"probable\" rather than \"certain\".\n\n**Other signals:** residual CHCl3 (7.260), water (1.56, about 0.15 eq) and TMS. The broad exchangeable signals are indole NH at 8.02 (product) and 8.41 (starting material), and sulfonamide NH at 4.50 (product) and 5.33 (starting material); the 5.33 signal is 34 Hz wide and integrates to 0.45 H, so it is not CH2Cl2. KOH is not observable.\n\n```json\n{\n  \"unit\": \"product (CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide\",\n      \"smiles\": \"CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"indole N1-H\", \"nucleus\": \"1H\", \"shift\": \"8.02 (br s, 1H)\"},\n        {\"atoms\": \"indole H4\", \"nucleus\": \"1H\", \"shift\": \"7.717 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"indole H7\", \"nucleus\": \"1H\", \"shift\": \"7.340 (d, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"indole H2\", \"nucleus\": \"1H\", \"shift\": \"7.213 (s, 1H)\"},\n        {\"atoms\": \"indole H6\", \"nucleus\": \"1H\", \"shift\": \"7.097 (dd, J=7.8, 1.5 Hz, 1H)\"},\n        {\"atoms\": \"tetrahydropyridine =CH (H5')\", \"nucleus\": \"1H\", \"shift\": \"6.148 (t, J=6.5 Hz, 1H)\"},\n        {\"atoms\": \"SO2NH\", \"nucleus\": \"1H\", \"shift\": \"4.50 (br, 1H)\"},\n        {\"atoms\": \"NCH2-CH= (H6')\", \"nucleus\": \"1H\", \"shift\": \"3.455 (d, J=6.5 Hz, 2H)\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"1H\", \"shift\": \"3.29 (m, 2H)\"},\n        {\"atoms\": \"CH2SO2\", \"nucleus\": \"1H\", \"shift\": \"3.18 (m, 2H)\"},\n        {\"atoms\": \"C3'H2 (allylic ring CH2)\", \"nucleus\": \"1H\", \"shift\": \"2.91 (m, 2H)\"},\n        {\"atoms\": \"C2'H2 (NCH2CH2)\", \"nucleus\": \"1H\", \"shift\": \"2.85 (m, 2H)\"},\n        {\"atoms\": \"SO2NH-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.677 (s, 3H)\"},\n        {\"atoms\": \"ring N-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.460 (s, 3H)\"},\n        {\"atoms\": \"C7a\", \"nucleus\": \"13C\", \"shift\": \"135.38\"},\n        {\"atoms\": \"C4' (quaternary alkene)\", \"nucleus\": \"13C\", \"shift\": \"130.36\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"128.86\"},\n        {\"atoms\": \"C3a\", \"nucleus\": \"13C\", \"shift\": \"124.89\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"123.65\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"123.04\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"120.42\"},\n        {\"atoms\": \"C5' (=CH)\", \"nucleus\": \"13C\", \"shift\": \"117.94\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"115.89\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"110.79\"},\n        {\"atoms\": \"C6' (NCH2-CH=)\", \"nucleus\": \"13C\", \"shift\": \"57.39\"},\n        {\"atoms\": \"C2' (NCH2) and CH2SO2\", \"nucleus\": \"13C\", \"shift\": \"54.17 / 54.14 (not individually distinguishable)\"},\n        {\"atoms\": \"ring N-CH3\", \"nucleus\": \"13C\", \"shift\": \"45.79\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"13C\", \"shift\": \"31.28\"},\n        {\"atoms\": \"SO2NH-CH3\", \"nucleus\": \"13C\", \"shift\": \"30.07\"},\n        {\"atoms\": \"C3' (allylic CH2)\", \"nucleus\": \"13C\", \"shift\": \"27.72\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: 2-(1H-indol-5-yl)-N-methylethanesulfonamide\",\n      \"smiles\": \"CNS(=O)(=O)CCc1ccc2[nH]ccc2c1\",\n      \"amount\": 0.48,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"indole N1-H\", \"nucleus\": \"1H\", \"shift\": \"8.41 (br s, 1H)\"},\n        {\"atoms\": \"indole H4\", \"nucleus\": \"1H\", \"shift\": \"7.498 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"indole H7\", \"nucleus\": \"1H\", \"shift\": \"7.398 (d, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"indole H2\", \"nucleus\": \"1H\", \"shift\": \"7.280 (d, J=3.3 Hz, 1H)\"},\n        {\"atoms\": \"indole H6\", \"nucleus\": \"1H\", \"shift\": \"7.079 (dd, J=7.8, 1.5 Hz, 1H; overlaps product H6)\"},\n        {\"atoms\": \"indole H3\", \"nucleus\": \"1H\", \"shift\": \"6.492 (d, J=3.3 Hz, 1H)\"},\n        {\"atoms\": \"SO2NH\", \"nucleus\": \"1H\", \"shift\": \"5.33 (br, 1H)\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"1H\", \"shift\": \"3.24 (m, 2H)\"},\n        {\"atoms\": \"CH2SO2\", \"nucleus\": \"1H\", \"shift\": \"3.17 (m, 2H; overlaps product CH2SO2)\"},\n        {\"atoms\": \"SO2NH-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.702 (s, 3H)\"},\n        {\"atoms\": \"C7a\", \"nucleus\": \"13C\", \"shift\": \"134.20\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"129.42\"},\n        {\"atoms\": \"C3a\", \"nucleus\": \"13C\", \"shift\": \"126.81\"},\n        {\"atoms\": \"C2\", \"nucleus\": \"13C\", \"shift\": \"125.87\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"123.23\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"120.45\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"111.01\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"103.68\"},\n        {\"atoms\": \"CH2SO2\", \"nucleus\": \"13C\", \"shift\": \"52.75\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"13C\", \"shift\": \"31.64\"},\n        {\"atoms\": \"SO2NH-CH3\", \"nucleus\": \"13C\", \"shift\": \"29.15\"}\n      ]\n    },\n    {\n      \"name\": \"Carbinol intermediate: 2-[3-(4-hydroxy-1-methylpiperidin-4-yl)-1H-indol-5-yl]-N-methylethanesulfonamide\",\n      \"smiles\": \"CNS(=O)(=O)CCc1ccc2[nH]cc(C3(O)CCN(C)CC3)c2c1\",\n      \"amount\": 0.037,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"indole H4\", \"nucleus\": \"1H\", \"shift\": \"7.660 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"indole H2\", \"nucleus\": \"1H\", \"shift\": \"7.319 (s, 1H)\"},\n        {\"atoms\": \"piperidine NCH2 (H2'/H6')\", \"nucleus\": \"1H\", \"shift\": \"2.787 (t, J=7.0 Hz, 4H)\"},\n        {\"atoms\": \"SO2NH-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.688 (s, 3H)\"},\n        {\"atoms\": \"ring N-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.316 (s, 3H)\"},\n        {\"atoms\": \"piperidine CH2 (H3'/H5')\", \"nucleus\": \"1H\", \"shift\": \"2.149 (t, J=7.0 Hz, 4H)\"},\n        {\"atoms\": \"ArCH2CH2SO2, H6, H7, NH, OH\", \"nucleus\": \"1H\", \"shift\": \"not resolved (under major signals at 3.15-3.33 and 7.05-7.36)\"},\n        {\"atoms\": \"C4' (C-OH, quaternary)\", \"nucleus\": \"13C\", \"shift\": \"~68.6 (from HMBC)\"},\n        {\"atoms\": \"C2'/C6' (NCH2)\", \"nucleus\": \"13C\", \"shift\": \"~53.1 (from HMBC)\"},\n        {\"atoms\": \"ring N-CH3\", \"nucleus\": \"13C\", \"shift\": \"~46.0 (from HSQC)\"},\n        {\"atoms\": \"C3'/C5' (CH2)\", \"nucleus\": \"13C\", \"shift\": \"~36.6 (from HSQC)\"},\n        {\"atoms\": \"indole C3\", \"nucleus\": \"13C\", \"shift\": \"~124 (from HMBC)\"},\n        {\"atoms\": \"indole C4\", \"nucleus\": \"13C\", \"shift\": \"~120.4 (from HSQC)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product (CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1) = 1.0",
+  "compounds": [
+   {
+    "name": "Product: N-methyl-2-[3-(1-methyl-1,2,3,6-tetrahydropyridin-4-yl)-1H-indol-5-yl]ethanesulfonamide",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "indole N1-H",
+      "nucleus": "1H",
+      "shift": "8.02 (br s, 1H)"
+     },
+     {
+      "atoms": "indole H4",
+      "nucleus": "1H",
+      "shift": "7.717 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H7",
+      "nucleus": "1H",
+      "shift": "7.340 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H2",
+      "nucleus": "1H",
+      "shift": "7.213 (s, 1H)"
+     },
+     {
+      "atoms": "indole H6",
+      "nucleus": "1H",
+      "shift": "7.097 (dd, J=7.8, 1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "tetrahydropyridine =CH (H5')",
+      "nucleus": "1H",
+      "shift": "6.148 (t, J=6.5 Hz, 1H)"
+     },
+     {
+      "atoms": "SO2NH",
+      "nucleus": "1H",
+      "shift": "4.50 (br, 1H)"
+     },
+     {
+      "atoms": "NCH2-CH= (H6')",
+      "nucleus": "1H",
+      "shift": "3.455 (d, J=6.5 Hz, 2H)"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "1H",
+      "shift": "3.29 (m, 2H)"
+     },
+     {
+      "atoms": "CH2SO2",
+      "nucleus": "1H",
+      "shift": "3.18 (m, 2H)"
+     },
+     {
+      "atoms": "C3'H2 (allylic ring CH2)",
+      "nucleus": "1H",
+      "shift": "2.91 (m, 2H)"
+     },
+     {
+      "atoms": "C2'H2 (NCH2CH2)",
+      "nucleus": "1H",
+      "shift": "2.85 (m, 2H)"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "nucleus": "1H",
+      "shift": "2.677 (s, 3H)"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "nucleus": "1H",
+      "shift": "2.460 (s, 3H)"
+     },
+     {
+      "atoms": "C7a",
+      "nucleus": "13C",
+      "shift": "135.38"
+     },
+     {
+      "atoms": "C4' (quaternary alkene)",
+      "nucleus": "13C",
+      "shift": "130.36"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "128.86"
+     },
+     {
+      "atoms": "C3a",
+      "nucleus": "13C",
+      "shift": "124.89"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "123.65"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "123.04"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "120.42"
+     },
+     {
+      "atoms": "C5' (=CH)",
+      "nucleus": "13C",
+      "shift": "117.94"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "115.89"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "110.79"
+     },
+     {
+      "atoms": "C6' (NCH2-CH=)",
+      "nucleus": "13C",
+      "shift": "57.39"
+     },
+     {
+      "atoms": "C2' (NCH2) and CH2SO2",
+      "nucleus": "13C",
+      "shift": "54.17 / 54.14 (not individually distinguishable)"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "nucleus": "13C",
+      "shift": "45.79"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "13C",
+      "shift": "31.28"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "nucleus": "13C",
+      "shift": "30.07"
+     },
+     {
+      "atoms": "C3' (allylic CH2)",
+      "nucleus": "13C",
+      "shift": "27.72"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: 2-(1H-indol-5-yl)-N-methylethanesulfonamide",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]ccc2c1",
+    "amount": 0.48,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "indole N1-H",
+      "nucleus": "1H",
+      "shift": "8.41 (br s, 1H)"
+     },
+     {
+      "atoms": "indole H4",
+      "nucleus": "1H",
+      "shift": "7.498 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H7",
+      "nucleus": "1H",
+      "shift": "7.398 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H2",
+      "nucleus": "1H",
+      "shift": "7.280 (d, J=3.3 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H6",
+      "nucleus": "1H",
+      "shift": "7.079 (dd, J=7.8, 1.5 Hz, 1H; overlaps product H6)"
+     },
+     {
+      "atoms": "indole H3",
+      "nucleus": "1H",
+      "shift": "6.492 (d, J=3.3 Hz, 1H)"
+     },
+     {
+      "atoms": "SO2NH",
+      "nucleus": "1H",
+      "shift": "5.33 (br, 1H)"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "1H",
+      "shift": "3.24 (m, 2H)"
+     },
+     {
+      "atoms": "CH2SO2",
+      "nucleus": "1H",
+      "shift": "3.17 (m, 2H; overlaps product CH2SO2)"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "nucleus": "1H",
+      "shift": "2.702 (s, 3H)"
+     },
+     {
+      "atoms": "C7a",
+      "nucleus": "13C",
+      "shift": "134.20"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "129.42"
+     },
+     {
+      "atoms": "C3a",
+      "nucleus": "13C",
+      "shift": "126.81"
+     },
+     {
+      "atoms": "C2",
+      "nucleus": "13C",
+      "shift": "125.87"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "123.23"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "120.45"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "111.01"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "103.68"
+     },
+     {
+      "atoms": "CH2SO2",
+      "nucleus": "13C",
+      "shift": "52.75"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "13C",
+      "shift": "31.64"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "nucleus": "13C",
+      "shift": "29.15"
+     }
+    ]
+   },
+   {
+    "name": "Carbinol intermediate: 2-[3-(4-hydroxy-1-methylpiperidin-4-yl)-1H-indol-5-yl]-N-methylethanesulfonamide",
+    "smiles": "CNS(=O)(=O)CCc1ccc2[nH]cc(C3(O)CCN(C)CC3)c2c1",
+    "amount": 0.037,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "indole H4",
+      "nucleus": "1H",
+      "shift": "7.660 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "indole H2",
+      "nucleus": "1H",
+      "shift": "7.319 (s, 1H)"
+     },
+     {
+      "atoms": "piperidine NCH2 (H2'/H6')",
+      "nucleus": "1H",
+      "shift": "2.787 (t, J=7.0 Hz, 4H)"
+     },
+     {
+      "atoms": "SO2NH-CH3",
+      "nucleus": "1H",
+      "shift": "2.688 (s, 3H)"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "nucleus": "1H",
+      "shift": "2.316 (s, 3H)"
+     },
+     {
+      "atoms": "piperidine CH2 (H3'/H5')",
+      "nucleus": "1H",
+      "shift": "2.149 (t, J=7.0 Hz, 4H)"
+     },
+     {
+      "atoms": "ArCH2CH2SO2, H6, H7, NH, OH",
+      "nucleus": "1H",
+      "shift": "not resolved (under major signals at 3.15-3.33 and 7.05-7.36)"
+     },
+     {
+      "atoms": "C4' (C-OH, quaternary)",
+      "nucleus": "13C",
+      "shift": "~68.6 (from HMBC)"
+     },
+     {
+      "atoms": "C2'/C6' (NCH2)",
+      "nucleus": "13C",
+      "shift": "~53.1 (from HMBC)"
+     },
+     {
+      "atoms": "ring N-CH3",
+      "nucleus": "13C",
+      "shift": "~46.0 (from HSQC)"
+     },
+     {
+      "atoms": "C3'/C5' (CH2)",
+      "nucleus": "13C",
+      "shift": "~36.6 (from HSQC)"
+     },
+     {
+      "atoms": "indole C3",
+      "nucleus": "13C",
+      "shift": "~124 (from HMBC)"
+     },
+     {
+      "atoms": "indole C4",
+      "nucleus": "13C",
+      "shift": "~120.4 (from HSQC)"
+     }
+    ]
+   }
+  ]
+ }
+}

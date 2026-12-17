@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: C[C@@H]([C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2)N(Cc1ccccc1)Cc1ccccc1\nReagents: [C].[Pd] . O=C(O)C(F)(F)F . [HH] . O=C(O)c1ccco1\nIntended product: C[C@H](N)[C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2.O=C(O)c1ccco1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"C[C@@H]([C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2)NCc1ccccc1\", \"Cc1ccccc1\", \"Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1\", \"C[C@H](N)Cc1ccc2c(c1)OCCO2\", \"C[C@H](N)[C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2.O=C(O)C(F)(F)F\", \"C[C@@H]([C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2)NCC1CCCCC1\", \"O=C(O)C1CCCO1\", \"C[C@@H](Cc1ccc2c(c1)OCCO2)N(Cc1ccccc1)Cc1ccccc1\", \"C[C@H](NC(=O)C(F)(F)F)[C@H](Oc1ccc2c(cnn2-c2cccc(C(=O)N[C@H]3CCOC3)c2)c1)c1ccc2c(c1)OCCO2\"]",
+ "input_tokens": 328,
+ "output_tokens": 1237
+}

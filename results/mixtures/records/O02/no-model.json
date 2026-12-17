@@ -1,0 +1,70 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O02-tb",
+ "when": "2026-12-15 10:35:30",
+ "analysis_seconds": 1195.0,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "crude/3 HSQC: The spectrum's chemical-shift scale appears offset: the 16 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -0.53 ppm (\u00b9\u00b3C).",
+  "3 of 4 compounds predicted; 3 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6182 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.000 ppm 13C); phase fine; tallest point 105 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on TMS, residual chloroform (+0.000 ppm 1H, +0.000 ppm 13C); signs usable; tallest point 781 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 444 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5234 times the noise.",
+  "22 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C12H12BrClO)",
+   "smiles": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H16ClNO)",
+   "smiles": "C/N=C(\\c1ccccc1Cl)C1(O)CCCC1",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Methylamine",
+   "smiles": "CN",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": 3.3669789952569733,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

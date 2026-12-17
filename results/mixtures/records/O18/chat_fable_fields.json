@@ -1,0 +1,2149 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O18",
+ "seconds": 1191.3,
+ "dollars": 6.182,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 42,
+ "tokens_detail": {
+  "input": 88,
+  "output": 100506,
+  "cache_write": 164595,
+  "cache_read": 2575677
+ },
+ "calls": [
+  {
+   "seconds": 1119.2,
+   "stop": "end_turn",
+   "tokens": [
+    88,
+    100506,
+    164595,
+    2575677
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains three indole species: the product (eletriptan free base), unreacted vinyl sulfone, and a small 5\u2011ethyl (desulfonylated) by\u2011product, in a molar ratio of 1.00 : 0.50 : 0.032. That is about 65 : 33 : 2 mol %, so the hydrogenation is roughly two\u2011thirds complete.\n\nI processed the raw FIDs myself (1H, 13C, edited HSQC, HMBC, COSY). RDKit is not installed in this sandbox, so the atom numbers were checked with a SMILES\u2011order tokenizer instead of RDKit itself.\n\n| Compound | Amount (product = 1.0) | Confidence | Key evidence |\n|---|---|---|---|\n| Product (eletriptan free base) | 1.00 | certain | Saturated ArCH2CH2SO2: CH2 at 3.412/30.95 and 3.399/55.67; NCH3 2.348; H\u20112 7.002 |\n| Starting material (E\u2011vinyl sulfone) | 0.50 | certain | Vinyl doublets 7.604/7.074, J 15.9 Hz, on carbons 142.58/126.15; NCH3 2.359 |\n| 5\u2011Ethyl by\u2011product | 0.032 | probable | Aryl\u2011ethyl: t 1.251 / q 2.650 (C 15.3/28.1); third NCH3 at 2.481; upfield indole H at 6.966, 6.894, 7.237 |\n| Water | \u22480.13 (\u00b10.05) | probable | Singlet at 1.56 hidden under the product quartet |\n| CHCl3 (residual solvent) | 0.078 | certain | 7.260 singlet |\n| TMS | 0.013 | certain | 0.000 singlet |\n\n- **Quantification:** amounts come from line fits of isolated 1H signals (d1 = 10 s); independent signals of each compound agree within about 1 %, and the 13C line heights give the same ~2:1 ratio.\n- **Nothing else organic above ~1 mol %:** the aromatic and 3.0\u20133.5 ppm integrals close against the three assigned species.\n- **Not detected:** methanesulfonic acid, acetone, isopropanol; also no indoline (over\u2011reduction) or benzenesulfinate signals.\n- **5\u2011Ethyl by\u2011product is \"probable\", not \"certain\":** all its 1D 13C lines are below the noise, so its carbon shifts come only from HSQC/HMBC.\n- **COSY precision:** the second (F1) coordinate is only good to about \u00b10.05 ppm, because the map has 0.1 ppm digital resolution in that dimension.\n\n```json\n{\n \"unit\": \"product CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12 = 1.0 (mol/mol)\",\n \"mass_balance\": \"Crude is a three-component indole mixture: product (eletriptan free base) : unreacted vinyl sulfone SM : 5-ethyl (C\u2013S hydrogenolysis) by-product = 1.00 : 0.50 : 0.032 mol, i.e. 65 : 33 : 2 mol% \u2014 conversion ~67 %, hydrogenation incomplete. Quantified from the 1H spectrum (zg30, d1 10 s) by line fitting of isolated signals; independent signals of each compound agree within ~1 % (product NCH3 / H-2 / H-6 / NH; SM NCH3 / H-2 / vinyl H) and the 13C line heights give the same ~2:1 ratio. Integral bookkeeping closes: aromatic region found 25.8 vs 26.1 expected, 2.98\u20133.52 ppm found 15.1 vs 15.3 expected (product 1H = 1.776 units), so no further organic component above ~1 mol%. Non-substrate species: water ~0.13 (singlet at 1.56 hidden under the product C3'H2 quartet, +/-0.05), residual CHCl3 0.078, TMS 0.013. Methanesulfonic acid/mesylate, acetone and isopropanol are not detected (free base, solvent fully stripped); no benzenesulfinate/thiophenol-type phenyl signals and no indoline (over-reduction) signals are seen. Shift axes: TMS 0.000 (1H), CDCl3 77.16 (13C). Only 1H, 13C{1H}, edited HSQC, HMBC and COSY were recorded (no 19F, 31P or chromatography). COSY second coordinates are F1 values at 0.1 ppm digital resolution (+/-0.05 ppm). Atom numbers follow SMILES atom order (RDKit index + 1); RDKit is not installed in this sandbox, so the numbering was checked with a SMILES-order tokenizer rather than with RDKit itself.\\nNot assigned: Product \u2014 NH has no 2D correlation; C-3 (13C) is only a shoulder on the C-7 line at 110.8; COSY cross-peaks ArCH2/CH2SO2 (3.412/3.399) and PhSO2 meta/para lie on the diagonal (F1 digital resolution 0.1 ppm); HMBC H-4 -> C-7a and H-2 -> C-7a not found. Starting material \u2014 PhSO2 ipso carbon has no 1D 13C line above noise (seen only in HMBC at 140.1); C-7a and C-5 are ~3 sigma lines; HSQC cross-peaks of C4'H2 (1.80/22.8), C7-H (7.33/110.1) and PhSO2 meta (7.55/129.5) are unresolved shoulders of the product cross-peaks; COSY H-6/H-7 and meta/para are unresolved from the diagonal; HMBC from C4'H2, H-7 and PhSO2 meta/para overlap the product's. 5-Ethyl by-product (2 mol%) \u2014 every 1D 13C line is below the noise (carbon shifts only from HSQC/HMBC F1); 1H signals of NH, H-4, NCH and NCH2 are hidden under the major components; quaternary carbons not located. TMS \u2014 13C line not above noise.\",\n \"compounds\": [\n  {\"name\": \"Eletriptan free base, (R)-3-[(1-methylpyrrolidin-2-yl)methyl]-5-[2-(phenylsulfonyl)ethyl]-1H-indole (product)\", \"smiles\": \"CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"1H line fits: NCH3 2.348 (3H, area 5.327), H-2 7.002 (1H, 1.775), H-6 7.247 (1H, 1.777), NH 8.25 (1.78) -> 1.776 per H; reference = 1.0\", \"confidence\": \"certain\", \"reason\": \"Saturated ArCH2CH2SO2 unit (edited-HSQC CH2 at 3.412/30.95 and 3.399/55.67; HMBC ArCH2 -> C-4/C-5/C-6 and CH2SO2, CH2SO2 -> PhSO2 ipso 139.16); complete 1H/13C/HSQC/HMBC/COSY set for indole, N-methylpyrrolidine and PhSO2; 20 distinct 13C positions found.\", \"forms_by\": \"Pd/C-catalysed hydrogenation of the vinyl sulfone C=C of the starting material (MsOH, acetone/water)\", \"assignments\": [\n   {\"atoms\": \"indole N-H \u2014 br s, 1H (fwhm ~32 Hz)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.25\"},\n   {\"atoms\": \"PhSO2 ortho \u2014 m (dd-like, J ~7.6, 1.5 Hz), 2H\", \"atom_numbers\": [21, 25], \"nucleus\": \"1H\", \"shift\": \"7.741\"},\n   {\"atoms\": \"PhSO2 para \u2014 tt, J ~7.8, 1.5 Hz, 1H\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"7.574\"},\n   {\"atoms\": \"PhSO2 meta \u2014 m (t-like), 2H\", \"atom_numbers\": [22, 24], \"nucleus\": \"1H\", \"shift\": \"7.539\"},\n   {\"atoms\": \"indole C4-H \u2014 d, J 1.6 Hz, 1H\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"7.532\"},\n   {\"atoms\": \"indole C7-H \u2014 d, J 7.8 Hz, 1H\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.344\"},\n   {\"atoms\": \"indole C6-H \u2014 dd, J 7.8, 1.6 Hz, 1H\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.247\"},\n   {\"atoms\": \"indole C2-H \u2014 s, 1H\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"7.002\"},\n   {\"atoms\": \"ArCH2 (indol-5-yl CH2) \u2014 m, 2H, tightly coupled AA'BB' with CH2SO2 (pattern centred 3.406)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"3.412\"},\n   {\"atoms\": \"CH2SO2 \u2014 m, 2H, AA'BB' with ArCH2\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"3.399\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') \u2014 quintet-like m, J ~7 Hz, 1H\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"3.169\"},\n   {\"atoms\": \"indol-3-yl CH2 \u2014 d, J 7.0 Hz, 2H\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"3.050\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') \u2014 t, J 7.0 Hz, 2H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"2.662\"},\n   {\"atoms\": \"NCH3 \u2014 s, 3H\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.348\"},\n   {\"atoms\": \"pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"1.790\"},\n   {\"atoms\": \"pyrrolidine C3'H2 \u2014 q, J 7.0 Hz, 2H\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"1.581\"},\n   {\"atoms\": \"PhSO2 ipso C\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"139.16\"},\n   {\"atoms\": \"indole C7a\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"135.22\"},\n   {\"atoms\": \"PhSO2 para\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"132.89\"},\n   {\"atoms\": \"PhSO2 meta \u2014 2C\", \"atom_numbers\": [22, 24], \"nucleus\": \"13C\", \"shift\": \"129.03\"},\n   {\"atoms\": \"indole C5\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"128.46\"},\n   {\"atoms\": \"PhSO2 ortho \u2014 2C\", \"atom_numbers\": [21, 25], \"nucleus\": \"13C\", \"shift\": \"127.10\"},\n   {\"atoms\": \"indole C3a\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"126.93\"},\n   {\"atoms\": \"indole C6-H\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"123.14\"},\n   {\"atoms\": \"indole C2-H\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"122.55\"},\n   {\"atoms\": \"indole C4-H\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"118.44\"},\n   {\"atoms\": \"indole C3 \u2014 low-field shoulder of the C7 line\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"110.82\"},\n   {\"atoms\": \"indole C7-H\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"110.81\"},\n   {\"atoms\": \"pyrrolidine NCH (C2')\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"67.60\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5')\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"57.23\"},\n   {\"atoms\": \"CH2SO2\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"55.67\"},\n   {\"atoms\": \"NCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"38.39\"},\n   {\"atoms\": \"ArCH2 (indol-5-yl CH2)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"30.95\"},\n   {\"atoms\": \"pyrrolidine C3'H2\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"30.02\"},\n   {\"atoms\": \"indol-3-yl CH2\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"27.30\"},\n   {\"atoms\": \"pyrrolidine C4'H2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"22.05\"},\n   {\"atoms\": \"NCH3 (1J C\u2013H)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.348, 38.39\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') (1J C\u2013H)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"2.663, 57.25\"},\n   {\"atoms\": \"pyrrolidine C4'H2 (1J C\u2013H)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"1.791, 22.16\"},\n   {\"atoms\": \"pyrrolidine C3'H2 (1J C\u2013H)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"1.581, 30.02\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') (1J C\u2013H)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"3.168, 67.60\"},\n   {\"atoms\": \"indol-3-yl CH2 (1J C\u2013H)\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"3.050, 27.30\"},\n   {\"atoms\": \"indole C2-H (1J C\u2013H)\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.002, 122.54\"},\n   {\"atoms\": \"indole C7-H (1J C\u2013H)\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.342, 110.67\"},\n   {\"atoms\": \"indole C6-H (1J C\u2013H)\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.248, 123.14\"},\n   {\"atoms\": \"ArCH2 (indol-5-yl CH2) (1J C\u2013H)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"3.412, 30.95\"},\n   {\"atoms\": \"CH2SO2 (1J C\u2013H)\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"3.399, 55.67\"},\n   {\"atoms\": \"PhSO2 ortho (1J C\u2013H)\", \"atom_numbers\": [21, 21, 25, 25], \"nucleus\": \"HSQC\", \"shift\": \"7.741, 127.10\"},\n   {\"atoms\": \"PhSO2 meta (1J C\u2013H)\", \"atom_numbers\": [22, 22, 24, 24], \"nucleus\": \"HSQC\", \"shift\": \"7.541, 129.12\"},\n   {\"atoms\": \"PhSO2 para (1J C\u2013H)\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"7.574, 132.91\"},\n   {\"atoms\": \"indole C4-H (1J C\u2013H)\", \"atom_numbers\": [26, 26], \"nucleus\": \"HSQC\", \"shift\": \"7.532, 118.45\"},\n   {\"atoms\": \"H on NCH3 -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.348, 57.24\"},\n   {\"atoms\": \"H on NCH3 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [1, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.344, 67.61\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine NCH (C2')\", \"atom_numbers\": [3, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.662, 67.65\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine C3'H2\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.663, 30.12\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine C4'H2\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"2.661, 22.10\"},\n   {\"atoms\": \"H on pyrrolidine C4'H2 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"1.788, 67.63\"},\n   {\"atoms\": \"H on pyrrolidine C4'H2 -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.789, 57.28\"},\n   {\"atoms\": \"H on pyrrolidine C4'H2 -> pyrrolidine C3'H2\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"1.791, 30.17\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"1.581, 67.64\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> indol-3-yl CH2\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"1.581, 27.30\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> pyrrolidine C4'H2\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"1.581, 22.07\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> indole C3\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"3.168, 110.85\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [6, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.168, 57.21\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> NCH3\", \"atom_numbers\": [6, 1], \"nucleus\": \"HMBC\", \"shift\": \"3.168, 38.41\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine C3'H2\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.167, 30.09\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> indol-3-yl CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.168, 27.27\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine C4'H2\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.168, 22.09\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C3a\", \"atom_numbers\": [7, 27], \"nucleus\": \"HMBC\", \"shift\": \"3.049, 127.01\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C2\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"3.050, 122.53\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C3\", \"atom_numbers\": [7, 8], \"nucleus\": \"HMBC\", \"shift\": \"3.049, 110.89\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"3.050, 67.61\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> pyrrolidine C3'H2\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.050, 30.06\"},\n   {\"atoms\": \"indole H-2 -> indole C3a\", \"atom_numbers\": [9, 27], \"nucleus\": \"HMBC\", \"shift\": \"7.001, 126.88\"},\n   {\"atoms\": \"indole H-2 -> indole C3\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.001, 110.81\"},\n   {\"atoms\": \"indole H-2 -> indol-3-yl CH2\", \"atom_numbers\": [9, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.002, 27.32\"},\n   {\"atoms\": \"indole H-7 -> indole C7a\", \"atom_numbers\": [12, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.343, 135.27\"},\n   {\"atoms\": \"indole H-7 -> indole C5 (F1 maximum merged with C3a)\", \"atom_numbers\": [12, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.336, 128.05\"},\n   {\"atoms\": \"indole H-7 -> indole C6\", \"atom_numbers\": [12, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.345, 123.30\"},\n   {\"atoms\": \"indole H-6 -> indole C7a\", \"atom_numbers\": [13, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.248, 135.21\"},\n   {\"atoms\": \"indole H-6 -> indole C5\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.247, 128.42\"},\n   {\"atoms\": \"indole H-6 -> indole C4\", \"atom_numbers\": [13, 26], \"nucleus\": \"HMBC\", \"shift\": \"7.247, 118.44\"},\n   {\"atoms\": \"indole H-6 -> ArCH2\", \"atom_numbers\": [13, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.247, 30.98\"},\n   {\"atoms\": \"ArCH2 -> indole C5\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"3.412, 128.48\"},\n   {\"atoms\": \"ArCH2 -> indole C6\", \"atom_numbers\": [15, 13], \"nucleus\": \"HMBC\", \"shift\": \"3.412, 123.11\"},\n   {\"atoms\": \"ArCH2 -> indole C4\", \"atom_numbers\": [15, 26], \"nucleus\": \"HMBC\", \"shift\": \"3.412, 118.49\"},\n   {\"atoms\": \"ArCH2 -> CH2SO2\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.412, 55.67\"},\n   {\"atoms\": \"CH2SO2 -> PhSO2 ipso C\", \"atom_numbers\": [16, 20], \"nucleus\": \"HMBC\", \"shift\": \"3.399, 139.16\"},\n   {\"atoms\": \"CH2SO2 -> ArCH2\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"3.398, 30.98\"},\n   {\"atoms\": \"PhSO2 ortho H -> ipso C\", \"atom_numbers\": [21, 20, 25, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.741, 139.18\"},\n   {\"atoms\": \"PhSO2 ortho H -> para C\", \"atom_numbers\": [21, 23, 25, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.740, 133.11\"},\n   {\"atoms\": \"PhSO2 ortho H -> meta C\", \"atom_numbers\": [21, 22, 25, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.740, 129.49\"},\n   {\"atoms\": \"PhSO2 ortho H -> other ortho C\", \"atom_numbers\": [21, 25, 25, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.742, 126.40\"},\n   {\"atoms\": \"PhSO2 meta H -> ipso C\", \"atom_numbers\": [22, 20, 24, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.541, 139.38\"},\n   {\"atoms\": \"PhSO2 meta H -> para C\", \"atom_numbers\": [22, 23, 24, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.539, 133.39\"},\n   {\"atoms\": \"PhSO2 meta H -> other meta C\", \"atom_numbers\": [22, 24, 24, 22], \"nucleus\": \"HMBC\", \"shift\": \"7.540, 129.52\"},\n   {\"atoms\": \"PhSO2 meta H -> ortho C\", \"atom_numbers\": [22, 21, 24, 25], \"nucleus\": \"HMBC\", \"shift\": \"7.536, 126.34\"},\n   {\"atoms\": \"PhSO2 para H -> meta C\", \"atom_numbers\": [23, 22, 23, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.580, 129.34\"},\n   {\"atoms\": \"PhSO2 para H -> ortho C\", \"atom_numbers\": [23, 21, 23, 25], \"nucleus\": \"HMBC\", \"shift\": \"7.581, 126.29\"},\n   {\"atoms\": \"indole H-4 -> indole C6\", \"atom_numbers\": [26, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.533, 122.80\"},\n   {\"atoms\": \"indole H-4 -> indole C3\", \"atom_numbers\": [26, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.532, 110.80\"},\n   {\"atoms\": \"indole H-4 -> ArCH2\", \"atom_numbers\": [26, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.533, 30.96\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') / C4'H2\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"2.660, 1.789\"},\n   {\"atoms\": \"pyrrolidine C4'H2 / C3'H2\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"1.792, 1.589\"},\n   {\"atoms\": \"pyrrolidine C3'H2 / NCH (C2')\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"1.581, 3.168\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') / indol-3-yl CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"3.167, 3.019\"},\n   {\"atoms\": \"indole H-7 / H-6\", \"atom_numbers\": [12, 13], \"nucleus\": \"COSY\", \"shift\": \"7.344, 7.194\"},\n   {\"atoms\": \"indole H-6 / H-4 (4J)\", \"atom_numbers\": [13, 26], \"nucleus\": \"COSY\", \"shift\": \"7.245, 7.603\"},\n   {\"atoms\": \"PhSO2 ortho / meta\", \"atom_numbers\": [21, 22, 25, 24], \"nucleus\": \"COSY\", \"shift\": \"7.741, 7.525\"}\n  ]},\n  {\"name\": \"(R,E)-3-[(1-methylpyrrolidin-2-yl)methyl]-5-[2-(phenylsulfonyl)vinyl]-1H-indole (starting material)\", \"smiles\": \"CN1CCC[C@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12\", \"role\": \"starting material (unreacted)\", \"amount\": 0.5, \"amount_basis\": \"1H line fits: NCH3 2.359 (3H, 2.678), H-2 7.131 (1H, 0.893), =CHSO2 7.074 (1H, 0.888) -> 0.892 per H vs product 1.776\", \"confidence\": \"certain\", \"reason\": \"trans-vinyl sulfone AX pair 7.604/7.074 (J 15.9 Hz, COSY) on CH carbons 142.58/126.15; HMBC ArCH= -> C-4/C-6, =CHSO2 -> C-5; second complete N-methylpyrrolidinylmethyl-indole and PhSO2 set at about half the product intensity.\", \"forms_by\": \"unreacted starting material (incomplete hydrogenation)\", \"assignments\": [\n   {\"atoms\": \"indole N-H \u2014 br s, 1H (fwhm ~50 Hz)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"8.55\"},\n   {\"atoms\": \"PhSO2 ortho \u2014 m (dd-like), 2H, overlaps H-4\", \"atom_numbers\": [21, 25], \"nucleus\": \"1H\", \"shift\": \"7.794\"},\n   {\"atoms\": \"indole C4-H \u2014 d, J 1.6 Hz, 1H, overlaps PhSO2 ortho\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"7.794\"},\n   {\"atoms\": \"ArCH= (vinyl, indol-5-yl side) \u2014 d, J 15.9 Hz, 1H\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"7.604\"},\n   {\"atoms\": \"PhSO2 meta \u2014 m, 2H, under product meta/H-4 (shift from spin-system fit)\", \"atom_numbers\": [22, 24], \"nucleus\": \"1H\", \"shift\": \"7.551\"},\n   {\"atoms\": \"PhSO2 para \u2014 m, 1H, overlapped (shift from spin-system fit; HSQC 7.550)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"7.547\"},\n   {\"atoms\": \"indole C6-H \u2014 dd, J 7.8, 1.5 Hz, 1H\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.407\"},\n   {\"atoms\": \"indole C7-H \u2014 d, J 7.8 Hz, 1H (low-field line under product H-7)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.329\"},\n   {\"atoms\": \"indole C2-H \u2014 s, 1H\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"7.131\"},\n   {\"atoms\": \"=CHSO2 (vinyl) \u2014 d, J 15.9 Hz, 1H\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.074\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') \u2014 quintet-like m, J ~7 Hz, 1H\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"3.244\"},\n   {\"atoms\": \"indol-3-yl CH2 \u2014 d, J 7.0 Hz, 2H\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"3.121\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') \u2014 t, J 7.0 Hz, 2H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"2.690\"},\n   {\"atoms\": \"NCH3 \u2014 s, 3H\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.359\"},\n   {\"atoms\": \"pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H (interleaved with product 1.790)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"1.803\"},\n   {\"atoms\": \"pyrrolidine C3'H2 \u2014 q, J 7.0 Hz, 2H\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"1.669\"},\n   {\"atoms\": \"ArCH= (vinyl, indol-5-yl side)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"142.58\"},\n   {\"atoms\": \"indole C7a \u2014 very weak (~3 sigma) line; position confirmed by HMBC\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"137.16\"},\n   {\"atoms\": \"PhSO2 para\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"133.27\"},\n   {\"atoms\": \"PhSO2 meta \u2014 2C\", \"atom_numbers\": [22, 24], \"nucleus\": \"13C\", \"shift\": \"129.48\"},\n   {\"atoms\": \"indole C3a \u2014 weak (~4.5 sigma)\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"127.35\"},\n   {\"atoms\": \"PhSO2 ortho \u2014 2C\", \"atom_numbers\": [21, 25], \"nucleus\": \"13C\", \"shift\": \"126.77\"},\n   {\"atoms\": \"=CHSO2 (vinyl)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"126.14\"},\n   {\"atoms\": \"indole C5 \u2014 very weak (~3 sigma) line; position confirmed by HMBC\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"125.15\"},\n   {\"atoms\": \"indole C6-H\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"123.68\"},\n   {\"atoms\": \"indole C2-H\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"123.55\"},\n   {\"atoms\": \"indole C4-H\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"119.31\"},\n   {\"atoms\": \"indole C3 \u2014 weak (~3.5 sigma)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"113.51\"},\n   {\"atoms\": \"indole C7-H\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"110.10\"},\n   {\"atoms\": \"pyrrolidine NCH (C2')\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"67.18\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5')\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"57.56\"},\n   {\"atoms\": \"NCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"40.36\"},\n   {\"atoms\": \"pyrrolidine C3'H2\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"31.72\"},\n   {\"atoms\": \"indol-3-yl CH2\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"28.92\"},\n   {\"atoms\": \"pyrrolidine C4'H2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"22.84\"},\n   {\"atoms\": \"NCH3 (1J C\u2013H)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.359, 40.35\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') (1J C\u2013H)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"2.689, 57.46\"},\n   {\"atoms\": \"pyrrolidine C3'H2 (1J C\u2013H)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"1.669, 31.72\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') (1J C\u2013H)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"3.243, 67.20\"},\n   {\"atoms\": \"indol-3-yl CH2 (1J C\u2013H)\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"3.121, 28.92\"},\n   {\"atoms\": \"indole C2-H (1J C\u2013H)\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.131, 123.54\"},\n   {\"atoms\": \"indole C6-H (1J C\u2013H)\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.406, 123.68\"},\n   {\"atoms\": \"ArCH= (1J C\u2013H)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"7.604, 142.58\"},\n   {\"atoms\": \"=CHSO2 (1J C\u2013H)\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.074, 126.15\"},\n   {\"atoms\": \"PhSO2 ortho (1J C\u2013H)\", \"atom_numbers\": [21, 21, 25, 25], \"nucleus\": \"HSQC\", \"shift\": \"7.794, 126.78\"},\n   {\"atoms\": \"PhSO2 para (1J C\u2013H)\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"7.550, 133.17\"},\n   {\"atoms\": \"indole C4-H (1J C\u2013H)\", \"atom_numbers\": [26, 26], \"nucleus\": \"HSQC\", \"shift\": \"7.794, 119.30\"},\n   {\"atoms\": \"H on NCH3 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [1, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.363, 67.21\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine NCH (C2')\", \"atom_numbers\": [3, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.692, 67.02\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> NCH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"2.690, 40.35\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine C3'H2\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.689, 31.55\"},\n   {\"atoms\": \"H on pyrrolidine NCH2 (C5') -> pyrrolidine C4'H2\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"2.692, 22.75\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"1.669, 67.21\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.669, 57.56\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> indol-3-yl CH2\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"1.669, 28.94\"},\n   {\"atoms\": \"H on pyrrolidine C3'H2 -> pyrrolidine C4'H2\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"1.670, 22.87\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [6, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.244, 57.61\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> NCH3\", \"atom_numbers\": [6, 1], \"nucleus\": \"HMBC\", \"shift\": \"3.241, 40.16\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine C3'H2\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.244, 31.60\"},\n   {\"atoms\": \"H on pyrrolidine NCH (C2') -> pyrrolidine C4'H2\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.244, 22.82\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C3a\", \"atom_numbers\": [7, 27], \"nucleus\": \"HMBC\", \"shift\": \"3.122, 127.44\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C2\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"3.122, 123.35\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> indole C3\", \"atom_numbers\": [7, 8], \"nucleus\": \"HMBC\", \"shift\": \"3.121, 113.54\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"3.120, 67.17\"},\n   {\"atoms\": \"H on indol-3-yl CH2 -> pyrrolidine C3'H2\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.122, 31.65\"},\n   {\"atoms\": \"indole H-2 -> indole C7a\", \"atom_numbers\": [9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.130, 137.11\"},\n   {\"atoms\": \"indole H-2 -> indole C3a\", \"atom_numbers\": [9, 27], \"nucleus\": \"HMBC\", \"shift\": \"7.131, 127.27\"},\n   {\"atoms\": \"indole H-2 -> indole C3\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.131, 113.53\"},\n   {\"atoms\": \"indole H-2 -> indol-3-yl CH2\", \"atom_numbers\": [9, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.131, 28.94\"},\n   {\"atoms\": \"indole H-6 -> ArCH= (vinyl)\", \"atom_numbers\": [13, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.405, 142.53\"},\n   {\"atoms\": \"indole H-6 -> indole C5\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.407, 125.20\"},\n   {\"atoms\": \"indole H-6 -> indole C4\", \"atom_numbers\": [13, 26], \"nucleus\": \"HMBC\", \"shift\": \"7.406, 119.36\"},\n   {\"atoms\": \"indole H-6 -> indole C7\", \"atom_numbers\": [13, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.406, 110.11\"},\n   {\"atoms\": \"ArCH= -> =CHSO2\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.602, 126.04\"},\n   {\"atoms\": \"ArCH= -> indole C6\", \"atom_numbers\": [15, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.605, 123.22\"},\n   {\"atoms\": \"ArCH= -> indole C4\", \"atom_numbers\": [15, 26], \"nucleus\": \"HMBC\", \"shift\": \"7.605, 119.27\"},\n   {\"atoms\": \"=CHSO2 -> ArCH=\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.074, 142.58\"},\n   {\"atoms\": \"=CHSO2 -> indole C5\", \"atom_numbers\": [16, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.072, 125.16\"},\n   {\"atoms\": \"PhSO2 ortho H -> ipso C\", \"atom_numbers\": [21, 20, 25, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.794, 140.14\"},\n   {\"atoms\": \"PhSO2 ortho H -> para C\", \"atom_numbers\": [21, 23, 25, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.795, 133.34\"},\n   {\"atoms\": \"PhSO2 ortho H -> meta C\", \"atom_numbers\": [21, 22, 25, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.795, 129.54\"},\n   {\"atoms\": \"PhSO2 ortho H -> other ortho C\", \"atom_numbers\": [21, 25, 25, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.794, 127.13\"},\n   {\"atoms\": \"indole H-4 -> ArCH= (F1 maximum pulled by the 140.1 peak)\", \"atom_numbers\": [26, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.793, 143.39\"},\n   {\"atoms\": \"indole H-4 -> indole C6\", \"atom_numbers\": [26, 13], \"nucleus\": \"HMBC\", \"shift\": \"7.795, 122.70\"},\n   {\"atoms\": \"indole H-4 -> indole C3\", \"atom_numbers\": [26, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.794, 113.54\"},\n   {\"atoms\": \"pyrrolidine NCH2 (C5') / C4'H2\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"2.693, 1.801\"},\n   {\"atoms\": \"pyrrolidine C3'H2 / C4'H2\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"1.670, 1.836\"},\n   {\"atoms\": \"pyrrolidine C3'H2 / NCH (C2')\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"1.670, 3.242\"},\n   {\"atoms\": \"pyrrolidine NCH (C2') / indol-3-yl CH2\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"3.244, 3.075\"},\n   {\"atoms\": \"ArCH= / =CHSO2 (3J 15.9 Hz)\", \"atom_numbers\": [15, 16], \"nucleus\": \"COSY\", \"shift\": \"7.604, 7.074\"},\n   {\"atoms\": \"PhSO2 ortho / meta\", \"atom_numbers\": [21, 22, 25, 24], \"nucleus\": \"COSY\", \"shift\": \"7.795, 7.539\"},\n   {\"atoms\": \"indole H-6 / H-4 (4J, weak)\", \"atom_numbers\": [13, 26], \"nucleus\": \"COSY\", \"shift\": \"7.410, 7.738\"}\n  ]},\n  {\"name\": \"(R)-5-ethyl-3-[(1-methylpyrrolidin-2-yl)methyl]-1H-indole (desulfonylated by-product)\", \"smiles\": \"CN1CCC[C@H]1Cc1c[nH]c2ccc(CC)cc12\", \"role\": \"by-product\", \"amount\": 0.032, \"amount_basis\": \"1H line fits: NCH3 2.481 (3H, 0.170), CH3 triplet 1.251 (3H, 0.171), H-2 6.966 (0.058), H-6 6.894 (0.058), C4'H2 1.887 (2H, 0.113) -> 0.057 per H vs product 1.776\", \"confidence\": \"probable\", \"reason\": \"Aryl-ethyl group: CH3 t 1.251 (HSQC 15.3, CH3 phase) coupled (COSY) to CH2 2.650 (HSQC 28.1, CH2 phase), HMBC CH2 -> aromatic CH 121.3 which carries the dd at 6.894; third N-methylpyrrolidine NCH3 (2.481/39.5, HMBC to 67.1 and 56.8) and an upfield-shifted 1,2,4-indole pattern (6.966 s, 6.894 dd, 7.237 d) consistent with loss of the sulfonyl group; all at a consistent 0.057 per H. 13C 1D lines are below noise, hence not 'certain'.\", \"forms_by\": \"hydrogenolysis of the C\u2013SO2Ph bond over Pd/C (from the product, or vinylic C\u2013S cleavage of the SM followed by C=C reduction); the benzenesulfinate co-product would be lost in the aqueous work-up\", \"assignments\": [\n   {\"atoms\": \"indole C7-H \u2014 d, J 7.8 Hz, 1H (high-field line 7.229 resolved, other under product H-6)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.237\"},\n   {\"atoms\": \"indole C2-H \u2014 s, 1H\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"6.966\"},\n   {\"atoms\": \"indole C6-H \u2014 dd, J 7.8, 1.5 Hz, 1H\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"6.894\"},\n   {\"atoms\": \"indol-3-yl CH2 \u2014 d, 2H; only the 3.200 line resolved on the product NCH multiplet, centre from HSQC\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"3.192\"},\n   {\"atoms\": \"ArCH2CH3 \u2014 q, J 7.0 Hz, 2H; only the outer 2.630 line resolved, centre from HSQC/COSY\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"2.650\"},\n   {\"atoms\": \"NCH3 \u2014 s, 3H\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.481\"},\n   {\"atoms\": \"pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"1.887\"},\n   {\"atoms\": \"pyrrolidine C3'H2 \u2014 q, 2H; only the two low-field lines (1.714, 1.700) resolved\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"1.693\"},\n   {\"atoms\": \"ArCH2CH3 methyl \u2014 t, J 7.0 Hz, 3H\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"1.251\"},\n   {\"atoms\": \"NCH3 (1J C\u2013H)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.481, 39.51\"},\n   {\"atoms\": \"ArCH2CH3 (1J C\u2013H)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"2.650, 28.09\"},\n   {\"atoms\": \"ArCH2CH3 methyl (1J C\u2013H)\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"1.251, 15.26\"},\n   {\"atoms\": \"pyrrolidine C4'H2 (1J C\u2013H)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"1.887, 22.20\"},\n   {\"atoms\": \"indol-3-yl CH2 (1J C\u2013H)\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"3.192, 29.05\"},\n   {\"atoms\": \"indole C7-H (1J C\u2013H, weak)\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.236, 110.64\"},\n   {\"atoms\": \"indole C6-H (1J C\u2013H, weak)\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"6.893, 121.34\"},\n   {\"atoms\": \"H on NCH3 -> pyrrolidine NCH (C2')\", \"atom_numbers\": [1, 6], \"nucleus\": \"HMBC\", \"shift\": \"2.476, 67.12\"},\n   {\"atoms\": \"H on NCH3 -> pyrrolidine NCH2 (C5')\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.481, 56.79\"},\n   {\"atoms\": \"ArCH2CH3 -> methyl C\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"2.654, 15.21\"},\n   {\"atoms\": \"ArCH2CH3 -> indole C6 (weak)\", \"atom_numbers\": [15, 13], \"nucleus\": \"HMBC\", \"shift\": \"2.646, 121.31\"},\n   {\"atoms\": \"ethyl CH3 / CH2\", \"atom_numbers\": [16, 15], \"nucleus\": \"COSY\", \"shift\": \"1.249, 2.652\"},\n   {\"atoms\": \"indole H-6 / H-7\", \"atom_numbers\": [13, 12], \"nucleus\": \"COSY\", \"shift\": \"6.891, 7.219\"}\n  ]},\n  {\"name\": \"water\", \"smiles\": \"O\", \"role\": \"reagent / residual moisture\", \"amount\": 0.13, \"amount_basis\": \"singlet at 1.560 (fwhm ~3.4 Hz) fitted under the high-field line of the product C3'H2 quartet: area 0.35\u20130.57 for 2H vs product 1.776 per H; +/-0.05\", \"confidence\": \"probable\", \"reason\": \"The 1.52\u20131.64 ppm region integrates 4.12 vs 3.55 expected for the product 2H quartet and its high-field line is broadened/too intense; the excess is a singlet at 1.56, the usual H2O position in CDCl3.\", \"forms_by\": \"reaction co-solvent / work-up residue\", \"assignments\": [\n   {\"atoms\": \"H2O \u2014 s (hidden under product quartet)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560\"}\n  ]},\n  {\"name\": \"chloroform (residual CHCl3 of the NMR solvent; CDCl3 in 13C)\", \"smiles\": \"ClC(Cl)Cl\", \"role\": \"NMR solvent\", \"amount\": 0.078, \"amount_basis\": \"1H singlet 7.260 (area 0.139, 1H) vs product 1.776 per H\", \"confidence\": \"certain\", \"reason\": \"7.260 singlet with HSQC to 77.2; CDCl3 1:1:1 triplet at 77.16\", \"forms_by\": \"NMR solvent\", \"assignments\": [\n   {\"atoms\": \"CHCl3 \u2014 s\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"7.260\"},\n   {\"atoms\": \"CDCl3 \u2014 1:1:1 t (77.41/77.16/76.90)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"77.16\"},\n   {\"atoms\": \"CHCl3 (1J C\u2013H)\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"7.261, 77.21\"}\n  ]},\n  {\"name\": \"tetramethylsilane (reference)\", \"smiles\": \"C[Si](C)(C)C\", \"role\": \"internal shift reference\", \"amount\": 0.013, \"amount_basis\": \"1H singlet 0.000 (area 0.273, 12H) vs product 1.776 per H\", \"confidence\": \"certain\", \"reason\": \"sharp singlet at 0.000 ppm; 13C line not above noise\", \"forms_by\": \"added with the NMR solvent\", \"assignments\": [\n   {\"atoms\": \"Si(CH3)4 \u2014 s, 12H\", \"atom_numbers\": [1, 3, 4, 5], \"nucleus\": \"1H\", \"shift\": \"0.000\"}\n  ]}\n ],\n \"sets\": [],\n \"unknowns\": [],\n \"absent\": [\n  {\"name\": \"methanesulfonic acid / mesylate salt\", \"smiles\": \"CS(=O)(=O)O\", \"at_most\": 0.01, \"amount_basis\": \"no CH3 singlet between 2.72 and 3.35 ppm other than assigned multiplets (clear-window 5 sigma limit ~0.001; 0.01 allows for a singlet buried under the 3.05\u20133.25 multiplets, whose fitted areas match expectation)\"},\n  {\"name\": \"acetone\", \"smiles\": \"CC(C)=O\", \"at_most\": 0.001, \"amount_basis\": \"no singlet at 2.17 ppm above 5 sigma (6H) and no 13C at 207/30.9\"},\n  {\"name\": \"isopropanol (acetone hydrogenation product)\", \"smiles\": \"CC(C)O\", \"at_most\": 0.002, \"amount_basis\": \"no doublet at ~1.2 ppm (only the ethyl triplet at 1.251) and no septet near 4.0 ppm above 5 sigma\"}\n ]\n}\n```",
+ "report": {
+  "unit": "product CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12 = 1.0 (mol/mol)",
+  "mass_balance": "Crude is a three-component indole mixture: product (eletriptan free base) : unreacted vinyl sulfone SM : 5-ethyl (C\u2013S hydrogenolysis) by-product = 1.00 : 0.50 : 0.032 mol, i.e. 65 : 33 : 2 mol% \u2014 conversion ~67 %, hydrogenation incomplete. Quantified from the 1H spectrum (zg30, d1 10 s) by line fitting of isolated signals; independent signals of each compound agree within ~1 % (product NCH3 / H-2 / H-6 / NH; SM NCH3 / H-2 / vinyl H) and the 13C line heights give the same ~2:1 ratio. Integral bookkeeping closes: aromatic region found 25.8 vs 26.1 expected, 2.98\u20133.52 ppm found 15.1 vs 15.3 expected (product 1H = 1.776 units), so no further organic component above ~1 mol%. Non-substrate species: water ~0.13 (singlet at 1.56 hidden under the product C3'H2 quartet, +/-0.05), residual CHCl3 0.078, TMS 0.013. Methanesulfonic acid/mesylate, acetone and isopropanol are not detected (free base, solvent fully stripped); no benzenesulfinate/thiophenol-type phenyl signals and no indoline (over-reduction) signals are seen. Shift axes: TMS 0.000 (1H), CDCl3 77.16 (13C). Only 1H, 13C{1H}, edited HSQC, HMBC and COSY were recorded (no 19F, 31P or chromatography). COSY second coordinates are F1 values at 0.1 ppm digital resolution (+/-0.05 ppm). Atom numbers follow SMILES atom order (RDKit index + 1); RDKit is not installed in this sandbox, so the numbering was checked with a SMILES-order tokenizer rather than with RDKit itself.\nNot assigned: Product \u2014 NH has no 2D correlation; C-3 (13C) is only a shoulder on the C-7 line at 110.8; COSY cross-peaks ArCH2/CH2SO2 (3.412/3.399) and PhSO2 meta/para lie on the diagonal (F1 digital resolution 0.1 ppm); HMBC H-4 -> C-7a and H-2 -> C-7a not found. Starting material \u2014 PhSO2 ipso carbon has no 1D 13C line above noise (seen only in HMBC at 140.1); C-7a and C-5 are ~3 sigma lines; HSQC cross-peaks of C4'H2 (1.80/22.8), C7-H (7.33/110.1) and PhSO2 meta (7.55/129.5) are unresolved shoulders of the product cross-peaks; COSY H-6/H-7 and meta/para are unresolved from the diagonal; HMBC from C4'H2, H-7 and PhSO2 meta/para overlap the product's. 5-Ethyl by-product (2 mol%) \u2014 every 1D 13C line is below the noise (carbon shifts only from HSQC/HMBC F1); 1H signals of NH, H-4, NCH and NCH2 are hidden under the major components; quaternary carbons not located. TMS \u2014 13C line not above noise.",
+  "compounds": [
+   {
+    "name": "Eletriptan free base, (R)-3-[(1-methylpyrrolidin-2-yl)methyl]-5-[2-(phenylsulfonyl)ethyl]-1H-indole (product)",
+    "smiles": "CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "1H line fits: NCH3 2.348 (3H, area 5.327), H-2 7.002 (1H, 1.775), H-6 7.247 (1H, 1.777), NH 8.25 (1.78) -> 1.776 per H; reference = 1.0",
+    "confidence": "certain",
+    "reason": "Saturated ArCH2CH2SO2 unit (edited-HSQC CH2 at 3.412/30.95 and 3.399/55.67; HMBC ArCH2 -> C-4/C-5/C-6 and CH2SO2, CH2SO2 -> PhSO2 ipso 139.16); complete 1H/13C/HSQC/HMBC/COSY set for indole, N-methylpyrrolidine and PhSO2; 20 distinct 13C positions found.",
+    "forms_by": "Pd/C-catalysed hydrogenation of the vinyl sulfone C=C of the starting material (MsOH, acetone/water)",
+    "assignments": [
+     {
+      "atoms": "indole N-H \u2014 br s, 1H (fwhm ~32 Hz)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.25"
+     },
+     {
+      "atoms": "PhSO2 ortho \u2014 m (dd-like, J ~7.6, 1.5 Hz), 2H",
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "7.741"
+     },
+     {
+      "atoms": "PhSO2 para \u2014 tt, J ~7.8, 1.5 Hz, 1H",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.574"
+     },
+     {
+      "atoms": "PhSO2 meta \u2014 m (t-like), 2H",
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.539"
+     },
+     {
+      "atoms": "indole C4-H \u2014 d, J 1.6 Hz, 1H",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.532"
+     },
+     {
+      "atoms": "indole C7-H \u2014 d, J 7.8 Hz, 1H",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.344"
+     },
+     {
+      "atoms": "indole C6-H \u2014 dd, J 7.8, 1.6 Hz, 1H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.247"
+     },
+     {
+      "atoms": "indole C2-H \u2014 s, 1H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.002"
+     },
+     {
+      "atoms": "ArCH2 (indol-5-yl CH2) \u2014 m, 2H, tightly coupled AA'BB' with CH2SO2 (pattern centred 3.406)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "3.412"
+     },
+     {
+      "atoms": "CH2SO2 \u2014 m, 2H, AA'BB' with ArCH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "3.399"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') \u2014 quintet-like m, J ~7 Hz, 1H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.169"
+     },
+     {
+      "atoms": "indol-3-yl CH2 \u2014 d, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.050"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') \u2014 t, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.662"
+     },
+     {
+      "atoms": "NCH3 \u2014 s, 3H",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.348"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.790"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 \u2014 q, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.581"
+     },
+     {
+      "atoms": "PhSO2 ipso C",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "139.16"
+     },
+     {
+      "atoms": "indole C7a",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "135.22"
+     },
+     {
+      "atoms": "PhSO2 para",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "132.89"
+     },
+     {
+      "atoms": "PhSO2 meta \u2014 2C",
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "129.03"
+     },
+     {
+      "atoms": "indole C5",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "128.46"
+     },
+     {
+      "atoms": "PhSO2 ortho \u2014 2C",
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "127.10"
+     },
+     {
+      "atoms": "indole C3a",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "126.93"
+     },
+     {
+      "atoms": "indole C6-H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.14"
+     },
+     {
+      "atoms": "indole C2-H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "122.55"
+     },
+     {
+      "atoms": "indole C4-H",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "118.44"
+     },
+     {
+      "atoms": "indole C3 \u2014 low-field shoulder of the C7 line",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "110.82"
+     },
+     {
+      "atoms": "indole C7-H",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "110.81"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "67.60"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.23"
+     },
+     {
+      "atoms": "CH2SO2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "55.67"
+     },
+     {
+      "atoms": "NCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "38.39"
+     },
+     {
+      "atoms": "ArCH2 (indol-5-yl CH2)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "30.95"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "30.02"
+     },
+     {
+      "atoms": "indol-3-yl CH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "27.30"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "22.05"
+     },
+     {
+      "atoms": "NCH3 (1J C\u2013H)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.348, 38.39"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') (1J C\u2013H)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.663, 57.25"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 (1J C\u2013H)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.791, 22.16"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 (1J C\u2013H)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.581, 30.02"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') (1J C\u2013H)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.168, 67.60"
+     },
+     {
+      "atoms": "indol-3-yl CH2 (1J C\u2013H)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.050, 27.30"
+     },
+     {
+      "atoms": "indole C2-H (1J C\u2013H)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.002, 122.54"
+     },
+     {
+      "atoms": "indole C7-H (1J C\u2013H)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.342, 110.67"
+     },
+     {
+      "atoms": "indole C6-H (1J C\u2013H)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.248, 123.14"
+     },
+     {
+      "atoms": "ArCH2 (indol-5-yl CH2) (1J C\u2013H)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.412, 30.95"
+     },
+     {
+      "atoms": "CH2SO2 (1J C\u2013H)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.399, 55.67"
+     },
+     {
+      "atoms": "PhSO2 ortho (1J C\u2013H)",
+      "atom_numbers": [
+       21,
+       21,
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.741, 127.10"
+     },
+     {
+      "atoms": "PhSO2 meta (1J C\u2013H)",
+      "atom_numbers": [
+       22,
+       22,
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.541, 129.12"
+     },
+     {
+      "atoms": "PhSO2 para (1J C\u2013H)",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.574, 132.91"
+     },
+     {
+      "atoms": "indole C4-H (1J C\u2013H)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.532, 118.45"
+     },
+     {
+      "atoms": "H on NCH3 -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.348, 57.24"
+     },
+     {
+      "atoms": "H on NCH3 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       1,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.344, 67.61"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.662, 67.65"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.663, 30.12"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.661, 22.10"
+     },
+     {
+      "atoms": "H on pyrrolidine C4'H2 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.788, 67.63"
+     },
+     {
+      "atoms": "H on pyrrolidine C4'H2 -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.789, 57.28"
+     },
+     {
+      "atoms": "H on pyrrolidine C4'H2 -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.791, 30.17"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.581, 67.64"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> indol-3-yl CH2",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.581, 27.30"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.581, 22.07"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> indole C3",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.168, 110.85"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.168, 57.21"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> NCH3",
+      "atom_numbers": [
+       6,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.168, 38.41"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.167, 30.09"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> indol-3-yl CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.168, 27.27"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.168, 22.09"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C3a",
+      "atom_numbers": [
+       7,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.049, 127.01"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C2",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.050, 122.53"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C3",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.049, 110.89"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.050, 67.61"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.050, 30.06"
+     },
+     {
+      "atoms": "indole H-2 -> indole C3a",
+      "atom_numbers": [
+       9,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 126.88"
+     },
+     {
+      "atoms": "indole H-2 -> indole C3",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 110.81"
+     },
+     {
+      "atoms": "indole H-2 -> indol-3-yl CH2",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.002, 27.32"
+     },
+     {
+      "atoms": "indole H-7 -> indole C7a",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.343, 135.27"
+     },
+     {
+      "atoms": "indole H-7 -> indole C5 (F1 maximum merged with C3a)",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.336, 128.05"
+     },
+     {
+      "atoms": "indole H-7 -> indole C6",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.345, 123.30"
+     },
+     {
+      "atoms": "indole H-6 -> indole C7a",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.248, 135.21"
+     },
+     {
+      "atoms": "indole H-6 -> indole C5",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.247, 128.42"
+     },
+     {
+      "atoms": "indole H-6 -> indole C4",
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.247, 118.44"
+     },
+     {
+      "atoms": "indole H-6 -> ArCH2",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.247, 30.98"
+     },
+     {
+      "atoms": "ArCH2 -> indole C5",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.412, 128.48"
+     },
+     {
+      "atoms": "ArCH2 -> indole C6",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.412, 123.11"
+     },
+     {
+      "atoms": "ArCH2 -> indole C4",
+      "atom_numbers": [
+       15,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.412, 118.49"
+     },
+     {
+      "atoms": "ArCH2 -> CH2SO2",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.412, 55.67"
+     },
+     {
+      "atoms": "CH2SO2 -> PhSO2 ipso C",
+      "atom_numbers": [
+       16,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.399, 139.16"
+     },
+     {
+      "atoms": "CH2SO2 -> ArCH2",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.398, 30.98"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> ipso C",
+      "atom_numbers": [
+       21,
+       20,
+       25,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.741, 139.18"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> para C",
+      "atom_numbers": [
+       21,
+       23,
+       25,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.740, 133.11"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> meta C",
+      "atom_numbers": [
+       21,
+       22,
+       25,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.740, 129.49"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> other ortho C",
+      "atom_numbers": [
+       21,
+       25,
+       25,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.742, 126.40"
+     },
+     {
+      "atoms": "PhSO2 meta H -> ipso C",
+      "atom_numbers": [
+       22,
+       20,
+       24,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.541, 139.38"
+     },
+     {
+      "atoms": "PhSO2 meta H -> para C",
+      "atom_numbers": [
+       22,
+       23,
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.539, 133.39"
+     },
+     {
+      "atoms": "PhSO2 meta H -> other meta C",
+      "atom_numbers": [
+       22,
+       24,
+       24,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.540, 129.52"
+     },
+     {
+      "atoms": "PhSO2 meta H -> ortho C",
+      "atom_numbers": [
+       22,
+       21,
+       24,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.536, 126.34"
+     },
+     {
+      "atoms": "PhSO2 para H -> meta C",
+      "atom_numbers": [
+       23,
+       22,
+       23,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.580, 129.34"
+     },
+     {
+      "atoms": "PhSO2 para H -> ortho C",
+      "atom_numbers": [
+       23,
+       21,
+       23,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.581, 126.29"
+     },
+     {
+      "atoms": "indole H-4 -> indole C6",
+      "atom_numbers": [
+       26,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.533, 122.80"
+     },
+     {
+      "atoms": "indole H-4 -> indole C3",
+      "atom_numbers": [
+       26,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.532, 110.80"
+     },
+     {
+      "atoms": "indole H-4 -> ArCH2",
+      "atom_numbers": [
+       26,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.533, 30.96"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') / C4'H2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "2.660, 1.789"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 / C3'H2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "1.792, 1.589"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 / NCH (C2')",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.581, 3.168"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') / indol-3-yl CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "3.167, 3.019"
+     },
+     {
+      "atoms": "indole H-7 / H-6",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "7.344, 7.194"
+     },
+     {
+      "atoms": "indole H-6 / H-4 (4J)",
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "nucleus": "COSY",
+      "shift": "7.245, 7.603"
+     },
+     {
+      "atoms": "PhSO2 ortho / meta",
+      "atom_numbers": [
+       21,
+       22,
+       25,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.741, 7.525"
+     }
+    ]
+   },
+   {
+    "name": "(R,E)-3-[(1-methylpyrrolidin-2-yl)methyl]-5-[2-(phenylsulfonyl)vinyl]-1H-indole (starting material)",
+    "smiles": "CN1CCC[C@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+    "role": "starting material (unreacted)",
+    "amount": 0.5,
+    "amount_basis": "1H line fits: NCH3 2.359 (3H, 2.678), H-2 7.131 (1H, 0.893), =CHSO2 7.074 (1H, 0.888) -> 0.892 per H vs product 1.776",
+    "confidence": "certain",
+    "reason": "trans-vinyl sulfone AX pair 7.604/7.074 (J 15.9 Hz, COSY) on CH carbons 142.58/126.15; HMBC ArCH= -> C-4/C-6, =CHSO2 -> C-5; second complete N-methylpyrrolidinylmethyl-indole and PhSO2 set at about half the product intensity.",
+    "forms_by": "unreacted starting material (incomplete hydrogenation)",
+    "assignments": [
+     {
+      "atoms": "indole N-H \u2014 br s, 1H (fwhm ~50 Hz)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "8.55"
+     },
+     {
+      "atoms": "PhSO2 ortho \u2014 m (dd-like), 2H, overlaps H-4",
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "7.794"
+     },
+     {
+      "atoms": "indole C4-H \u2014 d, J 1.6 Hz, 1H, overlaps PhSO2 ortho",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.794"
+     },
+     {
+      "atoms": "ArCH= (vinyl, indol-5-yl side) \u2014 d, J 15.9 Hz, 1H",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.604"
+     },
+     {
+      "atoms": "PhSO2 meta \u2014 m, 2H, under product meta/H-4 (shift from spin-system fit)",
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "7.551"
+     },
+     {
+      "atoms": "PhSO2 para \u2014 m, 1H, overlapped (shift from spin-system fit; HSQC 7.550)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "7.547"
+     },
+     {
+      "atoms": "indole C6-H \u2014 dd, J 7.8, 1.5 Hz, 1H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.407"
+     },
+     {
+      "atoms": "indole C7-H \u2014 d, J 7.8 Hz, 1H (low-field line under product H-7)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.329"
+     },
+     {
+      "atoms": "indole C2-H \u2014 s, 1H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.131"
+     },
+     {
+      "atoms": "=CHSO2 (vinyl) \u2014 d, J 15.9 Hz, 1H",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.074"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') \u2014 quintet-like m, J ~7 Hz, 1H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.244"
+     },
+     {
+      "atoms": "indol-3-yl CH2 \u2014 d, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.121"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') \u2014 t, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.690"
+     },
+     {
+      "atoms": "NCH3 \u2014 s, 3H",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.359"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H (interleaved with product 1.790)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.803"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 \u2014 q, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.669"
+     },
+     {
+      "atoms": "ArCH= (vinyl, indol-5-yl side)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "142.58"
+     },
+     {
+      "atoms": "indole C7a \u2014 very weak (~3 sigma) line; position confirmed by HMBC",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "137.16"
+     },
+     {
+      "atoms": "PhSO2 para",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "133.27"
+     },
+     {
+      "atoms": "PhSO2 meta \u2014 2C",
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "129.48"
+     },
+     {
+      "atoms": "indole C3a \u2014 weak (~4.5 sigma)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "127.35"
+     },
+     {
+      "atoms": "PhSO2 ortho \u2014 2C",
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "126.77"
+     },
+     {
+      "atoms": "=CHSO2 (vinyl)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "126.14"
+     },
+     {
+      "atoms": "indole C5 \u2014 very weak (~3 sigma) line; position confirmed by HMBC",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "125.15"
+     },
+     {
+      "atoms": "indole C6-H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.68"
+     },
+     {
+      "atoms": "indole C2-H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "123.55"
+     },
+     {
+      "atoms": "indole C4-H",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "119.31"
+     },
+     {
+      "atoms": "indole C3 \u2014 weak (~3.5 sigma)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "113.51"
+     },
+     {
+      "atoms": "indole C7-H",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "110.10"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "67.18"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.56"
+     },
+     {
+      "atoms": "NCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "40.36"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "31.72"
+     },
+     {
+      "atoms": "indol-3-yl CH2",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "28.92"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "22.84"
+     },
+     {
+      "atoms": "NCH3 (1J C\u2013H)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.359, 40.35"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') (1J C\u2013H)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.689, 57.46"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 (1J C\u2013H)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.669, 31.72"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') (1J C\u2013H)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.243, 67.20"
+     },
+     {
+      "atoms": "indol-3-yl CH2 (1J C\u2013H)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.121, 28.92"
+     },
+     {
+      "atoms": "indole C2-H (1J C\u2013H)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.131, 123.54"
+     },
+     {
+      "atoms": "indole C6-H (1J C\u2013H)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.406, 123.68"
+     },
+     {
+      "atoms": "ArCH= (1J C\u2013H)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.604, 142.58"
+     },
+     {
+      "atoms": "=CHSO2 (1J C\u2013H)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.074, 126.15"
+     },
+     {
+      "atoms": "PhSO2 ortho (1J C\u2013H)",
+      "atom_numbers": [
+       21,
+       21,
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.794, 126.78"
+     },
+     {
+      "atoms": "PhSO2 para (1J C\u2013H)",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.550, 133.17"
+     },
+     {
+      "atoms": "indole C4-H (1J C\u2013H)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.794, 119.30"
+     },
+     {
+      "atoms": "H on NCH3 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       1,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.363, 67.21"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.692, 67.02"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> NCH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.690, 40.35"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.689, 31.55"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH2 (C5') -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.692, 22.75"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.669, 67.21"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.669, 57.56"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> indol-3-yl CH2",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.669, 28.94"
+     },
+     {
+      "atoms": "H on pyrrolidine C3'H2 -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.670, 22.87"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       6,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.244, 57.61"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> NCH3",
+      "atom_numbers": [
+       6,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.241, 40.16"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.244, 31.60"
+     },
+     {
+      "atoms": "H on pyrrolidine NCH (C2') -> pyrrolidine C4'H2",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.244, 22.82"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C3a",
+      "atom_numbers": [
+       7,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.122, 127.44"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C2",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.122, 123.35"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> indole C3",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.121, 113.54"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.120, 67.17"
+     },
+     {
+      "atoms": "H on indol-3-yl CH2 -> pyrrolidine C3'H2",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.122, 31.65"
+     },
+     {
+      "atoms": "indole H-2 -> indole C7a",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.130, 137.11"
+     },
+     {
+      "atoms": "indole H-2 -> indole C3a",
+      "atom_numbers": [
+       9,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.131, 127.27"
+     },
+     {
+      "atoms": "indole H-2 -> indole C3",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.131, 113.53"
+     },
+     {
+      "atoms": "indole H-2 -> indol-3-yl CH2",
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.131, 28.94"
+     },
+     {
+      "atoms": "indole H-6 -> ArCH= (vinyl)",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.405, 142.53"
+     },
+     {
+      "atoms": "indole H-6 -> indole C5",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.407, 125.20"
+     },
+     {
+      "atoms": "indole H-6 -> indole C4",
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.406, 119.36"
+     },
+     {
+      "atoms": "indole H-6 -> indole C7",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.406, 110.11"
+     },
+     {
+      "atoms": "ArCH= -> =CHSO2",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.602, 126.04"
+     },
+     {
+      "atoms": "ArCH= -> indole C6",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.605, 123.22"
+     },
+     {
+      "atoms": "ArCH= -> indole C4",
+      "atom_numbers": [
+       15,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.605, 119.27"
+     },
+     {
+      "atoms": "=CHSO2 -> ArCH=",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.074, 142.58"
+     },
+     {
+      "atoms": "=CHSO2 -> indole C5",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.072, 125.16"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> ipso C",
+      "atom_numbers": [
+       21,
+       20,
+       25,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.794, 140.14"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> para C",
+      "atom_numbers": [
+       21,
+       23,
+       25,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.795, 133.34"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> meta C",
+      "atom_numbers": [
+       21,
+       22,
+       25,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.795, 129.54"
+     },
+     {
+      "atoms": "PhSO2 ortho H -> other ortho C",
+      "atom_numbers": [
+       21,
+       25,
+       25,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.794, 127.13"
+     },
+     {
+      "atoms": "indole H-4 -> ArCH= (F1 maximum pulled by the 140.1 peak)",
+      "atom_numbers": [
+       26,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.793, 143.39"
+     },
+     {
+      "atoms": "indole H-4 -> indole C6",
+      "atom_numbers": [
+       26,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.795, 122.70"
+     },
+     {
+      "atoms": "indole H-4 -> indole C3",
+      "atom_numbers": [
+       26,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.794, 113.54"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (C5') / C4'H2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "2.693, 1.801"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 / C4'H2",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.670, 1.836"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 / NCH (C2')",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.670, 3.242"
+     },
+     {
+      "atoms": "pyrrolidine NCH (C2') / indol-3-yl CH2",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "3.244, 3.075"
+     },
+     {
+      "atoms": "ArCH= / =CHSO2 (3J 15.9 Hz)",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "7.604, 7.074"
+     },
+     {
+      "atoms": "PhSO2 ortho / meta",
+      "atom_numbers": [
+       21,
+       22,
+       25,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "7.795, 7.539"
+     },
+     {
+      "atoms": "indole H-6 / H-4 (4J, weak)",
+      "atom_numbers": [
+       13,
+       26
+      ],
+      "nucleus": "COSY",
+      "shift": "7.410, 7.738"
+     }
+    ]
+   },
+   {
+    "name": "(R)-5-ethyl-3-[(1-methylpyrrolidin-2-yl)methyl]-1H-indole (desulfonylated by-product)",
+    "smiles": "CN1CCC[C@H]1Cc1c[nH]c2ccc(CC)cc12",
+    "role": "by-product",
+    "amount": 0.032,
+    "amount_basis": "1H line fits: NCH3 2.481 (3H, 0.170), CH3 triplet 1.251 (3H, 0.171), H-2 6.966 (0.058), H-6 6.894 (0.058), C4'H2 1.887 (2H, 0.113) -> 0.057 per H vs product 1.776",
+    "confidence": "probable",
+    "reason": "Aryl-ethyl group: CH3 t 1.251 (HSQC 15.3, CH3 phase) coupled (COSY) to CH2 2.650 (HSQC 28.1, CH2 phase), HMBC CH2 -> aromatic CH 121.3 which carries the dd at 6.894; third N-methylpyrrolidine NCH3 (2.481/39.5, HMBC to 67.1 and 56.8) and an upfield-shifted 1,2,4-indole pattern (6.966 s, 6.894 dd, 7.237 d) consistent with loss of the sulfonyl group; all at a consistent 0.057 per H. 13C 1D lines are below noise, hence not 'certain'.",
+    "forms_by": "hydrogenolysis of the C\u2013SO2Ph bond over Pd/C (from the product, or vinylic C\u2013S cleavage of the SM followed by C=C reduction); the benzenesulfinate co-product would be lost in the aqueous work-up",
+    "assignments": [
+     {
+      "atoms": "indole C7-H \u2014 d, J 7.8 Hz, 1H (high-field line 7.229 resolved, other under product H-6)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.237"
+     },
+     {
+      "atoms": "indole C2-H \u2014 s, 1H",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "6.966"
+     },
+     {
+      "atoms": "indole C6-H \u2014 dd, J 7.8, 1.5 Hz, 1H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.894"
+     },
+     {
+      "atoms": "indol-3-yl CH2 \u2014 d, 2H; only the 3.200 line resolved on the product NCH multiplet, centre from HSQC",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.192"
+     },
+     {
+      "atoms": "ArCH2CH3 \u2014 q, J 7.0 Hz, 2H; only the outer 2.630 line resolved, centre from HSQC/COSY",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "2.650"
+     },
+     {
+      "atoms": "NCH3 \u2014 s, 3H",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.481"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 \u2014 quintet, J 7.0 Hz, 2H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.887"
+     },
+     {
+      "atoms": "pyrrolidine C3'H2 \u2014 q, 2H; only the two low-field lines (1.714, 1.700) resolved",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.693"
+     },
+     {
+      "atoms": "ArCH2CH3 methyl \u2014 t, J 7.0 Hz, 3H",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "1.251"
+     },
+     {
+      "atoms": "NCH3 (1J C\u2013H)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.481, 39.51"
+     },
+     {
+      "atoms": "ArCH2CH3 (1J C\u2013H)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.650, 28.09"
+     },
+     {
+      "atoms": "ArCH2CH3 methyl (1J C\u2013H)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.251, 15.26"
+     },
+     {
+      "atoms": "pyrrolidine C4'H2 (1J C\u2013H)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.887, 22.20"
+     },
+     {
+      "atoms": "indol-3-yl CH2 (1J C\u2013H)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.192, 29.05"
+     },
+     {
+      "atoms": "indole C7-H (1J C\u2013H, weak)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.236, 110.64"
+     },
+     {
+      "atoms": "indole C6-H (1J C\u2013H, weak)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.893, 121.34"
+     },
+     {
+      "atoms": "H on NCH3 -> pyrrolidine NCH (C2')",
+      "atom_numbers": [
+       1,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.476, 67.12"
+     },
+     {
+      "atoms": "H on NCH3 -> pyrrolidine NCH2 (C5')",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.481, 56.79"
+     },
+     {
+      "atoms": "ArCH2CH3 -> methyl C",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.654, 15.21"
+     },
+     {
+      "atoms": "ArCH2CH3 -> indole C6 (weak)",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.646, 121.31"
+     },
+     {
+      "atoms": "ethyl CH3 / CH2",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "1.249, 2.652"
+     },
+     {
+      "atoms": "indole H-6 / H-7",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "6.891, 7.219"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "reagent / residual moisture",
+    "amount": 0.13,
+    "amount_basis": "singlet at 1.560 (fwhm ~3.4 Hz) fitted under the high-field line of the product C3'H2 quartet: area 0.35\u20130.57 for 2H vs product 1.776 per H; +/-0.05",
+    "confidence": "probable",
+    "reason": "The 1.52\u20131.64 ppm region integrates 4.12 vs 3.55 expected for the product 2H quartet and its high-field line is broadened/too intense; the excess is a singlet at 1.56, the usual H2O position in CDCl3.",
+    "forms_by": "reaction co-solvent / work-up residue",
+    "assignments": [
+     {
+      "atoms": "H2O \u2014 s (hidden under product quartet)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   },
+   {
+    "name": "chloroform (residual CHCl3 of the NMR solvent; CDCl3 in 13C)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent",
+    "amount": 0.078,
+    "amount_basis": "1H singlet 7.260 (area 0.139, 1H) vs product 1.776 per H",
+    "confidence": "certain",
+    "reason": "7.260 singlet with HSQC to 77.2; CDCl3 1:1:1 triplet at 77.16",
+    "forms_by": "NMR solvent",
+    "assignments": [
+     {
+      "atoms": "CHCl3 \u2014 s",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.260"
+     },
+     {
+      "atoms": "CDCl3 \u2014 1:1:1 t (77.41/77.16/76.90)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16"
+     },
+     {
+      "atoms": "CHCl3 (1J C\u2013H)",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.261, 77.21"
+     }
+    ]
+   },
+   {
+    "name": "tetramethylsilane (reference)",
+    "smiles": "C[Si](C)(C)C",
+    "role": "internal shift reference",
+    "amount": 0.013,
+    "amount_basis": "1H singlet 0.000 (area 0.273, 12H) vs product 1.776 per H",
+    "confidence": "certain",
+    "reason": "sharp singlet at 0.000 ppm; 13C line not above noise",
+    "forms_by": "added with the NMR solvent",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4 \u2014 s, 12H",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "methanesulfonic acid / mesylate salt",
+    "smiles": "CS(=O)(=O)O",
+    "at_most": 0.01,
+    "amount_basis": "no CH3 singlet between 2.72 and 3.35 ppm other than assigned multiplets (clear-window 5 sigma limit ~0.001; 0.01 allows for a singlet buried under the 3.05\u20133.25 multiplets, whose fitted areas match expectation)"
+   },
+   {
+    "name": "acetone",
+    "smiles": "CC(C)=O",
+    "at_most": 0.001,
+    "amount_basis": "no singlet at 2.17 ppm above 5 sigma (6H) and no 13C at 207/30.9"
+   },
+   {
+    "name": "isopropanol (acetone hydrogenation product)",
+    "smiles": "CC(C)O",
+    "at_most": 0.002,
+    "amount_basis": "no doublet at ~1.2 ppm (only the ethyl triplet at 1.251) and no septet near 4.0 ppm above 5 sigma"
+   }
+  ]
+ }
+}

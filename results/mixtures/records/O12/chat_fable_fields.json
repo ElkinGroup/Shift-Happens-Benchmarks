@@ -1,0 +1,2115 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O12",
+ "seconds": 1621.1,
+ "dollars": 11.0733,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 43,
+ "tokens_detail": {
+  "input": 90,
+  "output": 161347,
+  "cache_write": 331348,
+  "cache_read": 6526289
+ },
+ "calls": [
+  {
+   "seconds": 1559.8,
+   "stop": "end_turn",
+   "tokens": [
+    90,
+    161347,
+    331348,
+    6526289
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains five species: the product, two half-reacted intermediates, unreacted starting material and a dimer, plus a little water. Amounts are mol per mol product, from line fits of the quantitative 1H spectrum (d1 = 10 s).\n\n| Species | Amount | Confidence | Key evidence |\n|---|---|---|---|\n| Product (free amine, pyrazolylamino) | 1.00 | certain | all 12 \u00b9H and 16 \u00b9\u00b3C signals; HMBC links pyrazole, pyrimidine and aryl |\n| Boc intermediate (SNAr done, Boc on) | 0.27 | certain | tBu 1.401, CH\u2082 4.321 \u2192 C=O 155.2, NCH\u2083 3.913, all at 0.27 |\n| Des-Boc chloride (Boc off, Cl still on) | 0.23 | certain | chloropyrimidine carbons (159.85, 113.7, 164.5), no tBu, no NCH\u2083 |\n| Starting material | 0.135 | certain | tBu 1.383, CH\u2082 4.391 \u2192 C=O 155.9, chloropyrimidine pair |\n| Benzylamine-linked dimer | 0.07 | probable | two aminopyrimidines, two aryl rings, one N-methylpyrazole, CH\u2082 at 4.686 and 4.130 |\n| Water | 0.17 | probable | broad singlet at 1.560 |\n\nCounted as aryl-pyrimidine units (1.78 in total), the product is 56%, the Boc intermediate 15%, the des-Boc chloride 13%, starting material 8% and the dimer 8%. The SNAr has gone on about 79% of the units and the Boc is off about 77%, so both steps are incomplete.\n\nThings to know before relying on this:\n\n- **Dimer structure is inferred, not proven.** It rests on counting fragments of equal intensity; no HMBC across the CH\u2082\u2013NH\u2013pyrimidine link is visible and there is no mass spectrum. Which pyrimidine ring and which aryl ring carry some of its signals is not determined.\n- **Atom numbers were not checked with RDKit.** RDKit was not installed in the sandbox, so I checked them with a hand-written SMILES-order parser. The SMILES have no explicit H, so the order of appearance should match the RDKit index.\n- **Spectra were reprocessed from the raw FID/ser files**, since no processed data were supplied. 2D coordinates are local maxima in those maps; resolution in the indirect dimension is coarse (HMBC about 2 ppm).\n- **Minor-species quaternary carbons are mostly below the 1D \u00b9\u00b3C noise.** They are listed on the \"Not assigned:\" line, with the HMBC position where one exists.\n- **A few assignments between the Boc intermediate and the des-Boc chloride are interchangeable** (aryl H-5 at 7.421/7.417, and the carbon pairs 127.43/127.32 and 18.98/18.94); they are flagged in the entries.\n\nNo 2-butanol, free aminopyrazole or tert-butanol is detected; HCl cannot be seen by NMR. The JSON is also saved as `O12_crude_nmr_answer.json`.\n\n```json\n{\n \"unit\": \"product Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN = 1.0 (mol per mol product)\",\n \"mass_balance\": \"Reference: product = 1.00 (1 H = mean of H-6, CH2/2, NCH3/3, ArCH3/3 and NH line-fit areas, spread \u00b11%; 1H zg30, d1 10 s). Found, mol per mol product: product 1.00, Boc-protected SNAr intermediate 0.27, Boc-free chloropyrimidine 0.23, unreacted starting material 0.135, benzylamine-linked dimer 0.07, water 0.17. Counted as aryl-pyrimidine units (1.00 + 0.27 + 0.23 + 0.135 + 2 x 0.07 = 1.78): product 56%, Boc intermediate 15%, des-Boc chloride 13%, starting material 8%, dimer 8%. So the SNAr is done on about 79% of the units and the Boc is off about 77%; the reaction is incomplete in both steps and about 8% of the material has gone to the dimer. Cross-check: the summed aromatic integral 8.60-7.05 ppm is 18820 units against 18950 predicted from these amounts (11.56 H), and the five species account for every 1H signal above about 0.01 H. No 2-butanol, free 1-methylpyrazol-4-amine or tert-butyl by-product signals; HCl is not observable. CHCl3 (7.260) and TMS (0.000) are solvent/reference. All shifts were read from spectra I reprocessed from the raw FID/ser files (no processed data were supplied); 2D coordinates are local maxima of those maps (HSQC F1 digital limit about 0.1 ppm, HMBC F1 linewidth about 2 ppm, COSY F1 about 0.1 ppm). RDKit was not installed in the sandbox, so atom numbers were checked with a hand-written SMILES-order parser, not with RDKit; the SMILES carry no explicit H, so the order of appearance should equal the RDKit index.\\nNot assigned: Product - HMBC H-6->C-4 and pyrazole H-3->C-4 not resolved from neighbouring maxima; COSY aryl H-2/H-6 (meta) too close to the diagonal. Boc intermediate - 13C pyrazole C-4, carbamate C=O and O-C(CH3)3 are below the 1D noise (C=O 155.2 and OC 79.2 seen only in HMBC); HSQC of pyrazole H-3 (7.531), pyrazole H-5 (7.819), pyrimidine H-5 (7.095) and Ar-CH3 (2.378) are hidden under stronger product or des-Boc-chloride peaks; COSY pyrazole H-5/H-3 not resolved. Des-Boc chloride - 13C C-2 (HMBC 159.9, coincides with C-6), aryl C-1, C-3 (HMBC about 135-137) and C-4 (HMBC 143.4) below 1D noise; CH2 carbon coincides with the product line at 43.43; HSQC of aryl H-2 (shoulder near 7.927/128.0), CH2 and CH3 not resolved from the product; COSY aryl H-2/H-6 on the diagonal. Starting material - 13C C-2, C-4, aryl C-1/C-3/C-4, C=O and O-C(CH3)3 below 1D noise (C-4 164.3, C=O 155.9, aryl C-4 140.7, C-3 136.4 only in HMBC); aryl C-2 (about 128.6 by HSQC) and C-5 (about 128.2 by HMBC) overlap stronger lines in the 1D; HSQC of aryl H-6, H-5 and tBu and HMBC of tBu not resolved from the Boc intermediate / des-Boc chloride; COSY aryl H-6/H-5 not resolved. Dimer - second aryl H-2, both Ar-CH3 (probably the 2.401/2.392 shoulders on the product CH3), the three NH/NH2 signals, N-CH3 carbon and all other 13C lines are overlapped or below noise; which pyrimidine ring carries the 8.233/7.116 pair, and which aryl ring the 7.969 H-2, is not determined. Weak 13C lines at 133.74, 129.45 and 100.85 (S/N 4-5) are unassigned.\",\n \"compounds\": [\n  {\"name\": \"Product: 4-[4-(aminomethyl)-3-methylphenyl]-N-(1-methyl-1H-pyrazol-4-yl)pyrimidin-2-amine\", \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference; 1H line-fit areas of H-6 (8.313), CH2 (4.003)/2, NCH3 (3.828)/3, ArCH3 (2.397)/3 and NH (6.18) agree within \u00b11%\", \"confidence\": \"certain\", \"reason\": \"Largest species. All 12 1H and 16 13C signals found. 2-Aminopyrimidine pattern (C-5 103.5, C-6 157.9); HMBC N-CH3->pyrazole C-5, pyrazole H-5->N-CH3, aryl H-2/H-6 and pyrimidine H-5->161.9/134.2 tie pyrazole, pyrimidine and aryl together; CH2 at 4.003/43.4 shows no carbamate C=O correlation and there is no tBu of matching size, so the amine is free.\", \"forms_by\": \"SNAr of 1-methylpyrazol-4-amine on the 2-chloropyrimidine plus HCl cleavage of the Boc group\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.313 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-2 (between C-pyrimidine and C-CH3)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"7.955 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-5 (next to N-CH3)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.921 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.864 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-3\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.535 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.341 (d, J = 7.8 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.106 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine-NH-pyrazole\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"6.18 (br s, w1/2 18 Hz, 1H)\"},\n    {\"atoms\": \"ArCH2NH2\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"4.003 (s, 2H)\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"3.828 (s, 3H)\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.397 (s, 3H)\"},\n    {\"atoms\": \"CH2NH2\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"1.95 (br s, w1/2 37 Hz, 2H)\"},\n    {\"atoms\": \"pyrimidine C-4\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"161.88\"},\n    {\"atoms\": \"pyrimidine C-2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"160.64\"},\n    {\"atoms\": \"pyrimidine C-6\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"157.88\"},\n    {\"atoms\": \"aryl C-4 (C-CH2N)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"142.45\"},\n    {\"atoms\": \"aryl C-3 (C-CH3)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"135.20\"},\n    {\"atoms\": \"aryl C-1\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"134.17\"},\n    {\"atoms\": \"pyrazole C-3\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"129.35\"},\n    {\"atoms\": \"aryl C-2\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"128.42\"},\n    {\"atoms\": \"aryl C-5\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"126.94\"},\n    {\"atoms\": \"pyrazole C-4\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"125.77\"},\n    {\"atoms\": \"aryl C-6\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"124.92\"},\n    {\"atoms\": \"pyrazole C-5\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"123.07\"},\n    {\"atoms\": \"pyrimidine C-5\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"103.46\"},\n    {\"atoms\": \"CH2N\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"43.43\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"39.31\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"18.46\"},\n    {\"atoms\": \"pyrimidine H-6/C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.313, 157.89\"},\n    {\"atoms\": \"aryl H-2/C-2\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"7.955, 128.43\"},\n    {\"atoms\": \"pyrazole H-5/C-5\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.920, 123.07\"},\n    {\"atoms\": \"aryl H-6/C-6\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"7.863, 124.92\"},\n    {\"atoms\": \"pyrazole H-3/C-3\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.534, 129.26\"},\n    {\"atoms\": \"aryl H-5/C-5\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.341, 126.96\"},\n    {\"atoms\": \"pyrimidine H-5/C-5\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.105, 103.36\"},\n    {\"atoms\": \"CH2 (negative, CH2 phase)\", \"atom_numbers\": [21, 21], \"nucleus\": \"HSQC\", \"shift\": \"4.004, 43.43\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"3.828, 39.30\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.394, 18.56\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-2\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.313, 160.6\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.312, 103.4\"},\n    {\"atoms\": \"aryl H-2 -> pyrimidine C-4\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.955, 161.9\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-4\", \"atom_numbers\": [3, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.954, 142.5\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-3\", \"atom_numbers\": [3, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.956, 135.2\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-6\", \"atom_numbers\": [3, 18], \"nucleus\": \"HMBC\", \"shift\": \"7.953, 124.9\"},\n    {\"atoms\": \"aryl H-2 -> Ar-CH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"7.955, 18.4\"},\n    {\"atoms\": \"pyrazole H-5 -> pyrazole C-4\", \"atom_numbers\": [16, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.921, 125.8\"},\n    {\"atoms\": \"pyrazole H-5 -> pyrazole C-3\", \"atom_numbers\": [16, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.922, 129.7\"},\n    {\"atoms\": \"pyrazole H-5 -> N-CH3\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.920, 39.3\"},\n    {\"atoms\": \"aryl H-6 -> pyrimidine C-4\", \"atom_numbers\": [18, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.863, 161.9\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-4\", \"atom_numbers\": [18, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.864, 142.4\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-1\", \"atom_numbers\": [18, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.864, 134.2\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-2 (maximum displaced by the neighbouring C-5 peak)\", \"atom_numbers\": [18, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.864, 129.4\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-5 (maximum displaced by the neighbouring C-2 peak)\", \"atom_numbers\": [18, 19], \"nucleus\": \"HMBC\", \"shift\": \"7.865, 126.4\"},\n    {\"atoms\": \"pyrazole H-3 -> pyrazole C-5\", \"atom_numbers\": [12, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.536, 123.0\"},\n    {\"atoms\": \"aryl H-5 -> aryl C-4\", \"atom_numbers\": [19, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.340, 142.5\"},\n    {\"atoms\": \"aryl H-5 -> aryl C-1 and C-3 (one unresolved maximum)\", \"atom_numbers\": [19, 4, 19, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.341, 134.9\"},\n    {\"atoms\": \"aryl H-5 -> aryl C-6\", \"atom_numbers\": [19, 18], \"nucleus\": \"HMBC\", \"shift\": \"7.341, 125.0\"},\n    {\"atoms\": \"aryl H-5 -> CH2N\", \"atom_numbers\": [19, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.341, 43.4\"},\n    {\"atoms\": \"pyrimidine H-5 -> pyrimidine C-4\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.104, 161.9\"},\n    {\"atoms\": \"pyrimidine H-5 -> pyrimidine C-6\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.106, 157.7\"},\n    {\"atoms\": \"pyrimidine H-5 -> aryl C-1\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.106, 134.0\"},\n    {\"atoms\": \"CH2 -> aryl C-4\", \"atom_numbers\": [21, 20], \"nucleus\": \"HMBC\", \"shift\": \"4.005, 142.8\"},\n    {\"atoms\": \"CH2 -> aryl C-3\", \"atom_numbers\": [21, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.004, 135.3\"},\n    {\"atoms\": \"CH2 -> aryl C-5\", \"atom_numbers\": [21, 19], \"nucleus\": \"HMBC\", \"shift\": \"4.004, 127.0\"},\n    {\"atoms\": \"N-CH3 -> pyrazole C-5\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.828, 123.1\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-4\", \"atom_numbers\": [1, 20], \"nucleus\": \"HMBC\", \"shift\": \"2.396, 142.5\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-3\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.400, 134.6\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-2\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.398, 128.5\"},\n    {\"atoms\": \"pyrimidine H-6 / H-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"8.313, 7.105\"},\n    {\"atoms\": \"aryl H-6 / H-5\", \"atom_numbers\": [18, 19], \"nucleus\": \"COSY\", \"shift\": \"7.863, 7.343\"},\n    {\"atoms\": \"pyrazole H-5 / H-3\", \"atom_numbers\": [16, 12], \"nucleus\": \"COSY\", \"shift\": \"7.921, 7.543\"}\n   ]},\n  {\"name\": \"Boc-protected SNAr intermediate: tert-butyl N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]carbamate\", \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C\", \"role\": \"intermediate (SNAr done, Boc still on)\", \"amount\": 0.27, \"amount_basis\": \"1H line fits relative to product: H-6 8.195 0.266, aryl H-2 8.015 0.263, aryl H-6 7.671 0.274, NCH3 3.913 0.267, CH2 4.321 0.270, tBu 1.401 0.270\", \"confidence\": \"certain\", \"reason\": \"tBu (1.401, 9H), CH2 4.321 with HMBC to a carbamate C=O at 155.2, an N-methylpyrazole (NCH3 3.913 -> C-5 124.0; H-5 7.819 -> NCH3 38.2) and a 2-aminopyrimidine (C-5 102.4, C-6 157.7) all integrate to the same 0.27; two broad NH (6.35 ArNH, 5.04 NHBoc).\", \"forms_by\": \"SNAr of the aminopyrazole on the starting material before Boc cleavage\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.195 (d, J = 5.1 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-2\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"8.015 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-5 (next to N-CH3)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.819 (d, J = 1.5 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.671 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-3 (lines 7.5326/7.5296 on the high-field flank of the product doublet)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.531 (d, J = 1.5 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5 (interchangeable with the 7.417 doublet of the des-Boc chloride)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.421 (d, J = 7.7 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5 (low-field line under the product line at 7.101)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.095 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine-NH-pyrazole\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"6.35 (br s, w1/2 16 Hz, 1H)\"},\n    {\"atoms\": \"NH-Boc\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"5.04 (br s, w1/2 28 Hz, 1H)\"},\n    {\"atoms\": \"ArCH2NHBoc\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"4.321 (s, 2H)\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"3.913 (s, 3H)\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.378 (s, 3H)\"},\n    {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [27, 28, 29], \"nucleus\": \"1H\", \"shift\": \"1.401 (s, 9H)\"},\n    {\"atoms\": \"pyrimidine C-4 (weak, S/N 4)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"161.18\"},\n    {\"atoms\": \"pyrimidine C-2 (one of the 159.43/159.40 pair; the other is SM C-6)\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"159.40\"},\n    {\"atoms\": \"pyrimidine C-6\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"157.70\"},\n    {\"atoms\": \"aryl C-4 (weak, S/N 4)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"139.09\"},\n    {\"atoms\": \"aryl C-3 (weak, S/N 4, tentative)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"135.95\"},\n    {\"atoms\": \"aryl C-1 (weak, S/N 4, tentative)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"135.39\"},\n    {\"atoms\": \"pyrazole C-3\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"129.01\"},\n    {\"atoms\": \"aryl C-2\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"128.70\"},\n    {\"atoms\": \"aryl C-5 (interchangeable with 127.32)\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"127.43\"},\n    {\"atoms\": \"aryl C-6\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"125.05\"},\n    {\"atoms\": \"pyrazole C-5\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"123.96\"},\n    {\"atoms\": \"pyrimidine C-5\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"102.43\"},\n    {\"atoms\": \"CH2N\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"42.66\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"38.12\"},\n    {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [27, 28, 29], \"nucleus\": \"13C\", \"shift\": \"28.03\"},\n    {\"atoms\": \"Ar-CH3 (interchangeable with 18.94)\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"18.98\"},\n    {\"atoms\": \"pyrimidine H-6/C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.195, 157.64\"},\n    {\"atoms\": \"aryl H-2/C-2\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"8.014, 128.67\"},\n    {\"atoms\": \"aryl H-6/C-6\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"7.670, 125.06\"},\n    {\"atoms\": \"aryl H-5/C-5 (one maximum shared with the des-Boc chloride)\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.419, 127.46\"},\n    {\"atoms\": \"CH2 (negative)\", \"atom_numbers\": [21, 21], \"nucleus\": \"HSQC\", \"shift\": \"4.321, 42.66\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"3.913, 38.14\"},\n    {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [27, 27, 28, 28, 29, 29], \"nucleus\": \"HSQC\", \"shift\": \"1.398, 28.03\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-2\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.194, 159.2\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.195, 102.6\"},\n    {\"atoms\": \"aryl H-2 -> pyrimidine C-4\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.012, 161.2\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-4\", \"atom_numbers\": [3, 20], \"nucleus\": \"HMBC\", \"shift\": \"8.014, 139.1\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-3 (C-1 not resolved from it)\", \"atom_numbers\": [3, 2], \"nucleus\": \"HMBC\", \"shift\": \"8.016, 135.6\"},\n    {\"atoms\": \"aryl H-2 -> aryl C-6\", \"atom_numbers\": [3, 18], \"nucleus\": \"HMBC\", \"shift\": \"8.017, 125.0\"},\n    {\"atoms\": \"aryl H-2 -> Ar-CH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"8.018, 19.0\"},\n    {\"atoms\": \"aryl H-6 -> pyrimidine C-4\", \"atom_numbers\": [18, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.671, 161.2\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-4\", \"atom_numbers\": [18, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.669, 139.2\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-1\", \"atom_numbers\": [18, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.671, 135.3\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-5\", \"atom_numbers\": [18, 19], \"nucleus\": \"HMBC\", \"shift\": \"7.669, 127.1\"},\n    {\"atoms\": \"pyrazole H-5 -> N-CH3\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.818, 38.2\"},\n    {\"atoms\": \"CH2 -> carbamate C=O\", \"atom_numbers\": [21, 23], \"nucleus\": \"HMBC\", \"shift\": \"4.322, 155.2\"},\n    {\"atoms\": \"CH2 -> aryl C-4\", \"atom_numbers\": [21, 20], \"nucleus\": \"HMBC\", \"shift\": \"4.320, 139.1\"},\n    {\"atoms\": \"CH2 -> aryl C-5\", \"atom_numbers\": [21, 19], \"nucleus\": \"HMBC\", \"shift\": \"4.322, 127.4\"},\n    {\"atoms\": \"N-CH3 -> pyrazole C-5\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.914, 124.0\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-3 (maximum shared with the des-Boc chloride CH3)\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.379, 136.6\"},\n    {\"atoms\": \"C(CH3)3 -> O-C(CH3)3\", \"atom_numbers\": [27, 26, 28, 26, 29, 26], \"nucleus\": \"HMBC\", \"shift\": \"1.400, 79.2\"},\n    {\"atoms\": \"C(CH3)3 -> the other two CH3\", \"atom_numbers\": [27, 28, 27, 29, 28, 27, 28, 29, 29, 27, 29, 28], \"nucleus\": \"HMBC\", \"shift\": \"1.402, 28.0\"},\n    {\"atoms\": \"pyrimidine H-6 / H-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"8.193, 7.097\"},\n    {\"atoms\": \"aryl H-6 / H-5\", \"atom_numbers\": [18, 19], \"nucleus\": \"COSY\", \"shift\": \"7.671, 7.428\"},\n    {\"atoms\": \"aryl H-2 / H-6 (meta)\", \"atom_numbers\": [3, 18], \"nucleus\": \"COSY\", \"shift\": \"8.014, 7.676\"}\n   ]},\n  {\"name\": \"Des-Boc chloride: [4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methanamine\", \"smiles\": \"Cc1cc(-c2ccnc(Cl)n2)ccc1CN\", \"role\": \"intermediate (Boc off, SNAr not done)\", \"amount\": 0.23, \"amount_basis\": \"1H line fits relative to product: H-6 8.553 0.230, ArCH3 2.385 0.23; aryl H-6 dd about 0.24; CH2 4.012 and NH2 2.08 read high (0.28) because they sit on the product CH2 wing and the product NH2 hump\", \"confidence\": \"certain\", \"reason\": \"Pyrimidine carbons match the starting material's 2-chloropyrimidine (C-6 159.85, C-5 113.7, C-4 164.5 by HMBC) and not the aminopyrimidines; five aromatic H, CH2 at 4.012 (amine region), no tBu and no N-CH3 of this size.\", \"forms_by\": \"HCl cleavage of the Boc group of the starting material without SNAr\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.553 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-2 (lines 7.9286/7.9254 beside the product pyrazole H-5)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"7.927 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.824 (dd, J = 7.7, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.420 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5 (interchangeable with the 7.421 doublet of the Boc intermediate)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.417 (d, J = 7.9 Hz, 1H)\"},\n    {\"atoms\": \"ArCH2NH2\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"4.012 (s, 2H)\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.385 (s, 3H)\"},\n    {\"atoms\": \"CH2NH2\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"2.08 (br s, w1/2 24 Hz, 2H)\"},\n    {\"atoms\": \"pyrimidine C-4 (weak, S/N 5)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"164.47\"},\n    {\"atoms\": \"pyrimidine C-6\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"159.85\"},\n    {\"atoms\": \"aryl C-2\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"128.04\"},\n    {\"atoms\": \"aryl C-5 (interchangeable with 127.43)\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"127.32\"},\n    {\"atoms\": \"aryl C-6\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"124.95\"},\n    {\"atoms\": \"pyrimidine C-5\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"113.74\"},\n    {\"atoms\": \"Ar-CH3 (interchangeable with 18.98)\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"18.94\"},\n    {\"atoms\": \"pyrimidine H-6/C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.552, 159.84\"},\n    {\"atoms\": \"pyrimidine H-5/C-5\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.421, 113.70\"},\n    {\"atoms\": \"aryl H-6/C-6 (maximum merged with pyrazole H-5/C-5 of the Boc intermediate)\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.825, 124.66\"},\n    {\"atoms\": \"aryl H-5/C-5 (one maximum shared with the Boc intermediate)\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.419, 127.46\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-4\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.554, 164.5\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-2\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"8.553, 159.9\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.553, 113.7\"},\n    {\"atoms\": \"aryl H-2 -> pyrimidine C-4 (resolved shoulder, S/N 21)\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.928, 164.3\"},\n    {\"atoms\": \"aryl H-6 -> pyrimidine C-4\", \"atom_numbers\": [12, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.825, 164.2\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-4\", \"atom_numbers\": [12, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.827, 143.2\"},\n    {\"atoms\": \"aryl H-6 -> aryl C-2\", \"atom_numbers\": [12, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.826, 128.0\"},\n    {\"atoms\": \"pyrimidine H-5 -> pyrimidine C-4\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.423, 164.6\"},\n    {\"atoms\": \"pyrimidine H-5 -> pyrimidine C-6\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.417, 159.7\"},\n    {\"atoms\": \"aryl H-5 -> aryl C-4\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.416, 143.6\"},\n    {\"atoms\": \"pyrimidine H-6 / H-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"8.553, 7.421\"},\n    {\"atoms\": \"aryl H-6 / H-5\", \"atom_numbers\": [12, 13], \"nucleus\": \"COSY\", \"shift\": \"7.827, 7.414\"}\n   ]},\n  {\"name\": \"Starting material: tert-butyl N-[[4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methyl]carbamate\", \"smiles\": \"Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C\", \"role\": \"starting material (unreacted)\", \"amount\": 0.135, \"amount_basis\": \"1H line fits relative to product: H-6 8.481 0.138, CH2 4.391 0.137, ArCH3 2.492 0.136, tBu 1.383 0.132\", \"confidence\": \"certain\", \"reason\": \"Second tBu (1.383), CH2 4.391 with HMBC to C=O 155.9, chloropyrimidine CH pair (8.481/159.4, 7.535/113.0, COSY 8.481/7.534), all at 0.135; its lines are consistently broader (1.25 Hz) than those of the other species.\", \"forms_by\": \"unreacted\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.481 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-2 (lines 7.8786/7.8753 on the low-field flank of the product H-6 dd)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"7.877 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.832 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5 (lines 7.540/7.530 either side of the product pyrazole H-3)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.535 (d, J = 5 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.427 (d, J = 7.7 Hz, 1H)\"},\n    {\"atoms\": \"NH-Boc\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"4.55 (br s, w1/2 18 Hz, 1H)\"},\n    {\"atoms\": \"ArCH2NHBoc\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"4.391 (s, 2H)\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.492 (s, 3H)\"},\n    {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [21, 22, 23], \"nucleus\": \"1H\", \"shift\": \"1.383 (s, 9H)\"},\n    {\"atoms\": \"pyrimidine C-6 (one of the 159.43/159.40 pair; the other is C-2 of the Boc intermediate)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"159.43\"},\n    {\"atoms\": \"aryl C-6 (weak, S/N 6, tentative)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"125.17\"},\n    {\"atoms\": \"pyrimidine C-5\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"113.04\"},\n    {\"atoms\": \"CH2N\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"42.88\"},\n    {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [21, 22, 23], \"nucleus\": \"13C\", \"shift\": \"28.01\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"18.74\"},\n    {\"atoms\": \"pyrimidine H-6/C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.480, 159.45\"},\n    {\"atoms\": \"aryl H-2/C-2\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"7.878, 128.59\"},\n    {\"atoms\": \"pyrimidine H-5/C-5\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.535, 112.98\"},\n    {\"atoms\": \"CH2 (negative)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"4.390, 42.88\"},\n    {\"atoms\": \"Ar-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.491, 18.71\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-4\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"8.476, 164.3\"},\n    {\"atoms\": \"pyrimidine H-6 -> C-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"8.480, 113.2\"},\n    {\"atoms\": \"aryl H-2 -> Ar-CH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"7.872, 18.6\"},\n    {\"atoms\": \"CH2 -> carbamate C=O\", \"atom_numbers\": [15, 17], \"nucleus\": \"HMBC\", \"shift\": \"4.393, 155.9\"},\n    {\"atoms\": \"CH2 -> aryl C-4\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"4.391, 140.6\"},\n    {\"atoms\": \"CH2 -> aryl C-3\", \"atom_numbers\": [15, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.391, 136.4\"},\n    {\"atoms\": \"CH2 -> aryl C-5\", \"atom_numbers\": [15, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.392, 128.2\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-4\", \"atom_numbers\": [1, 14], \"nucleus\": \"HMBC\", \"shift\": \"2.491, 140.9\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-3\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.493, 136.4\"},\n    {\"atoms\": \"Ar-CH3 -> aryl C-2\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.494, 128.7\"},\n    {\"atoms\": \"pyrimidine H-6 / H-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"8.481, 7.534\"}\n   ]},\n  {\"name\": \"Benzylamine-linked dimer: 4-[4-(aminomethyl)-3-methylphenyl]-N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]pyrimidin-2-amine\", \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1\", \"role\": \"by-product\", \"amount\": 0.07, \"amount_basis\": \"1H line fits relative to product: CH2 4.686 0.063, CH2 4.130 0.063, pyrimidine H-6 8.233 0.071, NCH3 3.860 0.075, aryl dd 7.739 0.064 and 7.702 0.071\", \"confidence\": \"probable\", \"reason\": \"One set of equal-intensity signals at 0.07: two 2-aminopyrimidine H-6/H-5 pairs (C-6 about 158, not the 159.5-160 of the chloropyrimidines), two aryl ABX systems, one N-methylpyrazole (NCH3 3.860 -> C-5 119.7; CH 7.454/119.7 and 7.887/132.6) and two CH2 singlets, one at 4.686/43.7 as expected for ArCH2NH-pyrimidine, with no third tBu. Within this chemistry only the linear dimer has that count. The link itself is not proven: no HMBC from the 4.686 CH2 to a pyrimidine C-2 is seen at this signal-to-noise, and there is no mass spectrum.\", \"forms_by\": \"SNAr of the benzylic NH2 of the product (or of the des-Boc chloride, followed by aminopyrazole SNAr) on a 2-chloropyrimidine\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6, COSY partner 7.116 (placed on the pyrazolylamino ring; interchangeable with the 8.207 ring)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"8.233 (d, J = 5.0 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-6 of the other ring (high-field line under the Boc-intermediate H-6)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"8.207 (d, J = 5 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-2 of one ring (ring not determined; second aryl H-2 not located)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"7.969 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-3\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.887 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6, ring carrying the 4.686 CH2\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"7.739 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-6, ring carrying the 4.130 CH2\", \"atom_numbers\": [29], \"nucleus\": \"1H\", \"shift\": \"7.702 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5, ring carrying the 4.686 CH2\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.466 (d, J = 7.8 Hz, 1H)\"},\n    {\"atoms\": \"pyrazole H-5 (next to N-CH3)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.454 (d, J = 1.6 Hz, 1H)\"},\n    {\"atoms\": \"aryl H-5, ring carrying the 4.130 CH2 (high-field line under product H-5')\", \"atom_numbers\": [30], \"nucleus\": \"1H\", \"shift\": \"7.355 (d, J = 7.8 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5, partner of 8.233 (high-field line under the product)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.116 (d, J = 5 Hz, 1H)\"},\n    {\"atoms\": \"pyrimidine H-5, partner of 8.207 (low-field line under the Boc intermediate)\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"7.083 (d, J = 5 Hz, 1H)\"},\n    {\"atoms\": \"ArCH2-NH-pyrimidine\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"4.686 (s, 2H)\"},\n    {\"atoms\": \"ArCH2NH2\", \"atom_numbers\": [32], \"nucleus\": \"1H\", \"shift\": \"4.130 (s, 2H)\"},\n    {\"atoms\": \"N-CH3\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"3.860 (s, 3H)\"},\n    {\"atoms\": \"pyrazole C-5 (weak, S/N 4)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"119.81\"},\n    {\"atoms\": \"CH2-NH-pyrimidine (weak, S/N 4)\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"43.71\"},\n    {\"atoms\": \"pyrimidine H-6/C-6\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"8.231, 157.94\"},\n    {\"atoms\": \"pyrazole H-3/C-3\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.889, 132.57\"},\n    {\"atoms\": \"aryl H-6/C-6\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"7.740, 125.43\"},\n    {\"atoms\": \"aryl H-6/C-6\", \"atom_numbers\": [29, 29], \"nucleus\": \"HSQC\", \"shift\": \"7.697, 124.41\"},\n    {\"atoms\": \"aryl H-5/C-5\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.463, 127.98\"},\n    {\"atoms\": \"pyrazole H-5/C-5\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.454, 119.71\"},\n    {\"atoms\": \"CH2-NH-pyrimidine (negative)\", \"atom_numbers\": [21, 21], \"nucleus\": \"HSQC\", \"shift\": \"4.685, 43.68\"},\n    {\"atoms\": \"CH2NH2 (negative)\", \"atom_numbers\": [32, 32], \"nucleus\": \"HSQC\", \"shift\": \"4.129, 43.41\"},\n    {\"atoms\": \"N-CH3 -> pyrazole C-5\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.854, 119.7\"},\n    {\"atoms\": \"pyrazole H-5 -> pyrazole C-3\", \"atom_numbers\": [16, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.452, 132.2\"},\n    {\"atoms\": \"CH2 (4.686) -> aryl C-3\", \"atom_numbers\": [21, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.691, 135.4\"},\n    {\"atoms\": \"CH2 (4.686) -> aryl C-5\", \"atom_numbers\": [21, 19], \"nucleus\": \"HMBC\", \"shift\": \"4.685, 128.0\"},\n    {\"atoms\": \"CH2 (4.130) -> aryl C-5\", \"atom_numbers\": [32, 30], \"nucleus\": \"HMBC\", \"shift\": \"4.136, 127.4\"},\n    {\"atoms\": \"CH2 (4.130) -> aryl C-3\", \"atom_numbers\": [32, 34], \"nucleus\": \"HMBC\", \"shift\": \"4.129, 136.5\"},\n    {\"atoms\": \"pyrimidine H-6 / H-5\", \"atom_numbers\": [7, 6], \"nucleus\": \"COSY\", \"shift\": \"8.238, 7.115\"},\n    {\"atoms\": \"aryl H-6 / H-5\", \"atom_numbers\": [18, 19], \"nucleus\": \"COSY\", \"shift\": \"7.739, 7.469\"},\n    {\"atoms\": \"aryl H-6 / H-5\", \"atom_numbers\": [29, 30], \"nucleus\": \"COSY\", \"shift\": \"7.695, 7.369\"}\n   ]},\n  {\"name\": \"Water\", \"smiles\": \"O\", \"role\": \"reagent / work-up residue\", \"amount\": 0.17, \"amount_basis\": \"broadened singlet at 1.560 ppm = 0.33 H relative to one product H, divided by 2\", \"confidence\": \"probable\", \"reason\": \"Singlet (w1/2 4 Hz) at the usual position of water in CDCl3; no HSQC or COSY partner.\", \"forms_by\": \"reagent and aqueous work-up\",\n   \"assignments\": [\n    {\"atoms\": \"H2O\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560 (br s, w1/2 4 Hz)\"}\n   ]}\n ],\n \"sets\": [],\n \"unknowns\": [\n  {\"name\": \"Trace sharp signals\", \"amount\": \"each at most about 0.01 H relative to one product H\", \"amount_basis\": \"peak heights 8-12 sigma in the smoothed 1H spectrum\", \"tried\": \"Checked against 2-butanol, a 2-sec-butoxypyrimidine, tert-butanol/tert-butyl chloride and 13C satellites of the large singlets; none fits, and they are too weak for any 2D correlation.\", \"candidates\": [], \"assignments\": [{\"atoms\": \"unassigned\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"5.019 (s)\"}, {\"atoms\": \"unassigned\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"4.060 (s)\"}, {\"atoms\": \"unassigned\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"1.71-1.69 (m)\"}]}\n ],\n \"absent\": [\n  {\"name\": \"2-Butanol (reaction solvent)\", \"smiles\": \"CCC(C)O\", \"at_most\": 0.003, \"amount_basis\": \"no CH3 doublet near 1.18 or triplet near 0.93 ppm above 5 sigma; nothing between 1.3 and 0.2 ppm\"},\n  {\"name\": \"1-Methyl-1H-pyrazol-4-amine (free reagent)\", \"smiles\": \"Cn1cc(N)cn1\", \"at_most\": 0.02, \"amount_basis\": \"every N-CH3 singlet (3.828, 3.913, 3.860) is accounted for by a pyrimidine-bound species of matching integral and no unassigned pyrazole CH singlets remain; the limit allows for an N-CH3 hidden under one of them\"},\n  {\"name\": \"tert-Butanol (Boc cleavage by-product)\", \"smiles\": \"CC(C)(C)O\", \"at_most\": 0.001, \"amount_basis\": \"no singlet near 1.28 ppm above 5 sigma; the only tBu singlets are 1.401 and 1.383\"},\n  {\"name\": \"2-sec-Butoxypyrimidine SNAr by-product\", \"smiles\": \"CCC(C)Oc1nccc(-c2ccc(CN)c(C)c2)n1\", \"at_most\": 0.005, \"amount_basis\": \"no OCH multiplet near 5.1 ppm and no sec-butyl CH3 signals\"}\n ]\n}\n```",
+ "report": {
+  "unit": "product Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN = 1.0 (mol per mol product)",
+  "mass_balance": "Reference: product = 1.00 (1 H = mean of H-6, CH2/2, NCH3/3, ArCH3/3 and NH line-fit areas, spread \u00b11%; 1H zg30, d1 10 s). Found, mol per mol product: product 1.00, Boc-protected SNAr intermediate 0.27, Boc-free chloropyrimidine 0.23, unreacted starting material 0.135, benzylamine-linked dimer 0.07, water 0.17. Counted as aryl-pyrimidine units (1.00 + 0.27 + 0.23 + 0.135 + 2 x 0.07 = 1.78): product 56%, Boc intermediate 15%, des-Boc chloride 13%, starting material 8%, dimer 8%. So the SNAr is done on about 79% of the units and the Boc is off about 77%; the reaction is incomplete in both steps and about 8% of the material has gone to the dimer. Cross-check: the summed aromatic integral 8.60-7.05 ppm is 18820 units against 18950 predicted from these amounts (11.56 H), and the five species account for every 1H signal above about 0.01 H. No 2-butanol, free 1-methylpyrazol-4-amine or tert-butyl by-product signals; HCl is not observable. CHCl3 (7.260) and TMS (0.000) are solvent/reference. All shifts were read from spectra I reprocessed from the raw FID/ser files (no processed data were supplied); 2D coordinates are local maxima of those maps (HSQC F1 digital limit about 0.1 ppm, HMBC F1 linewidth about 2 ppm, COSY F1 about 0.1 ppm). RDKit was not installed in the sandbox, so atom numbers were checked with a hand-written SMILES-order parser, not with RDKit; the SMILES carry no explicit H, so the order of appearance should equal the RDKit index.\nNot assigned: Product - HMBC H-6->C-4 and pyrazole H-3->C-4 not resolved from neighbouring maxima; COSY aryl H-2/H-6 (meta) too close to the diagonal. Boc intermediate - 13C pyrazole C-4, carbamate C=O and O-C(CH3)3 are below the 1D noise (C=O 155.2 and OC 79.2 seen only in HMBC); HSQC of pyrazole H-3 (7.531), pyrazole H-5 (7.819), pyrimidine H-5 (7.095) and Ar-CH3 (2.378) are hidden under stronger product or des-Boc-chloride peaks; COSY pyrazole H-5/H-3 not resolved. Des-Boc chloride - 13C C-2 (HMBC 159.9, coincides with C-6), aryl C-1, C-3 (HMBC about 135-137) and C-4 (HMBC 143.4) below 1D noise; CH2 carbon coincides with the product line at 43.43; HSQC of aryl H-2 (shoulder near 7.927/128.0), CH2 and CH3 not resolved from the product; COSY aryl H-2/H-6 on the diagonal. Starting material - 13C C-2, C-4, aryl C-1/C-3/C-4, C=O and O-C(CH3)3 below 1D noise (C-4 164.3, C=O 155.9, aryl C-4 140.7, C-3 136.4 only in HMBC); aryl C-2 (about 128.6 by HSQC) and C-5 (about 128.2 by HMBC) overlap stronger lines in the 1D; HSQC of aryl H-6, H-5 and tBu and HMBC of tBu not resolved from the Boc intermediate / des-Boc chloride; COSY aryl H-6/H-5 not resolved. Dimer - second aryl H-2, both Ar-CH3 (probably the 2.401/2.392 shoulders on the product CH3), the three NH/NH2 signals, N-CH3 carbon and all other 13C lines are overlapped or below noise; which pyrimidine ring carries the 8.233/7.116 pair, and which aryl ring the 7.969 H-2, is not determined. Weak 13C lines at 133.74, 129.45 and 100.85 (S/N 4-5) are unassigned.",
+  "compounds": [
+   {
+    "name": "Product: 4-[4-(aminomethyl)-3-methylphenyl]-N-(1-methyl-1H-pyrazol-4-yl)pyrimidin-2-amine",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; 1H line-fit areas of H-6 (8.313), CH2 (4.003)/2, NCH3 (3.828)/3, ArCH3 (2.397)/3 and NH (6.18) agree within \u00b11%",
+    "confidence": "certain",
+    "reason": "Largest species. All 12 1H and 16 13C signals found. 2-Aminopyrimidine pattern (C-5 103.5, C-6 157.9); HMBC N-CH3->pyrazole C-5, pyrazole H-5->N-CH3, aryl H-2/H-6 and pyrimidine H-5->161.9/134.2 tie pyrazole, pyrimidine and aryl together; CH2 at 4.003/43.4 shows no carbamate C=O correlation and there is no tBu of matching size, so the amine is free.",
+    "forms_by": "SNAr of 1-methylpyrazol-4-amine on the 2-chloropyrimidine plus HCl cleavage of the Boc group",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.313 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-2 (between C-pyrimidine and C-CH3)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.955 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-5 (next to N-CH3)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.921 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.864 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.535 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.341 (d, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.106 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine-NH-pyrazole",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "6.18 (br s, w1/2 18 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "4.003 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "3.828 (s, 3H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.397 (s, 3H)"
+     },
+     {
+      "atoms": "CH2NH2",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "1.95 (br s, w1/2 37 Hz, 2H)"
+     },
+     {
+      "atoms": "pyrimidine C-4",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "161.88"
+     },
+     {
+      "atoms": "pyrimidine C-2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "160.64"
+     },
+     {
+      "atoms": "pyrimidine C-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "157.88"
+     },
+     {
+      "atoms": "aryl C-4 (C-CH2N)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "142.45"
+     },
+     {
+      "atoms": "aryl C-3 (C-CH3)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "135.20"
+     },
+     {
+      "atoms": "aryl C-1",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "134.17"
+     },
+     {
+      "atoms": "pyrazole C-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "129.35"
+     },
+     {
+      "atoms": "aryl C-2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "128.42"
+     },
+     {
+      "atoms": "aryl C-5",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "126.94"
+     },
+     {
+      "atoms": "pyrazole C-4",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "125.77"
+     },
+     {
+      "atoms": "aryl C-6",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "124.92"
+     },
+     {
+      "atoms": "pyrazole C-5",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "123.07"
+     },
+     {
+      "atoms": "pyrimidine C-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "103.46"
+     },
+     {
+      "atoms": "CH2N",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "43.43"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "39.31"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "18.46"
+     },
+     {
+      "atoms": "pyrimidine H-6/C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.313, 157.89"
+     },
+     {
+      "atoms": "aryl H-2/C-2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.955, 128.43"
+     },
+     {
+      "atoms": "pyrazole H-5/C-5",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.920, 123.07"
+     },
+     {
+      "atoms": "aryl H-6/C-6",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.863, 124.92"
+     },
+     {
+      "atoms": "pyrazole H-3/C-3",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.534, 129.26"
+     },
+     {
+      "atoms": "aryl H-5/C-5",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.341, 126.96"
+     },
+     {
+      "atoms": "pyrimidine H-5/C-5",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.105, 103.36"
+     },
+     {
+      "atoms": "CH2 (negative, CH2 phase)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.004, 43.43"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.828, 39.30"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.394, 18.56"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-2",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.313, 160.6"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.312, 103.4"
+     },
+     {
+      "atoms": "aryl H-2 -> pyrimidine C-4",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.955, 161.9"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-4",
+      "atom_numbers": [
+       3,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.954, 142.5"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-3",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.956, 135.2"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-6",
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.953, 124.9"
+     },
+     {
+      "atoms": "aryl H-2 -> Ar-CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.955, 18.4"
+     },
+     {
+      "atoms": "pyrazole H-5 -> pyrazole C-4",
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.921, 125.8"
+     },
+     {
+      "atoms": "pyrazole H-5 -> pyrazole C-3",
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.922, 129.7"
+     },
+     {
+      "atoms": "pyrazole H-5 -> N-CH3",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.920, 39.3"
+     },
+     {
+      "atoms": "aryl H-6 -> pyrimidine C-4",
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.863, 161.9"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-4",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.864, 142.4"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-1",
+      "atom_numbers": [
+       18,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.864, 134.2"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-2 (maximum displaced by the neighbouring C-5 peak)",
+      "atom_numbers": [
+       18,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.864, 129.4"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-5 (maximum displaced by the neighbouring C-2 peak)",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.865, 126.4"
+     },
+     {
+      "atoms": "pyrazole H-3 -> pyrazole C-5",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.536, 123.0"
+     },
+     {
+      "atoms": "aryl H-5 -> aryl C-4",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.340, 142.5"
+     },
+     {
+      "atoms": "aryl H-5 -> aryl C-1 and C-3 (one unresolved maximum)",
+      "atom_numbers": [
+       19,
+       4,
+       19,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.341, 134.9"
+     },
+     {
+      "atoms": "aryl H-5 -> aryl C-6",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.341, 125.0"
+     },
+     {
+      "atoms": "aryl H-5 -> CH2N",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.341, 43.4"
+     },
+     {
+      "atoms": "pyrimidine H-5 -> pyrimidine C-4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.104, 161.9"
+     },
+     {
+      "atoms": "pyrimidine H-5 -> pyrimidine C-6",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.106, 157.7"
+     },
+     {
+      "atoms": "pyrimidine H-5 -> aryl C-1",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.106, 134.0"
+     },
+     {
+      "atoms": "CH2 -> aryl C-4",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.005, 142.8"
+     },
+     {
+      "atoms": "CH2 -> aryl C-3",
+      "atom_numbers": [
+       21,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.004, 135.3"
+     },
+     {
+      "atoms": "CH2 -> aryl C-5",
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.004, 127.0"
+     },
+     {
+      "atoms": "N-CH3 -> pyrazole C-5",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.828, 123.1"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-4",
+      "atom_numbers": [
+       1,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.396, 142.5"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-3",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.400, 134.6"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.398, 128.5"
+     },
+     {
+      "atoms": "pyrimidine H-6 / H-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "8.313, 7.105"
+     },
+     {
+      "atoms": "aryl H-6 / H-5",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "7.863, 7.343"
+     },
+     {
+      "atoms": "pyrazole H-5 / H-3",
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.921, 7.543"
+     }
+    ]
+   },
+   {
+    "name": "Boc-protected SNAr intermediate: tert-butyl N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]carbamate",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+    "role": "intermediate (SNAr done, Boc still on)",
+    "amount": 0.27,
+    "amount_basis": "1H line fits relative to product: H-6 8.195 0.266, aryl H-2 8.015 0.263, aryl H-6 7.671 0.274, NCH3 3.913 0.267, CH2 4.321 0.270, tBu 1.401 0.270",
+    "confidence": "certain",
+    "reason": "tBu (1.401, 9H), CH2 4.321 with HMBC to a carbamate C=O at 155.2, an N-methylpyrazole (NCH3 3.913 -> C-5 124.0; H-5 7.819 -> NCH3 38.2) and a 2-aminopyrimidine (C-5 102.4, C-6 157.7) all integrate to the same 0.27; two broad NH (6.35 ArNH, 5.04 NHBoc).",
+    "forms_by": "SNAr of the aminopyrazole on the starting material before Boc cleavage",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.195 (d, J = 5.1 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "8.015 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-5 (next to N-CH3)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.819 (d, J = 1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.671 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-3 (lines 7.5326/7.5296 on the high-field flank of the product doublet)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.531 (d, J = 1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5 (interchangeable with the 7.417 doublet of the des-Boc chloride)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.421 (d, J = 7.7 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5 (low-field line under the product line at 7.101)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.095 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine-NH-pyrazole",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "6.35 (br s, w1/2 16 Hz, 1H)"
+     },
+     {
+      "atoms": "NH-Boc",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "5.04 (br s, w1/2 28 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2NHBoc",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "4.321 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "3.913 (s, 3H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.378 (s, 3H)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       27,
+       28,
+       29
+      ],
+      "nucleus": "1H",
+      "shift": "1.401 (s, 9H)"
+     },
+     {
+      "atoms": "pyrimidine C-4 (weak, S/N 4)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "161.18"
+     },
+     {
+      "atoms": "pyrimidine C-2 (one of the 159.43/159.40 pair; the other is SM C-6)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "159.40"
+     },
+     {
+      "atoms": "pyrimidine C-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "157.70"
+     },
+     {
+      "atoms": "aryl C-4 (weak, S/N 4)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "139.09"
+     },
+     {
+      "atoms": "aryl C-3 (weak, S/N 4, tentative)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "135.95"
+     },
+     {
+      "atoms": "aryl C-1 (weak, S/N 4, tentative)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "135.39"
+     },
+     {
+      "atoms": "pyrazole C-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "129.01"
+     },
+     {
+      "atoms": "aryl C-2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "128.70"
+     },
+     {
+      "atoms": "aryl C-5 (interchangeable with 127.32)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "127.43"
+     },
+     {
+      "atoms": "aryl C-6",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "125.05"
+     },
+     {
+      "atoms": "pyrazole C-5",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "123.96"
+     },
+     {
+      "atoms": "pyrimidine C-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "102.43"
+     },
+     {
+      "atoms": "CH2N",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "42.66"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "38.12"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       27,
+       28,
+       29
+      ],
+      "nucleus": "13C",
+      "shift": "28.03"
+     },
+     {
+      "atoms": "Ar-CH3 (interchangeable with 18.94)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "18.98"
+     },
+     {
+      "atoms": "pyrimidine H-6/C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.195, 157.64"
+     },
+     {
+      "atoms": "aryl H-2/C-2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.014, 128.67"
+     },
+     {
+      "atoms": "aryl H-6/C-6",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.670, 125.06"
+     },
+     {
+      "atoms": "aryl H-5/C-5 (one maximum shared with the des-Boc chloride)",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.419, 127.46"
+     },
+     {
+      "atoms": "CH2 (negative)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.321, 42.66"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.913, 38.14"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       27,
+       27,
+       28,
+       28,
+       29,
+       29
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.398, 28.03"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-2",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.194, 159.2"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.195, 102.6"
+     },
+     {
+      "atoms": "aryl H-2 -> pyrimidine C-4",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.012, 161.2"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-4",
+      "atom_numbers": [
+       3,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.014, 139.1"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-3 (C-1 not resolved from it)",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.016, 135.6"
+     },
+     {
+      "atoms": "aryl H-2 -> aryl C-6",
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.017, 125.0"
+     },
+     {
+      "atoms": "aryl H-2 -> Ar-CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.018, 19.0"
+     },
+     {
+      "atoms": "aryl H-6 -> pyrimidine C-4",
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.671, 161.2"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-4",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.669, 139.2"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-1",
+      "atom_numbers": [
+       18,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.671, 135.3"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-5",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.669, 127.1"
+     },
+     {
+      "atoms": "pyrazole H-5 -> N-CH3",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.818, 38.2"
+     },
+     {
+      "atoms": "CH2 -> carbamate C=O",
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.322, 155.2"
+     },
+     {
+      "atoms": "CH2 -> aryl C-4",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.320, 139.1"
+     },
+     {
+      "atoms": "CH2 -> aryl C-5",
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.322, 127.4"
+     },
+     {
+      "atoms": "N-CH3 -> pyrazole C-5",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.914, 124.0"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-3 (maximum shared with the des-Boc chloride CH3)",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.379, 136.6"
+     },
+     {
+      "atoms": "C(CH3)3 -> O-C(CH3)3",
+      "atom_numbers": [
+       27,
+       26,
+       28,
+       26,
+       29,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.400, 79.2"
+     },
+     {
+      "atoms": "C(CH3)3 -> the other two CH3",
+      "atom_numbers": [
+       27,
+       28,
+       27,
+       29,
+       28,
+       27,
+       28,
+       29,
+       29,
+       27,
+       29,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.402, 28.0"
+     },
+     {
+      "atoms": "pyrimidine H-6 / H-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "8.193, 7.097"
+     },
+     {
+      "atoms": "aryl H-6 / H-5",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "7.671, 7.428"
+     },
+     {
+      "atoms": "aryl H-2 / H-6 (meta)",
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "8.014, 7.676"
+     }
+    ]
+   },
+   {
+    "name": "Des-Boc chloride: [4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methanamine",
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+    "role": "intermediate (Boc off, SNAr not done)",
+    "amount": 0.23,
+    "amount_basis": "1H line fits relative to product: H-6 8.553 0.230, ArCH3 2.385 0.23; aryl H-6 dd about 0.24; CH2 4.012 and NH2 2.08 read high (0.28) because they sit on the product CH2 wing and the product NH2 hump",
+    "confidence": "certain",
+    "reason": "Pyrimidine carbons match the starting material's 2-chloropyrimidine (C-6 159.85, C-5 113.7, C-4 164.5 by HMBC) and not the aminopyrimidines; five aromatic H, CH2 at 4.012 (amine region), no tBu and no N-CH3 of this size.",
+    "forms_by": "HCl cleavage of the Boc group of the starting material without SNAr",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.553 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-2 (lines 7.9286/7.9254 beside the product pyrazole H-5)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.927 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.824 (dd, J = 7.7, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.420 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5 (interchangeable with the 7.421 doublet of the Boc intermediate)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.417 (d, J = 7.9 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "4.012 (s, 2H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.385 (s, 3H)"
+     },
+     {
+      "atoms": "CH2NH2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "2.08 (br s, w1/2 24 Hz, 2H)"
+     },
+     {
+      "atoms": "pyrimidine C-4 (weak, S/N 5)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "164.47"
+     },
+     {
+      "atoms": "pyrimidine C-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "159.85"
+     },
+     {
+      "atoms": "aryl C-2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "128.04"
+     },
+     {
+      "atoms": "aryl C-5 (interchangeable with 127.43)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "127.32"
+     },
+     {
+      "atoms": "aryl C-6",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "124.95"
+     },
+     {
+      "atoms": "pyrimidine C-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "113.74"
+     },
+     {
+      "atoms": "Ar-CH3 (interchangeable with 18.98)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "18.94"
+     },
+     {
+      "atoms": "pyrimidine H-6/C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.552, 159.84"
+     },
+     {
+      "atoms": "pyrimidine H-5/C-5",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.421, 113.70"
+     },
+     {
+      "atoms": "aryl H-6/C-6 (maximum merged with pyrazole H-5/C-5 of the Boc intermediate)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.825, 124.66"
+     },
+     {
+      "atoms": "aryl H-5/C-5 (one maximum shared with the Boc intermediate)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.419, 127.46"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-4",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.554, 164.5"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-2",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.553, 159.9"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.553, 113.7"
+     },
+     {
+      "atoms": "aryl H-2 -> pyrimidine C-4 (resolved shoulder, S/N 21)",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.928, 164.3"
+     },
+     {
+      "atoms": "aryl H-6 -> pyrimidine C-4",
+      "atom_numbers": [
+       12,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.825, 164.2"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-4",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.827, 143.2"
+     },
+     {
+      "atoms": "aryl H-6 -> aryl C-2",
+      "atom_numbers": [
+       12,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.826, 128.0"
+     },
+     {
+      "atoms": "pyrimidine H-5 -> pyrimidine C-4",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.423, 164.6"
+     },
+     {
+      "atoms": "pyrimidine H-5 -> pyrimidine C-6",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.417, 159.7"
+     },
+     {
+      "atoms": "aryl H-5 -> aryl C-4",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.416, 143.6"
+     },
+     {
+      "atoms": "pyrimidine H-6 / H-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "8.553, 7.421"
+     },
+     {
+      "atoms": "aryl H-6 / H-5",
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "7.827, 7.414"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: tert-butyl N-[[4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methyl]carbamate",
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+    "role": "starting material (unreacted)",
+    "amount": 0.135,
+    "amount_basis": "1H line fits relative to product: H-6 8.481 0.138, CH2 4.391 0.137, ArCH3 2.492 0.136, tBu 1.383 0.132",
+    "confidence": "certain",
+    "reason": "Second tBu (1.383), CH2 4.391 with HMBC to C=O 155.9, chloropyrimidine CH pair (8.481/159.4, 7.535/113.0, COSY 8.481/7.534), all at 0.135; its lines are consistently broader (1.25 Hz) than those of the other species.",
+    "forms_by": "unreacted",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.481 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-2 (lines 7.8786/7.8753 on the low-field flank of the product H-6 dd)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.877 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.832 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5 (lines 7.540/7.530 either side of the product pyrazole H-3)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.535 (d, J = 5 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.427 (d, J = 7.7 Hz, 1H)"
+     },
+     {
+      "atoms": "NH-Boc",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "4.55 (br s, w1/2 18 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2NHBoc",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "4.391 (s, 2H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.492 (s, 3H)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       21,
+       22,
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "1.383 (s, 9H)"
+     },
+     {
+      "atoms": "pyrimidine C-6 (one of the 159.43/159.40 pair; the other is C-2 of the Boc intermediate)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "159.43"
+     },
+     {
+      "atoms": "aryl C-6 (weak, S/N 6, tentative)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "125.17"
+     },
+     {
+      "atoms": "pyrimidine C-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "113.04"
+     },
+     {
+      "atoms": "CH2N",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "42.88"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       21,
+       22,
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "28.01"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "18.74"
+     },
+     {
+      "atoms": "pyrimidine H-6/C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.480, 159.45"
+     },
+     {
+      "atoms": "aryl H-2/C-2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.878, 128.59"
+     },
+     {
+      "atoms": "pyrimidine H-5/C-5",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.535, 112.98"
+     },
+     {
+      "atoms": "CH2 (negative)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.390, 42.88"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.491, 18.71"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-4",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.476, 164.3"
+     },
+     {
+      "atoms": "pyrimidine H-6 -> C-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.480, 113.2"
+     },
+     {
+      "atoms": "aryl H-2 -> Ar-CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.872, 18.6"
+     },
+     {
+      "atoms": "CH2 -> carbamate C=O",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.393, 155.9"
+     },
+     {
+      "atoms": "CH2 -> aryl C-4",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.391, 140.6"
+     },
+     {
+      "atoms": "CH2 -> aryl C-3",
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.391, 136.4"
+     },
+     {
+      "atoms": "CH2 -> aryl C-5",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.392, 128.2"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-4",
+      "atom_numbers": [
+       1,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.491, 140.9"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-3",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.493, 136.4"
+     },
+     {
+      "atoms": "Ar-CH3 -> aryl C-2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.494, 128.7"
+     },
+     {
+      "atoms": "pyrimidine H-6 / H-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "8.481, 7.534"
+     }
+    ]
+   },
+   {
+    "name": "Benzylamine-linked dimer: 4-[4-(aminomethyl)-3-methylphenyl]-N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]pyrimidin-2-amine",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+    "role": "by-product",
+    "amount": 0.07,
+    "amount_basis": "1H line fits relative to product: CH2 4.686 0.063, CH2 4.130 0.063, pyrimidine H-6 8.233 0.071, NCH3 3.860 0.075, aryl dd 7.739 0.064 and 7.702 0.071",
+    "confidence": "probable",
+    "reason": "One set of equal-intensity signals at 0.07: two 2-aminopyrimidine H-6/H-5 pairs (C-6 about 158, not the 159.5-160 of the chloropyrimidines), two aryl ABX systems, one N-methylpyrazole (NCH3 3.860 -> C-5 119.7; CH 7.454/119.7 and 7.887/132.6) and two CH2 singlets, one at 4.686/43.7 as expected for ArCH2NH-pyrimidine, with no third tBu. Within this chemistry only the linear dimer has that count. The link itself is not proven: no HMBC from the 4.686 CH2 to a pyrimidine C-2 is seen at this signal-to-noise, and there is no mass spectrum.",
+    "forms_by": "SNAr of the benzylic NH2 of the product (or of the des-Boc chloride, followed by aminopyrazole SNAr) on a 2-chloropyrimidine",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6, COSY partner 7.116 (placed on the pyrazolylamino ring; interchangeable with the 8.207 ring)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "8.233 (d, J = 5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-6 of the other ring (high-field line under the Boc-intermediate H-6)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "8.207 (d, J = 5 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-2 of one ring (ring not determined; second aryl H-2 not located)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.969 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-3",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.887 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6, ring carrying the 4.686 CH2",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.739 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-6, ring carrying the 4.130 CH2",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "1H",
+      "shift": "7.702 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5, ring carrying the 4.686 CH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.466 (d, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrazole H-5 (next to N-CH3)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.454 (d, J = 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "aryl H-5, ring carrying the 4.130 CH2 (high-field line under product H-5')",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "7.355 (d, J = 7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5, partner of 8.233 (high-field line under the product)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.116 (d, J = 5 Hz, 1H)"
+     },
+     {
+      "atoms": "pyrimidine H-5, partner of 8.207 (low-field line under the Boc intermediate)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.083 (d, J = 5 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2-NH-pyrimidine",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "4.686 (s, 2H)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "atom_numbers": [
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "4.130 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "3.860 (s, 3H)"
+     },
+     {
+      "atoms": "pyrazole C-5 (weak, S/N 4)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "119.81"
+     },
+     {
+      "atoms": "CH2-NH-pyrimidine (weak, S/N 4)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "43.71"
+     },
+     {
+      "atoms": "pyrimidine H-6/C-6",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.231, 157.94"
+     },
+     {
+      "atoms": "pyrazole H-3/C-3",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.889, 132.57"
+     },
+     {
+      "atoms": "aryl H-6/C-6",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.740, 125.43"
+     },
+     {
+      "atoms": "aryl H-6/C-6",
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.697, 124.41"
+     },
+     {
+      "atoms": "aryl H-5/C-5",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.463, 127.98"
+     },
+     {
+      "atoms": "pyrazole H-5/C-5",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.454, 119.71"
+     },
+     {
+      "atoms": "CH2-NH-pyrimidine (negative)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.685, 43.68"
+     },
+     {
+      "atoms": "CH2NH2 (negative)",
+      "atom_numbers": [
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.129, 43.41"
+     },
+     {
+      "atoms": "N-CH3 -> pyrazole C-5",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.854, 119.7"
+     },
+     {
+      "atoms": "pyrazole H-5 -> pyrazole C-3",
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.452, 132.2"
+     },
+     {
+      "atoms": "CH2 (4.686) -> aryl C-3",
+      "atom_numbers": [
+       21,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.691, 135.4"
+     },
+     {
+      "atoms": "CH2 (4.686) -> aryl C-5",
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.685, 128.0"
+     },
+     {
+      "atoms": "CH2 (4.130) -> aryl C-5",
+      "atom_numbers": [
+       32,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.136, 127.4"
+     },
+     {
+      "atoms": "CH2 (4.130) -> aryl C-3",
+      "atom_numbers": [
+       32,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.129, 136.5"
+     },
+     {
+      "atoms": "pyrimidine H-6 / H-5",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "8.238, 7.115"
+     },
+     {
+      "atoms": "aryl H-6 / H-5",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "7.739, 7.469"
+     },
+     {
+      "atoms": "aryl H-6 / H-5",
+      "atom_numbers": [
+       29,
+       30
+      ],
+      "nucleus": "COSY",
+      "shift": "7.695, 7.369"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "role": "reagent / work-up residue",
+    "amount": 0.17,
+    "amount_basis": "broadened singlet at 1.560 ppm = 0.33 H relative to one product H, divided by 2",
+    "confidence": "probable",
+    "reason": "Singlet (w1/2 4 Hz) at the usual position of water in CDCl3; no HSQC or COSY partner.",
+    "forms_by": "reagent and aqueous work-up",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560 (br s, w1/2 4 Hz)"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "Trace sharp signals",
+    "amount": "each at most about 0.01 H relative to one product H",
+    "amount_basis": "peak heights 8-12 sigma in the smoothed 1H spectrum",
+    "tried": "Checked against 2-butanol, a 2-sec-butoxypyrimidine, tert-butanol/tert-butyl chloride and 13C satellites of the large singlets; none fits, and they are too weak for any 2D correlation.",
+    "candidates": [],
+    "assignments": [
+     {
+      "atoms": "unassigned",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "5.019 (s)"
+     },
+     {
+      "atoms": "unassigned",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "4.060 (s)"
+     },
+     {
+      "atoms": "unassigned",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "1.71-1.69 (m)"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "2-Butanol (reaction solvent)",
+    "smiles": "CCC(C)O",
+    "at_most": 0.003,
+    "amount_basis": "no CH3 doublet near 1.18 or triplet near 0.93 ppm above 5 sigma; nothing between 1.3 and 0.2 ppm"
+   },
+   {
+    "name": "1-Methyl-1H-pyrazol-4-amine (free reagent)",
+    "smiles": "Cn1cc(N)cn1",
+    "at_most": 0.02,
+    "amount_basis": "every N-CH3 singlet (3.828, 3.913, 3.860) is accounted for by a pyrimidine-bound species of matching integral and no unassigned pyrazole CH singlets remain; the limit allows for an N-CH3 hidden under one of them"
+   },
+   {
+    "name": "tert-Butanol (Boc cleavage by-product)",
+    "smiles": "CC(C)(C)O",
+    "at_most": 0.001,
+    "amount_basis": "no singlet near 1.28 ppm above 5 sigma; the only tBu singlets are 1.401 and 1.383"
+   },
+   {
+    "name": "2-sec-Butoxypyrimidine SNAr by-product",
+    "smiles": "CCC(C)Oc1nccc(-c2ccc(CN)c(C)c2)n1",
+    "at_most": 0.005,
+    "amount_basis": "no OCH multiplet near 5.1 ppm and no sec-butyl CH3 signals"
+   }
+  ]
+ }
+}

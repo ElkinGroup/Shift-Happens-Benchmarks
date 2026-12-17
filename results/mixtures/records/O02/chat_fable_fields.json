@@ -1,0 +1,1226 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O02",
+ "seconds": 1177.5,
+ "dollars": 6.9741,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 47,
+ "tokens_detail": {
+  "input": 98,
+  "output": 99281,
+  "cache_write": 199201,
+  "cache_read": 5050425
+ },
+ "calls": [
+  {
+   "seconds": 1123.3,
+   "stop": "end_turn",
+   "tokens": [
+    98,
+    99281,
+    199201,
+    5050425
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains four 2\u2011chlorophenyl species: the hydroxy\u2011imine product (1.00), an \u03b1\u2011methylamino ketone side product (0.36), unreacted bromoketone (0.22) and a minor ketone that is probably the \u03b1\u2011hydroxy ketone (0.09). Together they account for the whole aromatic integral, so nothing aryl\u2011containing is unexplained.\n\n- **Atom numbers were not checked with RDKit.** RDKit is not installed in the sandbox and could not be added. I checked the numbers with a small SMILES reader that counts atoms in written order, which is the order RDKit keeps, and tested every assignment against the bond graph. Please re\u2011run the check in RDKit if you need it certified.\n- **Processing.** I processed the raw FIDs with my own script; there were no processed spectra in the folders.\n- **Not in the files.** There is no chromatogram and no 19F or 31P spectrum, so none of those are assigned.\n\n| Compound | Amount (product = 1.00) | Share of aryl species | Confidence |\n|---|---|---|---|\n| Hydroxy\u2011imine product | 1.00 | 60 % | certain |\n| 1\u2011(Methylamino)cyclopentyl 2\u2011chlorophenyl ketone | 0.36 | 22 % | certain |\n| Bromoketone starting material | 0.22 | 13 % | certain |\n| 1\u2011Hydroxycyclopentyl 2\u2011chlorophenyl ketone | 0.09 | 5 % | possible |\n\n- **Amino ketone.** It is the direct substitution product, not ring\u2011expanded: the N\u2011methyl singlet at 2.415 correlates to a quaternary carbon at 73.2, and both the ring \u03b1\u2011CH2 and ArH\u20116' correlate to a ketone at 200.9. Its ring shows only two CH2 types, which rules out the ketamine skeleton.\n- **Hydroxy ketone.** This rests on one resolved aromatic doublet at 7.70, weak HMBC peaks to a ketone carbon near 202.7, and about 0.67 H of excess integral hidden under the product's ring multiplets. Spiking or LC\u2011MS would settle it.\n- **Imine geometry.** One isomer only is present, but E versus Z cannot be decided without a NOESY/ROESY.\n\n```json\n{\n  \"unit\": \"hydroxy-imine product C/N=C(\\\\c1ccccc1Cl)C1(O)CCCC1 = 1.0 (N-CH3 singlet at 3.346 ppm = 3.00 H)\",\n  \"mass_balance\": \"Mole ratio product : alpha-(methylamino) ketone : unreacted bromoketone : minor aryl ketone (possibly the alpha-hydroxy ketone) = 1.00 : 0.36 : 0.22 : 0.09, i.e. about 60 : 22 : 13 : 5 mol% of the aryl species; about 87% of the bromoketone has been consumed. The aromatic integral closes: 6.74 H fitted over 7.24-7.72 ppm minus about 0.08 H CHCl3 gives 1.665 aryl units against 1.661 for the four species. The aliphatic integral closes too: 13.63 H in the ring multiplets against 13.65 H expected (8 ring H per species plus the amino-ketone NH), with the product OH separate as a broad 0.95 H singlet at 1.81. No methylamine, ketamine, enone or des-bromo ketone signals. Other peaks: TMS 0.00, water 1.56 (about 0.3 H), CHCl3 7.26, CDCl3 77.16. Amounts come from Lorentzian line fits of the 1H spectrum (zg30, relaxation delay 10 s). No chromatogram and no 19F/31P data were supplied. RDKit was not available in the sandbox; atom numbers were checked with a SMILES-order reader against the bond graph, not with RDKit itself.\\nNot assigned: (1) Product: C-1' and C-2' (132.84 / 132.15) are interchangeable because the HMBC F1 resolution cannot separate them; no N-CH3 to C=N HMBC peak is present in the map; COSY H-5'/H-4' and H-4'/H-3' lie too close to the diagonal (F1 about 0.1 ppm per point). (2) Amino ketone: NH not seen as a separate signal (the 0.33 H excess under the 1.852 multiplet is probably it); C-1' (about 135.5) and C-2' (about 131.7) are known only from HMBC and are below the noise or overlapped in the 1D 13C; the 1D lines given for C=O (201.10) and C-N (73.28) are only about 4 sigma and rest on the matching HMBC shifts; COSY H-3'/H-4'/H-5' not resolved from the diagonal. (3) Bromoketone: C=O (195.3), C-Br (67.5), C-1' (134.4) and C-2' (about 131.4) are seen only in HMBC and are below the noise in the 1D 13C; C-3' (about 130.2) is hidden under the product line at 130.15; H-3'/H-4' overlap at 7.33 and their C-3'/C-4' assignment follows the amino-ketone analogy; the H-5' HSQC peak is buried under the product peak at 7.300/127.6; H-beta to C-alpha and C-beta HMBC peaks are hidden under product peaks. (4) Possible hydroxy ketone: only the signals it rests on are listed; its ring CH2, OH, other ArH and all 13C lines are overlapped by the product or below the noise. (5) Weak HMBC peaks at 7.334/133.6 and 7.265/132.2 are left unassigned (blends of overlapping correlations). (6) No chromatographic peaks: none recorded.\",\n  \"compounds\": [\n    {\n      \"name\": \"(E)-1-[(2-chlorophenyl)(methylimino)methyl]cyclopentan-1-ol (hydroxy-imine product)\",\n      \"smiles\": \"C/N=C(\\\\c1ccccc1Cl)C1(O)CCCC1\",\n      \"role\": \"product\",\n      \"amount\": 1.0,\n      \"amount_basis\": \"Reference: N-CH3 singlet at 3.346 ppm set to 3.00 H. Cross-checks: ArH-6' dd at 7.492 = 1.005 H; ring CH2 at 1.721 = 4.29 H and at 1.972 (with the bromoketone beta-CH2) = 5.24 H, both carrying overlap from minor species; OH 0.95 H.\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Largest spin system. N-CH3 at 3.346/40.24, C=N at 174.08 and C-OH at 84.71. Two symmetric ring CH2 groups (HSQC CH2 phase: 1.972/39.57 and 1.721/23.78) coupled in COSY. HMBC from H-alpha to C=N and C-OH and from ArH-6' to C=N ties ring, imine and aryl together. Integrals 3 : 4 : 4 : 1 (ArH-6'). E/Z geometry is taken from the scheme, not proven.\",\n      \"forms_by\": \"Methylamine condenses with the ketone and the alpha-bromide is replaced by OH (net alpha-hydroxy imine formation from the alpha-bromoketone).\",\n      \"assignments\": [\n        {\"atoms\": \"N-CH3 (s, 3H; integral reference = 3.00)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.346\"},\n        {\"atoms\": \"ring CH2 alpha to C-OH (m, 4H)\", \"atom_numbers\": [13, 16], \"nucleus\": \"1H\", \"shift\": \"1.972\"},\n        {\"atoms\": \"ring CH2 beta (m, 4H)\", \"atom_numbers\": [14, 15], \"nucleus\": \"1H\", \"shift\": \"1.721\"},\n        {\"atoms\": \"OH (br s, 0.95H, exchangeable)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"1.81\"},\n        {\"atoms\": \"ArH-6' (dd, J = 7.7, 1.6 Hz, 1H; ortho to C=N)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.492\"},\n        {\"atoms\": \"ArH-3' (dd, J = 7.7, 2.0 Hz, 1H; ortho to Cl)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"7.404\"},\n        {\"atoms\": \"ArH-4' (td, J = 7.5, 1.5 Hz, 1H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"7.374\"},\n        {\"atoms\": \"ArH-5' (td, J = 7.7, 2.0 Hz, 1H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.298\"},\n        {\"atoms\": \"C=N\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"174.08\"},\n        {\"atoms\": \"ArC-1' (ipso; interchangeable with C-2')\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"132.84\"},\n        {\"atoms\": \"ArC-2' (C-Cl; interchangeable with C-1')\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"132.15\"},\n        {\"atoms\": \"ArC-4'H\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"130.81\"},\n        {\"atoms\": \"ArC-6'H (coincident with C-3')\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"130.15\"},\n        {\"atoms\": \"ArC-3'H (coincident with C-6')\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"130.15\"},\n        {\"atoms\": \"ArC-5'H\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"127.68\"},\n        {\"atoms\": \"C-OH (quaternary)\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"84.71\"},\n        {\"atoms\": \"N-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"40.24\"},\n        {\"atoms\": \"ring CH2 alpha\", \"atom_numbers\": [13, 16], \"nucleus\": \"13C\", \"shift\": \"39.57\"},\n        {\"atoms\": \"ring CH2 beta\", \"atom_numbers\": [14, 15], \"nucleus\": \"13C\", \"shift\": \"23.78\"},\n        {\"atoms\": \"N-CH3 (CH3 phase)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.345, 40.27\"},\n        {\"atoms\": \"ring CH2 alpha (CH2 phase)\", \"atom_numbers\": [13, 13, 16, 16], \"nucleus\": \"HSQC\", \"shift\": \"1.972, 39.55\"},\n        {\"atoms\": \"ring CH2 beta (CH2 phase)\", \"atom_numbers\": [14, 14, 15, 15], \"nucleus\": \"HSQC\", \"shift\": \"1.722, 23.75\"},\n        {\"atoms\": \"C-6'H\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.492, 130.15\"},\n        {\"atoms\": \"C-3'H\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"7.401, 130.20\"},\n        {\"atoms\": \"C-4'H\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"7.376, 130.76\"},\n        {\"atoms\": \"C-5'H\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.300, 127.64\"},\n        {\"atoms\": \"H-alpha -> C=N (3J)\", \"atom_numbers\": [13, 3, 16, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 173.96\"},\n        {\"atoms\": \"H-alpha -> C-OH (2J)\", \"atom_numbers\": [13, 11, 16, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 84.67\"},\n        {\"atoms\": \"H-alpha -> other C-alpha (3J)\", \"atom_numbers\": [13, 16, 16, 13], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 39.63\"},\n        {\"atoms\": \"H-alpha -> C-beta (2J/3J)\", \"atom_numbers\": [13, 14, 13, 15, 16, 15, 16, 14], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 23.68\"},\n        {\"atoms\": \"H-beta -> C-OH (3J)\", \"atom_numbers\": [14, 11, 15, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.720, 84.56\"},\n        {\"atoms\": \"H-beta -> C-alpha (2J/3J)\", \"atom_numbers\": [14, 13, 14, 16, 15, 16, 15, 13], \"nucleus\": \"HMBC\", \"shift\": \"1.720, 39.41\"},\n        {\"atoms\": \"H-beta -> other C-beta (2J)\", \"atom_numbers\": [14, 15, 15, 14], \"nucleus\": \"HMBC\", \"shift\": \"1.720, 23.68\"},\n        {\"atoms\": \"H-6' -> C=N (3J)\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.493, 173.96\"},\n        {\"atoms\": \"H-6' -> C-2' (3J; C-1'/C-2' not resolved in F1)\", \"atom_numbers\": [5, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.490, 132.52\"},\n        {\"atoms\": \"H-6' -> C-5' (2J)\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.493, 127.58\"},\n        {\"atoms\": \"H-5' -> C-1' (3J; C-1'/C-2' not resolved in F1)\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.296, 132.63\"},\n        {\"atoms\": \"H-5' -> C-3' (3J)\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.300, 129.71\"},\n        {\"atoms\": \"H-4' -> C-2' (3J)\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.373, 132.74\"},\n        {\"atoms\": \"H-4' -> C-6' (3J)\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.376, 130.05\"},\n        {\"atoms\": \"H-3' -> C-1' (3J)\", \"atom_numbers\": [8, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.404, 132.52\"},\n        {\"atoms\": \"H-alpha / H-beta\", \"atom_numbers\": [13, 14, 16, 15], \"nucleus\": \"COSY\", \"shift\": \"1.971, 1.720\"},\n        {\"atoms\": \"H-6' / H-5' (each coordinate read on F2 of the symmetric pair; F1 is about 0.1 ppm per point)\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"7.493, 7.300\"}\n      ]\n    },\n    {\n      \"name\": \"(2-chlorophenyl)[1-(methylamino)cyclopentyl]methanone (alpha-amino ketone, direct substitution product)\",\n      \"smiles\": \"CNC1(CCCC1)C(=O)c1ccccc1Cl\",\n      \"role\": \"side product (isomer of the product, not ring-expanded)\",\n      \"amount\": 0.36,\n      \"amount_basis\": \"N-CH3 singlet at 2.415 = 1.08 H / 3 = 0.360; ring alpha-CH2 at 2.195 = 1.465 H / 4 = 0.366; ArH-6' dd at 7.466 = 0.362 H; all relative to product N-CH3 = 3.00.\",\n      \"confidence\": \"certain\",\n      \"reason\": \"N-CH3 at 2.415/30.38 (amine-type, not imine) shows HMBC to a quaternary carbon at 73.2. The ring alpha-CH2 (2.195/35.00) shows HMBC to that carbon and to a ketone at 200.9, and ArH-6' (7.466) also correlates to 200.9, so the C=O sits between the aryl ring and the N-bearing ring carbon. Only two CH2 types (35.00, 25.08), so the cyclopentane is intact and symmetric; this rules out the ring-expanded ketamine skeleton. Integrals NMe : alpha-CH2 : H-6' = 3 : 4 : 1. NH not seen separately; no MS available.\",\n      \"forms_by\": \"Direct displacement of the tertiary alpha-bromide by methylamine (or opening of an intermediate epoxy-amine at the other carbon) without imine formation.\",\n      \"assignments\": [\n        {\"atoms\": \"N-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.415\"},\n        {\"atoms\": \"ring CH2 alpha (m, 4H)\", \"atom_numbers\": [4, 7], \"nucleus\": \"1H\", \"shift\": \"2.195\"},\n        {\"atoms\": \"ring CH2 beta (m, 4H; the NH is probably underneath, +0.33 H)\", \"atom_numbers\": [5, 6], \"nucleus\": \"1H\", \"shift\": \"1.852\"},\n        {\"atoms\": \"ArH-6' (dd, J = 7.7, 1.7 Hz, 1H; ortho to C=O)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"7.466\"},\n        {\"atoms\": \"ArH-4' (td, J = 7.7, 1.7 Hz, 1H)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"7.349\"},\n        {\"atoms\": \"ArH-3' (m, 1H; under product H-5', located by HSQC)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.290\"},\n        {\"atoms\": \"ArH-5' (td, J = 7.6, 1.8 Hz, 1H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"7.267\"},\n        {\"atoms\": \"C=O (1D line only ~4 sigma; shift confirmed by HMBC)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"201.10\"},\n        {\"atoms\": \"ArC-4'H\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"131.44\"},\n        {\"atoms\": \"ArC-3'H\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"129.88\"},\n        {\"atoms\": \"ArC-6'H\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"129.12\"},\n        {\"atoms\": \"ArC-5'H\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"127.05\"},\n        {\"atoms\": \"C-N quaternary (1D line only ~4 sigma; shift confirmed by HMBC)\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"73.28\"},\n        {\"atoms\": \"ring CH2 alpha\", \"atom_numbers\": [4, 7], \"nucleus\": \"13C\", \"shift\": \"35.00\"},\n        {\"atoms\": \"N-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"30.38\"},\n        {\"atoms\": \"ring CH2 beta\", \"atom_numbers\": [5, 6], \"nucleus\": \"13C\", \"shift\": \"25.08\"},\n        {\"atoms\": \"N-CH3 (CH3 phase)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.415, 30.37\"},\n        {\"atoms\": \"ring CH2 alpha (CH2 phase)\", \"atom_numbers\": [4, 4, 7, 7], \"nucleus\": \"HSQC\", \"shift\": \"2.194, 34.98\"},\n        {\"atoms\": \"ring CH2 beta (CH2 phase)\", \"atom_numbers\": [5, 5, 6, 6], \"nucleus\": \"HSQC\", \"shift\": \"1.853, 24.99\"},\n        {\"atoms\": \"C-6'H\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"7.466, 129.33\"},\n        {\"atoms\": \"C-4'H\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"7.347, 131.53\"},\n        {\"atoms\": \"C-3'H\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"7.290, 129.94\"},\n        {\"atoms\": \"C-5'H\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.269, 127.18\"},\n        {\"atoms\": \"N-CH3 -> C-N quaternary (3J)\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.415, 73.21\"},\n        {\"atoms\": \"H-alpha -> C=O (3J)\", \"atom_numbers\": [4, 8, 7, 8], \"nucleus\": \"HMBC\", \"shift\": \"2.196, 200.92\"},\n        {\"atoms\": \"H-alpha -> C-N quaternary (2J)\", \"atom_numbers\": [4, 3, 7, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.196, 73.10\"},\n        {\"atoms\": \"H-alpha -> other C-alpha (3J)\", \"atom_numbers\": [4, 7, 7, 4], \"nucleus\": \"HMBC\", \"shift\": \"2.196, 34.80\"},\n        {\"atoms\": \"H-alpha -> C-beta (2J/3J)\", \"atom_numbers\": [4, 5, 4, 6, 7, 6, 7, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.196, 24.92\"},\n        {\"atoms\": \"H-beta -> C-N quaternary (3J)\", \"atom_numbers\": [5, 3, 6, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.853, 73.21\"},\n        {\"atoms\": \"H-beta -> C-alpha (2J/3J)\", \"atom_numbers\": [5, 4, 5, 7, 6, 7, 6, 4], \"nucleus\": \"HMBC\", \"shift\": \"1.853, 34.91\"},\n        {\"atoms\": \"H-beta -> other C-beta (2J)\", \"atom_numbers\": [5, 6, 6, 5], \"nucleus\": \"HMBC\", \"shift\": \"1.853, 24.92\"},\n        {\"atoms\": \"H-6' -> C=O (3J)\", \"atom_numbers\": [11, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.465, 201.03\"},\n        {\"atoms\": \"H-6' -> C-1' (2J)\", \"atom_numbers\": [11, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.468, 135.77\"},\n        {\"atoms\": \"H-6' -> C-2' (3J; may include C-4')\", \"atom_numbers\": [11, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.461, 131.73\"},\n        {\"atoms\": \"H-6' -> C-5' (2J)\", \"atom_numbers\": [11, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.465, 127.01\"},\n        {\"atoms\": \"H-5' -> C-1' (3J)\", \"atom_numbers\": [12, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.261, 135.33\"},\n        {\"atoms\": \"H-5' -> C-6' (2J)\", \"atom_numbers\": [12, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.265, 129.04\"},\n        {\"atoms\": \"H-3' -> C-1' (3J)\", \"atom_numbers\": [14, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.293, 135.21\"},\n        {\"atoms\": \"H-3' -> C-5' (3J)\", \"atom_numbers\": [14, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.290, 126.79\"},\n        {\"atoms\": \"H-4' -> C-6' (3J)\", \"atom_numbers\": [13, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.344, 129.37\"},\n        {\"atoms\": \"H-4' -> C-5' (2J)\", \"atom_numbers\": [13, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.350, 126.45\"},\n        {\"atoms\": \"H-alpha / H-beta\", \"atom_numbers\": [4, 5, 7, 6], \"nucleus\": \"COSY\", \"shift\": \"2.193, 1.853\"},\n        {\"atoms\": \"H-6' / H-5' (shoulder cross-peak; each coordinate read on F2 of the symmetric pair)\", \"atom_numbers\": [11, 12], \"nucleus\": \"COSY\", \"shift\": \"7.466, 7.267\"}\n      ]\n    },\n    {\n      \"name\": \"(1-bromocyclopentyl)(2-chlorophenyl)methanone (starting material)\",\n      \"smiles\": \"O=C(c1ccccc1Cl)C1(Br)CCCC1\",\n      \"role\": \"starting material (unreacted)\",\n      \"amount\": 0.22,\n      \"amount_basis\": \"Ring alpha-CH2 multiplet at 2.461 = 0.859 H / 4 = 0.215; ArH-6' multiplet at 7.548 = 0.215 H (line fit; plain integration of that window gives 0.24); relative to product N-CH3 = 3.00.\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Symmetric cyclopentane with CH2 at 2.461/41.70 and 1.963/24.62 (COSY-coupled, HSQC CH2 phase) and no N-CH3. H-alpha shows HMBC to an aryl ketone at 195.3 and to a quaternary carbon at 67.5 (C-Br), and ArH-6' (7.548) correlates to the same C=O. This is the scheme's starting material.\",\n      \"forms_by\": \"Unreacted starting material.\",\n      \"assignments\": [\n        {\"atoms\": \"ring CH2 alpha to C-Br (m, 4H)\", \"atom_numbers\": [12, 15], \"nucleus\": \"1H\", \"shift\": \"2.461\"},\n        {\"atoms\": \"ring CH2 beta (m, 4H; partly under the product alpha-CH2)\", \"atom_numbers\": [13, 14], \"nucleus\": \"1H\", \"shift\": \"1.963\"},\n        {\"atoms\": \"ArH-6' (m, ~dd, 1H; ortho to C=O)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.548\"},\n        {\"atoms\": \"ArH-3' and ArH-4' (m, 2H, overlapped; located by HSQC)\", \"atom_numbers\": [6, 7], \"nucleus\": \"1H\", \"shift\": \"7.33\"},\n        {\"atoms\": \"ArH-5' (m, 1H; buried under product H-5', located by COSY from H-6')\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.31\"},\n        {\"atoms\": \"ArC-4'H\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"132.28\"},\n        {\"atoms\": \"ArC-6'H\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"130.69\"},\n        {\"atoms\": \"ArC-5'H\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"127.33\"},\n        {\"atoms\": \"ring CH2 alpha\", \"atom_numbers\": [12, 15], \"nucleus\": \"13C\", \"shift\": \"41.70\"},\n        {\"atoms\": \"ring CH2 beta\", \"atom_numbers\": [13, 14], \"nucleus\": \"13C\", \"shift\": \"24.62\"},\n        {\"atoms\": \"ring CH2 alpha (CH2 phase)\", \"atom_numbers\": [12, 12, 15, 15], \"nucleus\": \"HSQC\", \"shift\": \"2.461, 41.70\"},\n        {\"atoms\": \"ring CH2 beta (CH2 phase)\", \"atom_numbers\": [13, 13, 14, 14], \"nucleus\": \"HSQC\", \"shift\": \"1.963, 24.63\"},\n        {\"atoms\": \"C-6'H\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.547, 130.61\"},\n        {\"atoms\": \"C-3'H (C-3' is under the 130.15 line in the 1D)\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"7.330, 130.20\"},\n        {\"atoms\": \"C-4'H (shoulder)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.332, 132.1\"},\n        {\"atoms\": \"H-alpha -> C=O (3J)\", \"atom_numbers\": [12, 2, 15, 2], \"nucleus\": \"HMBC\", \"shift\": \"2.459, 195.30\"},\n        {\"atoms\": \"H-alpha -> C-Br (2J)\", \"atom_numbers\": [12, 10, 15, 10], \"nucleus\": \"HMBC\", \"shift\": \"2.459, 67.49\"},\n        {\"atoms\": \"H-alpha -> other C-alpha (3J)\", \"atom_numbers\": [12, 15, 15, 12], \"nucleus\": \"HMBC\", \"shift\": \"2.459, 41.54\"},\n        {\"atoms\": \"H-alpha -> C-beta (2J/3J)\", \"atom_numbers\": [12, 13, 12, 14, 15, 14, 15, 13], \"nucleus\": \"HMBC\", \"shift\": \"2.459, 24.47\"},\n        {\"atoms\": \"H-beta -> C-Br (3J)\", \"atom_numbers\": [13, 10, 14, 10], \"nucleus\": \"HMBC\", \"shift\": \"1.961, 67.49\"},\n        {\"atoms\": \"H-6' -> C=O (3J)\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.550, 195.41\"},\n        {\"atoms\": \"H-6' -> C-1' (2J)\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.547, 134.43\"},\n        {\"atoms\": \"H-6' -> C-2' (3J; may include C-4')\", \"atom_numbers\": [4, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.550, 131.39\"},\n        {\"atoms\": \"H-6' -> C-5' (2J)\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.550, 127.24\"},\n        {\"atoms\": \"H-alpha / H-beta\", \"atom_numbers\": [12, 13, 15, 14], \"nucleus\": \"COSY\", \"shift\": \"2.459, 1.964\"},\n        {\"atoms\": \"H-6' / H-5'\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"7.550, 7.309\"}\n      ]\n    },\n    {\n      \"name\": \"(2-chlorophenyl)(1-hydroxycyclopentyl)methanone (alpha-hydroxy ketone; tentative identity of the minor aryl ketone)\",\n      \"smiles\": \"O=C(c1ccccc1Cl)C1(O)CCCC1\",\n      \"role\": \"minor by-product (possibly hydrolysis of the hydroxy-imine during work-up)\",\n      \"amount\": 0.09,\n      \"amount_basis\": \"ArH dd at 7.700 = 0.086 H by line fit (0.093 by plain integration), taken as 1 H. Consistent with about 0.67 H of excess integral under the product ring multiplets at 1.72 and 1.96-2.00 (8 H x 0.084) and with the aromatic total.\",\n      \"confidence\": \"possible\",\n      \"reason\": \"A fourth 2-chlorophenyl species is certain: the dd at 7.70 belongs to none of the other three and is needed to close the aromatic integral. It is an aryl ketone (weak HMBC from 7.70 and from about 1.99 ppm to a carbonyl near 202.7), has no N-CH3, vinyl or methine signal of its own, and its ring protons hide under the product's 1.72 and 1.97 multiplets, as expected for a ring carbon bearing OH. The alpha-hydroxy ketone fits all of this, but the HMBC peaks are only 4-8 times the map median, its 13C lines are below the noise, and there is no MS.\",\n      \"forms_by\": \"Hydrolysis of the product imine C=N on aqueous work-up, or hydroxide/water substitution of the starting bromide.\",\n      \"assignments\": [\n        {\"atoms\": \"ArH-6' (dd, J ~ 7.6, 1.8 Hz, 1H = 0.086)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.700\"},\n        {\"atoms\": \"C-6'H\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.699, 130.25\"},\n        {\"atoms\": \"H-6' / H-5'\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"7.703, 7.334\"},\n        {\"atoms\": \"H-6' -> C=O (3J; weak, ~4x map median)\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.699, 202.72\"},\n        {\"atoms\": \"ring H-alpha -> C=O (3J; weak, ~8x map median)\", \"atom_numbers\": [12, 2, 15, 2], \"nucleus\": \"HMBC\", \"shift\": \"1.987, 202.83\"}\n      ]\n    }\n  ],\n  \"sets\": [\n    {\n      \"name\": \"Product imine geometry: E or Z about C=N cannot be told apart (single isomer observed, no NOESY/ROESY recorded); this is the same 1.0 as the product entry, not additional material\",\n      \"members\": [\n        {\"smiles\": \"C/N=C(\\\\c1ccccc1Cl)C1(O)CCCC1\"},\n        {\"smiles\": \"C/N=C(/c1ccccc1Cl)C1(O)CCCC1\"}\n      ],\n      \"confidence\": \"certain\",\n      \"amount\": 1.0\n    }\n  ],\n  \"unknowns\": [],\n  \"absent\": [\n    {\n      \"name\": \"methylamine (reagent, free base or salt)\",\n      \"smiles\": \"CN\",\n      \"at_most\": 0.01,\n      \"amount_basis\": \"No unassigned CH3 singlet above about 3 sigma between 2.25 and 3.25 ppm (a 3H singlet at 0.001 equiv would be about 8 sigma). The 2.415 singlet belongs to the amino ketone (HMBC to 73.2; its integral matches the amino-ketone ring and aryl signals within 2%), which limits any coincident methylamine to about 0.01.\"\n    },\n    {\n      \"name\": \"ketamine, 2-(2-chlorophenyl)-2-(methylamino)cyclohexan-1-one (ring-expanded rearrangement product)\",\n      \"smiles\": \"CNC1(c2ccccc2Cl)CCCCC1=O\",\n      \"at_most\": 0.005,\n      \"amount_basis\": \"No N-CH3 singlet near 2.1 ppm (nothing above 2 sigma between 2.03 and 2.15; 0.001 equiv would give about 8 sigma), no CH2 multiplets at 2.5-2.8 ppm, and no cyclohexanone-type C=O correlation in HMBC.\"\n    },\n    {\n      \"name\": \"(2-chlorophenyl)(cyclopent-1-en-1-yl)methanone (HBr elimination product)\",\n      \"smiles\": \"O=C(C1=CCCC1)c1ccccc1Cl\",\n      \"at_most\": 0.01,\n      \"amount_basis\": \"No vinyl-H signal between 4.5 and 7.2 ppm above 3.7 sigma (a 1H multiplet at 0.01 equiv would be about 5-8 sigma) and no allylic CH2 near 2.6 ppm.\"\n    },\n    {\n      \"name\": \"(2-chlorophenyl)(cyclopentyl)methanone (des-bromo ketone)\",\n      \"smiles\": \"O=C(c1ccccc1Cl)C1CCCC1\",\n      \"at_most\": 0.02,\n      \"amount_basis\": \"No methine multiplet between 3.4 and 3.8 ppm above 3.3 sigma and no positive (CH) aliphatic cross-peak in the edited HSQC.\"\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "hydroxy-imine product C/N=C(\\c1ccccc1Cl)C1(O)CCCC1 = 1.0 (N-CH3 singlet at 3.346 ppm = 3.00 H)",
+  "mass_balance": "Mole ratio product : alpha-(methylamino) ketone : unreacted bromoketone : minor aryl ketone (possibly the alpha-hydroxy ketone) = 1.00 : 0.36 : 0.22 : 0.09, i.e. about 60 : 22 : 13 : 5 mol% of the aryl species; about 87% of the bromoketone has been consumed. The aromatic integral closes: 6.74 H fitted over 7.24-7.72 ppm minus about 0.08 H CHCl3 gives 1.665 aryl units against 1.661 for the four species. The aliphatic integral closes too: 13.63 H in the ring multiplets against 13.65 H expected (8 ring H per species plus the amino-ketone NH), with the product OH separate as a broad 0.95 H singlet at 1.81. No methylamine, ketamine, enone or des-bromo ketone signals. Other peaks: TMS 0.00, water 1.56 (about 0.3 H), CHCl3 7.26, CDCl3 77.16. Amounts come from Lorentzian line fits of the 1H spectrum (zg30, relaxation delay 10 s). No chromatogram and no 19F/31P data were supplied. RDKit was not available in the sandbox; atom numbers were checked with a SMILES-order reader against the bond graph, not with RDKit itself.\nNot assigned: (1) Product: C-1' and C-2' (132.84 / 132.15) are interchangeable because the HMBC F1 resolution cannot separate them; no N-CH3 to C=N HMBC peak is present in the map; COSY H-5'/H-4' and H-4'/H-3' lie too close to the diagonal (F1 about 0.1 ppm per point). (2) Amino ketone: NH not seen as a separate signal (the 0.33 H excess under the 1.852 multiplet is probably it); C-1' (about 135.5) and C-2' (about 131.7) are known only from HMBC and are below the noise or overlapped in the 1D 13C; the 1D lines given for C=O (201.10) and C-N (73.28) are only about 4 sigma and rest on the matching HMBC shifts; COSY H-3'/H-4'/H-5' not resolved from the diagonal. (3) Bromoketone: C=O (195.3), C-Br (67.5), C-1' (134.4) and C-2' (about 131.4) are seen only in HMBC and are below the noise in the 1D 13C; C-3' (about 130.2) is hidden under the product line at 130.15; H-3'/H-4' overlap at 7.33 and their C-3'/C-4' assignment follows the amino-ketone analogy; the H-5' HSQC peak is buried under the product peak at 7.300/127.6; H-beta to C-alpha and C-beta HMBC peaks are hidden under product peaks. (4) Possible hydroxy ketone: only the signals it rests on are listed; its ring CH2, OH, other ArH and all 13C lines are overlapped by the product or below the noise. (5) Weak HMBC peaks at 7.334/133.6 and 7.265/132.2 are left unassigned (blends of overlapping correlations). (6) No chromatographic peaks: none recorded.",
+  "compounds": [
+   {
+    "name": "(E)-1-[(2-chlorophenyl)(methylimino)methyl]cyclopentan-1-ol (hydroxy-imine product)",
+    "smiles": "C/N=C(\\c1ccccc1Cl)C1(O)CCCC1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "Reference: N-CH3 singlet at 3.346 ppm set to 3.00 H. Cross-checks: ArH-6' dd at 7.492 = 1.005 H; ring CH2 at 1.721 = 4.29 H and at 1.972 (with the bromoketone beta-CH2) = 5.24 H, both carrying overlap from minor species; OH 0.95 H.",
+    "confidence": "certain",
+    "reason": "Largest spin system. N-CH3 at 3.346/40.24, C=N at 174.08 and C-OH at 84.71. Two symmetric ring CH2 groups (HSQC CH2 phase: 1.972/39.57 and 1.721/23.78) coupled in COSY. HMBC from H-alpha to C=N and C-OH and from ArH-6' to C=N ties ring, imine and aryl together. Integrals 3 : 4 : 4 : 1 (ArH-6'). E/Z geometry is taken from the scheme, not proven.",
+    "forms_by": "Methylamine condenses with the ketone and the alpha-bromide is replaced by OH (net alpha-hydroxy imine formation from the alpha-bromoketone).",
+    "assignments": [
+     {
+      "atoms": "N-CH3 (s, 3H; integral reference = 3.00)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.346"
+     },
+     {
+      "atoms": "ring CH2 alpha to C-OH (m, 4H)",
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "1.972"
+     },
+     {
+      "atoms": "ring CH2 beta (m, 4H)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "1.721"
+     },
+     {
+      "atoms": "OH (br s, 0.95H, exchangeable)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.81"
+     },
+     {
+      "atoms": "ArH-6' (dd, J = 7.7, 1.6 Hz, 1H; ortho to C=N)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.492"
+     },
+     {
+      "atoms": "ArH-3' (dd, J = 7.7, 2.0 Hz, 1H; ortho to Cl)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "7.404"
+     },
+     {
+      "atoms": "ArH-4' (td, J = 7.5, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "7.374"
+     },
+     {
+      "atoms": "ArH-5' (td, J = 7.7, 2.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.298"
+     },
+     {
+      "atoms": "C=N",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "174.08"
+     },
+     {
+      "atoms": "ArC-1' (ipso; interchangeable with C-2')",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "132.84"
+     },
+     {
+      "atoms": "ArC-2' (C-Cl; interchangeable with C-1')",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "132.15"
+     },
+     {
+      "atoms": "ArC-4'H",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "130.81"
+     },
+     {
+      "atoms": "ArC-6'H (coincident with C-3')",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "130.15"
+     },
+     {
+      "atoms": "ArC-3'H (coincident with C-6')",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "130.15"
+     },
+     {
+      "atoms": "ArC-5'H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "127.68"
+     },
+     {
+      "atoms": "C-OH (quaternary)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "84.71"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "40.24"
+     },
+     {
+      "atoms": "ring CH2 alpha",
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "39.57"
+     },
+     {
+      "atoms": "ring CH2 beta",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "23.78"
+     },
+     {
+      "atoms": "N-CH3 (CH3 phase)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.345, 40.27"
+     },
+     {
+      "atoms": "ring CH2 alpha (CH2 phase)",
+      "atom_numbers": [
+       13,
+       13,
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.972, 39.55"
+     },
+     {
+      "atoms": "ring CH2 beta (CH2 phase)",
+      "atom_numbers": [
+       14,
+       14,
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.722, 23.75"
+     },
+     {
+      "atoms": "C-6'H",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.492, 130.15"
+     },
+     {
+      "atoms": "C-3'H",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.401, 130.20"
+     },
+     {
+      "atoms": "C-4'H",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.376, 130.76"
+     },
+     {
+      "atoms": "C-5'H",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.300, 127.64"
+     },
+     {
+      "atoms": "H-alpha -> C=N (3J)",
+      "atom_numbers": [
+       13,
+       3,
+       16,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 173.96"
+     },
+     {
+      "atoms": "H-alpha -> C-OH (2J)",
+      "atom_numbers": [
+       13,
+       11,
+       16,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 84.67"
+     },
+     {
+      "atoms": "H-alpha -> other C-alpha (3J)",
+      "atom_numbers": [
+       13,
+       16,
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 39.63"
+     },
+     {
+      "atoms": "H-alpha -> C-beta (2J/3J)",
+      "atom_numbers": [
+       13,
+       14,
+       13,
+       15,
+       16,
+       15,
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 23.68"
+     },
+     {
+      "atoms": "H-beta -> C-OH (3J)",
+      "atom_numbers": [
+       14,
+       11,
+       15,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.720, 84.56"
+     },
+     {
+      "atoms": "H-beta -> C-alpha (2J/3J)",
+      "atom_numbers": [
+       14,
+       13,
+       14,
+       16,
+       15,
+       16,
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.720, 39.41"
+     },
+     {
+      "atoms": "H-beta -> other C-beta (2J)",
+      "atom_numbers": [
+       14,
+       15,
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.720, 23.68"
+     },
+     {
+      "atoms": "H-6' -> C=N (3J)",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.493, 173.96"
+     },
+     {
+      "atoms": "H-6' -> C-2' (3J; C-1'/C-2' not resolved in F1)",
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.490, 132.52"
+     },
+     {
+      "atoms": "H-6' -> C-5' (2J)",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.493, 127.58"
+     },
+     {
+      "atoms": "H-5' -> C-1' (3J; C-1'/C-2' not resolved in F1)",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.296, 132.63"
+     },
+     {
+      "atoms": "H-5' -> C-3' (3J)",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.300, 129.71"
+     },
+     {
+      "atoms": "H-4' -> C-2' (3J)",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.373, 132.74"
+     },
+     {
+      "atoms": "H-4' -> C-6' (3J)",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.376, 130.05"
+     },
+     {
+      "atoms": "H-3' -> C-1' (3J)",
+      "atom_numbers": [
+       8,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.404, 132.52"
+     },
+     {
+      "atoms": "H-alpha / H-beta",
+      "atom_numbers": [
+       13,
+       14,
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "1.971, 1.720"
+     },
+     {
+      "atoms": "H-6' / H-5' (each coordinate read on F2 of the symmetric pair; F1 is about 0.1 ppm per point)",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "7.493, 7.300"
+     }
+    ]
+   },
+   {
+    "name": "(2-chlorophenyl)[1-(methylamino)cyclopentyl]methanone (alpha-amino ketone, direct substitution product)",
+    "smiles": "CNC1(CCCC1)C(=O)c1ccccc1Cl",
+    "role": "side product (isomer of the product, not ring-expanded)",
+    "amount": 0.36,
+    "amount_basis": "N-CH3 singlet at 2.415 = 1.08 H / 3 = 0.360; ring alpha-CH2 at 2.195 = 1.465 H / 4 = 0.366; ArH-6' dd at 7.466 = 0.362 H; all relative to product N-CH3 = 3.00.",
+    "confidence": "certain",
+    "reason": "N-CH3 at 2.415/30.38 (amine-type, not imine) shows HMBC to a quaternary carbon at 73.2. The ring alpha-CH2 (2.195/35.00) shows HMBC to that carbon and to a ketone at 200.9, and ArH-6' (7.466) also correlates to 200.9, so the C=O sits between the aryl ring and the N-bearing ring carbon. Only two CH2 types (35.00, 25.08), so the cyclopentane is intact and symmetric; this rules out the ring-expanded ketamine skeleton. Integrals NMe : alpha-CH2 : H-6' = 3 : 4 : 1. NH not seen separately; no MS available.",
+    "forms_by": "Direct displacement of the tertiary alpha-bromide by methylamine (or opening of an intermediate epoxy-amine at the other carbon) without imine formation.",
+    "assignments": [
+     {
+      "atoms": "N-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.415"
+     },
+     {
+      "atoms": "ring CH2 alpha (m, 4H)",
+      "atom_numbers": [
+       4,
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "2.195"
+     },
+     {
+      "atoms": "ring CH2 beta (m, 4H; the NH is probably underneath, +0.33 H)",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "1.852"
+     },
+     {
+      "atoms": "ArH-6' (dd, J = 7.7, 1.7 Hz, 1H; ortho to C=O)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.466"
+     },
+     {
+      "atoms": "ArH-4' (td, J = 7.7, 1.7 Hz, 1H)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.349"
+     },
+     {
+      "atoms": "ArH-3' (m, 1H; under product H-5', located by HSQC)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.290"
+     },
+     {
+      "atoms": "ArH-5' (td, J = 7.6, 1.8 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.267"
+     },
+     {
+      "atoms": "C=O (1D line only ~4 sigma; shift confirmed by HMBC)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "201.10"
+     },
+     {
+      "atoms": "ArC-4'H",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "131.44"
+     },
+     {
+      "atoms": "ArC-3'H",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "129.88"
+     },
+     {
+      "atoms": "ArC-6'H",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "129.12"
+     },
+     {
+      "atoms": "ArC-5'H",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "127.05"
+     },
+     {
+      "atoms": "C-N quaternary (1D line only ~4 sigma; shift confirmed by HMBC)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "73.28"
+     },
+     {
+      "atoms": "ring CH2 alpha",
+      "atom_numbers": [
+       4,
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "35.00"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "30.38"
+     },
+     {
+      "atoms": "ring CH2 beta",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "25.08"
+     },
+     {
+      "atoms": "N-CH3 (CH3 phase)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.415, 30.37"
+     },
+     {
+      "atoms": "ring CH2 alpha (CH2 phase)",
+      "atom_numbers": [
+       4,
+       4,
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.194, 34.98"
+     },
+     {
+      "atoms": "ring CH2 beta (CH2 phase)",
+      "atom_numbers": [
+       5,
+       5,
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.853, 24.99"
+     },
+     {
+      "atoms": "C-6'H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.466, 129.33"
+     },
+     {
+      "atoms": "C-4'H",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.347, 131.53"
+     },
+     {
+      "atoms": "C-3'H",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.290, 129.94"
+     },
+     {
+      "atoms": "C-5'H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.269, 127.18"
+     },
+     {
+      "atoms": "N-CH3 -> C-N quaternary (3J)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.415, 73.21"
+     },
+     {
+      "atoms": "H-alpha -> C=O (3J)",
+      "atom_numbers": [
+       4,
+       8,
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.196, 200.92"
+     },
+     {
+      "atoms": "H-alpha -> C-N quaternary (2J)",
+      "atom_numbers": [
+       4,
+       3,
+       7,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.196, 73.10"
+     },
+     {
+      "atoms": "H-alpha -> other C-alpha (3J)",
+      "atom_numbers": [
+       4,
+       7,
+       7,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.196, 34.80"
+     },
+     {
+      "atoms": "H-alpha -> C-beta (2J/3J)",
+      "atom_numbers": [
+       4,
+       5,
+       4,
+       6,
+       7,
+       6,
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.196, 24.92"
+     },
+     {
+      "atoms": "H-beta -> C-N quaternary (3J)",
+      "atom_numbers": [
+       5,
+       3,
+       6,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.853, 73.21"
+     },
+     {
+      "atoms": "H-beta -> C-alpha (2J/3J)",
+      "atom_numbers": [
+       5,
+       4,
+       5,
+       7,
+       6,
+       7,
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.853, 34.91"
+     },
+     {
+      "atoms": "H-beta -> other C-beta (2J)",
+      "atom_numbers": [
+       5,
+       6,
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.853, 24.92"
+     },
+     {
+      "atoms": "H-6' -> C=O (3J)",
+      "atom_numbers": [
+       11,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.465, 201.03"
+     },
+     {
+      "atoms": "H-6' -> C-1' (2J)",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.468, 135.77"
+     },
+     {
+      "atoms": "H-6' -> C-2' (3J; may include C-4')",
+      "atom_numbers": [
+       11,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.461, 131.73"
+     },
+     {
+      "atoms": "H-6' -> C-5' (2J)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.465, 127.01"
+     },
+     {
+      "atoms": "H-5' -> C-1' (3J)",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.261, 135.33"
+     },
+     {
+      "atoms": "H-5' -> C-6' (2J)",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.265, 129.04"
+     },
+     {
+      "atoms": "H-3' -> C-1' (3J)",
+      "atom_numbers": [
+       14,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.293, 135.21"
+     },
+     {
+      "atoms": "H-3' -> C-5' (3J)",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.290, 126.79"
+     },
+     {
+      "atoms": "H-4' -> C-6' (3J)",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.344, 129.37"
+     },
+     {
+      "atoms": "H-4' -> C-5' (2J)",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.350, 126.45"
+     },
+     {
+      "atoms": "H-alpha / H-beta",
+      "atom_numbers": [
+       4,
+       5,
+       7,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "2.193, 1.853"
+     },
+     {
+      "atoms": "H-6' / H-5' (shoulder cross-peak; each coordinate read on F2 of the symmetric pair)",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.466, 7.267"
+     }
+    ]
+   },
+   {
+    "name": "(1-bromocyclopentyl)(2-chlorophenyl)methanone (starting material)",
+    "smiles": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+    "role": "starting material (unreacted)",
+    "amount": 0.22,
+    "amount_basis": "Ring alpha-CH2 multiplet at 2.461 = 0.859 H / 4 = 0.215; ArH-6' multiplet at 7.548 = 0.215 H (line fit; plain integration of that window gives 0.24); relative to product N-CH3 = 3.00.",
+    "confidence": "certain",
+    "reason": "Symmetric cyclopentane with CH2 at 2.461/41.70 and 1.963/24.62 (COSY-coupled, HSQC CH2 phase) and no N-CH3. H-alpha shows HMBC to an aryl ketone at 195.3 and to a quaternary carbon at 67.5 (C-Br), and ArH-6' (7.548) correlates to the same C=O. This is the scheme's starting material.",
+    "forms_by": "Unreacted starting material.",
+    "assignments": [
+     {
+      "atoms": "ring CH2 alpha to C-Br (m, 4H)",
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "2.461"
+     },
+     {
+      "atoms": "ring CH2 beta (m, 4H; partly under the product alpha-CH2)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "1.963"
+     },
+     {
+      "atoms": "ArH-6' (m, ~dd, 1H; ortho to C=O)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.548"
+     },
+     {
+      "atoms": "ArH-3' and ArH-4' (m, 2H, overlapped; located by HSQC)",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "7.33"
+     },
+     {
+      "atoms": "ArH-5' (m, 1H; buried under product H-5', located by COSY from H-6')",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.31"
+     },
+     {
+      "atoms": "ArC-4'H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "132.28"
+     },
+     {
+      "atoms": "ArC-6'H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "130.69"
+     },
+     {
+      "atoms": "ArC-5'H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "127.33"
+     },
+     {
+      "atoms": "ring CH2 alpha",
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "41.70"
+     },
+     {
+      "atoms": "ring CH2 beta",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "24.62"
+     },
+     {
+      "atoms": "ring CH2 alpha (CH2 phase)",
+      "atom_numbers": [
+       12,
+       12,
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.461, 41.70"
+     },
+     {
+      "atoms": "ring CH2 beta (CH2 phase)",
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.963, 24.63"
+     },
+     {
+      "atoms": "C-6'H",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.547, 130.61"
+     },
+     {
+      "atoms": "C-3'H (C-3' is under the 130.15 line in the 1D)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.330, 130.20"
+     },
+     {
+      "atoms": "C-4'H (shoulder)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.332, 132.1"
+     },
+     {
+      "atoms": "H-alpha -> C=O (3J)",
+      "atom_numbers": [
+       12,
+       2,
+       15,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.459, 195.30"
+     },
+     {
+      "atoms": "H-alpha -> C-Br (2J)",
+      "atom_numbers": [
+       12,
+       10,
+       15,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.459, 67.49"
+     },
+     {
+      "atoms": "H-alpha -> other C-alpha (3J)",
+      "atom_numbers": [
+       12,
+       15,
+       15,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.459, 41.54"
+     },
+     {
+      "atoms": "H-alpha -> C-beta (2J/3J)",
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14,
+       15,
+       14,
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.459, 24.47"
+     },
+     {
+      "atoms": "H-beta -> C-Br (3J)",
+      "atom_numbers": [
+       13,
+       10,
+       14,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.961, 67.49"
+     },
+     {
+      "atoms": "H-6' -> C=O (3J)",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.550, 195.41"
+     },
+     {
+      "atoms": "H-6' -> C-1' (2J)",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.547, 134.43"
+     },
+     {
+      "atoms": "H-6' -> C-2' (3J; may include C-4')",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.550, 131.39"
+     },
+     {
+      "atoms": "H-6' -> C-5' (2J)",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.550, 127.24"
+     },
+     {
+      "atoms": "H-alpha / H-beta",
+      "atom_numbers": [
+       12,
+       13,
+       15,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "2.459, 1.964"
+     },
+     {
+      "atoms": "H-6' / H-5'",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "7.550, 7.309"
+     }
+    ]
+   },
+   {
+    "name": "(2-chlorophenyl)(1-hydroxycyclopentyl)methanone (alpha-hydroxy ketone; tentative identity of the minor aryl ketone)",
+    "smiles": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+    "role": "minor by-product (possibly hydrolysis of the hydroxy-imine during work-up)",
+    "amount": 0.09,
+    "amount_basis": "ArH dd at 7.700 = 0.086 H by line fit (0.093 by plain integration), taken as 1 H. Consistent with about 0.67 H of excess integral under the product ring multiplets at 1.72 and 1.96-2.00 (8 H x 0.084) and with the aromatic total.",
+    "confidence": "possible",
+    "reason": "A fourth 2-chlorophenyl species is certain: the dd at 7.70 belongs to none of the other three and is needed to close the aromatic integral. It is an aryl ketone (weak HMBC from 7.70 and from about 1.99 ppm to a carbonyl near 202.7), has no N-CH3, vinyl or methine signal of its own, and its ring protons hide under the product's 1.72 and 1.97 multiplets, as expected for a ring carbon bearing OH. The alpha-hydroxy ketone fits all of this, but the HMBC peaks are only 4-8 times the map median, its 13C lines are below the noise, and there is no MS.",
+    "forms_by": "Hydrolysis of the product imine C=N on aqueous work-up, or hydroxide/water substitution of the starting bromide.",
+    "assignments": [
+     {
+      "atoms": "ArH-6' (dd, J ~ 7.6, 1.8 Hz, 1H = 0.086)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.700"
+     },
+     {
+      "atoms": "C-6'H",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.699, 130.25"
+     },
+     {
+      "atoms": "H-6' / H-5'",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "7.703, 7.334"
+     },
+     {
+      "atoms": "H-6' -> C=O (3J; weak, ~4x map median)",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.699, 202.72"
+     },
+     {
+      "atoms": "ring H-alpha -> C=O (3J; weak, ~8x map median)",
+      "atom_numbers": [
+       12,
+       2,
+       15,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.987, 202.83"
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "name": "Product imine geometry: E or Z about C=N cannot be told apart (single isomer observed, no NOESY/ROESY recorded); this is the same 1.0 as the product entry, not additional material",
+    "members": [
+     {
+      "smiles": "C/N=C(\\c1ccccc1Cl)C1(O)CCCC1"
+     },
+     {
+      "smiles": "C/N=C(/c1ccccc1Cl)C1(O)CCCC1"
+     }
+    ],
+    "confidence": "certain",
+    "amount": 1.0
+   }
+  ],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "methylamine (reagent, free base or salt)",
+    "smiles": "CN",
+    "at_most": 0.01,
+    "amount_basis": "No unassigned CH3 singlet above about 3 sigma between 2.25 and 3.25 ppm (a 3H singlet at 0.001 equiv would be about 8 sigma). The 2.415 singlet belongs to the amino ketone (HMBC to 73.2; its integral matches the amino-ketone ring and aryl signals within 2%), which limits any coincident methylamine to about 0.01."
+   },
+   {
+    "name": "ketamine, 2-(2-chlorophenyl)-2-(methylamino)cyclohexan-1-one (ring-expanded rearrangement product)",
+    "smiles": "CNC1(c2ccccc2Cl)CCCCC1=O",
+    "at_most": 0.005,
+    "amount_basis": "No N-CH3 singlet near 2.1 ppm (nothing above 2 sigma between 2.03 and 2.15; 0.001 equiv would give about 8 sigma), no CH2 multiplets at 2.5-2.8 ppm, and no cyclohexanone-type C=O correlation in HMBC."
+   },
+   {
+    "name": "(2-chlorophenyl)(cyclopent-1-en-1-yl)methanone (HBr elimination product)",
+    "smiles": "O=C(C1=CCCC1)c1ccccc1Cl",
+    "at_most": 0.01,
+    "amount_basis": "No vinyl-H signal between 4.5 and 7.2 ppm above 3.7 sigma (a 1H multiplet at 0.01 equiv would be about 5-8 sigma) and no allylic CH2 near 2.6 ppm."
+   },
+   {
+    "name": "(2-chlorophenyl)(cyclopentyl)methanone (des-bromo ketone)",
+    "smiles": "O=C(c1ccccc1Cl)C1CCCC1",
+    "at_most": 0.02,
+    "amount_basis": "No methine multiplet between 3.4 and 3.8 ppm above 3.3 sigma and no positive (CH) aliphatic cross-peak in the edited HSQC."
+   }
+  ]
+ }
+}

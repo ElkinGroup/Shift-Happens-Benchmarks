@@ -1,0 +1,705 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O14",
+ "seconds": 960.8,
+ "dollars": 5.4512,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 36,
+ "tokens_detail": {
+  "input": 76,
+  "output": 85084,
+  "cache_write": 150627,
+  "cache_read": 2704804
+ },
+ "calls": [
+  {
+   "seconds": 959.4,
+   "stop": "end_turn",
+   "tokens": [
+    76,
+    85084,
+    150627,
+    2704804
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.66,
+ "reply": "**Six compounds account for the whole spectrum: the aldehyde product plus five naphthyl ethers that differ only in the 6\u2011substituent (H, OH, Br, n\u2011Bu, CH2OH).** Amounts are molar, relative to product = 1.00, from the quantitative 1H spectrum (10 s relaxation delay) by line fitting.\n\n| # | Compound (R = trans\u20114\u2011ethylcyclohexyl) | Key evidence | Amount | mol % |\n|---|---|---|---|---|\n| 1 | Product, 6\u2011(RO)\u20112\u2011naphthaldehyde | CHO 10.14 / 192.3; H1 8.32 | 1.00 | 52 |\n| 2 | 2\u2011(RO)naphthalene (debrominated, Ar\u2013H) | Four\u2011spin system 7.77/7.76/7.41/7.32; seven aromatic CH | 0.38 | 20 |\n| 3 | 6\u2011(RO)naphthalen\u20112\u2011ol (Ar\u2013OH) | Broad 1H OH at 6.14; six CH in a 2,6\u2011dioxy pattern; C\u2013OH about 150.6 | 0.24 | 12 |\n| 4 | Starting bromide (Ar\u2013Br) | 7.92 d / 7.51 dd / 7.62 d ring; C\u2013Br about 118 | 0.15 | 8 |\n| 5 | 2\u2011Butyl\u20116\u2011(RO)naphthalene (Ar\u2013Bu) | ArCH2 2.63 t / 35.5; CH3 0.975 t; H1 7.56 correlates to the ArCH2 carbon | 0.12 | 6 |\n| 6 | [6\u2011(RO)naphthalen\u20112\u2011yl]methanol (Ar\u2013CH2OH) | CH2 4.755 s / 65.7 (HSQC shows CH2); broad OH 2.46 | 0.05 | 3 |\n\n- **Mass balance:** the six amounts sum to about 1.94, matching the total ethyl CH3 integral (5.81 H / 3 = 1.94) and the summed OCH multiplets (1.93).\n- **Absent:** DMF, TMEDA and toluene are not detected (below about 0.005), and hexane is at most about 0.01.\n- **Uncertainty:** roughly \u00b10.01 for compounds 4\u20136, \u00b10.02 for compound 2, and \u00b10.02\u20130.03 for compound 3 (its individual signals give 0.22\u20130.25).\n- **Least direct identifications:** compounds 3 and 6 rest partly on broad exchangeable OH signals; compound 6's aromatic protons are too weak and overlapped to assign.\n- **Stereochemistry:** trans is carried over from the scheme; the data do not test it.\n- **Shift precision:** ring CH2 shifts of the minor species and anything marked \"~\" are approximate because of overlap. Carbons marked \"HMBC\" or \"HSQC\" are read from the 2D spectra (about \u00b11 ppm for HMBC).\n\n```json\n{\n  \"unit\": \"mol relative to product 6-((trans-4-ethylcyclohexyl)oxy)-2-naphthaldehyde = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"6-((trans-4-ethylcyclohexyl)oxy)-2-naphthaldehyde (product)\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"CHO\", \"nucleus\": \"1H\", \"shift\": \"10.14 (s, 1H)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"8.32 (d, J~1.5 Hz)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"7.965 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"7.89 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"7.83 (dd, J~7.8, 1.5 Hz)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"7.24 (d, J~1.5 Hz)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"7.21 (dd)\"},\n        {\"atoms\": \"OCH (cyclohexyl H1')\", \"nucleus\": \"1H\", \"shift\": \"4.458 (quintet-like, 7.0 Hz, 1H)\"},\n        {\"atoms\": \"H2'/H6' (2 x CH2)\", \"nucleus\": \"1H\", \"shift\": \"1.86 and 1.83\"},\n        {\"atoms\": \"H3'/H5' (2 x CH2)\", \"nucleus\": \"1H\", \"shift\": \"1.58\"},\n        {\"atoms\": \"CH2 of ethyl\", \"nucleus\": \"1H\", \"shift\": \"1.33\"},\n        {\"atoms\": \"H4' (CH)\", \"nucleus\": \"1H\", \"shift\": \"1.22\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"0.886 (t, 7.0 Hz)\"},\n        {\"atoms\": \"CHO\", \"nucleus\": \"13C\", \"shift\": \"192.30\"},\n        {\"atoms\": \"C6 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"158.21\"},\n        {\"atoms\": \"C4a\", \"nucleus\": \"13C\", \"shift\": \"139.85\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"132.57\"},\n        {\"atoms\": \"C2 (C-CHO)\", \"nucleus\": \"13C\", \"shift\": \"131.13\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"129.87\"},\n        {\"atoms\": \"C8a\", \"nucleus\": \"13C\", \"shift\": \"~127.8 (127.84 or 127.69, overlaps Ar-H compound)\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"127.46\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"126.15\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"123.66\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"110.60\"},\n        {\"atoms\": \"OCH (C1')\", \"nucleus\": \"13C\", \"shift\": \"76.45\"},\n        {\"atoms\": \"C4' (CH)\", \"nucleus\": \"13C\", \"shift\": \"38.31\"},\n        {\"atoms\": \"C2'/C6'\", \"nucleus\": \"13C\", \"shift\": \"31.59, 30.79\"},\n        {\"atoms\": \"C3'/C5'\", \"nucleus\": \"13C\", \"shift\": \"29.12, 28.44\"},\n        {\"atoms\": \"CH2 of ethyl\", \"nucleus\": \"13C\", \"shift\": \"27.97\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"11.57\"}\n      ]\n    },\n    {\n      \"name\": \"2-((trans-4-ethylcyclohexyl)oxy)naphthalene (debrominated Ar-H)\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3ccccc3c2)CC1\",\n      \"amount\": 0.38,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H5, H8\", \"nucleus\": \"1H\", \"shift\": \"7.77 and 7.76 (2 x d)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"7.73 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"7.41 (ddd)\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"7.32 (ddd)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"~7.23 (d, under product H5)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"7.04 (dd)\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"1H\", \"shift\": \"4.173 (quintet-like)\"},\n        {\"atoms\": \"H2'/H6'\", \"nucleus\": \"1H\", \"shift\": \"~1.90, ~1.79\"},\n        {\"atoms\": \"H3'/H5'\", \"nucleus\": \"1H\", \"shift\": \"~1.62, ~1.48\"},\n        {\"atoms\": \"CH2 of ethyl\", \"nucleus\": \"1H\", \"shift\": \"~1.37\"},\n        {\"atoms\": \"H4' (CH)\", \"nucleus\": \"1H\", \"shift\": \"1.19\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"~0.865 (t)\"},\n        {\"atoms\": \"C2 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"155.62\"},\n        {\"atoms\": \"C8a\", \"nucleus\": \"13C\", \"shift\": \"134.73\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"128.68\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"~127.7 (127.69 or 127.84)\"},\n        {\"atoms\": \"C5, C7\", \"nucleus\": \"13C\", \"shift\": \"126.45, 126.40\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"123.86\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"119.87\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"109.85\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"13C\", \"shift\": \"76.31\"},\n        {\"atoms\": \"C4' (CH)\", \"nucleus\": \"13C\", \"shift\": \"36.31\"},\n        {\"atoms\": \"C2'/C6'\", \"nucleus\": \"13C\", \"shift\": \"30.46, 29.77\"},\n        {\"atoms\": \"C3'/C5'\", \"nucleus\": \"13C\", \"shift\": \"28.88, 28.46\"},\n        {\"atoms\": \"CH2 of ethyl\", \"nucleus\": \"13C\", \"shift\": \"27.80\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"11.35\"}\n      ]\n    },\n    {\n      \"name\": \"6-((trans-4-ethylcyclohexyl)oxy)naphthalen-2-ol (Ar-OH)\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3cc(O)ccc3c2)CC1\",\n      \"amount\": 0.24,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"7.816 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"~7.744 (d, overlapped)\"},\n        {\"atoms\": \"H1, H5\", \"nucleus\": \"1H\", \"shift\": \"~7.21 (2 x d, under product H7)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"~7.026 (dd)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"~7.010 (dd)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"6.14 (br s, ~36 Hz wide)\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"1H\", \"shift\": \"4.192 (quintet-like)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"~0.878 (t)\"},\n        {\"atoms\": \"C6 (C-O-cyclohexyl)\", \"nucleus\": \"13C\", \"shift\": \"~153.6 (HMBC)\"},\n        {\"atoms\": \"C2 (C-OH)\", \"nucleus\": \"13C\", \"shift\": \"~150.6 (HMBC)\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"128.36\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"127.63\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"120.63\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"118.63\"},\n        {\"atoms\": \"C1, C5\", \"nucleus\": \"13C\", \"shift\": \"110.22, 107.85\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"13C\", \"shift\": \"77.09\"},\n        {\"atoms\": \"C4' (CH)\", \"nucleus\": \"13C\", \"shift\": \"36.87\"},\n        {\"atoms\": \"ring CH2 (4 C)\", \"nucleus\": \"13C\", \"shift\": \"30.05, 28.92, 28.65, 28.36\"},\n        {\"atoms\": \"CH2 of ethyl\", \"nucleus\": \"13C\", \"shift\": \"27.73\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"13C\", \"shift\": \"11.39\"}\n      ]\n    },\n    {\n      \"name\": \"2-bromo-6-((trans-4-ethylcyclohexyl)oxy)naphthalene (unreacted starting material); positions numbered as 6-bromo-2-alkoxynaphthalene\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1\",\n      \"amount\": 0.15,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H5 (ortho to Br)\", \"nucleus\": \"1H\", \"shift\": \"7.919 (d, J~1.6 Hz)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"7.669 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"7.620 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"7.513 (dd, J~7.8, 1.6 Hz)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"7.152 (d, J~1.6 Hz)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"6.982 (dd)\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"1H\", \"shift\": \"4.260 (quintet-like)\"},\n        {\"atoms\": \"H2'/H6'\", \"nucleus\": \"1H\", \"shift\": \"~1.73\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"~0.855 (t)\"},\n        {\"atoms\": \"C2 (C-O)\", \"nucleus\": \"13C\", \"shift\": \"~155 (HMBC)\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"130.63\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"129.72\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"128.22\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"128.12\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"122.36\"},\n        {\"atoms\": \"C6 (C-Br)\", \"nucleus\": \"13C\", \"shift\": \"~118 (HMBC)\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"109.03\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"13C\", \"shift\": \"75.42\"},\n        {\"atoms\": \"C4' (CH)\", \"nucleus\": \"13C\", \"shift\": \"37.89\"},\n        {\"atoms\": \"ring CH2\", \"nucleus\": \"13C\", \"shift\": \"~30.9, 30.8, 28.7, 28.05 (tentative)\"}\n      ]\n    },\n    {\n      \"name\": \"2-butyl-6-((trans-4-ethylcyclohexyl)oxy)naphthalene (Ar-Bu)\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3cc(CCCC)ccc3c2)CC1\",\n      \"amount\": 0.12,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"~7.726 (d, overlapped)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"7.692 (d, J~7.8 Hz)\"},\n        {\"atoms\": \"H1\", \"nucleus\": \"1H\", \"shift\": \"7.564 (d, J~1.6 Hz)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"7.270 (dd, beside CHCl3)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"~7.02 (dd, overlapped)\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"1H\", \"shift\": \"~4.170 (under Ar-H OCH)\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"1H\", \"shift\": \"2.634 (t, 7.0 Hz, 2H)\"},\n        {\"atoms\": \"ArCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"1.60\"},\n        {\"atoms\": \"CH2CH3 of butyl\", \"nucleus\": \"1H\", \"shift\": \"~1.33\"},\n        {\"atoms\": \"CH3 of butyl\", \"nucleus\": \"1H\", \"shift\": \"0.975 (t, 7.0 Hz)\"},\n        {\"atoms\": \"H4' (CH)\", \"nucleus\": \"1H\", \"shift\": \"~1.355\"},\n        {\"atoms\": \"C2 (C-Bu)\", \"nucleus\": \"13C\", \"shift\": \"~139.0 (HMBC)\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"~129.5 (HSQC)\"},\n        {\"atoms\": \"C1\", \"nucleus\": \"13C\", \"shift\": \"~126.4\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"126.26\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"~120.98\"},\n        {\"atoms\": \"ArCH2\", \"nucleus\": \"13C\", \"shift\": \"35.54\"},\n        {\"atoms\": \"ArCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"33.01\"},\n        {\"atoms\": \"CH2CH3 of butyl\", \"nucleus\": \"13C\", \"shift\": \"~22.1 (HSQC)\"},\n        {\"atoms\": \"CH3 of butyl\", \"nucleus\": \"13C\", \"shift\": \"13.89\"},\n        {\"atoms\": \"C4' (CH)\", \"nucleus\": \"13C\", \"shift\": \"36.27\"}\n      ]\n    },\n    {\n      \"name\": \"(6-((trans-4-ethylcyclohexyl)oxy)naphthalen-2-yl)methanol (Ar-CH2OH)\",\n      \"smiles\": \"CC[C@H]1CC[C@@H](Oc2ccc3cc(CO)ccc3c2)CC1\",\n      \"amount\": 0.05,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"ArCH2OH\", \"nucleus\": \"1H\", \"shift\": \"4.755 (s, 2H)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"2.46 (br s)\"},\n        {\"atoms\": \"OCH\", \"nucleus\": \"1H\", \"shift\": \"4.271 (quintet-like)\"},\n        {\"atoms\": \"CH3\", \"nucleus\": \"1H\", \"shift\": \"~0.828 (t)\"},\n        {\"atoms\": \"ArCH2OH\", \"nucleus\": \"13C\", \"shift\": \"65.7 (HSQC, CH2)\"},\n        {\"atoms\": \"C2 (C-CH2OH)\", \"nucleus\": \"13C\", \"shift\": \"~136.2 (HMBC)\"},\n        {\"atoms\": \"C1, C3\", \"nucleus\": \"13C\", \"shift\": \"~124.6, ~127.6 (HMBC)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "mol relative to product 6-((trans-4-ethylcyclohexyl)oxy)-2-naphthaldehyde = 1.0",
+  "compounds": [
+   {
+    "name": "6-((trans-4-ethylcyclohexyl)oxy)-2-naphthaldehyde (product)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "CHO",
+      "nucleus": "1H",
+      "shift": "10.14 (s, 1H)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "8.32 (d, J~1.5 Hz)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "7.965 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "7.89 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "7.83 (dd, J~7.8, 1.5 Hz)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "7.24 (d, J~1.5 Hz)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "7.21 (dd)"
+     },
+     {
+      "atoms": "OCH (cyclohexyl H1')",
+      "nucleus": "1H",
+      "shift": "4.458 (quintet-like, 7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "H2'/H6' (2 x CH2)",
+      "nucleus": "1H",
+      "shift": "1.86 and 1.83"
+     },
+     {
+      "atoms": "H3'/H5' (2 x CH2)",
+      "nucleus": "1H",
+      "shift": "1.58"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "nucleus": "1H",
+      "shift": "1.33"
+     },
+     {
+      "atoms": "H4' (CH)",
+      "nucleus": "1H",
+      "shift": "1.22"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "0.886 (t, 7.0 Hz)"
+     },
+     {
+      "atoms": "CHO",
+      "nucleus": "13C",
+      "shift": "192.30"
+     },
+     {
+      "atoms": "C6 (C-O)",
+      "nucleus": "13C",
+      "shift": "158.21"
+     },
+     {
+      "atoms": "C4a",
+      "nucleus": "13C",
+      "shift": "139.85"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "132.57"
+     },
+     {
+      "atoms": "C2 (C-CHO)",
+      "nucleus": "13C",
+      "shift": "131.13"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "129.87"
+     },
+     {
+      "atoms": "C8a",
+      "nucleus": "13C",
+      "shift": "~127.8 (127.84 or 127.69, overlaps Ar-H compound)"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "127.46"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "126.15"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "123.66"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "110.60"
+     },
+     {
+      "atoms": "OCH (C1')",
+      "nucleus": "13C",
+      "shift": "76.45"
+     },
+     {
+      "atoms": "C4' (CH)",
+      "nucleus": "13C",
+      "shift": "38.31"
+     },
+     {
+      "atoms": "C2'/C6'",
+      "nucleus": "13C",
+      "shift": "31.59, 30.79"
+     },
+     {
+      "atoms": "C3'/C5'",
+      "nucleus": "13C",
+      "shift": "29.12, 28.44"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "nucleus": "13C",
+      "shift": "27.97"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "11.57"
+     }
+    ]
+   },
+   {
+    "name": "2-((trans-4-ethylcyclohexyl)oxy)naphthalene (debrominated Ar-H)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3ccccc3c2)CC1",
+    "amount": 0.38,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H5, H8",
+      "nucleus": "1H",
+      "shift": "7.77 and 7.76 (2 x d)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "7.73 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "7.41 (ddd)"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "7.32 (ddd)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "~7.23 (d, under product H5)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "7.04 (dd)"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "1H",
+      "shift": "4.173 (quintet-like)"
+     },
+     {
+      "atoms": "H2'/H6'",
+      "nucleus": "1H",
+      "shift": "~1.90, ~1.79"
+     },
+     {
+      "atoms": "H3'/H5'",
+      "nucleus": "1H",
+      "shift": "~1.62, ~1.48"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "nucleus": "1H",
+      "shift": "~1.37"
+     },
+     {
+      "atoms": "H4' (CH)",
+      "nucleus": "1H",
+      "shift": "1.19"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "~0.865 (t)"
+     },
+     {
+      "atoms": "C2 (C-O)",
+      "nucleus": "13C",
+      "shift": "155.62"
+     },
+     {
+      "atoms": "C8a",
+      "nucleus": "13C",
+      "shift": "134.73"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "128.68"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "~127.7 (127.69 or 127.84)"
+     },
+     {
+      "atoms": "C5, C7",
+      "nucleus": "13C",
+      "shift": "126.45, 126.40"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "123.86"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "119.87"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "109.85"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "13C",
+      "shift": "76.31"
+     },
+     {
+      "atoms": "C4' (CH)",
+      "nucleus": "13C",
+      "shift": "36.31"
+     },
+     {
+      "atoms": "C2'/C6'",
+      "nucleus": "13C",
+      "shift": "30.46, 29.77"
+     },
+     {
+      "atoms": "C3'/C5'",
+      "nucleus": "13C",
+      "shift": "28.88, 28.46"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "nucleus": "13C",
+      "shift": "27.80"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "11.35"
+     }
+    ]
+   },
+   {
+    "name": "6-((trans-4-ethylcyclohexyl)oxy)naphthalen-2-ol (Ar-OH)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(O)ccc3c2)CC1",
+    "amount": 0.24,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "7.816 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "~7.744 (d, overlapped)"
+     },
+     {
+      "atoms": "H1, H5",
+      "nucleus": "1H",
+      "shift": "~7.21 (2 x d, under product H7)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "~7.026 (dd)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "~7.010 (dd)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "6.14 (br s, ~36 Hz wide)"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "1H",
+      "shift": "4.192 (quintet-like)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "~0.878 (t)"
+     },
+     {
+      "atoms": "C6 (C-O-cyclohexyl)",
+      "nucleus": "13C",
+      "shift": "~153.6 (HMBC)"
+     },
+     {
+      "atoms": "C2 (C-OH)",
+      "nucleus": "13C",
+      "shift": "~150.6 (HMBC)"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "128.36"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "127.63"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "120.63"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "118.63"
+     },
+     {
+      "atoms": "C1, C5",
+      "nucleus": "13C",
+      "shift": "110.22, 107.85"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "13C",
+      "shift": "77.09"
+     },
+     {
+      "atoms": "C4' (CH)",
+      "nucleus": "13C",
+      "shift": "36.87"
+     },
+     {
+      "atoms": "ring CH2 (4 C)",
+      "nucleus": "13C",
+      "shift": "30.05, 28.92, 28.65, 28.36"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "nucleus": "13C",
+      "shift": "27.73"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "13C",
+      "shift": "11.39"
+     }
+    ]
+   },
+   {
+    "name": "2-bromo-6-((trans-4-ethylcyclohexyl)oxy)naphthalene (unreacted starting material); positions numbered as 6-bromo-2-alkoxynaphthalene",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1",
+    "amount": 0.15,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H5 (ortho to Br)",
+      "nucleus": "1H",
+      "shift": "7.919 (d, J~1.6 Hz)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "7.669 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "7.620 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "7.513 (dd, J~7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "7.152 (d, J~1.6 Hz)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "6.982 (dd)"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "1H",
+      "shift": "4.260 (quintet-like)"
+     },
+     {
+      "atoms": "H2'/H6'",
+      "nucleus": "1H",
+      "shift": "~1.73"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "~0.855 (t)"
+     },
+     {
+      "atoms": "C2 (C-O)",
+      "nucleus": "13C",
+      "shift": "~155 (HMBC)"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "130.63"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "129.72"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "128.22"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "128.12"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "122.36"
+     },
+     {
+      "atoms": "C6 (C-Br)",
+      "nucleus": "13C",
+      "shift": "~118 (HMBC)"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "109.03"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "13C",
+      "shift": "75.42"
+     },
+     {
+      "atoms": "C4' (CH)",
+      "nucleus": "13C",
+      "shift": "37.89"
+     },
+     {
+      "atoms": "ring CH2",
+      "nucleus": "13C",
+      "shift": "~30.9, 30.8, 28.7, 28.05 (tentative)"
+     }
+    ]
+   },
+   {
+    "name": "2-butyl-6-((trans-4-ethylcyclohexyl)oxy)naphthalene (Ar-Bu)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(CCCC)ccc3c2)CC1",
+    "amount": 0.12,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "~7.726 (d, overlapped)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "7.692 (d, J~7.8 Hz)"
+     },
+     {
+      "atoms": "H1",
+      "nucleus": "1H",
+      "shift": "7.564 (d, J~1.6 Hz)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "7.270 (dd, beside CHCl3)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "~7.02 (dd, overlapped)"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "1H",
+      "shift": "~4.170 (under Ar-H OCH)"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "1H",
+      "shift": "2.634 (t, 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "ArCH2CH2",
+      "nucleus": "1H",
+      "shift": "1.60"
+     },
+     {
+      "atoms": "CH2CH3 of butyl",
+      "nucleus": "1H",
+      "shift": "~1.33"
+     },
+     {
+      "atoms": "CH3 of butyl",
+      "nucleus": "1H",
+      "shift": "0.975 (t, 7.0 Hz)"
+     },
+     {
+      "atoms": "H4' (CH)",
+      "nucleus": "1H",
+      "shift": "~1.355"
+     },
+     {
+      "atoms": "C2 (C-Bu)",
+      "nucleus": "13C",
+      "shift": "~139.0 (HMBC)"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "~129.5 (HSQC)"
+     },
+     {
+      "atoms": "C1",
+      "nucleus": "13C",
+      "shift": "~126.4"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "126.26"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "~120.98"
+     },
+     {
+      "atoms": "ArCH2",
+      "nucleus": "13C",
+      "shift": "35.54"
+     },
+     {
+      "atoms": "ArCH2CH2",
+      "nucleus": "13C",
+      "shift": "33.01"
+     },
+     {
+      "atoms": "CH2CH3 of butyl",
+      "nucleus": "13C",
+      "shift": "~22.1 (HSQC)"
+     },
+     {
+      "atoms": "CH3 of butyl",
+      "nucleus": "13C",
+      "shift": "13.89"
+     },
+     {
+      "atoms": "C4' (CH)",
+      "nucleus": "13C",
+      "shift": "36.27"
+     }
+    ]
+   },
+   {
+    "name": "(6-((trans-4-ethylcyclohexyl)oxy)naphthalen-2-yl)methanol (Ar-CH2OH)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(CO)ccc3c2)CC1",
+    "amount": 0.05,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "ArCH2OH",
+      "nucleus": "1H",
+      "shift": "4.755 (s, 2H)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "2.46 (br s)"
+     },
+     {
+      "atoms": "OCH",
+      "nucleus": "1H",
+      "shift": "4.271 (quintet-like)"
+     },
+     {
+      "atoms": "CH3",
+      "nucleus": "1H",
+      "shift": "~0.828 (t)"
+     },
+     {
+      "atoms": "ArCH2OH",
+      "nucleus": "13C",
+      "shift": "65.7 (HSQC, CH2)"
+     },
+     {
+      "atoms": "C2 (C-CH2OH)",
+      "nucleus": "13C",
+      "shift": "~136.2 (HMBC)"
+     },
+     {
+      "atoms": "C1, C3",
+      "nucleus": "13C",
+      "shift": "~124.6, ~127.6 (HMBC)"
+     }
+    ]
+   }
+  ]
+ }
+}

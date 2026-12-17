@@ -1,0 +1,138 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O18-tb",
+ "when": "2026-12-15 10:58:14",
+ "analysis_seconds": 607.1,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Conjugate acid of the base (C22H25N2O2S+) is drawn without its 1 stereocentres: its 2 diastereomers are listed (cis, trans), each with its stereocentres marked.",
+  "Conjugate acid of the base (C22H27N2O2S+) is drawn without its 1 stereocentres: its 2 diastereomers are listed (cis, trans), each with its stereocentres marked.",
+  "Not checked: Atomic carbon. Its prediction could not be completed (CSP5: Resolve query atoms, radicals and isotope labels before CSP5 prediction.; nmrshiftdb2: Resolve query atoms, abbreviations and radicals before reference lookup).",
+  "Not checked: Palladium. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Pd; nmrshiftdb2: No matching local reference environments for this structure).",
+  "Not checked: Hydrogen. Its prediction could not be completed (CSP5: CSP5 rejected one or more prepared conformers. (prediction_failed); nmrshiftdb2: No matching local reference environments for this structure).",
+  "9 of 13 compounds predicted; 9 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6092 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.000 ppm 13C); phase fine; tallest point 109 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on TMS, residual chloroform (+0.000 ppm 1H, +0.000 ppm 13C); signs usable; tallest point 746 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 297 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4428 times the noise.",
+  "10 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C22H24N2O2S)",
+   "smiles": "CN1CCC[C@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+   "word": "Found",
+   "amount": 0.32425628411167823,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C22H26N2O2S)",
+   "smiles": "CN1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Acetone",
+   "smiles": "CC(C)=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Methanesulfonic acid",
+   "smiles": "CS(=O)(=O)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Atomic carbon",
+   "smiles": "[C]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Palladium",
+   "smiles": "[Pd]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen",
+   "smiles": "[HH]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base (C22H25N2O2S+), cis",
+   "smiles": "C[N@@H+]1CCC[C@@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C22H25N2O2S+), trans",
+   "smiles": "C[N@@H+]1CCC[C@H]1Cc1c[nH]c2ccc(/C=C/S(=O)(=O)c3ccccc3)cc12",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C22H27N2O2S+), cis",
+   "smiles": "C[N@@H+]1CCC[C@@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+   "word": "Possibly",
+   "amount": 0.3343091575493679,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C22H27N2O2S+), trans",
+   "smiles": "C[N@@H+]1CCC[C@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

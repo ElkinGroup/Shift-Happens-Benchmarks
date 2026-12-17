@@ -1,0 +1,670 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O12",
+ "seconds": 713.1,
+ "dollars": 3.7773,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 24,
+ "tokens_detail": {
+  "input": 52,
+  "output": 67073,
+  "cache_write": 93599,
+  "cache_read": 790119
+ },
+ "calls": [
+  {
+   "seconds": 711.7,
+   "stop": "end_turn",
+   "tokens": [
+    52,
+    67073,
+    93599,
+    790119
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.76,
+ "reply": "**Result:** the crude contains five organic species: the product (major), the Boc-protected SNAr intermediate, Boc-deprotected starting material, unreacted starting material, and a minor 2:1 \"dimer\" by-product. The dimer's exact structure is inferred, not proven. Amounts are mol relative to product = 1.00, from fitting the quantitative \u00b9H spectrum.\n\n| # | Compound | Amount | mol % of organics | Confidence |\n|---|---|---|---|---|\n| 1 | Product (free amine, pyrazolylamino-pyrimidine) | 1.00 | 58.6 | certain |\n| 2 | Boc-protected product (SNAr done, Boc still on) | 0.267 | 15.7 | certain |\n| 3 | Boc-deprotected starting material (2-chloropyrimidine, free CH\u2082NH\u2082) | 0.240 | 14.0 | certain |\n| 4 | Starting material (Boc, Cl) | 0.136 | 8.0 | certain |\n| 5 | Dimer: product-type unit N-benzylated onto a second aryl-pyrimidine | 0.063 | 3.7 | possible |\n| \u2013 | Water (1.56 ppm) | 0.17 | \u2013 | probable |\n\nNot detected: 2-butanol (no signals at 0.9\u20131.2 or 3.7 ppm, below about 0.3 %) and free 1-methylpyrazol-4-amine. HCl is not observable. TMS (0.00) and CHCl\u2083 (7.26 / 77.16) are present as reference and solvent.\n\n**How the species were told apart**\n\n- **Pyrimidine type:** 2-amino-pyrimidines show H6/H5 near 8.2\u20138.3 / 7.1 (C5 about 103); 2-chloro-pyrimidines show 8.5 / 7.4\u20137.5 (C5 about 113). COSY pairs 8.313\u21947.106, 8.195\u21947.10, 8.553\u21947.42 and 8.481\u21947.54.\n- **Boc versus free amine:** Boc species have CH\u2082 at 4.32 / 4.39 (C about 42.7, HMBC to C=O at 155.4) plus a tBu singlet. Free amines have CH\u2082 at 4.00 / 4.01 (C 43.4).\n- **Matching sets:** signals were grouped by equal per-proton areas (product = 11.53 units per H):\n  - Compound 2: NMe 3.09, CH\u2082 3.09, tBu 3.07, NH 3.0\u20133.3.\n  - Compound 3: H6 2.74, CH\u2082 2.77, CH\u2083 2.78.\n  - Compound 4: H6 1.55, CH\u2082 1.57, CH\u2083 1.59, tBu 1.63.\n- **Dimer:** three singlets have the same per-proton area (0.72\u20130.73): CH\u2082 4.686, CH\u2082 4.130 and NMe 3.860. With them go two extra amino-pyrimidine H6/H5 pairs, two extra aryl dd's and two CH\u2083 shoulders, and there is no extra Boc intensity. That gives two aryl-pyrimidine units per pyrazole. The connectivity I give (benzylamine of one unit on C2 of the other pyrimidine, free CH\u2082NH\u2082 end) is the chemically sensible fit, but which unit is which is tentative, and its NH signals were not located.\n\n**Caveats**\n\n- In the 7.41\u20137.43 multiplet, the split between compounds 2, 3 and 4 is by line-fitting only.\n- Several \u00b9\u00b3C values for compounds 2\u20134 near 127\u2013129 ppm could be swapped between those species; quaternary carbons of minor species come from HMBC (\u00b10.3 ppm).\n- Free base and HCl salt of the amines cannot be distinguished here.\n\nAssignments use this numbering: Ar C1 bears the pyrimidine, C2-H, C3-Me, C4-CH\u2082, C5-H, C6-H; \"pym\" = pyrimidine, \"pz\" = pyrazole.\n\n```json\n{\n  \"unit\": \"mol relative to product Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: [2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methanamine\",\n      \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pym H6\", \"nucleus\": \"1H\", \"shift\": \"8.313 (d, J=5.1 Hz, 1H)\"},\n        {\"atoms\": \"Ar H2\", \"nucleus\": \"1H\", \"shift\": \"7.955 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"pz H5\", \"nucleus\": \"1H\", \"shift\": \"7.921 (d, J~1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H6\", \"nucleus\": \"1H\", \"shift\": \"7.864 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"pz H3\", \"nucleus\": \"1H\", \"shift\": \"7.535 (d, J~1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.341 (d, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"pym H5\", \"nucleus\": \"1H\", \"shift\": \"7.106 (d, J=5.1 Hz, 1H)\"},\n        {\"atoms\": \"pym-NH-pz\", \"nucleus\": \"1H\", \"shift\": \"6.18 (br s, 1H)\"},\n        {\"atoms\": \"ArCH2NH2\", \"nucleus\": \"1H\", \"shift\": \"4.003 (s, 2H)\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.828 (s, 3H)\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.396 (s, 3H)\"},\n        {\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"1.94 (br s, 2H)\"},\n        {\"atoms\": \"pym C4\", \"nucleus\": \"13C\", \"shift\": \"161.88\"},\n        {\"atoms\": \"pym C2\", \"nucleus\": \"13C\", \"shift\": \"160.64\"},\n        {\"atoms\": \"pym C6\", \"nucleus\": \"13C\", \"shift\": \"157.88\"},\n        {\"atoms\": \"Ar C4 (C-CH2)\", \"nucleus\": \"13C\", \"shift\": \"142.45\"},\n        {\"atoms\": \"Ar C3 (C-CH3)\", \"nucleus\": \"13C\", \"shift\": \"135.20\"},\n        {\"atoms\": \"Ar C1\", \"nucleus\": \"13C\", \"shift\": \"134.17\"},\n        {\"atoms\": \"pz C3\", \"nucleus\": \"13C\", \"shift\": \"129.35\"},\n        {\"atoms\": \"Ar C2\", \"nucleus\": \"13C\", \"shift\": \"128.43\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"126.94\"},\n        {\"atoms\": \"pz C4\", \"nucleus\": \"13C\", \"shift\": \"125.77\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"124.92\"},\n        {\"atoms\": \"pz C5\", \"nucleus\": \"13C\", \"shift\": \"123.07\"},\n        {\"atoms\": \"pym C5\", \"nucleus\": \"13C\", \"shift\": \"103.46\"},\n        {\"atoms\": \"CH2N\", \"nucleus\": \"13C\", \"shift\": \"43.43\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"13C\", \"shift\": \"39.31\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.46\"}\n      ]\n    },\n    {\n      \"name\": \"Boc-protected product (SNAr intermediate): tert-butyl N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]carbamate\",\n      \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C\",\n      \"amount\": 0.267,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pym H6\", \"nucleus\": \"1H\", \"shift\": \"8.195 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"Ar H2\", \"nucleus\": \"1H\", \"shift\": \"8.015 (d, J=1.5 Hz, 1H)\"},\n        {\"atoms\": \"pz H5\", \"nucleus\": \"1H\", \"shift\": \"7.819 (d, J~1.5 Hz, 1H)\"},\n        {\"atoms\": \"Ar H6\", \"nucleus\": \"1H\", \"shift\": \"7.671 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"pz H3\", \"nucleus\": \"1H\", \"shift\": \"7.531 (d, 1H, overlapped with product pz H3)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.421 (d, J=7.8 Hz, 1H, overlapped)\"},\n        {\"atoms\": \"pym H5\", \"nucleus\": \"1H\", \"shift\": \"7.095 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"pym-NH-pz\", \"nucleus\": \"1H\", \"shift\": \"6.35 (br s, 1H)\"},\n        {\"atoms\": \"NH-Boc\", \"nucleus\": \"1H\", \"shift\": \"5.04 (br s, 1H)\"},\n        {\"atoms\": \"ArCH2NHBoc\", \"nucleus\": \"1H\", \"shift\": \"4.321 (s, 2H)\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.913 (s, 3H)\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.378 (s, 3H)\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"1H\", \"shift\": \"1.400 (s, 9H)\"},\n        {\"atoms\": \"pym C4\", \"nucleus\": \"13C\", \"shift\": \"161.2 (weak; HMBC from Ar H2/H6)\"},\n        {\"atoms\": \"pym C6\", \"nucleus\": \"13C\", \"shift\": \"157.70\"},\n        {\"atoms\": \"carbamate C=O\", \"nucleus\": \"13C\", \"shift\": \"155.3 (HMBC from CH2)\"},\n        {\"atoms\": \"Ar C4\", \"nucleus\": \"13C\", \"shift\": \"139.1 (HMBC)\"},\n        {\"atoms\": \"pz C3\", \"nucleus\": \"13C\", \"shift\": \"~129.0-129.5 (129.01 or 129.45)\"},\n        {\"atoms\": \"Ar C2\", \"nucleus\": \"13C\", \"shift\": \"128.70\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"~127.3-127.4\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"125.05\"},\n        {\"atoms\": \"pz C5\", \"nucleus\": \"13C\", \"shift\": \"123.96\"},\n        {\"atoms\": \"pym C5\", \"nucleus\": \"13C\", \"shift\": \"102.43\"},\n        {\"atoms\": \"OC(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"79.3\"},\n        {\"atoms\": \"CH2N\", \"nucleus\": \"13C\", \"shift\": \"42.66\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"13C\", \"shift\": \"38.12\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.03\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.93\"}\n      ]\n    },\n    {\n      \"name\": \"Boc-deprotected starting material: [4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methanamine\",\n      \"smiles\": \"Cc1cc(-c2ccnc(Cl)n2)ccc1CN\",\n      \"amount\": 0.24,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pym H6\", \"nucleus\": \"1H\", \"shift\": \"8.553 (d, J=5.1 Hz, 1H)\"},\n        {\"atoms\": \"Ar H2\", \"nucleus\": \"1H\", \"shift\": \"7.927 (d, J~1.6 Hz, 1H, on flank of product pz H5)\"},\n        {\"atoms\": \"Ar H6\", \"nucleus\": \"1H\", \"shift\": \"7.823 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"pym H5\", \"nucleus\": \"1H\", \"shift\": \"7.420 (d, J=5.0 Hz, 1H, overlapped)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.417 (d, J=7.8 Hz, 1H, overlapped)\"},\n        {\"atoms\": \"ArCH2NH2\", \"nucleus\": \"1H\", \"shift\": \"4.011 (s, 2H)\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.385 (s, 3H)\"},\n        {\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"2.07 (br s, 2H)\"},\n        {\"atoms\": \"pym C4\", \"nucleus\": \"13C\", \"shift\": \"164.5 (weak; HMBC from H6)\"},\n        {\"atoms\": \"pym C6\", \"nucleus\": \"13C\", \"shift\": \"159.86\"},\n        {\"atoms\": \"Ar C4\", \"nucleus\": \"13C\", \"shift\": \"143.2 (HMBC)\"},\n        {\"atoms\": \"Ar C3\", \"nucleus\": \"13C\", \"shift\": \"135.6 (HMBC)\"},\n        {\"atoms\": \"Ar C2\", \"nucleus\": \"13C\", \"shift\": \"~128.0 (tentative)\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"~127.4\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"124.95\"},\n        {\"atoms\": \"pym C5\", \"nucleus\": \"13C\", \"shift\": \"113.74\"},\n        {\"atoms\": \"CH2N\", \"nucleus\": \"13C\", \"shift\": \"43.4 (under product CH2)\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.98\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: tert-butyl N-[[4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methyl]carbamate\",\n      \"smiles\": \"Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C\",\n      \"amount\": 0.136,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pym H6\", \"nucleus\": \"1H\", \"shift\": \"8.481 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"Ar H2\", \"nucleus\": \"1H\", \"shift\": \"7.877 (br d, 1H, on flank of product Ar H6; tentative)\"},\n        {\"atoms\": \"Ar H6\", \"nucleus\": \"1H\", \"shift\": \"7.832 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"pym H5\", \"nucleus\": \"1H\", \"shift\": \"7.545 (d, J=5.0 Hz, 1H, under product pz H3; COSY to 8.48)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.427 (d, J=7.8 Hz, 1H, overlapped)\"},\n        {\"atoms\": \"NH-Boc\", \"nucleus\": \"1H\", \"shift\": \"4.55 (br s, 1H)\"},\n        {\"atoms\": \"ArCH2NHBoc\", \"nucleus\": \"1H\", \"shift\": \"4.391 (s, 2H)\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.492 (s, 3H)\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"1H\", \"shift\": \"1.383 (s, 9H)\"},\n        {\"atoms\": \"pym C6\", \"nucleus\": \"13C\", \"shift\": \"159.43\"},\n        {\"atoms\": \"carbamate C=O\", \"nucleus\": \"13C\", \"shift\": \"155.5 (HMBC)\"},\n        {\"atoms\": \"Ar C4\", \"nucleus\": \"13C\", \"shift\": \"140.5 (HMBC)\"},\n        {\"atoms\": \"Ar C3\", \"nucleus\": \"13C\", \"shift\": \"136.3 (HMBC)\"},\n        {\"atoms\": \"Ar C2\", \"nucleus\": \"13C\", \"shift\": \"128.5 (HSQC)\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"127.9 (HMBC)\"},\n        {\"atoms\": \"pym C5\", \"nucleus\": \"13C\", \"shift\": \"113.04\"},\n        {\"atoms\": \"OC(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"~79 (HMBC)\"},\n        {\"atoms\": \"CH2N\", \"nucleus\": \"13C\", \"shift\": \"42.88\"},\n        {\"atoms\": \"C(CH3)3\", \"nucleus\": \"13C\", \"shift\": \"28.01\"},\n        {\"atoms\": \"Ar-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.74\"}\n      ]\n    },\n    {\n      \"name\": \"Dimer by-product (tentative structure): 4-[4-(aminomethyl)-3-methylphenyl]-N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]pyrimidin-2-amine\",\n      \"smiles\": \"Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1\",\n      \"amount\": 0.063,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"pym H6 (unit a)\", \"nucleus\": \"1H\", \"shift\": \"8.233 (d, J=5.0 Hz, 1H)\"},\n        {\"atoms\": \"pym H6 (unit b)\", \"nucleus\": \"1H\", \"shift\": \"8.207 (d, J~5 Hz, 1H, partly under 8.195)\"},\n        {\"atoms\": \"Ar H2 (one unit; the other not located)\", \"nucleus\": \"1H\", \"shift\": \"7.969 (d, J=1.6 Hz, 1H)\"},\n        {\"atoms\": \"pz CH\", \"nucleus\": \"1H\", \"shift\": \"7.887 (d, J~1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H6 (unit a)\", \"nucleus\": \"1H\", \"shift\": \"7.739 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H6 (unit b)\", \"nucleus\": \"1H\", \"shift\": \"7.701 (dd, J=7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H5 (unit a)\", \"nucleus\": \"1H\", \"shift\": \"7.465 (d, J=7.8 Hz, 1H)\"},\n        {\"atoms\": \"pz CH\", \"nucleus\": \"1H\", \"shift\": \"7.453 (d, J~1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H5 (unit b)\", \"nucleus\": \"1H\", \"shift\": \"7.355 (d, J~7.8 Hz, 1H, mostly under product Ar H5)\"},\n        {\"atoms\": \"pym H5 (unit a)\", \"nucleus\": \"1H\", \"shift\": \"7.116 (d, J~5 Hz, 1H)\"},\n        {\"atoms\": \"pym H5 (unit b)\", \"nucleus\": \"1H\", \"shift\": \"7.083 (d, J~5 Hz, 1H)\"},\n        {\"atoms\": \"ArCH2-NH-pym\", \"nucleus\": \"1H\", \"shift\": \"4.686 (s, 2H)\"},\n        {\"atoms\": \"ArCH2NH2\", \"nucleus\": \"1H\", \"shift\": \"4.130 (s, 2H)\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.860 (s, 3H)\"},\n        {\"atoms\": \"Ar-CH3 (x2)\", \"nucleus\": \"1H\", \"shift\": \"2.402 and 2.392 (s, shoulders on product CH3)\"},\n        {\"atoms\": \"pz CH (H 7.887)\", \"nucleus\": \"13C\", \"shift\": \"132.6 (HSQC)\"},\n        {\"atoms\": \"Ar C5 (H 7.465)\", \"nucleus\": \"13C\", \"shift\": \"127.9 (HSQC)\"},\n        {\"atoms\": \"Ar C6 (H 7.739)\", \"nucleus\": \"13C\", \"shift\": \"125.4 (HSQC)\"},\n        {\"atoms\": \"Ar C6 (H 7.701)\", \"nucleus\": \"13C\", \"shift\": \"124.2 (HSQC)\"},\n        {\"atoms\": \"pz CH (H 7.453)\", \"nucleus\": \"13C\", \"shift\": \"119.7 (HSQC)\"},\n        {\"atoms\": \"CH2-NH-pym\", \"nucleus\": \"13C\", \"shift\": \"43.6 (HSQC)\"},\n        {\"atoms\": \"CH2NH2\", \"nucleus\": \"13C\", \"shift\": \"43.4 (HSQC)\"}\n      ]\n    },\n    {\n      \"name\": \"Water (residual, from work-up or CDCl3)\",\n      \"smiles\": \"O\",\n      \"amount\": 0.17,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H2O\", \"nucleus\": \"1H\", \"shift\": \"1.56 (br s)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "mol relative to product Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN = 1.0",
+  "compounds": [
+   {
+    "name": "Product: [2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methanamine",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pym H6",
+      "nucleus": "1H",
+      "shift": "8.313 (d, J=5.1 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H2",
+      "nucleus": "1H",
+      "shift": "7.955 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pz H5",
+      "nucleus": "1H",
+      "shift": "7.921 (d, J~1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H6",
+      "nucleus": "1H",
+      "shift": "7.864 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pz H3",
+      "nucleus": "1H",
+      "shift": "7.535 (d, J~1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.341 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "pym H5",
+      "nucleus": "1H",
+      "shift": "7.106 (d, J=5.1 Hz, 1H)"
+     },
+     {
+      "atoms": "pym-NH-pz",
+      "nucleus": "1H",
+      "shift": "6.18 (br s, 1H)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "nucleus": "1H",
+      "shift": "4.003 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "1H",
+      "shift": "3.828 (s, 3H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "1H",
+      "shift": "2.396 (s, 3H)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "1.94 (br s, 2H)"
+     },
+     {
+      "atoms": "pym C4",
+      "nucleus": "13C",
+      "shift": "161.88"
+     },
+     {
+      "atoms": "pym C2",
+      "nucleus": "13C",
+      "shift": "160.64"
+     },
+     {
+      "atoms": "pym C6",
+      "nucleus": "13C",
+      "shift": "157.88"
+     },
+     {
+      "atoms": "Ar C4 (C-CH2)",
+      "nucleus": "13C",
+      "shift": "142.45"
+     },
+     {
+      "atoms": "Ar C3 (C-CH3)",
+      "nucleus": "13C",
+      "shift": "135.20"
+     },
+     {
+      "atoms": "Ar C1",
+      "nucleus": "13C",
+      "shift": "134.17"
+     },
+     {
+      "atoms": "pz C3",
+      "nucleus": "13C",
+      "shift": "129.35"
+     },
+     {
+      "atoms": "Ar C2",
+      "nucleus": "13C",
+      "shift": "128.43"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "126.94"
+     },
+     {
+      "atoms": "pz C4",
+      "nucleus": "13C",
+      "shift": "125.77"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "124.92"
+     },
+     {
+      "atoms": "pz C5",
+      "nucleus": "13C",
+      "shift": "123.07"
+     },
+     {
+      "atoms": "pym C5",
+      "nucleus": "13C",
+      "shift": "103.46"
+     },
+     {
+      "atoms": "CH2N",
+      "nucleus": "13C",
+      "shift": "43.43"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "13C",
+      "shift": "39.31"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "13C",
+      "shift": "18.46"
+     }
+    ]
+   },
+   {
+    "name": "Boc-protected product (SNAr intermediate): tert-butyl N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]carbamate",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+    "amount": 0.267,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pym H6",
+      "nucleus": "1H",
+      "shift": "8.195 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H2",
+      "nucleus": "1H",
+      "shift": "8.015 (d, J=1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "pz H5",
+      "nucleus": "1H",
+      "shift": "7.819 (d, J~1.5 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H6",
+      "nucleus": "1H",
+      "shift": "7.671 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pz H3",
+      "nucleus": "1H",
+      "shift": "7.531 (d, 1H, overlapped with product pz H3)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.421 (d, J=7.8 Hz, 1H, overlapped)"
+     },
+     {
+      "atoms": "pym H5",
+      "nucleus": "1H",
+      "shift": "7.095 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "pym-NH-pz",
+      "nucleus": "1H",
+      "shift": "6.35 (br s, 1H)"
+     },
+     {
+      "atoms": "NH-Boc",
+      "nucleus": "1H",
+      "shift": "5.04 (br s, 1H)"
+     },
+     {
+      "atoms": "ArCH2NHBoc",
+      "nucleus": "1H",
+      "shift": "4.321 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "1H",
+      "shift": "3.913 (s, 3H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "1H",
+      "shift": "2.378 (s, 3H)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "1H",
+      "shift": "1.400 (s, 9H)"
+     },
+     {
+      "atoms": "pym C4",
+      "nucleus": "13C",
+      "shift": "161.2 (weak; HMBC from Ar H2/H6)"
+     },
+     {
+      "atoms": "pym C6",
+      "nucleus": "13C",
+      "shift": "157.70"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "nucleus": "13C",
+      "shift": "155.3 (HMBC from CH2)"
+     },
+     {
+      "atoms": "Ar C4",
+      "nucleus": "13C",
+      "shift": "139.1 (HMBC)"
+     },
+     {
+      "atoms": "pz C3",
+      "nucleus": "13C",
+      "shift": "~129.0-129.5 (129.01 or 129.45)"
+     },
+     {
+      "atoms": "Ar C2",
+      "nucleus": "13C",
+      "shift": "128.70"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "~127.3-127.4"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "125.05"
+     },
+     {
+      "atoms": "pz C5",
+      "nucleus": "13C",
+      "shift": "123.96"
+     },
+     {
+      "atoms": "pym C5",
+      "nucleus": "13C",
+      "shift": "102.43"
+     },
+     {
+      "atoms": "OC(CH3)3",
+      "nucleus": "13C",
+      "shift": "79.3"
+     },
+     {
+      "atoms": "CH2N",
+      "nucleus": "13C",
+      "shift": "42.66"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "13C",
+      "shift": "38.12"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.03"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "13C",
+      "shift": "18.93"
+     }
+    ]
+   },
+   {
+    "name": "Boc-deprotected starting material: [4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methanamine",
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+    "amount": 0.24,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pym H6",
+      "nucleus": "1H",
+      "shift": "8.553 (d, J=5.1 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H2",
+      "nucleus": "1H",
+      "shift": "7.927 (d, J~1.6 Hz, 1H, on flank of product pz H5)"
+     },
+     {
+      "atoms": "Ar H6",
+      "nucleus": "1H",
+      "shift": "7.823 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pym H5",
+      "nucleus": "1H",
+      "shift": "7.420 (d, J=5.0 Hz, 1H, overlapped)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.417 (d, J=7.8 Hz, 1H, overlapped)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "nucleus": "1H",
+      "shift": "4.011 (s, 2H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "1H",
+      "shift": "2.385 (s, 3H)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "2.07 (br s, 2H)"
+     },
+     {
+      "atoms": "pym C4",
+      "nucleus": "13C",
+      "shift": "164.5 (weak; HMBC from H6)"
+     },
+     {
+      "atoms": "pym C6",
+      "nucleus": "13C",
+      "shift": "159.86"
+     },
+     {
+      "atoms": "Ar C4",
+      "nucleus": "13C",
+      "shift": "143.2 (HMBC)"
+     },
+     {
+      "atoms": "Ar C3",
+      "nucleus": "13C",
+      "shift": "135.6 (HMBC)"
+     },
+     {
+      "atoms": "Ar C2",
+      "nucleus": "13C",
+      "shift": "~128.0 (tentative)"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "~127.4"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "124.95"
+     },
+     {
+      "atoms": "pym C5",
+      "nucleus": "13C",
+      "shift": "113.74"
+     },
+     {
+      "atoms": "CH2N",
+      "nucleus": "13C",
+      "shift": "43.4 (under product CH2)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "13C",
+      "shift": "18.98"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: tert-butyl N-[[4-(2-chloropyrimidin-4-yl)-2-methylphenyl]methyl]carbamate",
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+    "amount": 0.136,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pym H6",
+      "nucleus": "1H",
+      "shift": "8.481 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H2",
+      "nucleus": "1H",
+      "shift": "7.877 (br d, 1H, on flank of product Ar H6; tentative)"
+     },
+     {
+      "atoms": "Ar H6",
+      "nucleus": "1H",
+      "shift": "7.832 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pym H5",
+      "nucleus": "1H",
+      "shift": "7.545 (d, J=5.0 Hz, 1H, under product pz H3; COSY to 8.48)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.427 (d, J=7.8 Hz, 1H, overlapped)"
+     },
+     {
+      "atoms": "NH-Boc",
+      "nucleus": "1H",
+      "shift": "4.55 (br s, 1H)"
+     },
+     {
+      "atoms": "ArCH2NHBoc",
+      "nucleus": "1H",
+      "shift": "4.391 (s, 2H)"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "1H",
+      "shift": "2.492 (s, 3H)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "1H",
+      "shift": "1.383 (s, 9H)"
+     },
+     {
+      "atoms": "pym C6",
+      "nucleus": "13C",
+      "shift": "159.43"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "nucleus": "13C",
+      "shift": "155.5 (HMBC)"
+     },
+     {
+      "atoms": "Ar C4",
+      "nucleus": "13C",
+      "shift": "140.5 (HMBC)"
+     },
+     {
+      "atoms": "Ar C3",
+      "nucleus": "13C",
+      "shift": "136.3 (HMBC)"
+     },
+     {
+      "atoms": "Ar C2",
+      "nucleus": "13C",
+      "shift": "128.5 (HSQC)"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "127.9 (HMBC)"
+     },
+     {
+      "atoms": "pym C5",
+      "nucleus": "13C",
+      "shift": "113.04"
+     },
+     {
+      "atoms": "OC(CH3)3",
+      "nucleus": "13C",
+      "shift": "~79 (HMBC)"
+     },
+     {
+      "atoms": "CH2N",
+      "nucleus": "13C",
+      "shift": "42.88"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "nucleus": "13C",
+      "shift": "28.01"
+     },
+     {
+      "atoms": "Ar-CH3",
+      "nucleus": "13C",
+      "shift": "18.74"
+     }
+    ]
+   },
+   {
+    "name": "Dimer by-product (tentative structure): 4-[4-(aminomethyl)-3-methylphenyl]-N-[[2-methyl-4-[2-[(1-methylpyrazol-4-yl)amino]pyrimidin-4-yl]phenyl]methyl]pyrimidin-2-amine",
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+    "amount": 0.063,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "pym H6 (unit a)",
+      "nucleus": "1H",
+      "shift": "8.233 (d, J=5.0 Hz, 1H)"
+     },
+     {
+      "atoms": "pym H6 (unit b)",
+      "nucleus": "1H",
+      "shift": "8.207 (d, J~5 Hz, 1H, partly under 8.195)"
+     },
+     {
+      "atoms": "Ar H2 (one unit; the other not located)",
+      "nucleus": "1H",
+      "shift": "7.969 (d, J=1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "pz CH",
+      "nucleus": "1H",
+      "shift": "7.887 (d, J~1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H6 (unit a)",
+      "nucleus": "1H",
+      "shift": "7.739 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H6 (unit b)",
+      "nucleus": "1H",
+      "shift": "7.701 (dd, J=7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H5 (unit a)",
+      "nucleus": "1H",
+      "shift": "7.465 (d, J=7.8 Hz, 1H)"
+     },
+     {
+      "atoms": "pz CH",
+      "nucleus": "1H",
+      "shift": "7.453 (d, J~1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H5 (unit b)",
+      "nucleus": "1H",
+      "shift": "7.355 (d, J~7.8 Hz, 1H, mostly under product Ar H5)"
+     },
+     {
+      "atoms": "pym H5 (unit a)",
+      "nucleus": "1H",
+      "shift": "7.116 (d, J~5 Hz, 1H)"
+     },
+     {
+      "atoms": "pym H5 (unit b)",
+      "nucleus": "1H",
+      "shift": "7.083 (d, J~5 Hz, 1H)"
+     },
+     {
+      "atoms": "ArCH2-NH-pym",
+      "nucleus": "1H",
+      "shift": "4.686 (s, 2H)"
+     },
+     {
+      "atoms": "ArCH2NH2",
+      "nucleus": "1H",
+      "shift": "4.130 (s, 2H)"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "1H",
+      "shift": "3.860 (s, 3H)"
+     },
+     {
+      "atoms": "Ar-CH3 (x2)",
+      "nucleus": "1H",
+      "shift": "2.402 and 2.392 (s, shoulders on product CH3)"
+     },
+     {
+      "atoms": "pz CH (H 7.887)",
+      "nucleus": "13C",
+      "shift": "132.6 (HSQC)"
+     },
+     {
+      "atoms": "Ar C5 (H 7.465)",
+      "nucleus": "13C",
+      "shift": "127.9 (HSQC)"
+     },
+     {
+      "atoms": "Ar C6 (H 7.739)",
+      "nucleus": "13C",
+      "shift": "125.4 (HSQC)"
+     },
+     {
+      "atoms": "Ar C6 (H 7.701)",
+      "nucleus": "13C",
+      "shift": "124.2 (HSQC)"
+     },
+     {
+      "atoms": "pz CH (H 7.453)",
+      "nucleus": "13C",
+      "shift": "119.7 (HSQC)"
+     },
+     {
+      "atoms": "CH2-NH-pym",
+      "nucleus": "13C",
+      "shift": "43.6 (HSQC)"
+     },
+     {
+      "atoms": "CH2NH2",
+      "nucleus": "13C",
+      "shift": "43.4 (HSQC)"
+     }
+    ]
+   },
+   {
+    "name": "Water (residual, from work-up or CDCl3)",
+    "smiles": "O",
+    "amount": 0.17,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "nucleus": "1H",
+      "shift": "1.56 (br s)"
+     }
+    ]
+   }
+  ]
+ }
+}

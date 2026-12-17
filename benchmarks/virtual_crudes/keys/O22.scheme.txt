@@ -1,0 +1,8 @@
+name: O22
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CNS(=O)(=O)CCc1ccc2[nH]ccc2c1
+product: CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1
+reagent: CN1CCC(=O)CC1
+reagent: [K+].[OH-]
+reagent: CO
+timepoint: crude (reaction): crude

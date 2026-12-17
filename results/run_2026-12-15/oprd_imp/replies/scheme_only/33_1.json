@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1\nReagents: Cc1cc(C)n2nc(C=O)nc2n1 . CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1\nIntended product: CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "```json\n[\n  \"CCOC(=O)c1cc(C(=O)OCC)c(C)nc1C\",\n  \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(C(c3nc4nc(C)cc(C)n4n3)C3=C(O)C[C@](CCc4cc(CC)nc(CC)c4)(C4CCCC4)OC3=O)C(=O)O2)cc(CC)n1\",\n  \"CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(=Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1\",\n  \"Cc1cc(C)n2nc(CO)nc2n1\",\n  \"Cc1cc(C)n2nc(C(=O)O)nc2n1\"\n]\n```",
+ "input_tokens": 279,
+ "output_tokens": 814
+}

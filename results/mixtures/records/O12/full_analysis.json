@@ -1,0 +1,2844 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O12",
+ "seconds": 951.3,
+ "dollars": 6.7409,
+ "turns": 28,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 40,
+  "output": 55721,
+  "cache_write": 152569,
+  "cache_read": 1805073
+ },
+ "dollars_second_pass": 4.1159,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 19 turns, ran its own code 20 times and made 3 other data requests in a second pass on what the first pass of 9 turns left open; both took 16 min, about $6.74. Its report is kept.",
+  "error": null,
+  "dollars": 6.740914200000001,
+  "turns": 28,
+  "seconds": 949.8705843999924,
+  "record_id": "d9ff74df-c0e8-44a0-92d1-eb2853d1350b",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No free NCH3 singlet near 3.78 beyond the three assigned ones, and no pyrazole singlets near 6.9-7.0 above 0.04e6 area; probably removed in the work-up as its hydrochloride.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1-Methyl-1H-pyrazol-4-amine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cn1cc(N)cn1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "0.8-1.0 ppm (CH3 triplet) holds no line above five times the noise; integral below 0.05e6 for 3 H.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-butanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCC(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 1.28 ppm; the 1.20-1.36 region is a smooth flank.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tert-butyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Only two tert-butyl singlets (1.400 and 1.383), both matched in size by a carbamate CH2; no third 9 H singlet in 1.2-1.5 ppm unless exactly under these.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation (C20H26N6), isomer 1",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(-c2ccnc(Nc3cn(C)nc3C(C)(C)C)n2)ccc1CN",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "As for isomer 1: no third tert-butyl singlet in 1.2-1.5 ppm.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation (C20H26N6), isomer 2",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3C(C)(C)C)n2)ccc1CN",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "tert-Butyl budget: 1.33-1.45 ppm holds 9 H x 0.395 per mole of product, the carbamate CH2 of the Boc-protected product and the starting material account for 0.38; a third Boc compound at 0.06 would add 0.57 H. No third carbamate CH2 near 4.3-4.4, and the 4.130 CH2 shows a ring carbon at 141.8 (amine type), not a carbamate C=O.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Boc-protected dimer (benzylamine of the product on the chloropyrimidine of the starting material)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(-c2ccnc(NCc3ccc(-c4ccnc(Nc5cnn(C)c5)n4)cc3C)n2)ccc1CNC(=O)OC(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Its two arms are equal and both end in CH2NH2, so it cannot give the 4.686 CH2; both pyrimidine C-5 of the 0.06 compound read 103.6 as in a mono-amino pyrimidine; 8.58-9.5 ppm holds no line above 6 times the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N,N-bis(pyrimidin-2-yl)aminopyrazole (second arylation on the ArNH of the product)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(-c2ccnc(N(c3cnn(C)c3)c3nccc(-c4ccc(CN)c(C)c4)n3)n2)ccc1CN",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS (0.000), 13C on CDCl3 (77.16); HSQC 13C axis moved +0.31 ppm by the app; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report (no internal standard). NCH3 3.828 (3 H), CH2 4.003 (2 H) and H-6 8.313 (1 H) each give 2.0e6 area per hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "8.313 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.106 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.955 d, J 1.6, 1 H",
+      "shows": "aryl H-2 (next to CH3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.921 d, J 1.6, 1 H",
+      "shows": "pyrazole H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.864 dd, J 8.0, 1.6, 1 H",
+      "shows": "aryl H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.535 d, J 1.7, 1 H",
+      "shows": "pyrazole H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341 d, J 7.8, 1 H",
+      "shows": "aryl H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "6.18 br s, 1 H",
+      "shows": "ArNH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "4.003 s, 2 H",
+      "shows": "CH2N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "3.828 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "2.396 s, 3 H",
+      "shows": "ArCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "1.94 br, 2 H",
+      "shows": "NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "161.88",
+      "shows": "pyrimidine C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "160.64",
+      "shows": "pyrimidine C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "157.89",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "142.45",
+      "shows": "aryl C-4 (C-CH2)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "135.20",
+      "shows": "aryl C-3 (C-CH3)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "134.17",
+      "shows": "aryl C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "129.35",
+      "shows": "pyrazole C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "128.43",
+      "shows": "aryl C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "126.95",
+      "shows": "aryl C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "125.77",
+      "shows": "pyrazole C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "124.92",
+      "shows": "aryl C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "123.07",
+      "shows": "pyrazole C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "103.46",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "43.43",
+      "shows": "CH2N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "39.31",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "18.47",
+      "shows": "ArCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "8.318, 158.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.100, 103.6",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.950, 128.6",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.925, 123.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.861, 125.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.531, 129.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341, 127.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "4.002, 43.7",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "3.824, 39.6",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "2.390, 19.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "8.318, 160.7",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "8.318, 103.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.950, 18.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.950, 162.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.950, 124.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.950, 142.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.925, 39.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.925, 129.7",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.925, 125.7",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       4
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.861, 134.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.861, 142.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.861, 162.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.531, 123.0",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341, 43.5",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341, 142.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341, 135.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.341, 125.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.100, 161.6",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.100, 157.6",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.112, 134.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "4.002, 127.0",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "4.002, 135.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "4.002, 142.7",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "3.824, 123.0",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "2.402, 128.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "2.402, 142.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "2.402, 134.7",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "8.318, 7.100",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.861, 7.328",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+      "observed": "7.925, 7.531",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (free amine, aminopyrazole installed)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M37",
+     "M23",
+     "M34",
+     "M33",
+     "M30",
+     "M26",
+     "M21",
+     "M14",
+     "M11",
+     "M10",
+     "M7",
+     "M5"
+    ],
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CN",
+    "source": "report"
+   },
+   {
+    "amount": "0.26",
+    "amount_basis": "CH2 4.321 (2 H) and NCH3 3.913 (3 H) each give 0.53e6 area per hydrogen against 2.03e6 for the product; H-2 8.016 (1 H) agrees.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.195 d, J 5.1, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.016 d, J 1.6, 1 H",
+      "shows": "aryl H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.818 d, J 1.5, 1 H",
+      "shows": "pyrazole H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.670 dd, J 8.0, 1.6, 1 H",
+      "shows": "aryl H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.417 d, J 8, 1 H (in the 7.41-7.43 cluster)",
+      "shows": "aryl H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.095 d, J 5, 1 H (line at 7.090, the other under the product doublet)",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "6.355 br s, 1 H",
+      "shows": "ArNH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "5.045 br, 1 H",
+      "shows": "carbamate NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.321 s, 2 H",
+      "shows": "CH2N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "3.913 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.385 s, 3 H (on the flank of the product CH3)",
+      "shows": "ArCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27,
+       28,
+       29
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "1.400 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "159.43",
+      "shows": "pyrimidine C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "157.70",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "129.01",
+      "shows": "aryl C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "125.05",
+      "shows": "aryl C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "123.96",
+      "shows": "pyrazole C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "102.44",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "42.66",
+      "shows": "CH2N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "38.12",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       28,
+       29
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "28.03",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "18.93",
+      "shows": "ArCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.191, 158.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 129.0",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.823, 124.9",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.671, 125.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.417, 127.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.319, 42.9",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "3.913, 38.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27,
+       28,
+       28,
+       29,
+       29
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "1.399, 28.5",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.191, 159.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.191, 102.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 161.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 139.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 135.6",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 125.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.014, 19.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.823, 38.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.671, 161.2",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.671, 127.0",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.319, 155.3",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.319, 139.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.319, 127.5",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "3.913, 123.9",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       26,
+       28,
+       26,
+       29,
+       26
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "1.399, 79.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.191, 7.100",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.671, 7.404",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc-protected product (SNAr done, Boc still on)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M36",
+     "M35",
+     "M31",
+     "M22",
+     "M20",
+     "M16",
+     "M13",
+     "M3",
+     "M32",
+     "M28",
+     "M23",
+     "M7"
+    ],
+    "smiles": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNC(=O)OC(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "0.22",
+    "amount_basis": "H-6 8.553 (1 H, 0.44 to 0.48e6) and CH2 4.011 (2 H, 0.83e6) against 2.03e6 per hydrogen of the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.553 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.430 d, J 5, 1 H (in the 7.41-7.43 cluster)",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.42 d, J 8, 1 H (in the 7.41-7.43 cluster)",
+      "shows": "aryl H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.834 dd, 1 H (small lines 7.826-7.847)",
+      "shows": "aryl H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.927 br s, 1 H (under the product pyrazole H-5)",
+      "shows": "aryl H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "4.011 s, 2 H",
+      "shows": "CH2N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "2.378 s, 3 H",
+      "shows": "ArCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "2.07 br, 2 H",
+      "shows": "NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "113.74",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "128.04",
+      "shows": "aryl C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.547, 160.2",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.417, 113.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.417, 127.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.836, 125.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.560, 164.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.560, 113.5",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.547, 159.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.417, 143.6",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "7.417, 135.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "8.547, 7.430",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+      "observed": "159.86 (HSQC 160.2)",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc removal product (2-chloropyrimidine, free amine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M39",
+     "M40",
+     "M28",
+     "M6",
+     "M32",
+     "M34",
+     "M14",
+     "M7"
+    ],
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CN",
+    "source": "report"
+   },
+   {
+    "amount": "0.13",
+    "amount_basis": "CH2 4.391 (2 H), ArCH3 2.492 (3 H) and H-6 8.481 (1 H) each give 0.26 to 0.28e6 area per hydrogen against 2.03e6 for the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.481 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.53 d, 1 H (line at 7.530, the rest under the product pyrazole H-3)",
+      "shows": "pyrimidine H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.556 br, 1 H",
+      "shows": "carbamate NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.391 s, 2 H",
+      "shows": "CH2N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.492 s, 3 H",
+      "shows": "ArCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22,
+       23
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "1.383 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "113.0 (weak, read from the 13C array)",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "42.88",
+      "shows": "CH2N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22,
+       23
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "28.03",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "18.93",
+      "shows": "ArCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.483, 159.8",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "7.531, 113.4",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.396, 43.3",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.491, 19.1",
+      "shows": "one-bond C-H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.483, 113.1",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.396, 155.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.396, 140.5",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.396, 136.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "4.396, 128.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       14
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.491, 140.9",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.491, 136.4",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "2.491, 128.8",
+      "shows": "long-range",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "8.483, 7.531",
+      "shows": "coupled pair",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+      "observed": "159.86 (HSQC 159.8)",
+      "shows": "pyrimidine C-6",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M38",
+     "M18",
+     "M17",
+     "M9",
+     "M8",
+     "M30",
+     "M3"
+    ],
+    "smiles": "Cc1cc(-c2ccnc(Cl)n2)ccc1CNC(=O)OC(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "0.06",
+    "amount_basis": "Lorentzian fits of the 500 MHz 1H: NHCH2 4.686 (2 H) 0.063, CH2NH2 4.130 (2 H) 0.063 and NCH3 3.860 (3 H) 0.061 mol per mol product (2.12e6 area per product hydrogen); the aromatic doublets at 8.233, 7.739, 7.702 and 7.465 each give 0.06 to 0.07 for 1 H.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "8.233 d, J 5.0, 1 H",
+      "shows": "pyrimidine H-6 of one ring (the two rings are not told apart; drawn on the pyrazolylamino ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "8.207 d, J 5.0, 1 H (upfield line under the Boc-protected product H-6)",
+      "shows": "pyrimidine H-6 of the other ring (drawn on the benzylamino ring)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.970 d, J 1.6, 1 H",
+      "shows": "aryl H-2 of one ring (the other aryl H-2 is hidden; ring not told apart)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.884 d, J 1.5, 1 H",
+      "shows": "pyrazole H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.739 dd, J 7.8, 1.5, 1 H",
+      "shows": "aryl H-6, ring bearing the NHCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.702 dd, J 7.8, 1.5, 1 H",
+      "shows": "aryl H-6, ring bearing the CH2NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.465 d, J 7.8, 1 H",
+      "shows": "aryl H-5, ring bearing the NHCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.454 d, J 1.7, 1 H",
+      "shows": "pyrazole H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.353 d, J 8, 1 H (line at 7.361, the other under the product aryl H-5)",
+      "shows": "aryl H-5, ring bearing the CH2NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.116 d, J 5, 1 H (line at 7.121, the other under the product H-5)",
+      "shows": "pyrimidine H-5 of one ring (rings not told apart)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.083 d, J 5, 1 H (line at 7.078, the other under the 7.090 line of the Boc-protected product)",
+      "shows": "pyrimidine H-5 of the other ring",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.686 s, 2 H",
+      "shows": "ArCH2NH-pyrimidine",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       32
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.130 s, 2 H",
+      "shows": "CH2NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "3.860 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       35
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "2.402 and 2.392 shoulders, 3 H each",
+      "shows": "ArCH3 (two, on the flanks of the product CH3; rings not told apart)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "8.230, 158.1",
+      "shows": "one-bond C-H, pyrimidine C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "8.204, 157.7",
+      "shows": "one-bond C-H, pyrimidine C-6 (next to the Boc-protected product peak)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.887, 132.7",
+      "shows": "one-bond C-H, pyrazole C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.734, 125.7",
+      "shows": "one-bond C-H, aryl C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.696, 124.9",
+      "shows": "one-bond C-H, aryl C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.468, 128.2",
+      "shows": "one-bond C-H, aryl C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.455, 120.0",
+      "shows": "one-bond C-H, pyrazole C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.688, 44.1",
+      "shows": "one-bond C-H, NHCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       32
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.129, 43.7",
+      "shows": "one-bond C-H, CH2NH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "3.862, 39.2",
+      "shows": "one-bond C-H, NCH3 (shoulder of the product NCH3 peak)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.688, 138.2",
+      "shows": "long-range, NHCH2 to aryl C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       2
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.688, 135.6",
+      "shows": "long-range, NHCH2 to aryl C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.688, 127.9",
+      "shows": "long-range, NHCH2 to aryl C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       31
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.129, 141.8",
+      "shows": "long-range, CH2NH2 to aryl C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       34
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.129, 136.4",
+      "shows": "long-range, CH2NH2 to aryl C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       30
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "4.129, 127.5",
+      "shows": "long-range, CH2NH2 to aryl C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "3.862, 119.8",
+      "shows": "long-range, NCH3 to pyrazole C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       31
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.696, 141.8",
+      "shows": "long-range, aryl H-6 to aryl C-4 (6 times the noise)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "Cc1cc(-c2ccnc(Nc3cnn(C)c3)n2)ccc1CNc1nccc(-c2ccc(CN)c(C)c2)n1",
+      "observed": "7.734, 7.455",
+      "shows": "coupled pair, aryl H-6 and H-5",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M19",
+     "M15",
+     "M12",
+     "M29",
+     "M24",
+     "M27",
+     "M36",
+     "M34",
+     "M33",
+     "M31",
+     "M23",
+     "M7"
+    ],
+    "smiles": "Cc1cc(-c2ccnc(NCc3ccc(-c4ccnc(Nc5cnn(C)c5)n4)cc3C)n2)ccc1CN",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Boc removal product (2-chloropyrimidine, free amine)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.5638,
+    "size": "0.23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc removal product (2-chloropyrimidine, free amine)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.553,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.4809,
+    "size": "3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.3132,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.202,
+    "size": "8.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.0153,
+    "size": "6.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.9395,
+    "size": "53 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.8558,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.8333,
+    "size": "2.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.677,
+    "size": "7.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 7.5356,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.4588,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "td",
+    "ppm": 7.4218,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.3578,
+    "size": "1.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.3411,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M25",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2602,
+    "size": "1.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.1201,
+    "size": "3.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.1037,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.3548,
+    "size": "4.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.1834,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.0448,
+    "size": "5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.6864,
+    "size": "2.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.5557,
+    "size": "2.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.3908,
+    "size": "5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.3214,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.1302,
+    "size": "2.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.0046,
+    "size": "49 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.9134,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.8598,
+    "size": "3.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.8279,
+    "size": "58 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.8238,
+    "size": "56 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.4915,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc, 2-chloropyrimidine)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.4888,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.3913,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc removal product (2-chloropyrimidine, free amine)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.0742,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free amine, aminopyrazole installed)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.9423,
+    "size": "33 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5597,
+    "size": "4.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (SNAr done, Boc still on)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.3914,
+    "size": "73 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "3.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0046,
+    "size": "3.4 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended product, the Boc-free aminopyrazole-substituted pyrimidine. Chloride displacement and Boc removal are both incomplete, and the former unknown is now assigned as a dimer in which a free benzylamine displaced the chloride of a second pyrimidine.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added).\nMinor: Boc-protected product 0.26 mol per mol product; Boc removal product that still carries chlorine 0.22; starting material 0.13; benzylamine-to-pyrimidine dimer 0.06 (probable: the fragment count fits only this structure, the linking N-C bond is not seen directly).\nWhere the material went: of about 1.73 aryl-pyrimidine units found per mole of product, 58 % are product, 15 % Boc-protected product, 13 % chloro amine, 7.5 % starting material and 7 % sit in the dimer (two units each). Chloride was displaced in about 80 % of the units and the Boc group removed in about 77 %. No free 1-methylpyrazol-4-amine, 2-butanol or tert-butyl alcohol is seen; no tert-butylated product; no Boc-protected dimer (at most 0.02).\nDo the integrals add up? Per mole of product: 8.16-8.26 ppm holds 0.40 H against 0.27 (Boc-protected product H-6) + 2 x 0.063 (dimer) = 0.39; 7.64-7.78 holds 0.40 H against the same 0.39; 7.80-8.04 holds 4.46 H against 4.41 assigned; 7.39-7.50 holds 0.96 to 1.03 H against 1.00; 7.05-7.14 holds 1.30 H against 1.39 (window cuts the line wings by about 4 %). The tert-butyl signals (3.56 H) match 9 H x (0.25 + 0.13) from the two carbamate CH2 (3.4 H) within the wider window used. The aryl CH3 region 2.36-2.42 holds 4.7 H against 3 + 0.8 + 0.7 + 0.4 = 4.9 H.\nStill unexplained: the dimer needs its mass (LC-MS [M+H]+ 492.3) or an HMBC peak from the 4.686 CH2 to pyrimidine C-2 near 162 to be certain; its CH2NH2 sits at 4.130, 0.13 ppm above that of the product. Which of the 2.385 and 2.378 CH3 lines belongs to the Boc-protected product and which to the chloro amine is not proven: the fitted areas (0.24 and 0.29 mol per mol product) fit better the other way round than recorded (2.378 to the Boc-protected product, 2.385 to the chloro amine), and the HMBC does not resolve the two lines. The pyrazole C-5 of the Boc-protected product reads 124.9 in the HSQC (next to aryl C-6 peaks) but 123.9 in the HMBC from NCH3 and in the 13C.\nNot assigned: in the dimer, the second aryl H-2 and the pyrimidine-ring membership of the two H-6/H-5 pairs, the aryl H-2 at 7.970 and the two CH3 shoulders (overlap; no resolved long-range peak); its NH and NH2 (broad, 0.06 H each) and all its 13C lines (3 times the 13C noise at best, carbons read from the HSQC and HMBC only). Starting material: the second pass finds its aryl H-2 as a shoulder at 7.876 (HSQC 7.874/129.0, HMBC to CH3 carbon 18.7), and probably H-6 near 7.832 and H-5 near 7.427, all overlapped and left out of its assignment list. Pyrazole H-3 of the Boc-protected product (under 7.53); most quaternary 13C of the minor compounds (below the 13C noise); 13C of the chloro amine CH2 (under the product at 43.4).",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended product, the Boc-free aminopyrazole-substituted pyrimidine. Chloride displacement and Boc removal are both incomplete, and the former unknown is now assigned as a dimer in which a free benzylamine displaced the chloride of a second pyrimidine.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added).\nMinor: Boc-protected product 0.26 mol per mol product; Boc removal product that still carries chlorine 0.22; starting material 0.13; benzylamine-to-pyrimidine dimer 0.06 (probable: the fragment count fits only this structure, the linking N-C bond is not seen directly).\nWhere the material went: of about 1.73 aryl-pyrimidine units found per mole of product, 58 % are product, 15 % Boc-protected product, 13 % chloro amine, 7.5 % starting material and 7 % sit in the dimer (two units each). Chloride was displaced in about 80 % of the units and the Boc group removed in about 77 %. No free 1-methylpyrazol-4-amine, 2-butanol or tert-butyl alcohol is seen; no tert-butylated product; no Boc-protected dimer (at most 0.02).\nDo the integrals add up? Per mole of product: 8.16-8.26 ppm holds 0.40 H against 0.27 (Boc-protected product H-6) + 2 x 0.063 (dimer) = 0.39; 7.64-7.78 holds 0.40 H against the same 0.39; 7.80-8.04 holds 4.46 H against 4.41 assigned; 7.39-7.50 holds 0.96 to 1.03 H against 1.00; 7.05-7.14 holds 1.30 H against 1.39 (window cuts the line wings by about 4 %). The tert-butyl signals (3.56 H) match 9 H x (0.25 + 0.13) from the two carbamate CH2 (3.4 H) within the wider window used. The aryl CH3 region 2.36-2.42 holds 4.7 H against 3 + 0.8 + 0.7 + 0.4 = 4.9 H.\nStill unexplained: the dimer needs its mass (LC-MS [M+H]+ 492.3) or an HMBC peak from the 4.686 CH2 to pyrimidine C-2 near 162 to be certain; its CH2NH2 sits at 4.130, 0.13 ppm above that of the product. Which of the 2.385 and 2.378 CH3 lines belongs to the Boc-protected product and which to the chloro amine is not proven: the fitted areas (0.24 and 0.29 mol per mol product) fit better the other way round than recorded (2.378 to the Boc-protected product, 2.385 to the chloro amine), and the HMBC does not resolve the two lines. The pyrazole C-5 of the Boc-protected product reads 124.9 in the HSQC (next to aryl C-6 peaks) but 123.9 in the HMBC from NCH3 and in the 13C.\nNot assigned: in the dimer, the second aryl H-2 and the pyrimidine-ring membership of the two H-6/H-5 pairs, the aryl H-2 at 7.970 and the two CH3 shoulders (overlap; no resolved long-range peak); its NH and NH2 (broad, 0.06 H each) and all its 13C lines (3 times the 13C noise at best, carbons read from the HSQC and HMBC only). Starting material: the second pass finds its aryl H-2 as a shoulder at 7.876 (HSQC 7.874/129.0, HMBC to CH3 carbon 18.7), and probably H-6 near 7.832 and H-5 near 7.427, all overlapped and left out of its assignment list. Pyrazole H-3 of the Boc-protected product (under 7.53); most quaternary 13C of the minor compounds (below the 13C noise); 13C of the chloro amine CH2 (under the product at 43.4)."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the dimer ([M+H]+ 492.3; its Boc form would be 592.3) and the chloro amine (234/236) and Boc-protected product (395)."
+    },
+    {
+     "settle_by": "",
+     "text": "HMBC with more scans and finer 13C resolution on a concentrated sample: Shows the bond that makes the dimer: the 4.686 CH2 to a pyrimidine C-2 near 162; also tells the two pyrimidine rings and the 2.385/2.378 CH3 lines apart and gives the missing quaternary carbons."
+    },
+    {
+     "settle_by": "",
+     "text": "Longer reaction time or more HCl with excess aminopyrazole, then repeat the 1H: Whether the Boc-protected product and the chloro amine converge to the product, and whether the dimer grows when free benzylamine and chloropyrimidine coexist."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the HCl / 2-butanol SNAr of the Boc-protected 2-chloropyrimidine with 1-methylpyrazol-4-amine; 500 MHz 1H, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS (0.000), 13C on CDCl3 (77.16); HSQC 13C axis moved +0.31 ppm by the app; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (free amine, aminopyrazole installed)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "Product 1 (free amine, aminopyrazole installed)",
+   "M11": "Product 1 (free amine, aminopyrazole installed)",
+   "M12": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M13": "Boc-protected product (SNAr done, Boc still on)",
+   "M14": "Product 1 (free amine, aminopyrazole installed)",
+   "M15": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M16": "Boc-protected product (SNAr done, Boc still on)",
+   "M17": "Starting material 1 (Boc, 2-chloropyrimidine)",
+   "M18": "Starting material 1 (Boc, 2-chloropyrimidine)",
+   "M19": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M2": "residue",
+   "M20": "Boc-protected product (SNAr done, Boc still on)",
+   "M21": "Product 1 (free amine, aminopyrazole installed)",
+   "M22": "Boc-protected product (SNAr done, Boc still on)",
+   "M23": "Product 1 (free amine, aminopyrazole installed)",
+   "M24": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M25": "solvent",
+   "M26": "Product 1 (free amine, aminopyrazole installed)",
+   "M27": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M28": "Boc-protected product (SNAr done, Boc still on)",
+   "M29": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+   "M3": "Boc-protected product (SNAr done, Boc still on)",
+   "M30": "Product 1 (free amine, aminopyrazole installed)",
+   "M31": "Boc-protected product (SNAr done, Boc still on)",
+   "M32": "Boc-protected product (SNAr done, Boc still on)",
+   "M33": "Product 1 (free amine, aminopyrazole installed)",
+   "M34": "Product 1 (free amine, aminopyrazole installed)",
+   "M35": "Boc-protected product (SNAr done, Boc still on)",
+   "M36": "Boc-protected product (SNAr done, Boc still on)",
+   "M37": "Product 1 (free amine, aminopyrazole installed)",
+   "M38": "Starting material 1 (Boc, 2-chloropyrimidine)",
+   "M39": "Boc removal product (2-chloropyrimidine, free amine)",
+   "M4": "residue",
+   "M40": "Boc removal product (2-chloropyrimidine, free amine)",
+   "M5": "Product 1 (free amine, aminopyrazole installed)",
+   "M6": "Boc removal product (2-chloropyrimidine, free amine)",
+   "M7": "Product 1 (free amine, aminopyrazole installed)",
+   "M8": "Starting material 1 (Boc, 2-chloropyrimidine)",
+   "M9": "Starting material 1 (Boc, 2-chloropyrimidine)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the HCl / 2-butanol SNAr of the Boc-protected 2-chloropyrimidine with 1-methylpyrazol-4-amine; 500 MHz 1H, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended product, the Boc-free aminopyrazole-substituted pyrimidine. Chloride displacement and Boc removal are both incomplete, and the former unknown is now assigned as a dimer in which a free benzylamine displaced the chloride of a second pyrimidine.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added).\nMinor: Boc-protected product 0.26 mol per mol product; Boc removal product that still carries chlorine 0.22; starting material 0.13; benzylamine-to-pyrimidine dimer 0.06 (probable: the fragment count fits only this structure, the linking N-C bond is not seen directly).\nWhere the material went: of about 1.73 aryl-pyrimidine units found per mole of product, 58 % are product, 15 % Boc-protected product, 13 % chloro amine, 7.5 % starting material and 7 % sit in the dimer (two units each). Chloride was displaced in about 80 % of the units and the Boc group removed in about 77 %. No free 1-methylpyrazol-4-amine, 2-butanol or tert-butyl alcohol is seen; no tert-butylated product; no Boc-protected dimer (at most 0.02).\nDo the integrals add up? Per mole of product: 8.16-8.26 ppm holds 0.40 H against 0.27 (Boc-protected product H-6) + 2 x 0.063 (dimer) = 0.39; 7.64-7.78 holds 0.40 H against the same 0.39; 7.80-8.04 holds 4.46 H against 4.41 assigned; 7.39-7.50 holds 0.96 to 1.03 H against 1.00; 7.05-7.14 holds 1.30 H against 1.39 (window cuts the line wings by about 4 %). The tert-butyl signals (3.56 H) match 9 H x (0.25 + 0.13) from the two carbamate CH2 (3.4 H) within the wider window used. The aryl CH3 region 2.36-2.42 holds 4.7 H against 3 + 0.8 + 0.7 + 0.4 = 4.9 H.\nStill unexplained: the dimer needs its mass (LC-MS [M+H]+ 492.3) or an HMBC peak from the 4.686 CH2 to pyrimidine C-2 near 162 to be certain; its CH2NH2 sits at 4.130, 0.13 ppm above that of the product. Which of the 2.385 and 2.378 CH3 lines belongs to the Boc-protected product and which to the chloro amine is not proven: the fitted areas (0.24 and 0.29 mol per mol product) fit better the other way round than recorded (2.378 to the Boc-protected product, 2.385 to the chloro amine), and the HMBC does not resolve the two lines. The pyrazole C-5 of the Boc-protected product reads 124.9 in the HSQC (next to aryl C-6 peaks) but 123.9 in the HMBC from NCH3 and in the 13C.\nNot assigned: in the dimer, the second aryl H-2 and the pyrimidine-ring membership of the two H-6/H-5 pairs, the aryl H-2 at 7.970 and the two CH3 shoulders (overlap; no resolved long-range peak); its NH and NH2 (broad, 0.06 H each) and all its 13C lines (3 times the 13C noise at best, carbons read from the HSQC and HMBC only). Starting material: the second pass finds its aryl H-2 as a shoulder at 7.876 (HSQC 7.874/129.0, HMBC to CH3 carbon 18.7), and probably H-6 near 7.832 and H-5 near 7.427, all overlapped and left out of its assignment list. Pyrazole H-3 of the Boc-protected product (under 7.53); most quaternary 13C of the minor compounds (below the 13C noise); 13C of the chloro amine CH2 (under the product at 43.4).",
+  "unexplained": [],
+  "unit": "Product 1 (free amine, aminopyrazole installed)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.13",
+    "candidate_id": "6f3b693b-da98-41eb-afa2-52b7e06cc48c",
+    "name": "Starting material 1 (C17H20ClN3O2)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "62f4554d-32cd-40ce-8021-16c4613e96e6",
+    "name": "Conjugate acid of the base (C16H19N6+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "6c0a933e-c610-410b-9262-04356f21a0a0",
+    "name": "Conjugate acid of the base (C16H19N6+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C12": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "eaf9008d-d8df-40a6-8d28-420465c2a38d",
+    "name": "Conjugate acid of the base (C16H19N6+), isomer 3",
+    "verdict": "not examined"
+   },
+   "C13": {
+    "basis": "Only two tert-butyl singlets (1.400 and 1.383), both matched in size by a carbamate CH2; no third 9 H singlet in 1.2-1.5 ppm unless exactly under these.",
+    "candidate_id": "1609d76d-4be1-46cc-b8ae-7fd6fe905a71",
+    "name": "Friedel-Crafts tert-butylation (C20H26N6), isomer 1",
+    "verdict": "absent"
+   },
+   "C14": {
+    "basis": "As for isomer 1: no third tert-butyl singlet in 1.2-1.5 ppm.",
+    "candidate_id": "c037388a-768d-498d-8f2b-25fe0d7b3efe",
+    "name": "Friedel-Crafts tert-butylation (C20H26N6), isomer 2",
+    "verdict": "absent"
+   },
+   "C15": {
+    "basis": "recorded by the report: certain, 0.22",
+    "candidate_id": "ca7609d4-93dd-4033-933f-1e348b871269",
+    "name": "Boc removal product",
+    "verdict": "present"
+   },
+   "C16": {
+    "basis": "No singlet at 1.28 ppm; the 1.20-1.36 region is a smooth flank.",
+    "candidate_id": "4527bd66-4552-4ae4-aab3-3e376d87569c",
+    "name": "Tert-butyl alcohol",
+    "verdict": "absent"
+   },
+   "C17": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "8d88ffe1-d379-4937-af93-b76329114681",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "b4f98552-55ae-471b-a9d2-4f962e217553",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "74b93c95-7723-4049-a6b2-3f15e133f086",
+    "name": "Product 1 (C16H18N6)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "506b448b-146e-4129-b1b2-2b12bc5c6331",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C4": {
+    "basis": "No free NCH3 singlet near 3.78 beyond the three assigned ones, and no pyrazole singlets near 6.9-7.0 above 0.04e6 area; probably removed in the work-up as its hydrochloride.",
+    "candidate_id": "4a70fecd-b677-4f44-a0f6-e87625eac40b",
+    "name": "1-Methyl-1H-pyrazol-4-amine",
+    "verdict": "absent"
+   },
+   "C40": {
+    "basis": "recorded by the report: certain, 0.26",
+    "candidate_id": "55ddf5e0-8dc2-4de5-87d3-4f2810f4a88b",
+    "name": "Boc-protected product (SNAr done, Boc still on)",
+    "verdict": "present"
+   },
+   "C41": {
+    "basis": "recorded by the report: certain, 0.06",
+    "candidate_id": "63924639-b603-4c15-8c23-d30feaa80fa9",
+    "name": "Benzylamine-to-pyrimidine dimer (product N-arylated by a second chloropyrimidine unit, free CH2NH2 end)",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "d963dae7-4b01-49f6-ab03-b8dd8f9450cb",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "0.8-1.0 ppm (CH3 triplet) holds no line above five times the noise; integral below 0.05e6 for 3 H.",
+    "candidate_id": "abc99094-bee9-4055-babb-4318a9a39716",
+    "name": "2-butanol",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "868185bf-baaf-45f1-b861-b2d6903c9c8d",
+    "name": "Conjugate acid of the base (C4H8N3+)",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "7ffe5c36-a505-43af-b75a-b26a472cc75c",
+    "name": "Conjugate acid of the base (C17H21ClN3O2+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "60df5efb-d83a-4fc3-bb2e-3aa047136961",
+    "name": "Conjugate acid of the base (C17H21ClN3O2+), isomer 2",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 4.1158646,
+  "turns": 19,
+  "input_tokens": 40,
+  "output_tokens": 55721,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

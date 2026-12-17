@@ -1,0 +1,2172 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O01",
+ "seconds": 1155.3,
+ "dollars": 7.238,
+ "turns": 29,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 50,
+  "output": 81154,
+  "cache_write": 180687,
+  "cache_read": 2424446
+ },
+ "dollars_second_pass": 5.5383,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 24 turns, ran its own code 23 times and made 1 other data request in a second pass on what the first pass of 5 turns left open; both took 19 min, about $7.24. Its report is kept.",
+  "error": null,
+  "dollars": 7.237974400000001,
+  "turns": 29,
+  "seconds": 1154.3563617999898,
+  "record_id": "63dbaf4d-06f5-4c3c-8022-d4b5bedaa656",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No line at 5.30; 5.25-5.35 holds less than three times the noise.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Dichloromethane",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClCCl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No NCH3 singlet in 2.2-2.9; the window integrates to noise.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-methylmorpholine or its hydrochloride",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN1CCOCC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No OCH2 doublet near 4.1; 4.05-4.20 is empty.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Isobutyl chloroformate",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)COC(=O)Cl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No free singlet near 3.86; every line in 3.78-3.90 belongs to a 7 Hz doublet that is assigned.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Benzylamine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "NCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The Boc region 1.2-1.5 holds 9 H of the product plus only the 1.394 singlet (0.13 equivalent x 9 H); no further tert-butyl.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-isobutoxycarbonyl imide of the product",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "COCC(NC(=O)OC(C)(C)C)C(=O)N(Cc1ccccc1)C(=O)OCC(C)C",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; the HSQC 13C axis was moved +0.3 ppm by the app; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. OCH3 3.259 s (3 H), OCH2 3.706 d (2 H), CH 4.229 t (1 H) and Boc 1.382 s (9 H) agree at 1.72-1.86e6 area per H; the benzyl CH2 4.011 s reads 10 % lower.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral measurement; the NMR data cannot tell the enantiomers apart or show racemisation.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       9,
+       10,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.382 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.259 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.706 d, J 7.0 Hz, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.229 t, J 7.0 Hz, 1 H",
+      "shows": "CH (alpha)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.011 s, 2 H",
+      "shows": "NCH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.74 br, 1 H",
+      "shows": "carbamate NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "6.60 br, 1 H",
+      "shows": "amide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21,
+       18,
+       20
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.28 m, 4 H",
+      "shows": "H-ortho/H-meta",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.225 m, 1 H",
+      "shows": "H-para",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "170.0",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "155.2 (weak; HMBC 155.3)",
+      "shows": "carbamate C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "138.1",
+      "shows": "C-ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "128.4",
+      "shows": "C-meta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "127.4",
+      "shows": "C-ortho",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "126.8",
+      "shows": "C-para",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "79.8",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "71.4",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "58.7",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "54.9",
+      "shows": "CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "44.4",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "28.2",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9,
+       10,
+       10,
+       11,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.387, 28.5",
+      "shows": "C(CH3)3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.253, 58.9",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.710, 71.6",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.230, 55.2",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.015, 44.9",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17,
+       21,
+       21,
+       18,
+       18,
+       20,
+       20
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.277, 128.2",
+      "shows": "aromatic CH ortho/meta",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.227, 127.0",
+      "shows": "para CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.230, 71.3",
+      "shows": "CH to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.230, 170.1",
+      "shows": "CH to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.230, 155.3",
+      "shows": "CH to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17,
+       15,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.015, 127.5",
+      "shows": "NCH2 to C-ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.015, 170.1",
+      "shows": "NCH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.015, 138.2",
+      "shows": "NCH2 to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.710, 58.7",
+      "shows": "OCH2 to OCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.710, 54.7",
+      "shows": "OCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.710, 170.1",
+      "shows": "OCH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.266, 71.3",
+      "shows": "OCH3 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8,
+       10,
+       8,
+       11,
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.387, 79.8",
+      "shows": "tBu to C quaternary",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16,
+       20,
+       16
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.277, 138.2",
+      "shows": "H-meta to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       19,
+       21,
+       19
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.277, 126.6",
+      "shows": "H-ortho to C-para",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       15,
+       21,
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.277, 44.3",
+      "shows": "H-ortho to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       17,
+       19,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.227, 127.9",
+      "shows": "H-para to C-ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.230, 3.697",
+      "shows": "CH / OCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.710, 4.230",
+      "shows": "OCH2 / CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc-O-methylserine benzylamide (product)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M5",
+     "M12",
+     "M13",
+     "M16",
+     "M17",
+     "M24",
+     "M26",
+     "M28",
+     "M30",
+     "M4"
+    ],
+    "smiles": "COCC(NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.36",
+    "amount_basis": "Mean of OCH3 3.227 s (3 H, fitted), OCH2 3.743 d (2 H), CH 4.350 t (1 H), NCH2Ph 4.635 s (2 H), isobutyl OCH2 3.885 d (2 H) and CH3 0.907 d (6 H): 0.57-0.71e6 area per H against 1.78e6 per H of the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral measurement.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "0.907 d, J 7.0 Hz, 6 H",
+      "shows": "CH(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.857 nonet, J 7.0 Hz, 1 H",
+      "shows": "CH(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.227 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.743 d, J 7.0 Hz, 2 H",
+      "shows": "OCH2 (serine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.885 d, J 7.0 Hz, 2 H",
+      "shows": "OCH2 (isobutyl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.350 t, J 7.0 Hz, 1 H",
+      "shows": "CH (alpha)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.635 s, 2 H",
+      "shows": "NCH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.71 br, 1 H (shoulder of the product NH)",
+      "shows": "carbamate NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "6.10 br, 1 H",
+      "shows": "amide NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.30-7.35 m, 5 H",
+      "shows": "aromatic H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "168.8 (HMBC only)",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "156.2 (HMBC only)",
+      "shows": "carbamate C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "137.3 (HMBC only)",
+      "shows": "C-ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "128.5",
+      "shows": "C-meta",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "127.6",
+      "shows": "C-ortho",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "127.2",
+      "shows": "C-para",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "73.0",
+      "shows": "OCH2 isobutyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "72.1",
+      "shows": "OCH2 serine",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "58.5",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "54.9",
+      "shows": "CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "44.4",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "27.0",
+      "shows": "CH isobutyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "18.9",
+      "shows": "CH3 isobutyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.228, 58.9",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.345, 55.2",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.637, 44.5",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.888, 73.2",
+      "shows": "OCH2 isobutyl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.856, 27.3",
+      "shows": "CH isobutyl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10,
+       11,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "0.904, 19.1",
+      "shows": "CH3 isobutyl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18,
+       20,
+       20
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.328, 128.6",
+      "shows": "aromatic CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.637, 168.8",
+      "shows": "NCH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17,
+       15,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.637, 127.9",
+      "shows": "NCH2 to C-ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.637, 137.3",
+      "shows": "NCH2 to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.345, 156.2",
+      "shows": "CH to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       12
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.345, 168.8",
+      "shows": "CH to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.357, 72.2",
+      "shows": "CH to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.748, 58.7",
+      "shows": "OCH2 to OCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.748, 54.7",
+      "shows": "OCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10,
+       8,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.888, 18.7",
+      "shows": "isobutyl OCH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.888, 26.8",
+      "shows": "isobutyl OCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.856, 73.1",
+      "shows": "isobutyl CH to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9,
+       11,
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "0.904, 27.3",
+      "shows": "isobutyl CH3 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8,
+       11,
+       8
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "0.904, 73.1",
+      "shows": "isobutyl CH3 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "4.345, 3.748",
+      "shows": "CH / OCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "3.888, 1.869",
+      "shows": "isobutyl OCH2 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "1.856, 0.904",
+      "shows": "isobutyl CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+      "observed": "7.357",
+      "shows": "aromatic H (edge of multiplet)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M8",
+     "M15",
+     "M18",
+     "M19",
+     "M22",
+     "M23",
+     "M25",
+     "M31",
+     "M32",
+     "M33",
+     "M12",
+     "M13"
+    ],
+    "smiles": "COCC(NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.16",
+    "amount_basis": "NCH2Ph 4.410 s (2 H, 0.29e6 per H) and isobutyl OCH2 3.844 d (2 H, 0.28e6 per H) against 1.78e6 per H of the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "0.911 d, J 7.0 Hz, 6 H",
+      "shows": "CH(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "1.971 nonet, J 7.0 Hz, 1 H",
+      "shows": "CH(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.844 d, J 7.0 Hz, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "4.410 s, 2 H",
+      "shows": "NCH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "156.2 (HMBC only)",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "19.1",
+      "shows": "CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "4.408, 45.7",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.850, 72.8",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "1.971, 27.7",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11,
+       9,
+       15
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "4.408, 127.0",
+      "shows": "NCH2 to C-ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "4.408, 138.2",
+      "shows": "NCH2 to C-ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.837, 19.2",
+      "shows": "OCH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.837, 27.7",
+      "shows": "OCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.837, 156.2",
+      "shows": "OCH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       2,
+       3
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "1.971, 19.2",
+      "shows": "CH to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "3.850, 1.971",
+      "shows": "OCH2 / CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       2,
+       3
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "1.971, 0.904",
+      "shows": "CH / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "45.7 (HSQC)",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "72.8 (HSQC)",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "27.7 (HSQC)",
+      "shows": "CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "138.2 (HMBC)",
+      "shows": "C-ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       15
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "127.0 (HMBC)",
+      "shows": "C-ortho",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "4.88 br, 1 H (weak hump; a second weak hump at 5.16)",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "atoms_in": "CC(C)COC(=O)NCc1ccccc1",
+      "observed": "7.20-7.37 m, 5 H, under the other benzyl groups (edge lines 7.195, 7.357, 7.369)",
+      "shows": "aromatic H",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Isobutyl N-benzylcarbamate",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M9",
+     "M20",
+     "M3",
+     "M15",
+     "M31"
+    ],
+    "smiles": "CC(C)COC(=O)NCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.13",
+    "amount_basis": "OCH3 3.213 s (3 H), OCH2 3.802 d (2 H), CH 4.257 t (1 H, two of three lines free) and Boc 1.394 s (9 H): 0.22-0.25e6 area per H against 1.78e6 per H of the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No chiral measurement.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       9,
+       10,
+       11
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "1.394 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.213 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.802 d, J 7.0 Hz, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "4.257 t, J 7.0 Hz, 1 H",
+      "shows": "CH (alpha)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.799, 71.6",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.799, 53.8",
+      "shows": "OCH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.215, 71.8",
+      "shows": "OCH3 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "4.256, 155.8",
+      "shows": "CH to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+      "observed": "3.799, 4.256",
+      "shows": "OCH2 / CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc-O-methylserine (starting acid, or a close Boc-Ser(OMe) derivative)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M6",
+     "M10",
+     "M15",
+     "M17"
+    ],
+    "smiles": "COCC(NC(=O)OC(C)(C)C)C(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "0.013",
+    "amount_basis": "0.000 s counted as 12 H against 1.78e6 area per H of the product.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3499,
+    "size": "3.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3156,
+    "size": "7.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.3128,
+    "size": "83 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.2836,
+    "size": "61 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M29",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 7.2565,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 7.2248,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl N-benzylcarbamate",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.2017,
+    "size": "0.86 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.5959,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.1037,
+    "size": "3.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.7386,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.707,
+    "size": "1.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.6354,
+    "size": "8.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M21",
+    "note": "Unknown: A fourth CH3O-CH2-CH(N)-C(=O) unit in 3:2:1 ratio: OCH3 3.230 s, OCH2 doublet at about 3.74 (under the 3.743 doublet of the isobutyl carbamate analogue), CH 4.424 t (J 7.0 Hz, lines 4.438 and 4.424 seen, the third under 4.410). Two sharp lines of equal area at 4.391 and 4.364 (14.0 Hz apart) fit 2 H each of the same species: two different benzylic N-CH2 groups. A shoulder at 1.378 on the product's tert-butyl line (about 9 H at this level) suggests it also carries a Boc group.",
+    "pattern": "s",
+    "ppm": 4.4238,
+    "size": "0.44 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Isobutyl N-benzylcarbamate",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.4103,
+    "size": "3.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.364,
+    "size": "5.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.3506,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.243,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.0113,
+    "size": "22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "td",
+    "ppm": 3.8435,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.7404,
+    "size": "0.27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 3.7246,
+    "size": "32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.2434,
+    "size": "51 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M11",
+    "note": "Unknown: A fourth CH3O-CH2-CH(N)-C(=O) unit in 3:2:1 ratio: OCH3 3.230 s, OCH2 doublet at about 3.74 (under the 3.743 doublet of the isobutyl carbamate analogue), CH 4.424 t (J 7.0 Hz, lines 4.438 and 4.424 seen, the third under 4.410). Two sharp lines of equal area at 4.391 and 4.364 (14.0 Hz apart) fit 2 H each of the same species: two different benzylic N-CH2 groups. A shoulder at 1.378 on the product's tert-butyl line (about 9 H at this level) suggests it also carries a Boc group.",
+    "pattern": "s",
+    "ppm": 3.2304,
+    "size": "0.38 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Boc-O-methylserine (starting acid, or a close Boc-Ser(OMe) derivative)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.213,
+    "size": "4.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl N-benzylcarbamate",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.9706,
+    "size": "0.98 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.8573,
+    "size": "3.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (water: water)",
+    "id": "M7",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5598,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine (starting acid, or a close Boc-Ser(OMe) derivative)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.3942,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.3816,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-O-methylserine benzylamide (product)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.3756,
+    "size": "93 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 0.9092,
+    "size": "36 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M2",
+    "note": "Unknown: Broad foot at 0.89 under the isobutyl methyl doublets (about 300 in line area, 0.2 H per mole of product) and a small line at 7.202 at the high-field edge of the aromatic multiplet",
+    "pattern": "s",
+    "ppm": 0.891,
+    "size": "5.8 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Tetramethylsilane",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the expected Boc-O-methylserine benzylamide, with three by-products at 0.13 to 0.36 mol per mol of it and one trace species at 0.04. The coupling was done and the work-up removed base, solvent and chloroformate.\nMain compound: Boc-O-methylserine benzylamide, 1 (the unit; no internal standard was charged).\nMinor: a second O-methylserine benzylamide that carries an isobutyl carbamate in place of Boc, 0.36 (probable); isobutyl N-benzylcarbamate, 0.16 (probable); Boc-O-methylserine, most likely the unreacted acid, 0.13 (probable); a trace O-methylserine species with two benzylic CH2 groups, 0.04 (no structure proven); TMS 0.013.\nWhere the material went: of the O-methylserine units seen, 65 % are product, 23 % the isobutyl carbamate analogue, 9 % the Boc acid and 3 % the trace species. Of the benzyl groups, 63 % are product, 23 % the analogue, 10 % isobutyl benzylcarbamate and up to 5 % the trace species. No free benzylamine, N-methylmorpholine, isobutyl chloroformate or dichloromethane is left (each below 0.02).\nDo the integrals add up? Yes within 10 %. The Boc region 1.2-1.5 holds 10.1 H per product, against 9 H of product plus 1.2 H of the Boc acid; a shoulder at 1.378 (about 0.3 H) lies inside the product's line. The aromatic region 7.0-7.6 holds 7.9 to 8.3 H per product; product, carbamate analogue, isobutyl benzylcarbamate and residual CHCl3 explain 7.7 H, and the 0.25 to 0.7 H left fits the benzyl groups of the trace species (0.4 H). The NH hump at 4.66-4.84 holds 0.8 to 1.3 H against 1.36 H expected. The product benzyl CH2 at 4.01 reads 2.0 H by line fit.\nStill unexplained: (1) The two lines at 4.391 and 4.364, which the first pass left as a 14 Hz doublet of 0.08. Second pass: they are not a serine CH (no HSQC peak at 55) and have no coupling partner; they are most simply two benzylic N-CH2 singlets, 2 H each, of the same 0.04 species that gives the triplet at 4.424, the OCH3 at 3.230 and an OCH2 doublet under 3.743. The HSQC and HMBC support for 'benzylic' is weak (4 to 7 times the noise). The best candidate is the N,N-dibenzylamide of Boc-O-methylserine, from dibenzylamine in the benzylamine; the benzylurea of O-methylserine benzylamide is the alternative. LC-MS decides (m/z 399 against 342; 241 for N,N'-dibenzylurea). (2) How the Boc-free isobutyl carbamate analogue forms. It has no tert-butyl signal; unprotected O-methylserine in the starting acid is the simplest source, and a 1H spectrum of the starting acid would show it. Its isobutyl group is tied to the serine unit by equal amounts only; it is an isomer of the product (both m/z 309), so isolation or a longer HMBC is needed. (3) The configuration of every serine unit is open: no chiral measurement.\nNot assigned: the Boc carbons, carbonyl carbon and CH carbon of the Boc acid, and the aromatic and NH signals of isobutyl benzylcarbamate (hidden under the product's); the alpha CH of the Boc acid has no resolved HSQC peak (it lies under the product's at 4.23/55.2); the serine OCH2 of the carbamate analogue has no resolved HSQC peak beside the product's 3.71/71.6.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the expected Boc-O-methylserine benzylamide, with three by-products at 0.13 to 0.36 mol per mol of it and one trace species at 0.04. The coupling was done and the work-up removed base, solvent and chloroformate.\nMain compound: Boc-O-methylserine benzylamide, 1 (the unit; no internal standard was charged).\nMinor: a second O-methylserine benzylamide that carries an isobutyl carbamate in place of Boc, 0.36 (probable); isobutyl N-benzylcarbamate, 0.16 (probable); Boc-O-methylserine, most likely the unreacted acid, 0.13 (probable); a trace O-methylserine species with two benzylic CH2 groups, 0.04 (no structure proven); TMS 0.013.\nWhere the material went: of the O-methylserine units seen, 65 % are product, 23 % the isobutyl carbamate analogue, 9 % the Boc acid and 3 % the trace species. Of the benzyl groups, 63 % are product, 23 % the analogue, 10 % isobutyl benzylcarbamate and up to 5 % the trace species. No free benzylamine, N-methylmorpholine, isobutyl chloroformate or dichloromethane is left (each below 0.02).\nDo the integrals add up? Yes within 10 %. The Boc region 1.2-1.5 holds 10.1 H per product, against 9 H of product plus 1.2 H of the Boc acid; a shoulder at 1.378 (about 0.3 H) lies inside the product's line. The aromatic region 7.0-7.6 holds 7.9 to 8.3 H per product; product, carbamate analogue, isobutyl benzylcarbamate and residual CHCl3 explain 7.7 H, and the 0.25 to 0.7 H left fits the benzyl groups of the trace species (0.4 H). The NH hump at 4.66-4.84 holds 0.8 to 1.3 H against 1.36 H expected. The product benzyl CH2 at 4.01 reads 2.0 H by line fit.\nStill unexplained: (1) The two lines at 4.391 and 4.364, which the first pass left as a 14 Hz doublet of 0.08. Second pass: they are not a serine CH (no HSQC peak at 55) and have no coupling partner; they are most simply two benzylic N-CH2 singlets, 2 H each, of the same 0.04 species that gives the triplet at 4.424, the OCH3 at 3.230 and an OCH2 doublet under 3.743. The HSQC and HMBC support for 'benzylic' is weak (4 to 7 times the noise). The best candidate is the N,N-dibenzylamide of Boc-O-methylserine, from dibenzylamine in the benzylamine; the benzylurea of O-methylserine benzylamide is the alternative. LC-MS decides (m/z 399 against 342; 241 for N,N'-dibenzylurea). (2) How the Boc-free isobutyl carbamate analogue forms. It has no tert-butyl signal; unprotected O-methylserine in the starting acid is the simplest source, and a 1H spectrum of the starting acid would show it. Its isobutyl group is tied to the serine unit by equal amounts only; it is an isomer of the product (both m/z 309), so isolation or a longer HMBC is needed. (3) The configuration of every serine unit is open: no chiral measurement.\nNot assigned: the Boc carbons, carbonyl carbon and CH carbon of the Boc acid, and the aromatic and NH signals of isobutyl benzylcarbamate (hidden under the product's); the alpha CH of the Boc acid has no resolved HSQC peak (it lies under the product's at 4.23/55.2); the serine OCH2 of the carbamate analogue has no resolved HSQC peak beside the product's 3.71/71.6."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (and of the starting acid): Counts the components; confirms isobutyl benzylcarbamate (m/z 208) and the Boc acid (m/z 220); names the trace species with the two benzylic CH2 lines: m/z 399 for the N,N-dibenzylamide of Boc-O-methylserine, 342 for the benzylurea of O-methylserine benzylamide, 241 for N,N'-dibenzylurea."
+    },
+    {
+     "settle_by": "",
+     "text": "1H NMR of the two starting lots: the Boc-O-methylserine and the benzylamine: Whether the acid contains unprotected O-methylserine (the likely source of the Boc-free isobutyl carbamate analogue) and whether the benzylamine contains dibenzylamine (the likely source of the trace species)."
+    },
+    {
+     "settle_by": "",
+     "text": "Chromatographic isolation of the 0.36-equivalent by-product, then HMBC with more scans and HRMS: The link of the isobutyl OCH2 to the 156.2 carbamate carbon, which would make its structure certain; chiral HPLC of the isolated product would give its ee."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the isobutyl chloroformate / N-methylmorpholine coupling of Boc-O-methylserine with benzylamine; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000; 13C on CDCl3 at 77.16; the HSQC 13C axis was moved +0.3 ppm by the app; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Boc-O-methylserine benzylamide (product)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane",
+   "M10": "Boc-O-methylserine (starting acid, or a close Boc-Ser(OMe) derivative)",
+   "M12": "Boc-O-methylserine benzylamide (product)",
+   "M13": "Boc-O-methylserine benzylamide (product)",
+   "M15": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M16": "Boc-O-methylserine benzylamide (product)",
+   "M17": "Boc-O-methylserine benzylamide (product)",
+   "M18": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M19": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M20": "Isobutyl N-benzylcarbamate",
+   "M22": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M23": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M24": "Boc-O-methylserine benzylamide (product)",
+   "M25": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M26": "Boc-O-methylserine benzylamide (product)",
+   "M28": "Boc-O-methylserine benzylamide (product)",
+   "M29": "solvent",
+   "M3": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M30": "Boc-O-methylserine benzylamide (product)",
+   "M31": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M32": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M33": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M4": "Boc-O-methylserine benzylamide (product)",
+   "M5": "Boc-O-methylserine benzylamide (product)",
+   "M6": "Boc-O-methylserine (starting acid, or a close Boc-Ser(OMe) derivative)",
+   "M7": "solvent",
+   "M8": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+   "M9": "Isobutyl N-benzylcarbamate"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the isobutyl chloroformate / N-methylmorpholine coupling of Boc-O-methylserine with benzylamine; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the expected Boc-O-methylserine benzylamide, with three by-products at 0.13 to 0.36 mol per mol of it and one trace species at 0.04. The coupling was done and the work-up removed base, solvent and chloroformate.\nMain compound: Boc-O-methylserine benzylamide, 1 (the unit; no internal standard was charged).\nMinor: a second O-methylserine benzylamide that carries an isobutyl carbamate in place of Boc, 0.36 (probable); isobutyl N-benzylcarbamate, 0.16 (probable); Boc-O-methylserine, most likely the unreacted acid, 0.13 (probable); a trace O-methylserine species with two benzylic CH2 groups, 0.04 (no structure proven); TMS 0.013.\nWhere the material went: of the O-methylserine units seen, 65 % are product, 23 % the isobutyl carbamate analogue, 9 % the Boc acid and 3 % the trace species. Of the benzyl groups, 63 % are product, 23 % the analogue, 10 % isobutyl benzylcarbamate and up to 5 % the trace species. No free benzylamine, N-methylmorpholine, isobutyl chloroformate or dichloromethane is left (each below 0.02).\nDo the integrals add up? Yes within 10 %. The Boc region 1.2-1.5 holds 10.1 H per product, against 9 H of product plus 1.2 H of the Boc acid; a shoulder at 1.378 (about 0.3 H) lies inside the product's line. The aromatic region 7.0-7.6 holds 7.9 to 8.3 H per product; product, carbamate analogue, isobutyl benzylcarbamate and residual CHCl3 explain 7.7 H, and the 0.25 to 0.7 H left fits the benzyl groups of the trace species (0.4 H). The NH hump at 4.66-4.84 holds 0.8 to 1.3 H against 1.36 H expected. The product benzyl CH2 at 4.01 reads 2.0 H by line fit.\nStill unexplained: (1) The two lines at 4.391 and 4.364, which the first pass left as a 14 Hz doublet of 0.08. Second pass: they are not a serine CH (no HSQC peak at 55) and have no coupling partner; they are most simply two benzylic N-CH2 singlets, 2 H each, of the same 0.04 species that gives the triplet at 4.424, the OCH3 at 3.230 and an OCH2 doublet under 3.743. The HSQC and HMBC support for 'benzylic' is weak (4 to 7 times the noise). The best candidate is the N,N-dibenzylamide of Boc-O-methylserine, from dibenzylamine in the benzylamine; the benzylurea of O-methylserine benzylamide is the alternative. LC-MS decides (m/z 399 against 342; 241 for N,N'-dibenzylurea). (2) How the Boc-free isobutyl carbamate analogue forms. It has no tert-butyl signal; unprotected O-methylserine in the starting acid is the simplest source, and a 1H spectrum of the starting acid would show it. Its isobutyl group is tied to the serine unit by equal amounts only; it is an isomer of the product (both m/z 309), so isolation or a longer HMBC is needed. (3) The configuration of every serine unit is open: no chiral measurement.\nNot assigned: the Boc carbons, carbonyl carbon and CH carbon of the Boc acid, and the aromatic and NH signals of isobutyl benzylcarbamate (hidden under the product's); the alpha CH of the Boc acid has no resolved HSQC peak (it lies under the product's at 4.23/55.2); the serine OCH2 of the carbamate analogue has no resolved HSQC peak beside the product's 3.71/71.6.",
+  "unexplained": [],
+  "unit": "Boc-O-methylserine benzylamide (product)",
+  "unknowns": [
+   {
+    "amount": "0.04",
+    "amount_basis": "Lorentzian line areas against 1630 per H of the product: CH 4.424 t counted as 1 H gives 62; OCH3 3.230 as 3 H gives 55 per H; the excess of the 3.743 doublet over the other signals of the carbamate analogue, as 2 H, gives 65 per H; the lines 4.391 (124) and 4.364 (128, after taking off the outer line of the 4.351 triplet) as 2 H each give 62 and 64 per H; the 1.378 shoulder (400 to 500) as 9 H gives 45 to 55 per H. If the two lines at 4.391/4.364 are instead a 2 H signal of a separate compound, that compound is at 0.08.",
+    "assignments": [
+     {
+      "atoms": "CH (alpha)",
+      "nucleus": "1H",
+      "shift": "4.424 t, J 7.0 Hz, 1 H (third line under 4.410)",
+      "signal": "M21"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "1H",
+      "shift": "3.230 s, 3 H",
+      "signal": "M11"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "3.74 d, J 7.0 Hz, 2 H",
+      "signal": "M14"
+     },
+     {
+      "atoms": "benzylic NCH2 (two groups)",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "4.391 s and 4.364 s, 2 H each",
+      "signal": "M19"
+     },
+     {
+      "atoms": "C(CH3)3 (tentative)",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "1.378 s shoulder, about 9 H",
+      "signal": "M4"
+     },
+     {
+      "atoms": "CH / OCH2",
+      "nucleus": "COSY",
+      "shift": "4.421, 3.748"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "LC-MS m/z 399 [M+H]+; dibenzylamine in the benzylamine lot (GC or 1H, singlet near 3.8); best fit if the 1.378 shoulder is its Boc",
+      "smiles": "COCC(NC(=O)OC(C)(C)C)C(=O)N(Cc1ccccc1)Cc1ccccc1"
+     },
+     {
+      "settles": "LC-MS m/z 342 [M+H]+; no tert-butyl, urea C=O near 158 in HMBC from one benzyl CH2",
+      "smiles": "COCC(NC(=O)NCc1ccccc1)C(=O)NCc1ccccc1"
+     },
+     {
+      "settles": "LC-MS m/z 241 [M+H]+; would own only one of the two lines (4 H), the serine signals then belong to another trace compound",
+      "smiles": "O=C(NCc1ccccc1)NCc1ccccc1"
+     }
+    ],
+    "fragment": "A fourth CH3O-CH2-CH(N)-C(=O) unit in 3:2:1 ratio: OCH3 3.230 s, OCH2 doublet at about 3.74 (under the 3.743 doublet of the isobutyl carbamate analogue), CH 4.424 t (J 7.0 Hz, lines 4.438 and 4.424 seen, the third under 4.410). Two sharp lines of equal area at 4.391 and 4.364 (14.0 Hz apart) fit 2 H each of the same species: two different benzylic N-CH2 groups. A shoulder at 1.378 on the product's tert-butyl line (about 9 H at this level) suggests it also carries a Boc group.",
+    "name": "Trace O-methylserine species with two benzylic CH2 lines",
+    "named_by": "LC-MS of the crude (and of the starting acid): Counts the components; confirms isobutyl benzylcarbamate (m/z 208) and the Boc acid (m/z 220); names the trace species with the two benzylic CH2 lines: m/z 399 for the N,N-dibenzylamide of Boc-O-methylserine, 342 for the benzylurea of O-methylserine benzylamide, 241 for N,N'-dibenzylurea.",
+    "signals": [
+     "M21",
+     "M11",
+     "M14",
+     "M19",
+     "M4"
+    ],
+    "tried": "The two lines at 4.391/4.364 were tested four ways. (1) A second serine CH: ruled out, the edited HSQC row at 55.2 shows no positive excess at 4.36 to 4.40 beside the 4.35 peak (5 and 10 against 6 and 11 on the mirror side; about 13 expected). (2) A benzylic N-CH2: weakly supported, the negative HSQC peak at 4.408/45.7 is wider than the isolated benzyl CH2 peaks at 4.015 and 4.637 by 4 to 7 times the noise in each of the columns 4.357 to 4.396 (centre near 45.3), and the HMBC column at 4.370 holds about 5 times the noise more at 127.5 than the line shape gives. (3) An AB quartet with the 4.410 singlet or with the lines at 4.424/4.438: ruled out, the line spacings (7.0, 6.8, 9.5, 14.0 Hz) and unequal outer lines do not fit. (4) A true 14 Hz doublet with a far partner: no second doublet of this size is free anywhere from 3.3 to 5.3, and every 7 Hz doublet and triplet there has the line ratio its own roofing gives, so nothing of this size hides under them. The reading left is two singlets of 2 H each. The link of the CH 4.424 to the OCH2 near 3.74 is a weak COSY peak (about 9 times the noise at 4.42/3.74, twice what the tail of the neighbouring 4.35/3.75 peak gives). No isobutyl group belongs to it: both isobutyl OCH2 doublets match their own compounds within 3 %. The benzyl groups are tied to the serine unit by equal amounts only, and the Boc shoulder is not resolved, so no structure is proven. N,N'-dibenzylurea alone (the first pass's candidate) needs one 4 H singlet and does not explain two lines."
+   },
+   {
+    "amount": "",
+    "amount_basis": "Each below 0.2 H per mole of product; not integrated separately.",
+    "assignments": [
+     {
+      "atoms": "CH3-like foot",
+      "nucleus": "1H",
+      "shift": "0.891 br",
+      "signal": "M2"
+     },
+     {
+      "atoms": "aryl H edge line",
+      "nucleus": "1H",
+      "shift": "7.202",
+      "signal": "M27"
+     }
+    ],
+    "candidates": [],
+    "fragment": "Broad foot at 0.89 under the isobutyl methyl doublets (about 300 in line area, 0.2 H per mole of product) and a small line at 7.202 at the high-field edge of the aromatic multiplet",
+    "name": "Unknown small lines",
+    "named_by": "",
+    "signals": [
+     "M2",
+     "M27"
+    ],
+    "tried": "The 0.89 foot is about 10 Hz wide and has no 2D peak of its own: a line-shape foot of the two overlapped methyl doublets, or a trace of hydrocarbon grease (weak lines at 0.79 to 0.84 and 1.23 to 1.31, 5 to 12 times the noise). The 7.202 line fits the outer line of a para-H multiplet of one of the benzyl compounds."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.13",
+    "candidate_id": "23d099e5-8133-43ab-b0ab-91fb7adf961f",
+    "name": "Starting material 1 (C9H17NO5)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "93341421-25f4-4ad7-88ce-6bdf3279792d",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C11": {
+    "basis": "recorded by the report: certain, 0.013",
+    "candidate_id": "77d7f93a-b292-48ee-88e9-3d71da80c2d2",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "3e7cda63-4e21-4606-861d-3e0462932f2c",
+    "name": "Product 1 (C16H24N2O4)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No line at 5.30; 5.25-5.35 holds less than three times the noise.",
+    "candidate_id": "cf4119fa-1ec0-4dd9-8ce3-06daa2dc71dd",
+    "name": "Dichloromethane",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No OCH2 doublet near 4.1; 4.05-4.20 is empty.",
+    "candidate_id": "4c3389c0-d151-414a-b1c7-b151e2968fa8",
+    "name": "Isobutyl chlorocarbonate",
+    "verdict": "absent"
+   },
+   "C40": {
+    "basis": "recorded by the report: certain, 0.36",
+    "candidate_id": "d581cffa-ff29-4bcf-b1fe-efbf184885f4",
+    "name": "Isobutyl carbamate analogue of the product (iBuOCO-Ser(OMe)-NHBn)",
+    "verdict": "present"
+   },
+   "C41": {
+    "basis": "recorded by the report: certain, 0.16",
+    "candidate_id": "59fbfc76-f32e-49c5-ad26-11ba353f0a3e",
+    "name": "Isobutyl N-benzylcarbamate",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "No NCH3 singlet in 2.2-2.9; the window integrates to noise.",
+    "candidate_id": "74c01e84-a3a1-45a5-b111-eda2227fdd7d",
+    "name": "N-methylmorpholine",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "No free singlet near 3.86; every line in 3.78-3.90 belongs to a 7 Hz doublet that is assigned.",
+    "candidate_id": "b05e82ba-32ff-4724-8e9a-aa429182037d",
+    "name": "Benzylamine",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "0c399e04-332c-4375-beac-e7519ca89b69",
+    "name": "Conjugate acid of the base",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "52cee339-5c49-471b-9e94-d9792b8a7a12",
+    "name": "Amide coupling again",
+    "verdict": "present"
+   },
+   "C9": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "68f59f02-c417-4ed4-abc3-1e8af74ab899",
+    "name": "Water",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 5.5383192,
+  "turns": 24,
+  "input_tokens": 50,
+  "output_tokens": 81154,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

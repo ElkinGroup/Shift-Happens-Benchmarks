@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1\nReagents: CN(C)CCCl.Cl . O=C([O-])[O-].[K+].[K+]\nIntended product: CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"CN(C)CCOc1ccc(C[C@@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\",\"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COCCN(C)C)Cc2ccccc2)cc1\",\"C[N+](C)(CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1)CCN(C)C.[Cl-]\",\"CN(C)CCOC[C@@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1\",\"CN(C)CCO\",\"C[N+]1(C)CC[N+](C)(C)CC1.[Cl-].[Cl-]\",\"CN(C)C=C\",\"CN(C)CCOC(=O)OCCN(C)C\",\"O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1.O=C(N[C@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1\",\"CN(C)CCOc1ccc(C[C@H](N)C(=O)N[C@H](CO)Cc2ccccc2)cc1\"]",
+ "input_tokens": 255,
+ "output_tokens": 519
+}

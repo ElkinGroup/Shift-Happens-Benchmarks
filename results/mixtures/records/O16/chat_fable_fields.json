@@ -1,0 +1,2019 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O16",
+ "seconds": 1550.3,
+ "dollars": 8.4803,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 45,
+ "tokens_detail": {
+  "input": 94,
+  "output": 146710,
+  "cache_write": 205238,
+  "cache_read": 2794090
+ },
+ "calls": [
+  {
+   "seconds": 1490.5,
+   "stop": "end_turn",
+   "tokens": [
+    94,
+    146710,
+    205238,
+    2794090
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "**Result:** the crude is only about half product on a pyrimidine basis. Besides product, unreacted Boc starting material and benzoic acid, there are two methoxy\u2011pyrimidines the scheme does not predict, one product\u2011like unknown and a possible trace dimethoxypyrimidine.\n\n| Species | Amount (product = 1.0) | Confidence | Key evidence |\n|---|---|---|---|\n| Product (free amine) | 1.00 | certain | N\u2011CH3 2.491/33.7 \u2192 pyrrolidine CH 57.5; full COSY/HMBC chain |\n| Benzoic acid | 1.37 | certain | 8.05/7.51/7.44, C=O 168.6, CO2H 11.8 (1.4 H) |\n| Boc starting material | 0.16 | certain | tBu 1.446 (9H) and N\u2011CH3 2.729 (3H) at 3:1; HMBC to C=O 156.3 and O\u2011C 78.1 |\n| 4\u2011OMe analogue (no cyclopropylmethylamino group) | 0.40 | probable | OCH3 3.778/52.4 and H\u20115 5.453 both \u2192 C 169.6; no cyclopropyl signals at this level |\n| 2\u2011OMe analogue (OMe instead of NH2) | 0.21 | probable | seven signals at 0.21; OCH3 3.722/53.7 \u2192 C 166.6, which H\u20115 does not reach |\n| Product\u2011like unknown | 0.10 | unknown | own H\u20115 5.340/77.5, cyclopropylmethyl, pyrrolidine and N\u2011CH3 sets |\n| 4,6\u2011Dimethoxypyrimidin\u20112\u2011amine | ~0.08 | possible | singlet 5.516 plus an OCH3 shoulder at 3.776 |\n\n- **Conversion:** Boc removal is about 86% complete (SM/(SM+product) = 0.14).\n- **Absent:** toluene, methanol, methyl benzoate, tert\u2011butyl benzoate and the N\u2011benzoyl amide; limits are in the JSON.\n- **Origin of the methoxy compounds:** the spectra show the structures but not how they arise. Methanol displacing an amine, or impurities carried in with the starting material, would both fit.\n- **2\u2011OMe analogue caveat:** its cyclopropyl CH2 protons sit at 1.24 ppm instead of about 0.5. The carbons (4.5, 11.3, 45.9) and correlations still say cyclopropylmethyl, but the structure does not explain that shift.\n- **Atom numbers were not checked with RDKit.** It is not installed in the sandbox and cannot be added, so I verified the numbering with my own SMILES\u2011order tokenizer; please re\u2011check if that matters.\n- **Processing:** the folders held only raw FIDs, so I processed everything myself, referenced to TMS 0.00 / CDCl3 77.16. The 13C 1D is weak (product CH about 20:1), so minor\u2011species quaternary carbons are at or below 3\u20134\u03c3. HMBC carbon values are good to about \u00b10.5 ppm.\n\n```json\n{\"unit\": \"product CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1 = 1.0 (mol per mol, from 1H line areas)\", \"mass_balance\": \"Product = 1.00. Six pyrimidine species are seen (six H-5 singlets): product 1.00, a 4-methoxy des-(cyclopropylmethylamino) analogue 0.40, a methoxy compound that keeps both amine substituents (best fit 2-OMe in place of 2-NH2) 0.21, unreacted Boc starting material 0.16, a product-like unknown 0.10 and a small methoxypyrimidine ~0.08; sum ~1.95, so the product is only ~51 mol% of the pyrimidine material and Boc removal is ~86% complete (SM/(SM+product) = 0.14). Benzoic acid 1.37 per product (0.70 per total pyrimidine); CO2H integrates 1.4 H at 11.8 ppm. No second aromatic ring system: no methyl or tert-butyl benzoate, no benzamide. Toluene and methanol are gone (<0.01). No tert-butyl by-products; the only tBu singlet (1.446) matches the SM N-CH3 9:3. A 4 Hz wide line at 1.56 ppm (0.63 H) is taken as water. All amounts from fitted 1H line areas against product N-CH3/H-5/CH2 signals (agree within 2%). Not assigned: (1) product NHCH3 proton not located (possibly the 1.56 or 1.63 ppm lines); product C4-NH at 5.50 is tentative (0.7 H). (2) SM: NH2/NH protons not located; 13C lines of N-CH3 (HSQC 30.6), NCH2 (HSQC 44.9), C-4', C-5 pyrimidine, cyclopropyl carbons and all quaternary carbons are below noise or under product lines in the 1D (HMBC places C=O 156.3, O-C 78.1, C-6 161.0, C-4 164.6); HSQC of H-5, H2-4' and cyclopropyl CH/CH2 not resolved from the product cross-peaks; COSY H-3/H2-2 and H-3/H2-4 not resolved from neighbouring peaks. (3) 4-OMe compound: C-2 13C not identified (one of the weak 165.0/165.35 lines), NHCH3 proton not located, HSQC of H2-4 (1.996/28.95) merged with product 2.02/28.8. (4) 2-OMe compound: 13C of C-4 and C-6 (HMBC ~165.1-165.6 and ~163.9) and pyrrolidine C-4 not identified in the 1D, NH protons not located, HSQC of H2-5, H2-4 and N-CH3 and COSY H2-5/H2-4 merged with product peaks. (5) Benzoic acid: COSY H-meta/H-para (0.07 ppm apart) merged with the diagonal; HMBC to C-ipso not observed. (6) Broad exchangeable signals at 4.90 (0.25 H), 4.42 (0.23 H), 3.83 (~0.1 H), 1.72 (0.09 H) and 1.63 (0.29 H) are NH/NH2 of the minor species and are not assigned individually. 13C 1D S/N is low (product CH ~20:1), so minor-species quaternary carbons are at or below 3-4 sigma; HMBC F1 values are good to about +/-0.5 ppm.\", \"compounds\": [{\"name\": \"Product: 4-(cyclopropylmethylamino)-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine\", \"smiles\": \"CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"Reference. Fitted 1H areas of N-CH3 2.491 (3H), H-5 5.559 (1H), NCH2 3.132 (2H), H2-2 3.340 (2H) and cyclopropyl CH2 0.476 (4H) agree within 1%.\", \"confidence\": \"certain\", \"reason\": \"Largest pyrimidine set. Amine N-CH3 singlet 2.491/33.7 with HMBC to the pyrrolidine CH (57.5), no Boc. COSY chains H2-5/H2-4/H-3/H2-2 and NCH2/CH/CH2(cPr); HMBC from both pyrrolidine NCH2 groups to C-6 (161.5) and from NCH2-cPr and H-5 to C-4 (165.2).\", \"forms_by\": \"HCl-mediated removal of the Boc group from the starting material, then NaOH work-up to the free base.\", \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.559\"}, {\"atoms\": \"C4-NH-CH2 (br, 1H; tentative, integrates 0.7H)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"5.50\"}, {\"atoms\": \"C2-NH2 (br s, 2H)\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"4.75\"}, {\"atoms\": \"pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"3.552\"}, {\"atoms\": \"pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"3.340\"}, {\"atoms\": \"NH-CH2-cPr (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"3.132\"}, {\"atoms\": \"pyrrolidine H-3 (quint, J = 7.0 Hz, 1H)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.053\"}, {\"atoms\": \"N-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.491\"}, {\"atoms\": \"pyrrolidine H2-4 (q, J = 7.0 Hz, 2H)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"2.021\"}, {\"atoms\": \"cyclopropyl CH (m, 1H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"1.406\"}, {\"atoms\": \"cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H)\", \"atom_numbers\": [13, 14], \"nucleus\": \"1H\", \"shift\": \"0.476\"}, {\"atoms\": \"pyrimidine C-4 (C-NHCH2)\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"165.16\"}, {\"atoms\": \"pyrimidine C-2 (C-NH2)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"163.97\"}, {\"atoms\": \"pyrimidine C-6 (C-N pyrrolidine)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"161.52\"}, {\"atoms\": \"pyrimidine C-5 (CH)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"80.41\"}, {\"atoms\": \"pyrrolidine C-3 (CH)\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"57.49\"}, {\"atoms\": \"pyrrolidine C-2\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"51.13\"}, {\"atoms\": \"pyrrolidine C-5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"47.12\"}, {\"atoms\": \"NH-CH2-cPr\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"44.50\"}, {\"atoms\": \"N-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"33.73\"}, {\"atoms\": \"pyrrolidine C-4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"28.71\"}, {\"atoms\": \"cyclopropyl CH\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"12.70\"}, {\"atoms\": \"cyclopropyl CH2 x2\", \"atom_numbers\": [13, 14], \"nucleus\": \"13C\", \"shift\": \"4.66\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"5.559, 80.45\"}, {\"atoms\": \"pyrrolidine H2-5/C-5 (CH2)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"3.553, 47.13\"}, {\"atoms\": \"pyrrolidine H2-2/C-2 (CH2)\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"3.340, 51.13\"}, {\"atoms\": \"NCH2/C (CH2)\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"3.132, 44.50\"}, {\"atoms\": \"pyrrolidine H-3/C-3 (CH)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.054, 57.43\"}, {\"atoms\": \"N-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.490, 33.63\"}, {\"atoms\": \"pyrrolidine H2-4/C-4 (CH2)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"2.021, 28.78\"}, {\"atoms\": \"cPr CH\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"1.407, 12.69\"}, {\"atoms\": \"cPr CH2 x2\", \"atom_numbers\": [13, 13, 14, 14], \"nucleus\": \"HSQC\", \"shift\": \"0.476, 4.66\"}, {\"atoms\": \"H-5 -> C-4\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"5.559, 165.1\"}, {\"atoms\": \"H-5 -> C-6\", \"atom_numbers\": [8, 7], \"nucleus\": \"HMBC\", \"shift\": \"5.559, 161.2\"}, {\"atoms\": \"pyrrolidine H2-5 -> pyrimidine C-6\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.552, 161.4\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-3\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.553, 57.4\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.552, 28.6\"}, {\"atoms\": \"pyrrolidine H2-2 -> pyrimidine C-6\", \"atom_numbers\": [19, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.340, 161.4\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-3\", \"atom_numbers\": [19, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.340, 57.4\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-5\", \"atom_numbers\": [19, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.340, 47.0\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-4\", \"atom_numbers\": [19, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.340, 28.6\"}, {\"atoms\": \"NCH2 -> pyrimidine C-4\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"3.132, 165.1\"}, {\"atoms\": \"NCH2 -> cPr CH\", \"atom_numbers\": [11, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.132, 12.6\"}, {\"atoms\": \"NCH2 -> cPr CH2\", \"atom_numbers\": [11, 13, 11, 14], \"nucleus\": \"HMBC\", \"shift\": \"3.132, 4.6\"}, {\"atoms\": \"pyrrolidine H-3 -> C-2\", \"atom_numbers\": [3, 19], \"nucleus\": \"HMBC\", \"shift\": \"3.054, 51.1\"}, {\"atoms\": \"pyrrolidine H-3 -> C-5\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.056, 46.8\"}, {\"atoms\": \"pyrrolidine H-3 -> N-CH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"3.054, 33.6\"}, {\"atoms\": \"N-CH3 -> pyrrolidine C-3\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.490, 57.3\"}, {\"atoms\": \"pyrrolidine H2-4 -> C-3\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.022, 57.4\"}, {\"atoms\": \"pyrrolidine H2-4 -> C-2\", \"atom_numbers\": [4, 19], \"nucleus\": \"HMBC\", \"shift\": \"2.024, 51.2\"}, {\"atoms\": \"pyrrolidine H2-4 -> C-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.021, 47.0\"}, {\"atoms\": \"cPr CH -> NCH2\", \"atom_numbers\": [12, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.405, 44.4\"}, {\"atoms\": \"cPr CH -> cPr CH2\", \"atom_numbers\": [12, 13, 12, 14], \"nucleus\": \"HMBC\", \"shift\": \"1.404, 4.6\"}, {\"atoms\": \"cPr CH2 -> NCH2\", \"atom_numbers\": [13, 11, 14, 11], \"nucleus\": \"HMBC\", \"shift\": \"0.476, 44.4\"}, {\"atoms\": \"cPr CH2 -> cPr CH\", \"atom_numbers\": [13, 12, 14, 12], \"nucleus\": \"HMBC\", \"shift\": \"0.476, 12.6\"}, {\"atoms\": \"cPr CH2 -> other cPr CH2\", \"atom_numbers\": [13, 14, 14, 13], \"nucleus\": \"HMBC\", \"shift\": \"0.476, 4.6\"}, {\"atoms\": \"pyrrolidine H2-5 / H2-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"3.552, 2.015\"}, {\"atoms\": \"pyrrolidine H2-2 / H-3\", \"atom_numbers\": [19, 3], \"nucleus\": \"COSY\", \"shift\": \"3.340, 3.052\"}, {\"atoms\": \"pyrrolidine H-3 / H2-4\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"3.054, 2.018\"}, {\"atoms\": \"NCH2 / cPr CH\", \"atom_numbers\": [11, 12], \"nucleus\": \"COSY\", \"shift\": \"3.132, 1.399\"}, {\"atoms\": \"cPr CH / cPr CH2\", \"atom_numbers\": [12, 13, 12, 14], \"nucleus\": \"COSY\", \"shift\": \"1.404, 0.471\"}]}, {\"name\": \"Benzoic acid\", \"smiles\": \"O=C(O)c1ccccc1\", \"role\": \"starting material (listed acid; present as acid/benzoate in exchange with the amines)\", \"amount\": 1.37, \"amount_basis\": \"Aromatic 1H: ortho 8.049 (2H) and meta+para 7.38-7.56 (3H) give 1.33-1.34 by integration and 1.39-1.44 by line fitting, relative to product; CO2H 11.81 gives 1.4.\", \"confidence\": \"certain\", \"reason\": \"One monosubstituted benzene (8.05 2H, 7.51 1H, 7.44 2H; 129.4, 132.5, 128.3, ipso 131.2) with HMBC from H-ortho to C=O 168.6 and a 1.4 H acid proton at 11.8. No OCH3 or O-tBu correlates to this carbonyl, so it is the acid, not an ester or amide.\", \"forms_by\": \"Charged as such; not consumed.\", \"assignments\": [{\"atoms\": \"CO2H (br s, 1H)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"11.81\"}, {\"atoms\": \"H-2/6 ortho (dd, J = 7.7, 1.5 Hz, 2H)\", \"atom_numbers\": [5, 9], \"nucleus\": \"1H\", \"shift\": \"8.049\"}, {\"atoms\": \"H-4 para (tt, J = 7.6, 1.5 Hz, 1H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"7.510\"}, {\"atoms\": \"H-3/5 meta (t, J = 7.7 Hz, 2H)\", \"atom_numbers\": [6, 8], \"nucleus\": \"1H\", \"shift\": \"7.443\"}, {\"atoms\": \"C=O\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"168.57\"}, {\"atoms\": \"C-4 para\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"132.45\"}, {\"atoms\": \"C-1 ipso\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"131.23\"}, {\"atoms\": \"C-2/6 ortho\", \"atom_numbers\": [5, 9], \"nucleus\": \"13C\", \"shift\": \"129.39\"}, {\"atoms\": \"C-3/5 meta\", \"atom_numbers\": [6, 8], \"nucleus\": \"13C\", \"shift\": \"128.33\"}, {\"atoms\": \"ortho CH\", \"atom_numbers\": [5, 5, 9, 9], \"nucleus\": \"HSQC\", \"shift\": \"8.049, 129.39\"}, {\"atoms\": \"para CH\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"7.510, 132.44\"}, {\"atoms\": \"meta CH\", \"atom_numbers\": [6, 6, 8, 8], \"nucleus\": \"HSQC\", \"shift\": \"7.445, 128.33\"}, {\"atoms\": \"H-ortho -> C=O\", \"atom_numbers\": [5, 2, 9, 2], \"nucleus\": \"HMBC\", \"shift\": \"8.049, 168.5\"}, {\"atoms\": \"H-ortho -> C-para\", \"atom_numbers\": [5, 7, 9, 7], \"nucleus\": \"HMBC\", \"shift\": \"8.049, 132.5\"}, {\"atoms\": \"H-ortho -> C-meta (adjacent; F1 cannot exclude a C-ortho' contribution at 129.4)\", \"atom_numbers\": [5, 6, 9, 8], \"nucleus\": \"HMBC\", \"shift\": \"8.049, 128.5\"}, {\"atoms\": \"H-para -> C-ortho and C-meta (single unresolved F1 maximum between 129.39 and 128.33)\", \"atom_numbers\": [7, 5, 7, 9, 7, 6, 7, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.510, 128.9\"}, {\"atoms\": \"H-meta -> C-para\", \"atom_numbers\": [6, 7, 8, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.444, 132.5\"}, {\"atoms\": \"H-meta -> C-meta'\", \"atom_numbers\": [6, 8, 8, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.444, 128.5\"}, {\"atoms\": \"H-ortho / H-meta\", \"atom_numbers\": [5, 6, 9, 8], \"nucleus\": \"COSY\", \"shift\": \"8.049, 7.435\"}, {\"atoms\": \"H-para / H-ortho (4J)\", \"atom_numbers\": [7, 5, 7, 9], \"nucleus\": \"COSY\", \"shift\": \"7.511, 8.047\"}]}, {\"name\": \"Starting material: tert-butyl N-methyl carbamate (Boc) of the product\", \"smiles\": \"CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1\", \"role\": \"starting material (unreacted)\", \"amount\": 0.16, \"amount_basis\": \"tBu singlet 1.446 (9H) 0.161; N-CH3 2.729 (3H) 0.159; H-5 5.552 0.166; NCH2 3.211 d 0.166; cPr CH2 0.451 d 0.165; H2-2 3.453 d 0.162; H2-5 3.477 t 0.156.\", \"confidence\": \"certain\", \"reason\": \"tBu 1.446/28.1 with HMBC to O-C 78.1; N-CH3 2.729/30.6 with HMBC to a carbamate C=O 156.3 and to the pyrrolidine CH 56.0; a full cyclopropylmethylamino + pyrrolidine + H-5 set at the same 0.16 level.\", \"forms_by\": \"Incomplete deprotection.\", \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 1H; shoulder on the product H-5)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"5.552\"}, {\"atoms\": \"pyrrolidine H-3, N(Boc)CH (m, 1H; under the 3.66 t / 3.62 d of the 4-OMe compound)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"3.644\"}, {\"atoms\": \"pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"3.477\"}, {\"atoms\": \"pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"3.453\"}, {\"atoms\": \"NH-CH2-cPr (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"3.211\"}, {\"atoms\": \"N(Boc)-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.729\"}, {\"atoms\": \"pyrrolidine H2-4 (2H; hidden under the 2.02 multiplets, position from COSY)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"1.99\"}, {\"atoms\": \"C(CH3)3 (s, 9H)\", \"atom_numbers\": [7, 8, 9], \"nucleus\": \"1H\", \"shift\": \"1.446\"}, {\"atoms\": \"cyclopropyl CH (1H; hidden under product 1.41 m, position from COSY)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"1.42\"}, {\"atoms\": \"cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H)\", \"atom_numbers\": [20, 21], \"nucleus\": \"1H\", \"shift\": \"0.451\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [7, 8, 9], \"nucleus\": \"13C\", \"shift\": \"28.07\"}, {\"atoms\": \"pyrrolidine C-3 (weak, 4.5 sigma)\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"56.04\"}, {\"atoms\": \"pyrrolidine C-2 (weak, ~3 sigma, position confirmed by HSQC)\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"51.66\"}, {\"atoms\": \"pyrrolidine C-5 (weak, ~3 sigma, position confirmed by HSQC)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"47.57\"}, {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [7, 7, 8, 8, 9, 9], \"nucleus\": \"HSQC\", \"shift\": \"1.446, 28.08\"}, {\"atoms\": \"N(Boc)-CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.730, 30.62\"}, {\"atoms\": \"pyrrolidine H-3/C-3 (CH)\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"3.643, 56.04\"}, {\"atoms\": \"pyrrolidine H2-5/C-5 (CH2)\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"3.477, 47.57\"}, {\"atoms\": \"pyrrolidine H2-2/C-2 (CH2)\", \"atom_numbers\": [26, 26], \"nucleus\": \"HSQC\", \"shift\": \"3.453, 51.65\"}, {\"atoms\": \"NCH2 (CH2; coincident with the NCH2 of the 0.10 unknown)\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"3.212, 44.87\"}, {\"atoms\": \"N-CH3 -> Boc C=O\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.731, 156.3\"}, {\"atoms\": \"N-CH3 -> pyrrolidine C-3\", \"atom_numbers\": [1, 10], \"nucleus\": \"HMBC\", \"shift\": \"2.728, 56.0\"}, {\"atoms\": \"C(CH3)3 -> O-C(CH3)3\", \"atom_numbers\": [7, 6, 8, 6, 9, 6], \"nucleus\": \"HMBC\", \"shift\": \"1.446, 78.1\"}, {\"atoms\": \"C(CH3)3 -> other CH3 carbons\", \"atom_numbers\": [7, 8, 7, 9, 8, 7, 8, 9, 9, 7, 9, 8], \"nucleus\": \"HMBC\", \"shift\": \"1.446, 28.0\"}, {\"atoms\": \"pyrrolidine H2-5 -> pyrimidine C-6\", \"atom_numbers\": [12, 14], \"nucleus\": \"HMBC\", \"shift\": \"3.479, 161.0\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-3\", \"atom_numbers\": [12, 10], \"nucleus\": \"HMBC\", \"shift\": \"3.476, 56.2\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-2\", \"atom_numbers\": [12, 26], \"nucleus\": \"HMBC\", \"shift\": \"3.477, 51.6\"}, {\"atoms\": \"pyrrolidine H2-2 -> pyrimidine C-6\", \"atom_numbers\": [26, 14], \"nucleus\": \"HMBC\", \"shift\": \"3.447, 161.0\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-5\", \"atom_numbers\": [26, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.456, 47.4\"}, {\"atoms\": \"NCH2 -> pyrimidine C-4\", \"atom_numbers\": [18, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.210, 164.6\"}, {\"atoms\": \"NCH2 -> cPr CH2 (coincident with the 0.10 unknown)\", \"atom_numbers\": [18, 20, 18, 21], \"nucleus\": \"HMBC\", \"shift\": \"3.208, 4.2\"}, {\"atoms\": \"pyrrolidine H2-5 / H2-4\", \"atom_numbers\": [12, 11], \"nucleus\": \"COSY\", \"shift\": \"3.473, 1.995\"}, {\"atoms\": \"NCH2 / cPr CH (coincident with the 0.10 unknown)\", \"atom_numbers\": [18, 19], \"nucleus\": \"COSY\", \"shift\": \"3.213, 1.420\"}]}, {\"name\": \"4-Methoxy-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (OMe in place of the cyclopropylmethylamino group)\", \"smiles\": \"CN[C@@H]1CCN(c2cc(OC)nc(N)n2)C1\", \"role\": \"by-product / impurity (not in the scheme)\", \"amount\": 0.4, \"amount_basis\": \"H-5 5.453 0.40; N-CH3 2.460 0.40; OCH3 3.778 0.38-0.39 (after separating a 3.776 shoulder); H-3 2.976 0.42; H2-5 3.655 t 0.41.\", \"confidence\": \"probable\", \"reason\": \"Complete 3-(methylamino)pyrrolidine set and an H-5, but no cyclopropylmethyl signals at this level (all cPr CH2 intensity is accounted for by other species). OCH3 3.778/52.4 and H-5 5.453/79.1 both show HMBC to the same carbon at 169.6, i.e. a C-OMe next to C-5; pyrrolidine H2-5 goes to C-6 163.6. The 2-NH2 is inferred, not proven (broad 0.9 H at 3.93).\", \"forms_by\": \"Formally methanol/methoxide displacing the cyclopropylmethylamino group (or a 4-chloro/4-methoxy impurity carried in with the starting material), with the Boc group removed. The spectra cannot tell which.\", \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.453\"}, {\"atoms\": \"C2-NH2 (br, ~0.9H observed; tentative)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"3.93\"}, {\"atoms\": \"O-CH3 (s, 3H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"3.778\"}, {\"atoms\": \"pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"3.655\"}, {\"atoms\": \"pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"3.625\"}, {\"atoms\": \"pyrrolidine H-3 (quint, J = 7.0 Hz, 1H)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"2.976\"}, {\"atoms\": \"N-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.460\"}, {\"atoms\": \"pyrrolidine H2-4 (q, J = 7.0 Hz, 2H; interleaved with product 2.02 q)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"1.996\"}, {\"atoms\": \"pyrimidine C-4 (C-OMe; 3 sigma only, position supported by HMBC)\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"169.85\"}, {\"atoms\": \"pyrimidine C-6 (C-N pyrrolidine; 4.9 sigma, HMBC from H2-5)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"163.76\"}, {\"atoms\": \"pyrimidine C-5 (CH)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"79.09\"}, {\"atoms\": \"pyrrolidine C-3\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"57.22\"}, {\"atoms\": \"O-CH3\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"52.37\"}, {\"atoms\": \"pyrrolidine C-2\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"50.91\"}, {\"atoms\": \"pyrrolidine C-5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"46.60\"}, {\"atoms\": \"N-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"32.41\"}, {\"atoms\": \"pyrrolidine C-4\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"28.95\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"5.454, 79.08\"}, {\"atoms\": \"O-CH3\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"3.777, 52.29\"}, {\"atoms\": \"pyrrolidine H2-5/C-5 (CH2)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"3.656, 46.63\"}, {\"atoms\": \"pyrrolidine H2-2/C-2 (CH2)\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"3.625, 50.92\"}, {\"atoms\": \"pyrrolidine H-3/C-3 (CH)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"2.976, 57.23\"}, {\"atoms\": \"N-CH3 (shoulder maximum beside product N-CH3)\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"2.462, 32.6\"}, {\"atoms\": \"H-5 -> C-4 (C-OMe)\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"5.453, 169.6\"}, {\"atoms\": \"O-CH3 -> C-4\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"3.777, 169.5\"}, {\"atoms\": \"pyrrolidine H2-5 -> pyrimidine C-6\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.656, 163.6\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-3\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.661, 57.0\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-2\", \"atom_numbers\": [5, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.657, 50.7\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-3\", \"atom_numbers\": [16, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.624, 57.1\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-5\", \"atom_numbers\": [16, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.625, 46.5\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-4\", \"atom_numbers\": [16, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.625, 28.9\"}, {\"atoms\": \"pyrrolidine H-3 -> C-2\", \"atom_numbers\": [3, 16], \"nucleus\": \"HMBC\", \"shift\": \"2.973, 50.7\"}, {\"atoms\": \"pyrrolidine H2-5 / H2-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"3.655, 2.007\"}, {\"atoms\": \"pyrrolidine H2-2 / H-3\", \"atom_numbers\": [16, 3], \"nucleus\": \"COSY\", \"shift\": \"3.625, 2.969\"}, {\"atoms\": \"pyrrolidine H-3 / H2-4\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"2.975, 1.995\"}]}, {\"name\": \"N-(Cyclopropylmethyl)-2-methoxy-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (OMe in place of the 2-NH2)\", \"smiles\": \"CN[C@@H]1CCN(c2cc(NCC3CC3)nc(OC)n2)C1\", \"role\": \"by-product / impurity (not in the scheme)\", \"amount\": 0.21, \"amount_basis\": \"H-5 5.784 0.205; OCH3 3.722 0.21; NCH2 3.245 d 0.21; cPr CH2 1.239 d 0.21; N-CH3 2.480 0.21; H2-2 3.507 d 0.21; H2-5 3.570 t 0.20.\", \"confidence\": \"probable\", \"reason\": \"Seven independent signals at 0.21: H-5, amine N-CH3, pyrrolidine, a CH2-CH-(CH2)2 cyclopropylmethylamino chain (COSY 3.245/1.50/1.24; HSQC carbons 45.9, 11.3, 4.5 with CH2 phase) and one OCH3 (3.722/53.7) whose HMBC partner 166.6 is not reached from H-5, while H-5, NCH2 and pyrrolidine H2-2 reach 165.6/165.1/163.9. That places OMe on C-2. Caveat: the cyclopropyl CH2 protons sit at 1.24 ppm, far from the 0.45-0.50 of the other species, which this structure does not explain; the 13C/HSQC/HMBC still say cyclopropylmethyl.\", \"forms_by\": \"Not derivable from the scheme chemistry; formally OMe for NH2 at C-2 (methanol solvent, or an impurity of the starting material), Boc removed.\", \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.784\"}, {\"atoms\": \"O-CH3 (s, 3H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"3.722\"}, {\"atoms\": \"pyrrolidine H2-5 (t, J = 7.0 Hz, 2H; high-field line under product 3.55 t)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"3.570\"}, {\"atoms\": \"pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"3.507\"}, {\"atoms\": \"NH-CH2-cPr (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"3.245\"}, {\"atoms\": \"pyrrolidine H-3 (m, 1H; on the high-field flank of product 3.05)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.025\"}, {\"atoms\": \"N-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"2.480\"}, {\"atoms\": \"pyrrolidine H2-4 (q, 2H; interleaved with product 2.02 q)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"2.031\"}, {\"atoms\": \"cyclopropyl CH (m, 1H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"1.502\"}, {\"atoms\": \"cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H; unusually low field)\", \"atom_numbers\": [13, 14], \"nucleus\": \"1H\", \"shift\": \"1.239\"}, {\"atoms\": \"pyrimidine C-2 (C-OMe; 4.2 sigma, HMBC from OCH3)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"166.68\"}, {\"atoms\": \"pyrimidine C-5 (CH)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"82.99\"}, {\"atoms\": \"pyrrolidine C-3\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"56.23\"}, {\"atoms\": \"O-CH3\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"53.70\"}, {\"atoms\": \"pyrrolidine C-2 (~3 sigma, position confirmed by HSQC)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"52.01\"}, {\"atoms\": \"pyrrolidine C-5\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"47.18\"}, {\"atoms\": \"NH-CH2-cPr (~3 sigma, position confirmed by HSQC)\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"45.99\"}, {\"atoms\": \"N-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"32.94\"}, {\"atoms\": \"cyclopropyl CH (~3 sigma, position confirmed by HSQC)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"11.28\"}, {\"atoms\": \"cyclopropyl CH2 x2\", \"atom_numbers\": [13, 14], \"nucleus\": \"13C\", \"shift\": \"4.49\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"5.786, 83.01\"}, {\"atoms\": \"O-CH3\", \"atom_numbers\": [18, 18], \"nucleus\": \"HSQC\", \"shift\": \"3.722, 53.69\"}, {\"atoms\": \"pyrrolidine H2-2/C-2 (CH2)\", \"atom_numbers\": [20, 20], \"nucleus\": \"HSQC\", \"shift\": \"3.507, 51.98\"}, {\"atoms\": \"NCH2 (CH2)\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"3.245, 45.93\"}, {\"atoms\": \"pyrrolidine H-3/C-3 (CH; shoulder maximum beside product CH)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.03, 56.4\"}, {\"atoms\": \"cPr CH\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"1.502, 11.32\"}, {\"atoms\": \"cPr CH2 x2 (CH2 phase)\", \"atom_numbers\": [13, 13, 14, 14], \"nucleus\": \"HSQC\", \"shift\": \"1.239, 4.50\"}, {\"atoms\": \"O-CH3 -> C-2\", \"atom_numbers\": [18, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.722, 166.6\"}, {\"atoms\": \"H-5 -> C-4\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"5.782, 165.6\"}, {\"atoms\": \"NCH2 -> pyrimidine C-4\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"3.247, 165.1\"}, {\"atoms\": \"NCH2 -> cPr CH\", \"atom_numbers\": [11, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.244, 11.2\"}, {\"atoms\": \"NCH2 -> cPr CH2\", \"atom_numbers\": [11, 13, 11, 14], \"nucleus\": \"HMBC\", \"shift\": \"3.247, 4.4\"}, {\"atoms\": \"pyrrolidine H2-2 -> pyrimidine C-6\", \"atom_numbers\": [20, 7], \"nucleus\": \"HMBC\", \"shift\": \"3.506, 163.9\"}, {\"atoms\": \"pyrrolidine H2-2 -> C-5\", \"atom_numbers\": [20, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.507, 47.2\"}, {\"atoms\": \"pyrrolidine H2-5 -> C-2\", \"atom_numbers\": [5, 20], \"nucleus\": \"HMBC\", \"shift\": \"3.570, 51.9\"}, {\"atoms\": \"pyrrolidine H-3 -> C-5\", \"atom_numbers\": [3, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.022, 47.1\"}, {\"atoms\": \"cPr CH -> NCH2\", \"atom_numbers\": [12, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.502, 45.9\"}, {\"atoms\": \"cPr CH -> cPr CH2\", \"atom_numbers\": [12, 13, 12, 14], \"nucleus\": \"HMBC\", \"shift\": \"1.502, 4.6\"}, {\"atoms\": \"cPr CH2 -> NCH2\", \"atom_numbers\": [13, 11, 14, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.240, 45.8\"}, {\"atoms\": \"cPr CH2 -> cPr CH\", \"atom_numbers\": [13, 12, 14, 12], \"nucleus\": \"HMBC\", \"shift\": \"1.238, 11.2\"}, {\"atoms\": \"cPr CH2 -> other cPr CH2\", \"atom_numbers\": [13, 14, 14, 13], \"nucleus\": \"HMBC\", \"shift\": \"1.239, 4.4\"}, {\"atoms\": \"pyrrolidine H2-2 / H-3\", \"atom_numbers\": [20, 3], \"nucleus\": \"COSY\", \"shift\": \"3.507, 3.023\"}, {\"atoms\": \"pyrrolidine H-3 / H2-4\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"3.018, 2.028\"}, {\"atoms\": \"NCH2 / cPr CH\", \"atom_numbers\": [11, 12], \"nucleus\": \"COSY\", \"shift\": \"3.245, 1.486\"}, {\"atoms\": \"cPr CH / cPr CH2\", \"atom_numbers\": [12, 13, 12, 14], \"nucleus\": \"COSY\", \"shift\": \"1.502, 1.234\"}]}, {\"name\": \"4,6-Dimethoxypyrimidin-2-amine\", \"smiles\": \"COc1cc(OC)nc(N)n1\", \"role\": \"possible minor impurity\", \"amount\": 0.08, \"amount_basis\": \"H-5-type singlet 5.516 = 0.09 H; OCH3 shoulder 3.776 = 0.41-0.44 H, i.e. 0.07 if 6H. Would be 0.14 if the OCH3 is a single methoxy of something else.\", \"confidence\": \"possible\", \"reason\": \"A sharp CH singlet at 5.516 (HSQC ~80.8) and an extra OCH3 singlet at 3.776 share the 1.45-1.5 Hz linewidth of the 4-OMe compound and have no pyrrolidine or cyclopropyl partners; the 3.777 HMBC peak to 169.5 is about 1.4 times stronger than the 4-OMe compound alone would give. Intensity ratio 4.7:1 lies between 3:1 and 6:1, so the pairing is not secure.\", \"forms_by\": \"Would be the doubly methoxylated analogue of the 4-OMe compound; origin not established.\", \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 0.09 H, 1.5 Hz wide like the 4-OMe compound's lines)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"5.516\"}, {\"atoms\": \"O-CH3 x2 (s; low-field-resolved shoulder of the 3.778 OMe, 0.42 H)\", \"atom_numbers\": [1, 7], \"nucleus\": \"1H\", \"shift\": \"3.776\"}, {\"atoms\": \"H-5/C-5 (weak shoulder maximum, ~10 sigma)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"5.52, 80.8\"}]}], \"sets\": [], \"unknowns\": [{\"name\": \"Product-like pyrimidine with cyclopropylmethylamino, 3-(methylamino)pyrrolidine and H-5 but shifted ring signals\", \"amount\": \"0.10 (0.10-0.115)\", \"amount_basis\": \"H-5 5.340 (1H) 0.10; cPr CH2 0.500 d (4H) 0.113; NCH2 3.213 d (2H) 0.114; N-CH3 2.485 0.10; H2-2 3.685 d 0.09; H2-4 1.911 q 0.115.\", \"tried\": \"Not product, SM, or the two methoxy compounds (own H-5 5.340/77.5, own pyrrolidine with both NCH2 near 3.66-3.69, CH ~3.05, H2-4 1.911/28.5). No tBu, no benzoyl, and no OCH3 that can be tied to it (the 3.776 shoulder has the wrong linewidth and intensity). Pyrimidine quaternary carbons not observed, so the substitution pattern cannot be fixed.\", \"candidates\": [{\"smiles\": \"CN[C@@H]1CCN(c2nc(N)cc(NCC3CC3)n2)C1\", \"settles\": \"HMBC from pyrrolidine NCH2 to a C-2 type carbon not reached from H-5 (needs a more concentrated sample or longer HMBC); LC-MS would show the same mass as the product.\"}, {\"smiles\": \"CN[C@@H]1CCN(c2cc(N)nc(NCC3CC3)n2)C1\", \"settles\": \"HMBC from NCH2-cPr to a carbon not reached from H-5; 1H-15N HMBC.\"}, {\"smiles\": \"CN[C@@H]1CCN(c2cc(OC)nc(NCC3CC3)n2)C1\", \"settles\": \"LC-MS (M+15 vs product) and a resolved OCH3/HMBC at 0.10 level; only possible if part of the 3.776 OCH3 shoulder belongs to it.\"}], \"assignments\": [{\"atoms\": \"pyrimidine H-5 (s, 1H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"5.340\"}, {\"atoms\": \"pyrrolidine NCH2 next to CH (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"3.685\"}, {\"atoms\": \"NH-CH2-cPr (d, J = 7.0 Hz, 2H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"3.213\"}, {\"atoms\": \"N-CH3 (s, 3H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"2.485\"}, {\"atoms\": \"pyrrolidine CH2 (q, 2H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"1.911\"}, {\"atoms\": \"cyclopropyl CH2 x2 (d, 4H)\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"0.500\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [], \"nucleus\": \"HSQC\", \"shift\": \"5.339, 77.46\"}, {\"atoms\": \"pyrrolidine NCH2 (CH2 phase)\", \"atom_numbers\": [], \"nucleus\": \"HSQC\", \"shift\": \"3.685, 52.05\"}, {\"atoms\": \"pyrrolidine CH2 (CH2 phase)\", \"atom_numbers\": [], \"nucleus\": \"HSQC\", \"shift\": \"1.912, 28.47\"}, {\"atoms\": \"pyrrolidine NCH2 (d) / CH\", \"atom_numbers\": [], \"nucleus\": \"COSY\", \"shift\": \"3.685, 3.043\"}, {\"atoms\": \"pyrrolidine CH2 (1.911) / other NCH2 (t, hidden at ~3.65)\", \"atom_numbers\": [], \"nucleus\": \"COSY\", \"shift\": \"1.911, 3.644\"}, {\"atoms\": \"pyrrolidine NCH2 (d) -> other NCH2 carbon\", \"atom_numbers\": [], \"nucleus\": \"HMBC\", \"shift\": \"3.686, 46.6\"}, {\"atoms\": \"pyrrolidine CH2 (1.911) -> CH carbon\", \"atom_numbers\": [], \"nucleus\": \"HMBC\", \"shift\": \"1.909, 56.6\"}]}], \"absent\": [{\"name\": \"Toluene\", \"smiles\": \"Cc1ccccc1\", \"at_most\": 0.002, \"amount_basis\": \"No sharp line above 1.2 sigma at 2.33-2.39 (CH3) or 7.10-7.22 (ArH).\"}, {\"name\": \"Methanol\", \"smiles\": \"CO\", \"at_most\": 0.01, \"amount_basis\": \"3.49 coincides with the outer line of the SM 3.477 triplet, whose two outer lines are equal within 2% (0.078 vs 0.077 H).\"}, {\"name\": \"Methyl benzoate\", \"smiles\": \"COC(=O)c1ccccc1\", \"at_most\": 0.003, \"amount_basis\": \"No sharp singlet at 3.87-3.95 (only a 28 Hz wide NH hump); no OCH3 HMBC to the benzoyl C=O; single set of aromatic signals.\"}, {\"name\": \"tert-Butyl benzoate\", \"smiles\": \"CC(C)(C)OC(=O)c1ccccc1\", \"at_most\": 0.001, \"amount_basis\": \"No sharp singlet at 1.55-1.65 apart from the 4 Hz water line at 1.56; the only tBu singlet (1.446) is the SM Boc.\"}, {\"name\": \"N-Benzoyl product (benzamide)\", \"smiles\": \"CN(C(=O)c1ccccc1)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1\", \"at_most\": 0.03, \"amount_basis\": \"No amide N-CH3 singlet and no second aromatic set; benzoic ortho (2H) and meta+para (3H) integrals agree per H within 1%, which bounds any overlapping benzoyl species.\"}]}\n```",
+ "report": {
+  "unit": "product CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1 = 1.0 (mol per mol, from 1H line areas)",
+  "mass_balance": "Product = 1.00. Six pyrimidine species are seen (six H-5 singlets): product 1.00, a 4-methoxy des-(cyclopropylmethylamino) analogue 0.40, a methoxy compound that keeps both amine substituents (best fit 2-OMe in place of 2-NH2) 0.21, unreacted Boc starting material 0.16, a product-like unknown 0.10 and a small methoxypyrimidine ~0.08; sum ~1.95, so the product is only ~51 mol% of the pyrimidine material and Boc removal is ~86% complete (SM/(SM+product) = 0.14). Benzoic acid 1.37 per product (0.70 per total pyrimidine); CO2H integrates 1.4 H at 11.8 ppm. No second aromatic ring system: no methyl or tert-butyl benzoate, no benzamide. Toluene and methanol are gone (<0.01). No tert-butyl by-products; the only tBu singlet (1.446) matches the SM N-CH3 9:3. A 4 Hz wide line at 1.56 ppm (0.63 H) is taken as water. All amounts from fitted 1H line areas against product N-CH3/H-5/CH2 signals (agree within 2%). Not assigned: (1) product NHCH3 proton not located (possibly the 1.56 or 1.63 ppm lines); product C4-NH at 5.50 is tentative (0.7 H). (2) SM: NH2/NH protons not located; 13C lines of N-CH3 (HSQC 30.6), NCH2 (HSQC 44.9), C-4', C-5 pyrimidine, cyclopropyl carbons and all quaternary carbons are below noise or under product lines in the 1D (HMBC places C=O 156.3, O-C 78.1, C-6 161.0, C-4 164.6); HSQC of H-5, H2-4' and cyclopropyl CH/CH2 not resolved from the product cross-peaks; COSY H-3/H2-2 and H-3/H2-4 not resolved from neighbouring peaks. (3) 4-OMe compound: C-2 13C not identified (one of the weak 165.0/165.35 lines), NHCH3 proton not located, HSQC of H2-4 (1.996/28.95) merged with product 2.02/28.8. (4) 2-OMe compound: 13C of C-4 and C-6 (HMBC ~165.1-165.6 and ~163.9) and pyrrolidine C-4 not identified in the 1D, NH protons not located, HSQC of H2-5, H2-4 and N-CH3 and COSY H2-5/H2-4 merged with product peaks. (5) Benzoic acid: COSY H-meta/H-para (0.07 ppm apart) merged with the diagonal; HMBC to C-ipso not observed. (6) Broad exchangeable signals at 4.90 (0.25 H), 4.42 (0.23 H), 3.83 (~0.1 H), 1.72 (0.09 H) and 1.63 (0.29 H) are NH/NH2 of the minor species and are not assigned individually. 13C 1D S/N is low (product CH ~20:1), so minor-species quaternary carbons are at or below 3-4 sigma; HMBC F1 values are good to about +/-0.5 ppm.",
+  "compounds": [
+   {
+    "name": "Product: 4-(cyclopropylmethylamino)-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine",
+    "smiles": "CN[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "Reference. Fitted 1H areas of N-CH3 2.491 (3H), H-5 5.559 (1H), NCH2 3.132 (2H), H2-2 3.340 (2H) and cyclopropyl CH2 0.476 (4H) agree within 1%.",
+    "confidence": "certain",
+    "reason": "Largest pyrimidine set. Amine N-CH3 singlet 2.491/33.7 with HMBC to the pyrrolidine CH (57.5), no Boc. COSY chains H2-5/H2-4/H-3/H2-2 and NCH2/CH/CH2(cPr); HMBC from both pyrrolidine NCH2 groups to C-6 (161.5) and from NCH2-cPr and H-5 to C-4 (165.2).",
+    "forms_by": "HCl-mediated removal of the Boc group from the starting material, then NaOH work-up to the free base.",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.559"
+     },
+     {
+      "atoms": "C4-NH-CH2 (br, 1H; tentative, integrates 0.7H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "5.50"
+     },
+     {
+      "atoms": "C2-NH2 (br s, 2H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "4.75"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.552"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "3.340"
+     },
+     {
+      "atoms": "NH-CH2-cPr (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.132"
+     },
+     {
+      "atoms": "pyrrolidine H-3 (quint, J = 7.0 Hz, 1H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.053"
+     },
+     {
+      "atoms": "N-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.491"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 (q, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.021"
+     },
+     {
+      "atoms": "cyclopropyl CH (m, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.406"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "0.476"
+     },
+     {
+      "atoms": "pyrimidine C-4 (C-NHCH2)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "165.16"
+     },
+     {
+      "atoms": "pyrimidine C-2 (C-NH2)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "163.97"
+     },
+     {
+      "atoms": "pyrimidine C-6 (C-N pyrrolidine)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "161.52"
+     },
+     {
+      "atoms": "pyrimidine C-5 (CH)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "80.41"
+     },
+     {
+      "atoms": "pyrrolidine C-3 (CH)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.49"
+     },
+     {
+      "atoms": "pyrrolidine C-2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "51.13"
+     },
+     {
+      "atoms": "pyrrolidine C-5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "47.12"
+     },
+     {
+      "atoms": "NH-CH2-cPr",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "44.50"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "33.73"
+     },
+     {
+      "atoms": "pyrrolidine C-4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.71"
+     },
+     {
+      "atoms": "cyclopropyl CH",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "12.70"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "4.66"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.559, 80.45"
+     },
+     {
+      "atoms": "pyrrolidine H2-5/C-5 (CH2)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.553, 47.13"
+     },
+     {
+      "atoms": "pyrrolidine H2-2/C-2 (CH2)",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.340, 51.13"
+     },
+     {
+      "atoms": "NCH2/C (CH2)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.132, 44.50"
+     },
+     {
+      "atoms": "pyrrolidine H-3/C-3 (CH)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.054, 57.43"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.490, 33.63"
+     },
+     {
+      "atoms": "pyrrolidine H2-4/C-4 (CH2)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.021, 28.78"
+     },
+     {
+      "atoms": "cPr CH",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.407, 12.69"
+     },
+     {
+      "atoms": "cPr CH2 x2",
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "0.476, 4.66"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.559, 165.1"
+     },
+     {
+      "atoms": "H-5 -> C-6",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.559, 161.2"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> pyrimidine C-6",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.552, 161.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-3",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.553, 57.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.552, 28.6"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> pyrimidine C-6",
+      "atom_numbers": [
+       19,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.340, 161.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-3",
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.340, 57.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-5",
+      "atom_numbers": [
+       19,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.340, 47.0"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-4",
+      "atom_numbers": [
+       19,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.340, 28.6"
+     },
+     {
+      "atoms": "NCH2 -> pyrimidine C-4",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.132, 165.1"
+     },
+     {
+      "atoms": "NCH2 -> cPr CH",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.132, 12.6"
+     },
+     {
+      "atoms": "NCH2 -> cPr CH2",
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.132, 4.6"
+     },
+     {
+      "atoms": "pyrrolidine H-3 -> C-2",
+      "atom_numbers": [
+       3,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.054, 51.1"
+     },
+     {
+      "atoms": "pyrrolidine H-3 -> C-5",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.056, 46.8"
+     },
+     {
+      "atoms": "pyrrolidine H-3 -> N-CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.054, 33.6"
+     },
+     {
+      "atoms": "N-CH3 -> pyrrolidine C-3",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.490, 57.3"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 -> C-3",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.022, 57.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 -> C-2",
+      "atom_numbers": [
+       4,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.024, 51.2"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 -> C-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.021, 47.0"
+     },
+     {
+      "atoms": "cPr CH -> NCH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.405, 44.4"
+     },
+     {
+      "atoms": "cPr CH -> cPr CH2",
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.404, 4.6"
+     },
+     {
+      "atoms": "cPr CH2 -> NCH2",
+      "atom_numbers": [
+       13,
+       11,
+       14,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.476, 44.4"
+     },
+     {
+      "atoms": "cPr CH2 -> cPr CH",
+      "atom_numbers": [
+       13,
+       12,
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.476, 12.6"
+     },
+     {
+      "atoms": "cPr CH2 -> other cPr CH2",
+      "atom_numbers": [
+       13,
+       14,
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.476, 4.6"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 / H2-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.552, 2.015"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 / H-3",
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.340, 3.052"
+     },
+     {
+      "atoms": "pyrrolidine H-3 / H2-4",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.054, 2.018"
+     },
+     {
+      "atoms": "NCH2 / cPr CH",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.132, 1.399"
+     },
+     {
+      "atoms": "cPr CH / cPr CH2",
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "1.404, 0.471"
+     }
+    ]
+   },
+   {
+    "name": "Benzoic acid",
+    "smiles": "O=C(O)c1ccccc1",
+    "role": "starting material (listed acid; present as acid/benzoate in exchange with the amines)",
+    "amount": 1.37,
+    "amount_basis": "Aromatic 1H: ortho 8.049 (2H) and meta+para 7.38-7.56 (3H) give 1.33-1.34 by integration and 1.39-1.44 by line fitting, relative to product; CO2H 11.81 gives 1.4.",
+    "confidence": "certain",
+    "reason": "One monosubstituted benzene (8.05 2H, 7.51 1H, 7.44 2H; 129.4, 132.5, 128.3, ipso 131.2) with HMBC from H-ortho to C=O 168.6 and a 1.4 H acid proton at 11.8. No OCH3 or O-tBu correlates to this carbonyl, so it is the acid, not an ester or amide.",
+    "forms_by": "Charged as such; not consumed.",
+    "assignments": [
+     {
+      "atoms": "CO2H (br s, 1H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "11.81"
+     },
+     {
+      "atoms": "H-2/6 ortho (dd, J = 7.7, 1.5 Hz, 2H)",
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "8.049"
+     },
+     {
+      "atoms": "H-4 para (tt, J = 7.6, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "7.510"
+     },
+     {
+      "atoms": "H-3/5 meta (t, J = 7.7 Hz, 2H)",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "7.443"
+     },
+     {
+      "atoms": "C=O",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "168.57"
+     },
+     {
+      "atoms": "C-4 para",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "132.45"
+     },
+     {
+      "atoms": "C-1 ipso",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "131.23"
+     },
+     {
+      "atoms": "C-2/6 ortho",
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "129.39"
+     },
+     {
+      "atoms": "C-3/5 meta",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "128.33"
+     },
+     {
+      "atoms": "ortho CH",
+      "atom_numbers": [
+       5,
+       5,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.049, 129.39"
+     },
+     {
+      "atoms": "para CH",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.510, 132.44"
+     },
+     {
+      "atoms": "meta CH",
+      "atom_numbers": [
+       6,
+       6,
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.445, 128.33"
+     },
+     {
+      "atoms": "H-ortho -> C=O",
+      "atom_numbers": [
+       5,
+       2,
+       9,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.049, 168.5"
+     },
+     {
+      "atoms": "H-ortho -> C-para",
+      "atom_numbers": [
+       5,
+       7,
+       9,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.049, 132.5"
+     },
+     {
+      "atoms": "H-ortho -> C-meta (adjacent; F1 cannot exclude a C-ortho' contribution at 129.4)",
+      "atom_numbers": [
+       5,
+       6,
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.049, 128.5"
+     },
+     {
+      "atoms": "H-para -> C-ortho and C-meta (single unresolved F1 maximum between 129.39 and 128.33)",
+      "atom_numbers": [
+       7,
+       5,
+       7,
+       9,
+       7,
+       6,
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.510, 128.9"
+     },
+     {
+      "atoms": "H-meta -> C-para",
+      "atom_numbers": [
+       6,
+       7,
+       8,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.444, 132.5"
+     },
+     {
+      "atoms": "H-meta -> C-meta'",
+      "atom_numbers": [
+       6,
+       8,
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.444, 128.5"
+     },
+     {
+      "atoms": "H-ortho / H-meta",
+      "atom_numbers": [
+       5,
+       6,
+       9,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "8.049, 7.435"
+     },
+     {
+      "atoms": "H-para / H-ortho (4J)",
+      "atom_numbers": [
+       7,
+       5,
+       7,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.511, 8.047"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: tert-butyl N-methyl carbamate (Boc) of the product",
+    "smiles": "CN(C(=O)OC(C)(C)C)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+    "role": "starting material (unreacted)",
+    "amount": 0.16,
+    "amount_basis": "tBu singlet 1.446 (9H) 0.161; N-CH3 2.729 (3H) 0.159; H-5 5.552 0.166; NCH2 3.211 d 0.166; cPr CH2 0.451 d 0.165; H2-2 3.453 d 0.162; H2-5 3.477 t 0.156.",
+    "confidence": "certain",
+    "reason": "tBu 1.446/28.1 with HMBC to O-C 78.1; N-CH3 2.729/30.6 with HMBC to a carbamate C=O 156.3 and to the pyrrolidine CH 56.0; a full cyclopropylmethylamino + pyrrolidine + H-5 set at the same 0.16 level.",
+    "forms_by": "Incomplete deprotection.",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 1H; shoulder on the product H-5)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "5.552"
+     },
+     {
+      "atoms": "pyrrolidine H-3, N(Boc)CH (m, 1H; under the 3.66 t / 3.62 d of the 4-OMe compound)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "3.644"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "3.477"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "3.453"
+     },
+     {
+      "atoms": "NH-CH2-cPr (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.211"
+     },
+     {
+      "atoms": "N(Boc)-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.729"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 (2H; hidden under the 2.02 multiplets, position from COSY)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "1.99"
+     },
+     {
+      "atoms": "C(CH3)3 (s, 9H)",
+      "atom_numbers": [
+       7,
+       8,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "1.446"
+     },
+     {
+      "atoms": "cyclopropyl CH (1H; hidden under product 1.41 m, position from COSY)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "1.42"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H)",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "0.451"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       7,
+       8,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "28.07"
+     },
+     {
+      "atoms": "pyrrolidine C-3 (weak, 4.5 sigma)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "56.04"
+     },
+     {
+      "atoms": "pyrrolidine C-2 (weak, ~3 sigma, position confirmed by HSQC)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "51.66"
+     },
+     {
+      "atoms": "pyrrolidine C-5 (weak, ~3 sigma, position confirmed by HSQC)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "47.57"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       7,
+       7,
+       8,
+       8,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.446, 28.08"
+     },
+     {
+      "atoms": "N(Boc)-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.730, 30.62"
+     },
+     {
+      "atoms": "pyrrolidine H-3/C-3 (CH)",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.643, 56.04"
+     },
+     {
+      "atoms": "pyrrolidine H2-5/C-5 (CH2)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.477, 47.57"
+     },
+     {
+      "atoms": "pyrrolidine H2-2/C-2 (CH2)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.453, 51.65"
+     },
+     {
+      "atoms": "NCH2 (CH2; coincident with the NCH2 of the 0.10 unknown)",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.212, 44.87"
+     },
+     {
+      "atoms": "N-CH3 -> Boc C=O",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.731, 156.3"
+     },
+     {
+      "atoms": "N-CH3 -> pyrrolidine C-3",
+      "atom_numbers": [
+       1,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.728, 56.0"
+     },
+     {
+      "atoms": "C(CH3)3 -> O-C(CH3)3",
+      "atom_numbers": [
+       7,
+       6,
+       8,
+       6,
+       9,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.446, 78.1"
+     },
+     {
+      "atoms": "C(CH3)3 -> other CH3 carbons",
+      "atom_numbers": [
+       7,
+       8,
+       7,
+       9,
+       8,
+       7,
+       8,
+       9,
+       9,
+       7,
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.446, 28.0"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> pyrimidine C-6",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.479, 161.0"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-3",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.476, 56.2"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-2",
+      "atom_numbers": [
+       12,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.477, 51.6"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> pyrimidine C-6",
+      "atom_numbers": [
+       26,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.447, 161.0"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-5",
+      "atom_numbers": [
+       26,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.456, 47.4"
+     },
+     {
+      "atoms": "NCH2 -> pyrimidine C-4",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.210, 164.6"
+     },
+     {
+      "atoms": "NCH2 -> cPr CH2 (coincident with the 0.10 unknown)",
+      "atom_numbers": [
+       18,
+       20,
+       18,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.208, 4.2"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 / H2-4",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "3.473, 1.995"
+     },
+     {
+      "atoms": "NCH2 / cPr CH (coincident with the 0.10 unknown)",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "3.213, 1.420"
+     }
+    ]
+   },
+   {
+    "name": "4-Methoxy-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (OMe in place of the cyclopropylmethylamino group)",
+    "smiles": "CN[C@@H]1CCN(c2cc(OC)nc(N)n2)C1",
+    "role": "by-product / impurity (not in the scheme)",
+    "amount": 0.4,
+    "amount_basis": "H-5 5.453 0.40; N-CH3 2.460 0.40; OCH3 3.778 0.38-0.39 (after separating a 3.776 shoulder); H-3 2.976 0.42; H2-5 3.655 t 0.41.",
+    "confidence": "probable",
+    "reason": "Complete 3-(methylamino)pyrrolidine set and an H-5, but no cyclopropylmethyl signals at this level (all cPr CH2 intensity is accounted for by other species). OCH3 3.778/52.4 and H-5 5.453/79.1 both show HMBC to the same carbon at 169.6, i.e. a C-OMe next to C-5; pyrrolidine H2-5 goes to C-6 163.6. The 2-NH2 is inferred, not proven (broad 0.9 H at 3.93).",
+    "forms_by": "Formally methanol/methoxide displacing the cyclopropylmethylamino group (or a 4-chloro/4-methoxy impurity carried in with the starting material), with the Boc group removed. The spectra cannot tell which.",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.453"
+     },
+     {
+      "atoms": "C2-NH2 (br, ~0.9H observed; tentative)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "3.93"
+     },
+     {
+      "atoms": "O-CH3 (s, 3H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.778"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 (t, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.655"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "3.625"
+     },
+     {
+      "atoms": "pyrrolidine H-3 (quint, J = 7.0 Hz, 1H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.976"
+     },
+     {
+      "atoms": "N-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.460"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 (q, J = 7.0 Hz, 2H; interleaved with product 2.02 q)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.996"
+     },
+     {
+      "atoms": "pyrimidine C-4 (C-OMe; 3 sigma only, position supported by HMBC)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "169.85"
+     },
+     {
+      "atoms": "pyrimidine C-6 (C-N pyrrolidine; 4.9 sigma, HMBC from H2-5)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "163.76"
+     },
+     {
+      "atoms": "pyrimidine C-5 (CH)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "79.09"
+     },
+     {
+      "atoms": "pyrrolidine C-3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "57.22"
+     },
+     {
+      "atoms": "O-CH3",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "52.37"
+     },
+     {
+      "atoms": "pyrrolidine C-2",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "50.91"
+     },
+     {
+      "atoms": "pyrrolidine C-5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "46.60"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "32.41"
+     },
+     {
+      "atoms": "pyrrolidine C-4",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.95"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.454, 79.08"
+     },
+     {
+      "atoms": "O-CH3",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.777, 52.29"
+     },
+     {
+      "atoms": "pyrrolidine H2-5/C-5 (CH2)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.656, 46.63"
+     },
+     {
+      "atoms": "pyrrolidine H2-2/C-2 (CH2)",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.625, 50.92"
+     },
+     {
+      "atoms": "pyrrolidine H-3/C-3 (CH)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.976, 57.23"
+     },
+     {
+      "atoms": "N-CH3 (shoulder maximum beside product N-CH3)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.462, 32.6"
+     },
+     {
+      "atoms": "H-5 -> C-4 (C-OMe)",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.453, 169.6"
+     },
+     {
+      "atoms": "O-CH3 -> C-4",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.777, 169.5"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> pyrimidine C-6",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.656, 163.6"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-3",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.661, 57.0"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-2",
+      "atom_numbers": [
+       5,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.657, 50.7"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-3",
+      "atom_numbers": [
+       16,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.624, 57.1"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-5",
+      "atom_numbers": [
+       16,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.625, 46.5"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-4",
+      "atom_numbers": [
+       16,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.625, 28.9"
+     },
+     {
+      "atoms": "pyrrolidine H-3 -> C-2",
+      "atom_numbers": [
+       3,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.973, 50.7"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 / H2-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.655, 2.007"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 / H-3",
+      "atom_numbers": [
+       16,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.625, 2.969"
+     },
+     {
+      "atoms": "pyrrolidine H-3 / H2-4",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "2.975, 1.995"
+     }
+    ]
+   },
+   {
+    "name": "N-(Cyclopropylmethyl)-2-methoxy-6-[(3R)-3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (OMe in place of the 2-NH2)",
+    "smiles": "CN[C@@H]1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+    "role": "by-product / impurity (not in the scheme)",
+    "amount": 0.21,
+    "amount_basis": "H-5 5.784 0.205; OCH3 3.722 0.21; NCH2 3.245 d 0.21; cPr CH2 1.239 d 0.21; N-CH3 2.480 0.21; H2-2 3.507 d 0.21; H2-5 3.570 t 0.20.",
+    "confidence": "probable",
+    "reason": "Seven independent signals at 0.21: H-5, amine N-CH3, pyrrolidine, a CH2-CH-(CH2)2 cyclopropylmethylamino chain (COSY 3.245/1.50/1.24; HSQC carbons 45.9, 11.3, 4.5 with CH2 phase) and one OCH3 (3.722/53.7) whose HMBC partner 166.6 is not reached from H-5, while H-5, NCH2 and pyrrolidine H2-2 reach 165.6/165.1/163.9. That places OMe on C-2. Caveat: the cyclopropyl CH2 protons sit at 1.24 ppm, far from the 0.45-0.50 of the other species, which this structure does not explain; the 13C/HSQC/HMBC still say cyclopropylmethyl.",
+    "forms_by": "Not derivable from the scheme chemistry; formally OMe for NH2 at C-2 (methanol solvent, or an impurity of the starting material), Boc removed.",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.784"
+     },
+     {
+      "atoms": "O-CH3 (s, 3H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.722"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 (t, J = 7.0 Hz, 2H; high-field line under product 3.55 t)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.570"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "3.507"
+     },
+     {
+      "atoms": "NH-CH2-cPr (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.245"
+     },
+     {
+      "atoms": "pyrrolidine H-3 (m, 1H; on the high-field flank of product 3.05)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.025"
+     },
+     {
+      "atoms": "N-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.480"
+     },
+     {
+      "atoms": "pyrrolidine H2-4 (q, 2H; interleaved with product 2.02 q)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.031"
+     },
+     {
+      "atoms": "cyclopropyl CH (m, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.502"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2 (d, J = 7.0 Hz, 4H; unusually low field)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "1.239"
+     },
+     {
+      "atoms": "pyrimidine C-2 (C-OMe; 4.2 sigma, HMBC from OCH3)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "166.68"
+     },
+     {
+      "atoms": "pyrimidine C-5 (CH)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "82.99"
+     },
+     {
+      "atoms": "pyrrolidine C-3",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "56.23"
+     },
+     {
+      "atoms": "O-CH3",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "53.70"
+     },
+     {
+      "atoms": "pyrrolidine C-2 (~3 sigma, position confirmed by HSQC)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "52.01"
+     },
+     {
+      "atoms": "pyrrolidine C-5",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "47.18"
+     },
+     {
+      "atoms": "NH-CH2-cPr (~3 sigma, position confirmed by HSQC)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "45.99"
+     },
+     {
+      "atoms": "N-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "32.94"
+     },
+     {
+      "atoms": "cyclopropyl CH (~3 sigma, position confirmed by HSQC)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "11.28"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "4.49"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.786, 83.01"
+     },
+     {
+      "atoms": "O-CH3",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.722, 53.69"
+     },
+     {
+      "atoms": "pyrrolidine H2-2/C-2 (CH2)",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.507, 51.98"
+     },
+     {
+      "atoms": "NCH2 (CH2)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.245, 45.93"
+     },
+     {
+      "atoms": "pyrrolidine H-3/C-3 (CH; shoulder maximum beside product CH)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.03, 56.4"
+     },
+     {
+      "atoms": "cPr CH",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.502, 11.32"
+     },
+     {
+      "atoms": "cPr CH2 x2 (CH2 phase)",
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.239, 4.50"
+     },
+     {
+      "atoms": "O-CH3 -> C-2",
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.722, 166.6"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.782, 165.6"
+     },
+     {
+      "atoms": "NCH2 -> pyrimidine C-4",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.247, 165.1"
+     },
+     {
+      "atoms": "NCH2 -> cPr CH",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.244, 11.2"
+     },
+     {
+      "atoms": "NCH2 -> cPr CH2",
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.247, 4.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> pyrimidine C-6",
+      "atom_numbers": [
+       20,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.506, 163.9"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 -> C-5",
+      "atom_numbers": [
+       20,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.507, 47.2"
+     },
+     {
+      "atoms": "pyrrolidine H2-5 -> C-2",
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.570, 51.9"
+     },
+     {
+      "atoms": "pyrrolidine H-3 -> C-5",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.022, 47.1"
+     },
+     {
+      "atoms": "cPr CH -> NCH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.502, 45.9"
+     },
+     {
+      "atoms": "cPr CH -> cPr CH2",
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.502, 4.6"
+     },
+     {
+      "atoms": "cPr CH2 -> NCH2",
+      "atom_numbers": [
+       13,
+       11,
+       14,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.240, 45.8"
+     },
+     {
+      "atoms": "cPr CH2 -> cPr CH",
+      "atom_numbers": [
+       13,
+       12,
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.238, 11.2"
+     },
+     {
+      "atoms": "cPr CH2 -> other cPr CH2",
+      "atom_numbers": [
+       13,
+       14,
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.239, 4.4"
+     },
+     {
+      "atoms": "pyrrolidine H2-2 / H-3",
+      "atom_numbers": [
+       20,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.507, 3.023"
+     },
+     {
+      "atoms": "pyrrolidine H-3 / H2-4",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.018, 2.028"
+     },
+     {
+      "atoms": "NCH2 / cPr CH",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.245, 1.486"
+     },
+     {
+      "atoms": "cPr CH / cPr CH2",
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "1.502, 1.234"
+     }
+    ]
+   },
+   {
+    "name": "4,6-Dimethoxypyrimidin-2-amine",
+    "smiles": "COc1cc(OC)nc(N)n1",
+    "role": "possible minor impurity",
+    "amount": 0.08,
+    "amount_basis": "H-5-type singlet 5.516 = 0.09 H; OCH3 shoulder 3.776 = 0.41-0.44 H, i.e. 0.07 if 6H. Would be 0.14 if the OCH3 is a single methoxy of something else.",
+    "confidence": "possible",
+    "reason": "A sharp CH singlet at 5.516 (HSQC ~80.8) and an extra OCH3 singlet at 3.776 share the 1.45-1.5 Hz linewidth of the 4-OMe compound and have no pyrrolidine or cyclopropyl partners; the 3.777 HMBC peak to 169.5 is about 1.4 times stronger than the 4-OMe compound alone would give. Intensity ratio 4.7:1 lies between 3:1 and 6:1, so the pairing is not secure.",
+    "forms_by": "Would be the doubly methoxylated analogue of the 4-OMe compound; origin not established.",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 0.09 H, 1.5 Hz wide like the 4-OMe compound's lines)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "5.516"
+     },
+     {
+      "atoms": "O-CH3 x2 (s; low-field-resolved shoulder of the 3.778 OMe, 0.42 H)",
+      "atom_numbers": [
+       1,
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.776"
+     },
+     {
+      "atoms": "H-5/C-5 (weak shoulder maximum, ~10 sigma)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.52, 80.8"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "Product-like pyrimidine with cyclopropylmethylamino, 3-(methylamino)pyrrolidine and H-5 but shifted ring signals",
+    "amount": "0.10 (0.10-0.115)",
+    "amount_basis": "H-5 5.340 (1H) 0.10; cPr CH2 0.500 d (4H) 0.113; NCH2 3.213 d (2H) 0.114; N-CH3 2.485 0.10; H2-2 3.685 d 0.09; H2-4 1.911 q 0.115.",
+    "tried": "Not product, SM, or the two methoxy compounds (own H-5 5.340/77.5, own pyrrolidine with both NCH2 near 3.66-3.69, CH ~3.05, H2-4 1.911/28.5). No tBu, no benzoyl, and no OCH3 that can be tied to it (the 3.776 shoulder has the wrong linewidth and intensity). Pyrimidine quaternary carbons not observed, so the substitution pattern cannot be fixed.",
+    "candidates": [
+     {
+      "smiles": "CN[C@@H]1CCN(c2nc(N)cc(NCC3CC3)n2)C1",
+      "settles": "HMBC from pyrrolidine NCH2 to a C-2 type carbon not reached from H-5 (needs a more concentrated sample or longer HMBC); LC-MS would show the same mass as the product."
+     },
+     {
+      "smiles": "CN[C@@H]1CCN(c2cc(N)nc(NCC3CC3)n2)C1",
+      "settles": "HMBC from NCH2-cPr to a carbon not reached from H-5; 1H-15N HMBC."
+     },
+     {
+      "smiles": "CN[C@@H]1CCN(c2cc(OC)nc(NCC3CC3)n2)C1",
+      "settles": "LC-MS (M+15 vs product) and a resolved OCH3/HMBC at 0.10 level; only possible if part of the 3.776 OCH3 shoulder belongs to it."
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-5 (s, 1H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "5.340"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 next to CH (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "3.685"
+     },
+     {
+      "atoms": "NH-CH2-cPr (d, J = 7.0 Hz, 2H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "3.213"
+     },
+     {
+      "atoms": "N-CH3 (s, 3H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "2.485"
+     },
+     {
+      "atoms": "pyrrolidine CH2 (q, 2H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "1.911"
+     },
+     {
+      "atoms": "cyclopropyl CH2 x2 (d, 4H)",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "0.500"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [],
+      "nucleus": "HSQC",
+      "shift": "5.339, 77.46"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (CH2 phase)",
+      "atom_numbers": [],
+      "nucleus": "HSQC",
+      "shift": "3.685, 52.05"
+     },
+     {
+      "atoms": "pyrrolidine CH2 (CH2 phase)",
+      "atom_numbers": [],
+      "nucleus": "HSQC",
+      "shift": "1.912, 28.47"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (d) / CH",
+      "atom_numbers": [],
+      "nucleus": "COSY",
+      "shift": "3.685, 3.043"
+     },
+     {
+      "atoms": "pyrrolidine CH2 (1.911) / other NCH2 (t, hidden at ~3.65)",
+      "atom_numbers": [],
+      "nucleus": "COSY",
+      "shift": "1.911, 3.644"
+     },
+     {
+      "atoms": "pyrrolidine NCH2 (d) -> other NCH2 carbon",
+      "atom_numbers": [],
+      "nucleus": "HMBC",
+      "shift": "3.686, 46.6"
+     },
+     {
+      "atoms": "pyrrolidine CH2 (1.911) -> CH carbon",
+      "atom_numbers": [],
+      "nucleus": "HMBC",
+      "shift": "1.909, 56.6"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "Toluene",
+    "smiles": "Cc1ccccc1",
+    "at_most": 0.002,
+    "amount_basis": "No sharp line above 1.2 sigma at 2.33-2.39 (CH3) or 7.10-7.22 (ArH)."
+   },
+   {
+    "name": "Methanol",
+    "smiles": "CO",
+    "at_most": 0.01,
+    "amount_basis": "3.49 coincides with the outer line of the SM 3.477 triplet, whose two outer lines are equal within 2% (0.078 vs 0.077 H)."
+   },
+   {
+    "name": "Methyl benzoate",
+    "smiles": "COC(=O)c1ccccc1",
+    "at_most": 0.003,
+    "amount_basis": "No sharp singlet at 3.87-3.95 (only a 28 Hz wide NH hump); no OCH3 HMBC to the benzoyl C=O; single set of aromatic signals."
+   },
+   {
+    "name": "tert-Butyl benzoate",
+    "smiles": "CC(C)(C)OC(=O)c1ccccc1",
+    "at_most": 0.001,
+    "amount_basis": "No sharp singlet at 1.55-1.65 apart from the 4 Hz water line at 1.56; the only tBu singlet (1.446) is the SM Boc."
+   },
+   {
+    "name": "N-Benzoyl product (benzamide)",
+    "smiles": "CN(C(=O)c1ccccc1)[C@@H]1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+    "at_most": 0.03,
+    "amount_basis": "No amide N-CH3 singlet and no second aromatic set; benzoic ortho (2H) and meta+para (3H) integrals agree per H within 1%, which bounds any overlapping benzoyl species."
+   }
+  ]
+ }
+}

@@ -1,0 +1,783 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O06",
+ "seconds": 1653.7,
+ "dollars": 7.8455,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 42,
+ "tokens_detail": {
+  "input": 86,
+  "output": 108932,
+  "cache_write": 296608,
+  "cache_read": 2607239
+ },
+ "calls": [
+  {
+   "seconds": 1652.1,
+   "stop": "end_turn",
+   "tokens": [
+    86,
+    108932,
+    296608,
+    2607239
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.69,
+ "reply": "The crude contains six quinoline species (no residual DMF or 1\u2011bromo\u20114\u2011chlorobutane), and I quantified each from its resolved aromatic \u00b9H signals against the product's H\u20113 doublet. The product, starting material and N,O\u2011dialkylated by\u2011product are secure; the three 2,7\u2011dialkoxyquinolines are less so, as explained below.\n\nI processed the raw FIDs myself (\u00b9H, \u00b9\u00b3C, edited HSQC, HMBC, COSY). The \u00b9H was acquired with a 10 s relaxation delay, so integrals are quantitative. The spectrum is referenced to TMS at 0.00 ppm (CHCl\u2083 at 7.26, CDCl\u2083 at 77.16).\n\n## Composition (product = 1.00)\n\n| # | Compound | Mol. ratio | Mol % | Confidence |\n|---|---|---|---|---|\n| 1 | 7\u2011(4\u2011Chlorobutoxy)quinolin\u20112(1H)\u2011one (product) | 1.000 | 52.0 | certain |\n| 2 | 2\u2011(4\u2011Chlorobutoxy)\u20117\u2011(4\u2011hydroxybutoxy)quinoline | 0.281 | 14.6 | probable |\n| 3 | 7\u2011(4\u2011Chlorobutoxy)\u20111\u2011(4\u2011chlorobutyl)quinolin\u20112(1H)\u2011one (N,O\u2011dialkylated) | 0.275 | 14.3 | certain |\n| 4 | 7\u2011Hydroxyquinolin\u20112(1H)\u2011one (starting material) | 0.153 | 8.0 | certain |\n| 5 | 7\u2011(4\u2011Bromobutoxy)\u20112\u2011(4\u2011chlorobutoxy)quinoline | 0.119 | 6.2 | probable |\n| 6 | 2\u2011(4\u2011Bromobutoxy)\u20117\u2011(4\u2011chlorobutoxy)quinoline | 0.081 | 4.2 | possible |\n| \u2013 | Water (1.56 ppm, 0.38 H) | 0.19 | \u2013 | probable |\n\nMol % is over the six quinoline species only.\n\n## How the structures were decided\n\n- **Chain count.** The O/N\u2011CH\u2082 region (3.85\u20134.45 ppm) integrates to 4.99 H, the X\u2011CH\u2082 region (3.30\u20133.70) to 4.99 H, and the inner CH\u2082 region to 10.0 H. That is 2.50 butyl chains, matching one chain on the product plus two on each of compounds 2, 3, 5 and 6 (2.51). This leaves no room for free reagent or 4\u2011chlorobutanol.\n- **Quinolinone versus 2\u2011alkoxyquinoline.** Compounds 1, 3 and 4 show H\u20113 at 6.2\u20136.6, H\u20114 at 7.6\u20137.7 and C\u20118a near 141\u2013142. Compounds 2, 5 and 6 show H\u20113 at 6.85\u20136.92, H\u20114 at 7.86\u20137.94, C\u20113 near 111.6, C\u20118a 148.7 and C\u20114a 120.2, which is the lactim\u2011ether pattern.\n- **Compound 3.** The N\u2011CH\u2082 at 4.242 (42.4 ppm) shows HMBC to C\u20112 (161.6) and C\u20118a (142.2), and there is no NH.\n- **Compound 2.** A CH\u2082OH (3.571 / 62.2) is present at exactly this compound's level. Its neighbouring quintet at 1.657 shows HMBC to an ArO\u2011CH\u2082 carbon at 67.5, and a broad OH sits at 2.59. Placing the hydroxy chain on O\u20117 rather than O\u20112 rests on that OCH\u2082 shift (4.04 / 67.5) and is not proven by a ring correlation.\n- **Compounds 5 and 6.** Each carries one CH\u2082Br (3.457 and 3.430; C 32.5) and one CH\u2082Cl. Which chain bears Br was decided by full spin\u2011system simulation of the second\u2011order multiplet shapes, matching each CH\u2082Br to the OCH\u2082 with the same \u03b2/\u03b3 shift difference. This is indirect; the two could be swapped, and compound 6 is the weaker case.\n\nThe inner\u2011chain CH\u2082 shifts of compounds 2, 3, 5 and 6 are heavily overlapped at 1.78\u20131.98 ppm and are good to about \u00b10.02 ppm. Their \u00b9\u00b3C values are tentative; the 24.9 ppm carbon in compound 2 in particular is a guess.\n\n```json\n{\"unit\": \"7-(4-chlorobutoxy)quinolin-2(1H)-one (product) = 1.0\", \"compounds\": [\n{\"name\": \"7-(4-chlorobutoxy)quinolin-2(1H)-one (product)\", \"smiles\": \"O=c1ccc2ccc(OCCCCCl)cc2[nH]1\", \"amount\": 1.0, \"confidence\": \"certain\", \"assignments\": [\n{\"atoms\": \"N1-H\", \"nucleus\": \"1H\", \"shift\": \"11.63 (br s)\"},\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.582 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.328 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"6.876 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"6.812 (dd, 7.8, 1.6 Hz)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.432 (d, 7.8 Hz)\"},\n{\"atoms\": \"OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.039 (t, 7.0 Hz)\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"3.510 (t, 7.0 Hz)\"},\n{\"atoms\": \"CH2CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"1.838 (m)\"},\n{\"atoms\": \"OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"1.787 (m)\"},\n{\"atoms\": \"C-7\", \"nucleus\": \"13C\", \"shift\": \"160.9\"},\n{\"atoms\": \"C-2 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"157.85\"},\n{\"atoms\": \"C-8a\", \"nucleus\": \"13C\", \"shift\": \"140.91\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"136.33\"},\n{\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"129.53\"},\n{\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"115.85\"},\n{\"atoms\": \"C-4a\", \"nucleus\": \"13C\", \"shift\": \"115.08\"},\n{\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"113.93\"},\n{\"atoms\": \"C-8\", \"nucleus\": \"13C\", \"shift\": \"98.66\"},\n{\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"66.68\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"13C\", \"shift\": \"44.82\"},\n{\"atoms\": \"CH2CH2Cl\", \"nucleus\": \"13C\", \"shift\": \"29.14\"},\n{\"atoms\": \"OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"26.88\"}]},\n{\"name\": \"2-(4-chlorobutoxy)-7-(4-hydroxybutoxy)quinoline [4-((2-(4-chlorobutoxy)quinolin-7-yl)oxy)butan-1-ol]\", \"smiles\": \"OCCCCOc1ccc2ccc(OCCCCCl)nc2c1\", \"amount\": 0.281, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.941 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.533 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"7.200 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"7.009 (dd, 7.8, 1.6 Hz)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.893 (d, 7.8 Hz)\"},\n{\"atoms\": \"2-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.274 (t)\"},\n{\"atoms\": \"7-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.040 (t, under product OCH2)\"},\n{\"atoms\": \"CH2OH\", \"nucleus\": \"1H\", \"shift\": \"3.571 (t)\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"3.532 (t)\"},\n{\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"2.59 (br)\"},\n{\"atoms\": \"2-OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"1.925 (m)\"},\n{\"atoms\": \"CH2CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"~1.87 (m)\"},\n{\"atoms\": \"7-OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"1.831 (m)\"},\n{\"atoms\": \"CH2CH2OH\", \"nucleus\": \"1H\", \"shift\": \"1.657 (quint, 7.0 Hz)\"},\n{\"atoms\": \"C-2\", \"nucleus\": \"13C\", \"shift\": \"~161.1 (HMBC)\"},\n{\"atoms\": \"C-7\", \"nucleus\": \"13C\", \"shift\": \"~160.9 (HMBC)\"},\n{\"atoms\": \"C-8a\", \"nucleus\": \"13C\", \"shift\": \"148.7\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"138.29\"},\n{\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"129.44\"},\n{\"atoms\": \"C-4a\", \"nucleus\": \"13C\", \"shift\": \"120.19\"},\n{\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"116.46\"},\n{\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"111.61\"},\n{\"atoms\": \"C-8\", \"nucleus\": \"13C\", \"shift\": \"104.4\"},\n{\"atoms\": \"7-OCH2\", \"nucleus\": \"13C\", \"shift\": \"67.49\"},\n{\"atoms\": \"2-OCH2\", \"nucleus\": \"13C\", \"shift\": \"66.04\"},\n{\"atoms\": \"CH2OH\", \"nucleus\": \"13C\", \"shift\": \"62.23\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"13C\", \"shift\": \"44.87\"},\n{\"atoms\": \"CH2CH2OH\", \"nucleus\": \"13C\", \"shift\": \"29.82\"},\n{\"atoms\": \"2-OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"28.85\"},\n{\"atoms\": \"7-OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"25.92\"},\n{\"atoms\": \"CH2CH2Cl\", \"nucleus\": \"13C\", \"shift\": \"24.94 (tentative)\"}]},\n{\"name\": \"7-(4-chlorobutoxy)-1-(4-chlorobutyl)quinolin-2(1H)-one (N,O-dialkylated)\", \"smiles\": \"O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl\", \"amount\": 0.275, \"confidence\": \"certain\", \"assignments\": [\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.737 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.539 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"7.026 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"6.929 (dd, 7.8, 1.6 Hz)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.588 (d, 7.8 Hz)\"},\n{\"atoms\": \"NCH2\", \"nucleus\": \"1H\", \"shift\": \"4.242 (t, 7.0 Hz)\"},\n{\"atoms\": \"OCH2\", \"nucleus\": \"1H\", \"shift\": \"3.994 (t)\"},\n{\"atoms\": \"CH2Cl (O-chain)\", \"nucleus\": \"1H\", \"shift\": \"3.569 (t)\"},\n{\"atoms\": \"CH2Cl (N-chain)\", \"nucleus\": \"1H\", \"shift\": \"3.505 (t)\"},\n{\"atoms\": \"NCH2CH2CH2\", \"nucleus\": \"1H\", \"shift\": \"2.034 (quint, 7.0 Hz)\"},\n{\"atoms\": \"NCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"1.914 (m)\"},\n{\"atoms\": \"OCH2CH2CH2\", \"nucleus\": \"1H\", \"shift\": \"~1.84 (m)\"},\n{\"atoms\": \"OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"~1.82 (m)\"},\n{\"atoms\": \"C-2 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"161.64\"},\n{\"atoms\": \"C-7\", \"nucleus\": \"13C\", \"shift\": \"160.71\"},\n{\"atoms\": \"C-8a\", \"nucleus\": \"13C\", \"shift\": \"142.21\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"136.0\"},\n{\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"130.27\"},\n{\"atoms\": \"C-4a\", \"nucleus\": \"13C\", \"shift\": \"116.88\"},\n{\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"115.13\"},\n{\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"114.59\"},\n{\"atoms\": \"C-8\", \"nucleus\": \"13C\", \"shift\": \"98.27\"},\n{\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"66.88\"},\n{\"atoms\": \"CH2Cl (N-chain)\", \"nucleus\": \"13C\", \"shift\": \"44.74\"},\n{\"atoms\": \"CH2Cl (O-chain)\", \"nucleus\": \"13C\", \"shift\": \"44.48\"},\n{\"atoms\": \"NCH2\", \"nucleus\": \"13C\", \"shift\": \"42.37\"},\n{\"atoms\": \"NCH2CH2CH2\", \"nucleus\": \"13C\", \"shift\": \"30.60\"},\n{\"atoms\": \"OCH2CH2CH2\", \"nucleus\": \"13C\", \"shift\": \"29.54 (tentative)\"},\n{\"atoms\": \"OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"26.73\"},\n{\"atoms\": \"NCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"25.56\"}]},\n{\"name\": \"7-hydroxyquinolin-2(1H)-one (starting material)\", \"smiles\": \"O=c1ccc2ccc(O)cc2[nH]1\", \"amount\": 0.153, \"confidence\": \"certain\", \"assignments\": [\n{\"atoms\": \"N1-H\", \"nucleus\": \"1H\", \"shift\": \"12.05 (br s)\"},\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.698 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.428 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"6.785 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"6.639 (dd, 7.8, 1.6 Hz)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.170 (d, 7.8 Hz)\"},\n{\"atoms\": \"7-OH\", \"nucleus\": \"1H\", \"shift\": \"4.71 (br, tentative)\"},\n{\"atoms\": \"C-7\", \"nucleus\": \"13C\", \"shift\": \"~160.5 (HMBC)\"},\n{\"atoms\": \"C-2 (C=O)\", \"nucleus\": \"13C\", \"shift\": \"158.65\"},\n{\"atoms\": \"C-8a\", \"nucleus\": \"13C\", \"shift\": \"~141.2 (HMBC)\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"137.04\"},\n{\"atoms\": \"C-5\", \"nucleus\": \"13C\", \"shift\": \"131.06\"},\n{\"atoms\": \"C-4a\", \"nucleus\": \"13C\", \"shift\": \"114.46\"},\n{\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"114.41\"},\n{\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"112.21\"},\n{\"atoms\": \"C-8\", \"nucleus\": \"13C\", \"shift\": \"101.6\"}]},\n{\"name\": \"7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline\", \"smiles\": \"ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1\", \"amount\": 0.119, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.857 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.526 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"7.226 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"6.971 (dd, 7.8, 1.6 Hz)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.848 (d, 7.8 Hz)\"},\n{\"atoms\": \"2-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.173 (t, second-order)\"},\n{\"atoms\": \"7-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.049 (t, overlapped)\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"~3.568 (t, overlapped)\"},\n{\"atoms\": \"CH2Br\", \"nucleus\": \"1H\", \"shift\": \"3.457 (t)\"},\n{\"atoms\": \"CH2CH2Br\", \"nucleus\": \"1H\", \"shift\": \"~1.97 (m)\"},\n{\"atoms\": \"7-OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"~1.91 (m)\"},\n{\"atoms\": \"2-OCH2CH2CH2 (both inner CH2)\", \"nucleus\": \"1H\", \"shift\": \"~1.91 (m)\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"138.6\"},\n{\"atoms\": \"C-6\", \"nucleus\": \"13C\", \"shift\": \"116.6\"},\n{\"atoms\": \"C-3\", \"nucleus\": \"13C\", \"shift\": \"111.93\"},\n{\"atoms\": \"C-8\", \"nucleus\": \"13C\", \"shift\": \"104.2\"},\n{\"atoms\": \"7-OCH2\", \"nucleus\": \"13C\", \"shift\": \"67.25\"},\n{\"atoms\": \"2-OCH2\", \"nucleus\": \"13C\", \"shift\": \"65.23\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"13C\", \"shift\": \"44.61\"},\n{\"atoms\": \"CH2Br\", \"nucleus\": \"13C\", \"shift\": \"32.5\"},\n{\"atoms\": \"2-OCH2CH2CH2\", \"nucleus\": \"13C\", \"shift\": \"29.22 (tentative)\"},\n{\"atoms\": \"7-OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"28.37 (tentative)\"},\n{\"atoms\": \"2-OCH2CH2\", \"nucleus\": \"13C\", \"shift\": \"26.16\"}]},\n{\"name\": \"2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline\", \"smiles\": \"BrCCCCOc1ccc2ccc(OCCCCCl)cc2n1\", \"amount\": 0.081, \"confidence\": \"possible\", \"assignments\": [\n{\"atoms\": \"H-4\", \"nucleus\": \"1H\", \"shift\": \"7.904 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-5\", \"nucleus\": \"1H\", \"shift\": \"7.546 (d, 7.8 Hz)\"},\n{\"atoms\": \"H-8\", \"nucleus\": \"1H\", \"shift\": \"7.249 (d, 1.6 Hz)\"},\n{\"atoms\": \"H-6\", \"nucleus\": \"1H\", \"shift\": \"7.009 (dd, overlapped with compound 2 H-6)\"},\n{\"atoms\": \"H-3\", \"nucleus\": \"1H\", \"shift\": \"6.917 (d, 7.8 Hz)\"},\n{\"atoms\": \"2-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.287 (t)\"},\n{\"atoms\": \"7-OCH2\", \"nucleus\": \"1H\", \"shift\": \"4.052 (t, overlapped)\"},\n{\"atoms\": \"CH2Cl\", \"nucleus\": \"1H\", \"shift\": \"~3.555 (t, overlapped)\"},\n{\"atoms\": \"CH2Br\", \"nucleus\": \"1H\", \"shift\": \"3.430 (t)\"},\n{\"atoms\": \"2-OCH2CH2\", \"nucleus\": \"1H\", \"shift\": \"~1.97 (m)\"},\n{\"atoms\": \"CH2CH2Br\", \"nucleus\": \"1H\", \"shift\": \"~1.92 (m)\"},\n{\"atoms\": \"7-OCH2CH2CH2 (both inner CH2)\", \"nucleus\": \"1H\", \"shift\": \"~1.79-1.86 (m)\"},\n{\"atoms\": \"C-4\", \"nucleus\": \"13C\", \"shift\": \"138.35 (HSQC)\"},\n{\"atoms\": \"CH2Br\", \"nucleus\": \"13C\", \"shift\": \"32.56\"}]},\n{\"name\": \"water\", \"smiles\": \"O\", \"amount\": 0.19, \"confidence\": \"probable\", \"assignments\": [\n{\"atoms\": \"H2O\", \"nucleus\": \"1H\", \"shift\": \"1.56 (s)\"}]}\n]}\n```",
+ "report": {
+  "unit": "7-(4-chlorobutoxy)quinolin-2(1H)-one (product) = 1.0",
+  "compounds": [
+   {
+    "name": "7-(4-chlorobutoxy)quinolin-2(1H)-one (product)",
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N1-H",
+      "nucleus": "1H",
+      "shift": "11.63 (br s)"
+     },
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.582 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.328 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "6.876 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "6.812 (dd, 7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.432 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "1H",
+      "shift": "4.039 (t, 7.0 Hz)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "1H",
+      "shift": "3.510 (t, 7.0 Hz)"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "nucleus": "1H",
+      "shift": "1.838 (m)"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "nucleus": "1H",
+      "shift": "1.787 (m)"
+     },
+     {
+      "atoms": "C-7",
+      "nucleus": "13C",
+      "shift": "160.9"
+     },
+     {
+      "atoms": "C-2 (C=O)",
+      "nucleus": "13C",
+      "shift": "157.85"
+     },
+     {
+      "atoms": "C-8a",
+      "nucleus": "13C",
+      "shift": "140.91"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "136.33"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "129.53"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "115.85"
+     },
+     {
+      "atoms": "C-4a",
+      "nucleus": "13C",
+      "shift": "115.08"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "113.93"
+     },
+     {
+      "atoms": "C-8",
+      "nucleus": "13C",
+      "shift": "98.66"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "66.68"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "13C",
+      "shift": "44.82"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "nucleus": "13C",
+      "shift": "29.14"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "nucleus": "13C",
+      "shift": "26.88"
+     }
+    ]
+   },
+   {
+    "name": "2-(4-chlorobutoxy)-7-(4-hydroxybutoxy)quinoline [4-((2-(4-chlorobutoxy)quinolin-7-yl)oxy)butan-1-ol]",
+    "smiles": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+    "amount": 0.281,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.941 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.533 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "7.200 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "7.009 (dd, 7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.893 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "nucleus": "1H",
+      "shift": "4.274 (t)"
+     },
+     {
+      "atoms": "7-OCH2",
+      "nucleus": "1H",
+      "shift": "4.040 (t, under product OCH2)"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "1H",
+      "shift": "3.571 (t)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "1H",
+      "shift": "3.532 (t)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "2.59 (br)"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "nucleus": "1H",
+      "shift": "1.925 (m)"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "nucleus": "1H",
+      "shift": "~1.87 (m)"
+     },
+     {
+      "atoms": "7-OCH2CH2",
+      "nucleus": "1H",
+      "shift": "1.831 (m)"
+     },
+     {
+      "atoms": "CH2CH2OH",
+      "nucleus": "1H",
+      "shift": "1.657 (quint, 7.0 Hz)"
+     },
+     {
+      "atoms": "C-2",
+      "nucleus": "13C",
+      "shift": "~161.1 (HMBC)"
+     },
+     {
+      "atoms": "C-7",
+      "nucleus": "13C",
+      "shift": "~160.9 (HMBC)"
+     },
+     {
+      "atoms": "C-8a",
+      "nucleus": "13C",
+      "shift": "148.7"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "138.29"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "129.44"
+     },
+     {
+      "atoms": "C-4a",
+      "nucleus": "13C",
+      "shift": "120.19"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "116.46"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "111.61"
+     },
+     {
+      "atoms": "C-8",
+      "nucleus": "13C",
+      "shift": "104.4"
+     },
+     {
+      "atoms": "7-OCH2",
+      "nucleus": "13C",
+      "shift": "67.49"
+     },
+     {
+      "atoms": "2-OCH2",
+      "nucleus": "13C",
+      "shift": "66.04"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "13C",
+      "shift": "62.23"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "13C",
+      "shift": "44.87"
+     },
+     {
+      "atoms": "CH2CH2OH",
+      "nucleus": "13C",
+      "shift": "29.82"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "nucleus": "13C",
+      "shift": "28.85"
+     },
+     {
+      "atoms": "7-OCH2CH2",
+      "nucleus": "13C",
+      "shift": "25.92"
+     },
+     {
+      "atoms": "CH2CH2Cl",
+      "nucleus": "13C",
+      "shift": "24.94 (tentative)"
+     }
+    ]
+   },
+   {
+    "name": "7-(4-chlorobutoxy)-1-(4-chlorobutyl)quinolin-2(1H)-one (N,O-dialkylated)",
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+    "amount": 0.275,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.737 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.539 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "7.026 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "6.929 (dd, 7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.588 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "1H",
+      "shift": "4.242 (t, 7.0 Hz)"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "1H",
+      "shift": "3.994 (t)"
+     },
+     {
+      "atoms": "CH2Cl (O-chain)",
+      "nucleus": "1H",
+      "shift": "3.569 (t)"
+     },
+     {
+      "atoms": "CH2Cl (N-chain)",
+      "nucleus": "1H",
+      "shift": "3.505 (t)"
+     },
+     {
+      "atoms": "NCH2CH2CH2",
+      "nucleus": "1H",
+      "shift": "2.034 (quint, 7.0 Hz)"
+     },
+     {
+      "atoms": "NCH2CH2",
+      "nucleus": "1H",
+      "shift": "1.914 (m)"
+     },
+     {
+      "atoms": "OCH2CH2CH2",
+      "nucleus": "1H",
+      "shift": "~1.84 (m)"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "nucleus": "1H",
+      "shift": "~1.82 (m)"
+     },
+     {
+      "atoms": "C-2 (C=O)",
+      "nucleus": "13C",
+      "shift": "161.64"
+     },
+     {
+      "atoms": "C-7",
+      "nucleus": "13C",
+      "shift": "160.71"
+     },
+     {
+      "atoms": "C-8a",
+      "nucleus": "13C",
+      "shift": "142.21"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "136.0"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "130.27"
+     },
+     {
+      "atoms": "C-4a",
+      "nucleus": "13C",
+      "shift": "116.88"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "115.13"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "114.59"
+     },
+     {
+      "atoms": "C-8",
+      "nucleus": "13C",
+      "shift": "98.27"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "66.88"
+     },
+     {
+      "atoms": "CH2Cl (N-chain)",
+      "nucleus": "13C",
+      "shift": "44.74"
+     },
+     {
+      "atoms": "CH2Cl (O-chain)",
+      "nucleus": "13C",
+      "shift": "44.48"
+     },
+     {
+      "atoms": "NCH2",
+      "nucleus": "13C",
+      "shift": "42.37"
+     },
+     {
+      "atoms": "NCH2CH2CH2",
+      "nucleus": "13C",
+      "shift": "30.60"
+     },
+     {
+      "atoms": "OCH2CH2CH2",
+      "nucleus": "13C",
+      "shift": "29.54 (tentative)"
+     },
+     {
+      "atoms": "OCH2CH2",
+      "nucleus": "13C",
+      "shift": "26.73"
+     },
+     {
+      "atoms": "NCH2CH2",
+      "nucleus": "13C",
+      "shift": "25.56"
+     }
+    ]
+   },
+   {
+    "name": "7-hydroxyquinolin-2(1H)-one (starting material)",
+    "smiles": "O=c1ccc2ccc(O)cc2[nH]1",
+    "amount": 0.153,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N1-H",
+      "nucleus": "1H",
+      "shift": "12.05 (br s)"
+     },
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.698 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.428 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "6.785 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "6.639 (dd, 7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.170 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "7-OH",
+      "nucleus": "1H",
+      "shift": "4.71 (br, tentative)"
+     },
+     {
+      "atoms": "C-7",
+      "nucleus": "13C",
+      "shift": "~160.5 (HMBC)"
+     },
+     {
+      "atoms": "C-2 (C=O)",
+      "nucleus": "13C",
+      "shift": "158.65"
+     },
+     {
+      "atoms": "C-8a",
+      "nucleus": "13C",
+      "shift": "~141.2 (HMBC)"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "137.04"
+     },
+     {
+      "atoms": "C-5",
+      "nucleus": "13C",
+      "shift": "131.06"
+     },
+     {
+      "atoms": "C-4a",
+      "nucleus": "13C",
+      "shift": "114.46"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "114.41"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "112.21"
+     },
+     {
+      "atoms": "C-8",
+      "nucleus": "13C",
+      "shift": "101.6"
+     }
+    ]
+   },
+   {
+    "name": "7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline",
+    "smiles": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+    "amount": 0.119,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.857 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.526 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "7.226 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "6.971 (dd, 7.8, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.848 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "nucleus": "1H",
+      "shift": "4.173 (t, second-order)"
+     },
+     {
+      "atoms": "7-OCH2",
+      "nucleus": "1H",
+      "shift": "4.049 (t, overlapped)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "1H",
+      "shift": "~3.568 (t, overlapped)"
+     },
+     {
+      "atoms": "CH2Br",
+      "nucleus": "1H",
+      "shift": "3.457 (t)"
+     },
+     {
+      "atoms": "CH2CH2Br",
+      "nucleus": "1H",
+      "shift": "~1.97 (m)"
+     },
+     {
+      "atoms": "7-OCH2CH2",
+      "nucleus": "1H",
+      "shift": "~1.91 (m)"
+     },
+     {
+      "atoms": "2-OCH2CH2CH2 (both inner CH2)",
+      "nucleus": "1H",
+      "shift": "~1.91 (m)"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "138.6"
+     },
+     {
+      "atoms": "C-6",
+      "nucleus": "13C",
+      "shift": "116.6"
+     },
+     {
+      "atoms": "C-3",
+      "nucleus": "13C",
+      "shift": "111.93"
+     },
+     {
+      "atoms": "C-8",
+      "nucleus": "13C",
+      "shift": "104.2"
+     },
+     {
+      "atoms": "7-OCH2",
+      "nucleus": "13C",
+      "shift": "67.25"
+     },
+     {
+      "atoms": "2-OCH2",
+      "nucleus": "13C",
+      "shift": "65.23"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "13C",
+      "shift": "44.61"
+     },
+     {
+      "atoms": "CH2Br",
+      "nucleus": "13C",
+      "shift": "32.5"
+     },
+     {
+      "atoms": "2-OCH2CH2CH2",
+      "nucleus": "13C",
+      "shift": "29.22 (tentative)"
+     },
+     {
+      "atoms": "7-OCH2CH2",
+      "nucleus": "13C",
+      "shift": "28.37 (tentative)"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "nucleus": "13C",
+      "shift": "26.16"
+     }
+    ]
+   },
+   {
+    "name": "2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline",
+    "smiles": "BrCCCCOc1ccc2ccc(OCCCCCl)cc2n1",
+    "amount": 0.081,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "H-4",
+      "nucleus": "1H",
+      "shift": "7.904 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-5",
+      "nucleus": "1H",
+      "shift": "7.546 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "H-8",
+      "nucleus": "1H",
+      "shift": "7.249 (d, 1.6 Hz)"
+     },
+     {
+      "atoms": "H-6",
+      "nucleus": "1H",
+      "shift": "7.009 (dd, overlapped with compound 2 H-6)"
+     },
+     {
+      "atoms": "H-3",
+      "nucleus": "1H",
+      "shift": "6.917 (d, 7.8 Hz)"
+     },
+     {
+      "atoms": "2-OCH2",
+      "nucleus": "1H",
+      "shift": "4.287 (t)"
+     },
+     {
+      "atoms": "7-OCH2",
+      "nucleus": "1H",
+      "shift": "4.052 (t, overlapped)"
+     },
+     {
+      "atoms": "CH2Cl",
+      "nucleus": "1H",
+      "shift": "~3.555 (t, overlapped)"
+     },
+     {
+      "atoms": "CH2Br",
+      "nucleus": "1H",
+      "shift": "3.430 (t)"
+     },
+     {
+      "atoms": "2-OCH2CH2",
+      "nucleus": "1H",
+      "shift": "~1.97 (m)"
+     },
+     {
+      "atoms": "CH2CH2Br",
+      "nucleus": "1H",
+      "shift": "~1.92 (m)"
+     },
+     {
+      "atoms": "7-OCH2CH2CH2 (both inner CH2)",
+      "nucleus": "1H",
+      "shift": "~1.79-1.86 (m)"
+     },
+     {
+      "atoms": "C-4",
+      "nucleus": "13C",
+      "shift": "138.35 (HSQC)"
+     },
+     {
+      "atoms": "CH2Br",
+      "nucleus": "13C",
+      "shift": "32.56"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "amount": 0.19,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "nucleus": "1H",
+      "shift": "1.56 (s)"
+     }
+    ]
+   }
+  ]
+ }
+}

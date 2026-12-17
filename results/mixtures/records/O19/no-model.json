@@ -1,0 +1,223 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O19-tb",
+ "when": "2026-12-15 11:05:05",
+ "analysis_seconds": 564.1,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: Condensation at the methyl of an azine (C37H43N9O3), isomer 1. Its prediction could not be completed ([WinError 1450] Insufficient system resources exist to complete the requested service).",
+  "21 of 23 compounds predicted; 21 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6048 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.254 ppm 13C); phase fine; tallest point 106 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.046 ppm 13C); signs usable; tallest point 779 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 357 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4825 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "58 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C21H29NO3)",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C29H37N5O3)",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": 1.7976361036763608,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Tetrahydrofuran",
+   "smiles": "C1CCOC1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Methanol",
+   "smiles": "CO",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "5,7-Dimethyl[1,2,4]triazolo[1,5-a]pyrimidine-2-carbaldehyde",
+   "smiles": "Cc1cc(C)n2nc(C=O)nc2n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Ethidine",
+   "smiles": "CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Acetic acid",
+   "smiles": "CC(=O)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base (C8H9N4O+), isomer 1",
+   "smiles": "Cc1cc(C)n2[nH+]c(C=O)nc2n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C8H9N4O+), isomer 2",
+   "smiles": "Cc1cc(C)n2nc(C=O)[nH+]c2n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C8H9N4O+), isomer 3",
+   "smiles": "Cc1cc(C)n2nc(C=O)nc2[nH+]1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C21H30NO3+)",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)[nH+]1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C29H38N5O3+), isomer 1",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nn4c(C)cc(C)nc4[nH+]3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": 0.6203985398007741,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C29H38N5O3+), isomer 2",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4[nH+]c(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": 0.34189494878437887,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C29H38N5O3+), isomer 3",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4[nH+]3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C29H38N5O3+), isomer 4",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)[nH+]1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the active methylene",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(=Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": 0.9104587509343988,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the methyl of an azine (C37H43N9O3), isomer 1",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(/C=C/c5nc6nc(C)cc(C)n6n5)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+   "word": "Not checked",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the methyl of an azine (C37H43N9O3), isomer 2",
+   "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(/C=C/c5nc6nc(C)cc(C)n6n5)n4n3)C(=O)O2)cc(CC)n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the vinylogous methyl (C21H25N5O4)",
+   "smiles": "CCOC(=O)C1=C(C)NC(/C=C/c2nc3nc(C)cc(C)n3n2)=C(C(=O)OCC)C1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the methyl of an azine (C16H14N8O), isomer 1",
+   "smiles": "Cc1cc(C)n2nc(/C=C/c3cc(C)n4nc(C=O)nc4n3)nc2n1",
+   "word": "Not found",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Condensation at the methyl of an azine (C16H14N8O), isomer 2",
+   "smiles": "Cc1cc(C)n2nc(/C=C/c3cc(C)nc4nc(C=O)nn34)nc2n1",
+   "word": "Possibly",
+   "amount": 0.29562259717647826,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Aromatization by loss of H2 (C13H17NO4)",
+   "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(C)nc1C",
+   "word": "Found",
+   "amount": 0.285239100509607,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": 3.963394361375663,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O19",
+ "seconds": 787.1,
+ "dollars": 4.2402,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 34,
+ "tokens_detail": {
+  "input": 68,
+  "output": 77200,
+  "cache_write": 94567,
+  "cache_read": 1030119
+ },
+ "calls": [
+  {
+   "seconds": 785.9,
+   "stop": "end_turn",
+   "tokens": [
+    68,
+    77200,
+    94567,
+    1030119
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.73,
+ "reply": "**Result:** the crude contains the product, unreacted starting material, and four species that are not in the scheme. Two of these (a ring-opened acid and its decarboxylated enone) are structural proposals from the 2D data, and the smallest one is a tentative guess.\n\nI processed the raw FIDs myself (\u00b9H, \u00b9\u00b3C, HSQC, HMBC, COSY). Amounts are from line-fitted \u00b9H integrals (relaxation delay 10 s), with the product set to 1.00.\n\n| # | Compound | mol (product = 1) | mol % | Confidence |\n|---|---|---|---|---|\n| 1 | Product | 1.00 | 51 | certain |\n| 2 | Decarboxylated, ring-opened enone (product \u2212 CO2) | 0.375 | 19 | probable |\n| 3 | Ring-opened dienol carboxylic acid (isomer of product) | 0.25 | 13 | probable (borderline) |\n| 4 | Starting material | 0.155 | 8 | certain |\n| 5 | Styryl condensation product of Hantzsch pyridine with the aldehyde | 0.14 | 7 | probable |\n| 6 | Minor species, tentatively an aldol adduct of the aldehyde on the product's 7\u2011methyl | 0.03 | 2 | possible |\n\n**Not detected:**\n- Aldehyde: nothing between 9 and 12 ppm.\n- Hantzsch ester: no 3.26 singlet or 4.16 quartet.\n- Symmetric Hantzsch pyridine: the only Hantzsch-type signals are the unsymmetrical set of compound 5.\n- THF: nothing at 3.74 ppm.\n- Acetic acid: no singlet at 2.10 ppm.\n- Methanol: at most about 0.02 eq, and only if the 3.507 singlet is methanol rather than part of compound 6.\n\n**How each species was identified** (TP = 5,7\u2011dimethyl\u2011triazolopyrimidine, Py = 2,6\u2011diethylpyridine)\n\n1. **Product.** Py\u2011H 7.105 (2H) and TP\u2011H6 6.820 (1H) integrate exactly 2:1. The TP\u2011CH2 singlet at 3.661 shows HMBC to C3 (101.2) and to 166\u2013167. The ring CH2 at 2.806 shows HMBC to C6 (85.8), C3 and C4 (167.0).\n\n2. **Enone.** A CH2CH2 pair (3.010 and 2.816, COSY) both correlate to a ketone at 197.8. The vinyl singlet at 5.785 (C 125.2) correlates to that ketone, to the alkene carbon at 160.4 and to the cyclopentyl CH. Py\u2011CH2 at 2.885 correlates to the same 160.4 carbon. All resolved signals give 0.375 (7.007: 0.750/2; 6.795: 0.376; 5.785: 0.375). Only one alkene isomer is seen; its geometry is not determined.\n\n3. **Dienol acid.** A broad 12.48 signal (about 0.24 H) is the acid proton. The TP\u2011CH2 is still a singlet (3.647, C 25.4), so it sits on a fully substituted sp\u00b2 carbon. The vinyl singlet at 6.026 (C 119.5) correlates to a cyclopentyl CH (48.1) and an alkene carbon at 155.3. All signals give 0.25. The quaternary carbons are below the \u00b9\u00b3C detection limit, so the exact tautomer and connectivity are not proven; this is the weakest of the three \"probable\" calls.\n\n4. **Starting material.** Py\u2011H 7.202 (2H, 0.311) and the enol CH at 5.530 (C 92.0; 0.157) agree at 0.155.\n\n5. **Styryl Hantzsch pyridine.** A pyridine H4 singlet at 8.674 (C 139.6), a trans CH=CH pair (8.134/8.084, J = 16.0 Hz), two inequivalent ethyl esters, and one TP unit (H6 7.030, CH3 2.595) all integrate to 0.14.\n\n6. **Minor species.** Six signals each at 0.03 eq: Py\u2011H 7.054 (2H), two aromatic singlets (7.040, 6.784), a triplet at 5.017 (1H) coupled to a doublet at 3.415 (2H), and a singlet at 3.507 (2H). The proposed structure fits the count but is a guess.\n\nA broad signal at about 2.30 ppm (roughly 0.9 H) is probably the product's enol OH; I have left it out of the assignments.\n\n```json\n{\n  \"unit\": \"product = 1.0 (mol/mol)\",\n  \"compounds\": [\n    {\n      \"name\": \"Product: (R)-6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-3-[(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-4-hydroxy-5,6-dihydropyran-2-one\",\n      \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.105\"},\n        {\"atoms\": \"triazolopyrimidine H6 (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"6.820\"},\n        {\"atoms\": \"triazolopyrimidine-CH2-C3 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"3.661\"},\n        {\"atoms\": \"lactone C5-H2 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.806\"},\n        {\"atoms\": \"pyridine CH2CH3 (4H, q, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"2.707\"},\n        {\"atoms\": \"pyridine-CH2 of CH2CH2 linker (2H, m)\", \"nucleus\": \"1H\", \"shift\": \"2.651\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.615\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.482\"},\n        {\"atoms\": \"cyclopentyl CH (1H, quint)\", \"nucleus\": \"1H\", \"shift\": \"2.148\"},\n        {\"atoms\": \"C6-CH2 of CH2CH2 linker (2H, m)\", \"nucleus\": \"1H\", \"shift\": \"2.006\"},\n        {\"atoms\": \"cyclopentyl CH2 x4 (8H, m)\", \"nucleus\": \"1H\", \"shift\": \"1.47-1.58\"},\n        {\"atoms\": \"pyridine CH2CH3 (6H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"1.302\"},\n        {\"atoms\": \"pyridine C2/C6\", \"nucleus\": \"13C\", \"shift\": \"162.0\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"155.0\"},\n        {\"atoms\": \"pyridine C3/C5\", \"nucleus\": \"13C\", \"shift\": \"118.7\"},\n        {\"atoms\": \"lactone C4 (enol C-OH)\", \"nucleus\": \"13C\", \"shift\": \"167.0\"},\n        {\"atoms\": \"lactone C2 (C=O) and triazolopyrimidine C2 (not individually distinguished)\", \"nucleus\": \"13C\", \"shift\": \"165.9, 166.8, 168.1\"},\n        {\"atoms\": \"lactone C3\", \"nucleus\": \"13C\", \"shift\": \"101.2\"},\n        {\"atoms\": \"lactone C6\", \"nucleus\": \"13C\", \"shift\": \"85.8\"},\n        {\"atoms\": \"lactone C5\", \"nucleus\": \"13C\", \"shift\": \"36.6\"},\n        {\"atoms\": \"triazolopyrimidine C5\", \"nucleus\": \"13C\", \"shift\": \"161.5\"},\n        {\"atoms\": \"triazolopyrimidine C3a (tentative)\", \"nucleus\": \"13C\", \"shift\": \"157.1\"},\n        {\"atoms\": \"triazolopyrimidine C7\", \"nucleus\": \"13C\", \"shift\": \"147.2\"},\n        {\"atoms\": \"triazolopyrimidine C6\", \"nucleus\": \"13C\", \"shift\": \"110.05\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3\", \"nucleus\": \"13C\", \"shift\": \"23.2\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3\", \"nucleus\": \"13C\", \"shift\": \"17.7\"},\n        {\"atoms\": \"triazolopyrimidine-CH2\", \"nucleus\": \"13C\", \"shift\": \"21.8\"},\n        {\"atoms\": \"cyclopentyl CH\", \"nucleus\": \"13C\", \"shift\": \"45.0\"},\n        {\"atoms\": \"C6-CH2 (linker)\", \"nucleus\": \"13C\", \"shift\": \"34.9\"},\n        {\"atoms\": \"pyridine-CH2 (linker)\", \"nucleus\": \"13C\", \"shift\": \"31.2\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"30.8\"},\n        {\"atoms\": \"cyclopentyl CH2\", \"nucleus\": \"13C\", \"shift\": \"26.1, 25.7\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"13.7\"}\n      ]\n    },\n    {\n      \"name\": \"Decarboxylated ring-opened enone: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-1-(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)hept-4-en-3-one (alkene geometry not determined)\",\n      \"smiles\": \"CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1\",\n      \"amount\": 0.375,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.007\"},\n        {\"atoms\": \"triazolopyrimidine H6 (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"6.795\"},\n        {\"atoms\": \"enone =CH (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"5.785\"},\n        {\"atoms\": \"cyclopentyl CH on C=C (1H, quint, J=7)\", \"nucleus\": \"1H\", \"shift\": \"3.64\"},\n        {\"atoms\": \"triazolopyrimidine-CH2 (2H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"3.010\"},\n        {\"atoms\": \"pyridine-CH2 (2H, t, J=7)\", \"nucleus\": \"1H\", \"shift\": \"2.885\"},\n        {\"atoms\": \"CH2-C(=O) (2H, t, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"2.816\"},\n        {\"atoms\": \"pyridine CH2CH3 (4H, q, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"2.779\"},\n        {\"atoms\": \"allylic CH2 (2H, m, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"2.69\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.569\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (3H, s, coincident with product 5-CH3)\", \"nucleus\": \"1H\", \"shift\": \"2.482\"},\n        {\"atoms\": \"cyclopentyl CH2 alpha (4H, m)\", \"nucleus\": \"1H\", \"shift\": \"1.85\"},\n        {\"atoms\": \"cyclopentyl CH2 beta (4H, m)\", \"nucleus\": \"1H\", \"shift\": \"1.73\"},\n        {\"atoms\": \"pyridine CH2CH3 (6H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"1.343\"},\n        {\"atoms\": \"ketone C=O (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"197.8\"},\n        {\"atoms\": \"enone beta-C (C=)\", \"nucleus\": \"13C\", \"shift\": \"160.4\"},\n        {\"atoms\": \"enone alpha =CH\", \"nucleus\": \"13C\", \"shift\": \"125.2\"},\n        {\"atoms\": \"pyridine C2/C6 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"161.4\"},\n        {\"atoms\": \"pyridine C4 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"151.0\"},\n        {\"atoms\": \"pyridine C3/C5\", \"nucleus\": \"13C\", \"shift\": \"119.2\"},\n        {\"atoms\": \"triazolopyrimidine C7 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"148.6\"},\n        {\"atoms\": \"triazolopyrimidine C6 (109.9 or 109.3; not distinguished from the dienol acid)\", \"nucleus\": \"13C\", \"shift\": \"109.9\"},\n        {\"atoms\": \"cyclopentyl CH\", \"nucleus\": \"13C\", \"shift\": \"46.8\"},\n        {\"atoms\": \"CH2-C(=O)\", \"nucleus\": \"13C\", \"shift\": \"38.4\"},\n        {\"atoms\": \"pyridine-CH2\", \"nucleus\": \"13C\", \"shift\": \"37.0\"},\n        {\"atoms\": \"allylic CH2\", \"nucleus\": \"13C\", \"shift\": \"36.6\"},\n        {\"atoms\": \"cyclopentyl CH2 alpha\", \"nucleus\": \"13C\", \"shift\": \"32.0\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"31.7\"},\n        {\"atoms\": \"cyclopentyl CH2 beta\", \"nucleus\": \"13C\", \"shift\": \"26.7\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"23.6\"},\n        {\"atoms\": \"triazolopyrimidine-CH2\", \"nucleus\": \"13C\", \"shift\": \"21.3\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3\", \"nucleus\": \"13C\", \"shift\": \"18.2\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"14.0\"}\n      ]\n    },\n    {\n      \"name\": \"Ring-opened dienol acid: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-2-[(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-3-hydroxyhepta-2,4-dienoic acid (geometry/tautomer not determined)\",\n      \"smiles\": \"CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1\",\n      \"amount\": 0.25,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"COOH (br s, ~0.24 H)\", \"nucleus\": \"1H\", \"shift\": \"12.48\"},\n        {\"atoms\": \"pyridine H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.123\"},\n        {\"atoms\": \"triazolopyrimidine H6 (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"6.827\"},\n        {\"atoms\": \"=CH (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"6.026\"},\n        {\"atoms\": \"triazolopyrimidine-CH2-C= (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"3.647\"},\n        {\"atoms\": \"cyclopentyl CH on C=C (1H, quint, J=7)\", \"nucleus\": \"1H\", \"shift\": \"2.925\"},\n        {\"atoms\": \"pyridine-CH2 (2H, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"2.75\"},\n        {\"atoms\": \"pyridine CH2CH3 (4H, q, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"2.74\"},\n        {\"atoms\": \"allylic CH2 (2H, t, J=7)\", \"nucleus\": \"1H\", \"shift\": \"2.516\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.461\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.451\"},\n        {\"atoms\": \"cyclopentyl CH2 beta (4H, m, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"1.70\"},\n        {\"atoms\": \"cyclopentyl CH2 alpha (4H, m)\", \"nucleus\": \"1H\", \"shift\": \"1.65\"},\n        {\"atoms\": \"pyridine CH2CH3 (6H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"1.316\"},\n        {\"atoms\": \"alkene C(cyclopentyl)= (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"155.3\"},\n        {\"atoms\": \"=CH\", \"nucleus\": \"13C\", \"shift\": \"119.5\"},\n        {\"atoms\": \"pyridine C4 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"151.0\"},\n        {\"atoms\": \"triazolopyrimidine C5 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"160.7\"},\n        {\"atoms\": \"triazolopyrimidine C7 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"147.0\"},\n        {\"atoms\": \"triazolopyrimidine C6 (109.3 or 109.9; not distinguished from the enone)\", \"nucleus\": \"13C\", \"shift\": \"109.3\"},\n        {\"atoms\": \"cyclopentyl CH\", \"nucleus\": \"13C\", \"shift\": \"48.1\"},\n        {\"atoms\": \"allylic CH2\", \"nucleus\": \"13C\", \"shift\": \"38.9\"},\n        {\"atoms\": \"pyridine-CH2\", \"nucleus\": \"13C\", \"shift\": \"35.4\"},\n        {\"atoms\": \"cyclopentyl CH2 alpha\", \"nucleus\": \"13C\", \"shift\": \"32.05\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"30.7\"},\n        {\"atoms\": \"cyclopentyl CH2 beta\", \"nucleus\": \"13C\", \"shift\": \"26.3\"},\n        {\"atoms\": \"triazolopyrimidine-CH2\", \"nucleus\": \"13C\", \"shift\": \"25.4\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"23.0\"},\n        {\"atoms\": \"triazolopyrimidine 7-CH3\", \"nucleus\": \"13C\", \"shift\": \"17.4\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"13.8\"}\n      ]\n    },\n    {\n      \"name\": \"Starting material: (R)-6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-4-hydroxy-5,6-dihydropyran-2-one\",\n      \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1\",\n      \"amount\": 0.155,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.202\"},\n        {\"atoms\": \"lactone C3-H (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"5.530\"},\n        {\"atoms\": \"pyridine-CH2 (2H, m, overlapped; from COSY)\", \"nucleus\": \"1H\", \"shift\": \"2.77\"},\n        {\"atoms\": \"pyridine CH2CH3 (4H, q, overlapped)\", \"nucleus\": \"1H\", \"shift\": \"2.70\"},\n        {\"atoms\": \"lactone C5-H2 (2H, overlapped, tentative)\", \"nucleus\": \"1H\", \"shift\": \"2.50\"},\n        {\"atoms\": \"cyclopentyl CH (1H, quint)\", \"nucleus\": \"1H\", \"shift\": \"2.250\"},\n        {\"atoms\": \"C6-CH2 of linker (2H, m)\", \"nucleus\": \"1H\", \"shift\": \"2.126\"},\n        {\"atoms\": \"cyclopentyl CH2 (8H, m, overlapped with product)\", \"nucleus\": \"1H\", \"shift\": \"1.5-1.6\"},\n        {\"atoms\": \"pyridine CH2CH3 (6H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"1.296\"},\n        {\"atoms\": \"pyridine C3/C5\", \"nucleus\": \"13C\", \"shift\": \"119.8\"},\n        {\"atoms\": \"lactone C3 (=CH)\", \"nucleus\": \"13C\", \"shift\": \"91.9\"},\n        {\"atoms\": \"cyclopentyl CH\", \"nucleus\": \"13C\", \"shift\": \"43.0\"},\n        {\"atoms\": \"C6-CH2 (linker)\", \"nucleus\": \"13C\", \"shift\": \"34.4\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"31.1\"},\n        {\"atoms\": \"cyclopentyl CH2 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"26.0, 26.1\"},\n        {\"atoms\": \"pyridine CH2CH3\", \"nucleus\": \"13C\", \"shift\": \"13.4\"}\n      ]\n    },\n    {\n      \"name\": \"Styryl by-product: diethyl 2-[(E)-2-(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)vinyl]-6-methylpyridine-3,5-dicarboxylate (Hantzsch pyridine condensed with the aldehyde)\",\n      \"smiles\": \"CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C\",\n      \"amount\": 0.14,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H4 (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"8.674\"},\n        {\"atoms\": \"CH=CH (1H, d, J=16.0)\", \"nucleus\": \"1H\", \"shift\": \"8.134\"},\n        {\"atoms\": \"CH=CH (1H, d, J=16.0)\", \"nucleus\": \"1H\", \"shift\": \"8.084\"},\n        {\"atoms\": \"triazolopyrimidine H6 (1H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.030\"},\n        {\"atoms\": \"OCH2 (2H, q, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"4.410\"},\n        {\"atoms\": \"OCH2 (2H, q, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"4.371\"},\n        {\"atoms\": \"pyridine 6-CH3 (3H, s, overlapped; from HSQC)\", \"nucleus\": \"1H\", \"shift\": \"2.80\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3 (3H, s)\", \"nucleus\": \"1H\", \"shift\": \"2.595\"},\n        {\"atoms\": \"OCH2CH3 (3H, t, partner of 4.371)\", \"nucleus\": \"1H\", \"shift\": \"1.402\"},\n        {\"atoms\": \"OCH2CH3 (3H, t, partner of 4.410)\", \"nucleus\": \"1H\", \"shift\": \"1.378\"},\n        {\"atoms\": \"pyridine C4\", \"nucleus\": \"13C\", \"shift\": \"139.6\"},\n        {\"atoms\": \"CH=CH (H 8.084)\", \"nucleus\": \"13C\", \"shift\": \"132.8\"},\n        {\"atoms\": \"CH=CH (H 8.134)\", \"nucleus\": \"13C\", \"shift\": \"126.9\"},\n        {\"atoms\": \"triazolopyrimidine C6\", \"nucleus\": \"13C\", \"shift\": \"110.9\"},\n        {\"atoms\": \"OCH2\", \"nucleus\": \"13C\", \"shift\": \"61.9, 61.0\"},\n        {\"atoms\": \"pyridine 6-CH3\", \"nucleus\": \"13C\", \"shift\": \"26.4\"},\n        {\"atoms\": \"triazolopyrimidine 5-CH3\", \"nucleus\": \"13C\", \"shift\": \"23.3\"},\n        {\"atoms\": \"OCH2CH3\", \"nucleus\": \"13C\", \"shift\": \"14.3, 14.1\"}\n      ]\n    },\n    {\n      \"name\": \"Minor species, tentative: aldol adduct of the aldehyde on the 7-methyl of the product's triazolopyrimidine (Ar-CH(OH)-CH2-Ar')\",\n      \"smiles\": \"CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(CC(O)c5nc6nc(C)cc(C)n6n5)n4n3)C(=O)O2)cc(CC)n1\",\n      \"amount\": 0.03,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"pyridine H3/H5 (2H, s)\", \"nucleus\": \"1H\", \"shift\": \"7.054\"},\n        {\"atoms\": \"triazolopyrimidine H6, 7-CH2-substituted ring (1H, s, tentative)\", \"nucleus\": \"1H\", \"shift\": \"7.040\"},\n        {\"atoms\": \"triazolopyrimidine H6, second ring (1H, s, tentative)\", \"nucleus\": \"1H\", \"shift\": \"6.784\"},\n        {\"atoms\": \"CH(OH) (1H, t, J=7.0)\", \"nucleus\": \"1H\", \"shift\": \"5.017\"},\n        {\"atoms\": \"triazolopyrimidine-CH2-C3 (2H, s; HSQC C ~22; could alternatively be CH3OH)\", \"nucleus\": \"1H\", \"shift\": \"3.507\"},\n        {\"atoms\": \"CH2-CH(OH) (2H, d, J=7.0; HSQC C ~37)\", \"nucleus\": \"1H\", \"shift\": \"3.415\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "product = 1.0 (mol/mol)",
+  "compounds": [
+   {
+    "name": "Product: (R)-6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-3-[(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-4-hydroxy-5,6-dihydropyran-2-one",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pyridine H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.105"
+     },
+     {
+      "atoms": "triazolopyrimidine H6 (1H, s)",
+      "nucleus": "1H",
+      "shift": "6.820"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2-C3 (2H, s)",
+      "nucleus": "1H",
+      "shift": "3.661"
+     },
+     {
+      "atoms": "lactone C5-H2 (2H, s)",
+      "nucleus": "1H",
+      "shift": "2.806"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (4H, q, J=7.0)",
+      "nucleus": "1H",
+      "shift": "2.707"
+     },
+     {
+      "atoms": "pyridine-CH2 of CH2CH2 linker (2H, m)",
+      "nucleus": "1H",
+      "shift": "2.651"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.615"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.482"
+     },
+     {
+      "atoms": "cyclopentyl CH (1H, quint)",
+      "nucleus": "1H",
+      "shift": "2.148"
+     },
+     {
+      "atoms": "C6-CH2 of CH2CH2 linker (2H, m)",
+      "nucleus": "1H",
+      "shift": "2.006"
+     },
+     {
+      "atoms": "cyclopentyl CH2 x4 (8H, m)",
+      "nucleus": "1H",
+      "shift": "1.47-1.58"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (6H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "1.302"
+     },
+     {
+      "atoms": "pyridine C2/C6",
+      "nucleus": "13C",
+      "shift": "162.0"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "155.0"
+     },
+     {
+      "atoms": "pyridine C3/C5",
+      "nucleus": "13C",
+      "shift": "118.7"
+     },
+     {
+      "atoms": "lactone C4 (enol C-OH)",
+      "nucleus": "13C",
+      "shift": "167.0"
+     },
+     {
+      "atoms": "lactone C2 (C=O) and triazolopyrimidine C2 (not individually distinguished)",
+      "nucleus": "13C",
+      "shift": "165.9, 166.8, 168.1"
+     },
+     {
+      "atoms": "lactone C3",
+      "nucleus": "13C",
+      "shift": "101.2"
+     },
+     {
+      "atoms": "lactone C6",
+      "nucleus": "13C",
+      "shift": "85.8"
+     },
+     {
+      "atoms": "lactone C5",
+      "nucleus": "13C",
+      "shift": "36.6"
+     },
+     {
+      "atoms": "triazolopyrimidine C5",
+      "nucleus": "13C",
+      "shift": "161.5"
+     },
+     {
+      "atoms": "triazolopyrimidine C3a (tentative)",
+      "nucleus": "13C",
+      "shift": "157.1"
+     },
+     {
+      "atoms": "triazolopyrimidine C7",
+      "nucleus": "13C",
+      "shift": "147.2"
+     },
+     {
+      "atoms": "triazolopyrimidine C6",
+      "nucleus": "13C",
+      "shift": "110.05"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3",
+      "nucleus": "13C",
+      "shift": "23.2"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3",
+      "nucleus": "13C",
+      "shift": "17.7"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2",
+      "nucleus": "13C",
+      "shift": "21.8"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "nucleus": "13C",
+      "shift": "45.0"
+     },
+     {
+      "atoms": "C6-CH2 (linker)",
+      "nucleus": "13C",
+      "shift": "34.9"
+     },
+     {
+      "atoms": "pyridine-CH2 (linker)",
+      "nucleus": "13C",
+      "shift": "31.2"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "30.8"
+     },
+     {
+      "atoms": "cyclopentyl CH2",
+      "nucleus": "13C",
+      "shift": "26.1, 25.7"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "13.7"
+     }
+    ]
+   },
+   {
+    "name": "Decarboxylated ring-opened enone: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-1-(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)hept-4-en-3-one (alkene geometry not determined)",
+    "smiles": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+    "amount": 0.375,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "pyridine H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.007"
+     },
+     {
+      "atoms": "triazolopyrimidine H6 (1H, s)",
+      "nucleus": "1H",
+      "shift": "6.795"
+     },
+     {
+      "atoms": "enone =CH (1H, s)",
+      "nucleus": "1H",
+      "shift": "5.785"
+     },
+     {
+      "atoms": "cyclopentyl CH on C=C (1H, quint, J=7)",
+      "nucleus": "1H",
+      "shift": "3.64"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2 (2H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "3.010"
+     },
+     {
+      "atoms": "pyridine-CH2 (2H, t, J=7)",
+      "nucleus": "1H",
+      "shift": "2.885"
+     },
+     {
+      "atoms": "CH2-C(=O) (2H, t, overlapped)",
+      "nucleus": "1H",
+      "shift": "2.816"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (4H, q, J=7.0)",
+      "nucleus": "1H",
+      "shift": "2.779"
+     },
+     {
+      "atoms": "allylic CH2 (2H, m, overlapped)",
+      "nucleus": "1H",
+      "shift": "2.69"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.569"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (3H, s, coincident with product 5-CH3)",
+      "nucleus": "1H",
+      "shift": "2.482"
+     },
+     {
+      "atoms": "cyclopentyl CH2 alpha (4H, m)",
+      "nucleus": "1H",
+      "shift": "1.85"
+     },
+     {
+      "atoms": "cyclopentyl CH2 beta (4H, m)",
+      "nucleus": "1H",
+      "shift": "1.73"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (6H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "1.343"
+     },
+     {
+      "atoms": "ketone C=O (from HMBC)",
+      "nucleus": "13C",
+      "shift": "197.8"
+     },
+     {
+      "atoms": "enone beta-C (C=)",
+      "nucleus": "13C",
+      "shift": "160.4"
+     },
+     {
+      "atoms": "enone alpha =CH",
+      "nucleus": "13C",
+      "shift": "125.2"
+     },
+     {
+      "atoms": "pyridine C2/C6 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "161.4"
+     },
+     {
+      "atoms": "pyridine C4 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "151.0"
+     },
+     {
+      "atoms": "pyridine C3/C5",
+      "nucleus": "13C",
+      "shift": "119.2"
+     },
+     {
+      "atoms": "triazolopyrimidine C7 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "148.6"
+     },
+     {
+      "atoms": "triazolopyrimidine C6 (109.9 or 109.3; not distinguished from the dienol acid)",
+      "nucleus": "13C",
+      "shift": "109.9"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "nucleus": "13C",
+      "shift": "46.8"
+     },
+     {
+      "atoms": "CH2-C(=O)",
+      "nucleus": "13C",
+      "shift": "38.4"
+     },
+     {
+      "atoms": "pyridine-CH2",
+      "nucleus": "13C",
+      "shift": "37.0"
+     },
+     {
+      "atoms": "allylic CH2",
+      "nucleus": "13C",
+      "shift": "36.6"
+     },
+     {
+      "atoms": "cyclopentyl CH2 alpha",
+      "nucleus": "13C",
+      "shift": "32.0"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "31.7"
+     },
+     {
+      "atoms": "cyclopentyl CH2 beta",
+      "nucleus": "13C",
+      "shift": "26.7"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (tentative)",
+      "nucleus": "13C",
+      "shift": "23.6"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2",
+      "nucleus": "13C",
+      "shift": "21.3"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3",
+      "nucleus": "13C",
+      "shift": "18.2"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "14.0"
+     }
+    ]
+   },
+   {
+    "name": "Ring-opened dienol acid: 5-cyclopentyl-7-(2,6-diethylpyridin-4-yl)-2-[(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)methyl]-3-hydroxyhepta-2,4-dienoic acid (geometry/tautomer not determined)",
+    "smiles": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+    "amount": 0.25,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "COOH (br s, ~0.24 H)",
+      "nucleus": "1H",
+      "shift": "12.48"
+     },
+     {
+      "atoms": "pyridine H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.123"
+     },
+     {
+      "atoms": "triazolopyrimidine H6 (1H, s)",
+      "nucleus": "1H",
+      "shift": "6.827"
+     },
+     {
+      "atoms": "=CH (1H, s)",
+      "nucleus": "1H",
+      "shift": "6.026"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2-C= (2H, s)",
+      "nucleus": "1H",
+      "shift": "3.647"
+     },
+     {
+      "atoms": "cyclopentyl CH on C=C (1H, quint, J=7)",
+      "nucleus": "1H",
+      "shift": "2.925"
+     },
+     {
+      "atoms": "pyridine-CH2 (2H, overlapped)",
+      "nucleus": "1H",
+      "shift": "2.75"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (4H, q, overlapped)",
+      "nucleus": "1H",
+      "shift": "2.74"
+     },
+     {
+      "atoms": "allylic CH2 (2H, t, J=7)",
+      "nucleus": "1H",
+      "shift": "2.516"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.461"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.451"
+     },
+     {
+      "atoms": "cyclopentyl CH2 beta (4H, m, overlapped)",
+      "nucleus": "1H",
+      "shift": "1.70"
+     },
+     {
+      "atoms": "cyclopentyl CH2 alpha (4H, m)",
+      "nucleus": "1H",
+      "shift": "1.65"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (6H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "1.316"
+     },
+     {
+      "atoms": "alkene C(cyclopentyl)= (from HMBC)",
+      "nucleus": "13C",
+      "shift": "155.3"
+     },
+     {
+      "atoms": "=CH",
+      "nucleus": "13C",
+      "shift": "119.5"
+     },
+     {
+      "atoms": "pyridine C4 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "151.0"
+     },
+     {
+      "atoms": "triazolopyrimidine C5 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "160.7"
+     },
+     {
+      "atoms": "triazolopyrimidine C7 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "147.0"
+     },
+     {
+      "atoms": "triazolopyrimidine C6 (109.3 or 109.9; not distinguished from the enone)",
+      "nucleus": "13C",
+      "shift": "109.3"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "nucleus": "13C",
+      "shift": "48.1"
+     },
+     {
+      "atoms": "allylic CH2",
+      "nucleus": "13C",
+      "shift": "38.9"
+     },
+     {
+      "atoms": "pyridine-CH2",
+      "nucleus": "13C",
+      "shift": "35.4"
+     },
+     {
+      "atoms": "cyclopentyl CH2 alpha",
+      "nucleus": "13C",
+      "shift": "32.05"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "30.7"
+     },
+     {
+      "atoms": "cyclopentyl CH2 beta",
+      "nucleus": "13C",
+      "shift": "26.3"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2",
+      "nucleus": "13C",
+      "shift": "25.4"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (tentative)",
+      "nucleus": "13C",
+      "shift": "23.0"
+     },
+     {
+      "atoms": "triazolopyrimidine 7-CH3",
+      "nucleus": "13C",
+      "shift": "17.4"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "13.8"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: (R)-6-cyclopentyl-6-[2-(2,6-diethylpyridin-4-yl)ethyl]-4-hydroxy-5,6-dihydropyran-2-one",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+    "amount": 0.155,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pyridine H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.202"
+     },
+     {
+      "atoms": "lactone C3-H (1H, s)",
+      "nucleus": "1H",
+      "shift": "5.530"
+     },
+     {
+      "atoms": "pyridine-CH2 (2H, m, overlapped; from COSY)",
+      "nucleus": "1H",
+      "shift": "2.77"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (4H, q, overlapped)",
+      "nucleus": "1H",
+      "shift": "2.70"
+     },
+     {
+      "atoms": "lactone C5-H2 (2H, overlapped, tentative)",
+      "nucleus": "1H",
+      "shift": "2.50"
+     },
+     {
+      "atoms": "cyclopentyl CH (1H, quint)",
+      "nucleus": "1H",
+      "shift": "2.250"
+     },
+     {
+      "atoms": "C6-CH2 of linker (2H, m)",
+      "nucleus": "1H",
+      "shift": "2.126"
+     },
+     {
+      "atoms": "cyclopentyl CH2 (8H, m, overlapped with product)",
+      "nucleus": "1H",
+      "shift": "1.5-1.6"
+     },
+     {
+      "atoms": "pyridine CH2CH3 (6H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "1.296"
+     },
+     {
+      "atoms": "pyridine C3/C5",
+      "nucleus": "13C",
+      "shift": "119.8"
+     },
+     {
+      "atoms": "lactone C3 (=CH)",
+      "nucleus": "13C",
+      "shift": "91.9"
+     },
+     {
+      "atoms": "cyclopentyl CH",
+      "nucleus": "13C",
+      "shift": "43.0"
+     },
+     {
+      "atoms": "C6-CH2 (linker)",
+      "nucleus": "13C",
+      "shift": "34.4"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "31.1"
+     },
+     {
+      "atoms": "cyclopentyl CH2 (tentative)",
+      "nucleus": "13C",
+      "shift": "26.0, 26.1"
+     },
+     {
+      "atoms": "pyridine CH2CH3",
+      "nucleus": "13C",
+      "shift": "13.4"
+     }
+    ]
+   },
+   {
+    "name": "Styryl by-product: diethyl 2-[(E)-2-(5,7-dimethyl-[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)vinyl]-6-methylpyridine-3,5-dicarboxylate (Hantzsch pyridine condensed with the aldehyde)",
+    "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+    "amount": 0.14,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "pyridine H4 (1H, s)",
+      "nucleus": "1H",
+      "shift": "8.674"
+     },
+     {
+      "atoms": "CH=CH (1H, d, J=16.0)",
+      "nucleus": "1H",
+      "shift": "8.134"
+     },
+     {
+      "atoms": "CH=CH (1H, d, J=16.0)",
+      "nucleus": "1H",
+      "shift": "8.084"
+     },
+     {
+      "atoms": "triazolopyrimidine H6 (1H, s)",
+      "nucleus": "1H",
+      "shift": "7.030"
+     },
+     {
+      "atoms": "OCH2 (2H, q, J=7.0)",
+      "nucleus": "1H",
+      "shift": "4.410"
+     },
+     {
+      "atoms": "OCH2 (2H, q, J=7.0)",
+      "nucleus": "1H",
+      "shift": "4.371"
+     },
+     {
+      "atoms": "pyridine 6-CH3 (3H, s, overlapped; from HSQC)",
+      "nucleus": "1H",
+      "shift": "2.80"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3 (3H, s)",
+      "nucleus": "1H",
+      "shift": "2.595"
+     },
+     {
+      "atoms": "OCH2CH3 (3H, t, partner of 4.371)",
+      "nucleus": "1H",
+      "shift": "1.402"
+     },
+     {
+      "atoms": "OCH2CH3 (3H, t, partner of 4.410)",
+      "nucleus": "1H",
+      "shift": "1.378"
+     },
+     {
+      "atoms": "pyridine C4",
+      "nucleus": "13C",
+      "shift": "139.6"
+     },
+     {
+      "atoms": "CH=CH (H 8.084)",
+      "nucleus": "13C",
+      "shift": "132.8"
+     },
+     {
+      "atoms": "CH=CH (H 8.134)",
+      "nucleus": "13C",
+      "shift": "126.9"
+     },
+     {
+      "atoms": "triazolopyrimidine C6",
+      "nucleus": "13C",
+      "shift": "110.9"
+     },
+     {
+      "atoms": "OCH2",
+      "nucleus": "13C",
+      "shift": "61.9, 61.0"
+     },
+     {
+      "atoms": "pyridine 6-CH3",
+      "nucleus": "13C",
+      "shift": "26.4"
+     },
+     {
+      "atoms": "triazolopyrimidine 5-CH3",
+      "nucleus": "13C",
+      "shift": "23.3"
+     },
+     {
+      "atoms": "OCH2CH3",
+      "nucleus": "13C",
+      "shift": "14.3, 14.1"
+     }
+    ]
+   },
+   {
+    "name": "Minor species, tentative: aldol adduct of the aldehyde on the 7-methyl of the product's triazolopyrimidine (Ar-CH(OH)-CH2-Ar')",
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(CC(O)c5nc6nc(C)cc(C)n6n5)n4n3)C(=O)O2)cc(CC)n1",
+    "amount": 0.03,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "pyridine H3/H5 (2H, s)",
+      "nucleus": "1H",
+      "shift": "7.054"
+     },
+     {
+      "atoms": "triazolopyrimidine H6, 7-CH2-substituted ring (1H, s, tentative)",
+      "nucleus": "1H",
+      "shift": "7.040"
+     },
+     {
+      "atoms": "triazolopyrimidine H6, second ring (1H, s, tentative)",
+      "nucleus": "1H",
+      "shift": "6.784"
+     },
+     {
+      "atoms": "CH(OH) (1H, t, J=7.0)",
+      "nucleus": "1H",
+      "shift": "5.017"
+     },
+     {
+      "atoms": "triazolopyrimidine-CH2-C3 (2H, s; HSQC C ~22; could alternatively be CH3OH)",
+      "nucleus": "1H",
+      "shift": "3.507"
+     },
+     {
+      "atoms": "CH2-CH(OH) (2H, d, J=7.0; HSQC C ~37)",
+      "nucleus": "1H",
+      "shift": "3.415"
+     }
+    ]
+   }
+  ]
+ }
+}

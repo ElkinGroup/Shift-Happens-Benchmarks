@@ -1,0 +1,19 @@
+{
+ "arm": "chat_opus_pic",
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "tube": "O03",
+ "seconds": 2.8,
+ "dollars": 0.0635,
+ "dollars_exact": true,
+ "stop": "refusal",
+ "pictures": 13,
+ "tokens_detail": {
+  "input": 15879,
+  "output": 0,
+  "cache_write": 0,
+  "cache_read": 0
+ },
+ "reply": "",
+ "report": null
+}

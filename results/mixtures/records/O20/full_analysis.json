@@ -1,0 +1,2769 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O20",
+ "seconds": 238.2,
+ "dollars": 1.6899,
+ "turns": 6,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 14,
+  "output": 24599,
+  "cache_write": 65200,
+  "cache_read": 269313
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 6 turns, ran its own code 6 times and made 1 other data request in 4 min, about $1.69. Its report is kept.",
+  "error": null,
+  "dollars": 1.6899346,
+  "turns": 6,
+  "seconds": 237.80435199997737,
+  "record_id": "99639533-af27-46a3-ba9c-e5c56cb21948",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No CH2C=N triplet near 2.4-2.9 beyond those assigned, no amidine carbon near 161-166 in 13C or HMBC; bound from the smallest unassigned triplet-sized signal.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1,8-Diazabicyclo[5.4.0]undec-7-ene (DBU) and its conjugate acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1CCC2=NCCCN2CC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No amidinium carbon near 166 and no NCH2 multiplets at 3.4-3.6 apart from the product CH2OH doublet.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Conjugate acid of the base",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1CCC2=[NH+]CCCN2CC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No sharp singlet at 2.01-2.10 on the 2.04 hump; noise 3.5e5 against 2.43e6 area per product hydrogen.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetonitrile",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC#N",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS (0.000), CHCl3 at 7.260. HSQC 13C axis has CHCl3 at 77.4; the 1D 13C (CDCl3 centre at 76.05) and the HMBC read about 1.1 ppm lower; shifts given as recorded in each spectrum.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit. H-6 7.758, H-5 5.745, H-3' 4.208, H-4' 4.104 (1 H each) and H2-5' 3.503 (2 H) give 2.36 to 2.46e6 area per hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY/ROESY was recorded; the drawn configuration is taken from the scheme, not measured.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.758 d, J 5.0, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "5.745 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.142 s, 1 H",
+      "shows": "H-1'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.208 d, J 7.0, 1 H",
+      "shows": "H-3'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104 q, J 7.0, 1 H",
+      "shows": "H-4'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "3.503 d, J 7.0, 2 H",
+      "shows": "H2-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.574 s, 3 H",
+      "shows": "2'-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "2.94 br, about 0.8 H",
+      "shows": "OH (tentative, 3'-OH or 5'-OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "2.04 br, about 0.7 H",
+      "shows": "OH (tentative, 5'-OH or 3'-OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "169.12",
+      "shows": "C-4 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "159.61",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "138.95",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "103.08",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "93.86",
+      "shows": "C-1'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "89.68",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "83.92",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "73.87",
+      "shows": "C-3'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "60.64",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "17.60",
+      "shows": "2'-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 140.2",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "5.741, 104.1",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.205, 74.9",
+      "shows": "H-3'/C-3'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 84.8",
+      "shows": "H-4'/C-4'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "3.507, 61.8",
+      "shows": "H2-5'/C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.577, 18.7",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.148, 95.0",
+      "shows": "H-1'/C-1'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       4
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 159.6",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 169.0",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 94.0",
+      "shows": "H-6 to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 103.0",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "5.741, 169.0",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.205, 94.0",
+      "shows": "H-3' to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.205, 89.5",
+      "shows": "H-3' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.205, 60.8",
+      "shows": "H-3' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.205, 17.6",
+      "shows": "H-3' to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 60.8",
+      "shows": "H-4' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 73.8",
+      "shows": "H-4' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 94.0",
+      "shows": "H-4' to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 89.5",
+      "shows": "H-4' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "3.507, 73.8",
+      "shows": "H-5' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "3.507, 84.1",
+      "shows": "H-5' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.577, 94.0",
+      "shows": "CH3 to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.577, 89.5",
+      "shows": "CH3 to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.577, 73.8",
+      "shows": "CH3 to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       4
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.148, 159.6",
+      "shows": "H-1' to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.148, 139.4",
+      "shows": "H-1' to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.148, 90.0",
+      "shows": "H-1' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.148, 74.2",
+      "shows": "H-1' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "6.135, 17.6",
+      "shows": "H-1' to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "7.76, 5.754",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "5.741, 7.76",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "4.104, 3.494",
+      "shows": "H-4'/H2-5'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "3.507, 4.104",
+      "shows": "H2-5'/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+      "observed": "1.577 s",
+      "shows": "2'-CH3 (low-field edge of the line, in the water entry)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "2,2'-Anhydro product (Product 1)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M39",
+     "M40",
+     "M33",
+     "M34",
+     "M36",
+     "M24",
+     "M23",
+     "M21",
+     "M20",
+     "M2",
+     "M9",
+     "M15",
+     "M3"
+    ],
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+    "source": "report"
+   },
+   {
+    "amount": "0.41",
+    "amount_basis": "H-6 7.861 (1 H) 0.42; NHCH2 3.101 (2 H) 0.41; H-4'+H2-5' 4.31 (3 H) 0.41; H-3' 4.402 (1 H) 0.38, each against the product's 2.43e6 per hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY/ROESY was recorded; configuration drawn as in the scheme.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861 d, J 5.0, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "5.940 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "6.152 s, 1 H",
+      "shows": "H-1'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.402 dd, J 4.6, 2.4, 1 H",
+      "shows": "H-3'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.31-4.32 m, 3 H",
+      "shows": "H-4' and H2-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101 t, J 7.0, 2 H",
+      "shows": "NHCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.719 quint, J 7.0, 2 H",
+      "shows": "CH2CH2CH2 middle",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.216 t, J 7.0, 4 H",
+      "shows": "propyl NCH2 and ring NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.611 quint, J 7.0, 2 H",
+      "shows": "ring CH2 next to NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.55 m, 2 H",
+      "shows": "ring CH2 (middle)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.663 quint, J 7.0, 2 H",
+      "shows": "ring CH2 next to CH2C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.317 t, J 7.0, 2 H",
+      "shows": "CH2C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.521 s, 3 H",
+      "shows": "2'-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.61 br, about 0.3 H",
+      "shows": "carbamate NH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       31
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.24 br",
+      "shows": "3'-OH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "172.31",
+      "shows": "lactam C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "168.12",
+      "shows": "C-4 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "159.83",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "154.83",
+      "shows": "carbamate C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "139.69",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "103.34",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "94.18",
+      "shows": "C-1'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "89.85",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "80.34",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "74.51",
+      "shows": "C-3'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "63.34",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "47.48",
+      "shows": "ring NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "42.67",
+      "shows": "propyl NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "38.12",
+      "shows": "NHCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "32.24",
+      "shows": "CH2C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "27.44",
+      "shows": "ring CH2 next to NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "25.21",
+      "shows": "ring CH2 middle",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "24.73",
+      "shows": "propyl middle CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "23.71",
+      "shows": "ring CH2 next to CH2C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "16.68",
+      "shows": "2'-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 140.6",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "5.944, 104.5",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.396, 75.8",
+      "shows": "H-3'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.319, 64.3",
+      "shows": "H2-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.319, 81.5",
+      "shows": "H-4'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 43.8",
+      "shows": "propyl NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 48.7",
+      "shows": "ring NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101, 39.3",
+      "shows": "NHCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.314, 33.5",
+      "shows": "CH2C=O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.717, 25.7",
+      "shows": "propyl middle CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.666, 24.9",
+      "shows": "ring CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.615, 28.6",
+      "shows": "ring CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.552, 26.1",
+      "shows": "ring CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.526, 17.9",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 94.0",
+      "shows": "H-6 to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       4
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 160.1",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 103.4",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 168.1",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "5.944, 168.1",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.396, 89.5",
+      "shows": "H-3' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       1
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.396, 16.7",
+      "shows": "H-3' to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.319, 154.7",
+      "shows": "H2-5' to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.319, 80.5",
+      "shows": "H2-5' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "4.319, 63.5",
+      "shows": "H-4' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101, 42.8",
+      "shows": "NHCH2 to propyl NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101, 24.8",
+      "shows": "NHCH2 to middle CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       16
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101, 154.7",
+      "shows": "NHCH2 to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 42.8",
+      "shows": "ring NCH2 to propyl NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 24.8",
+      "shows": "propyl NCH2 to middle CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 47.3",
+      "shows": "propyl NCH2 to ring NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       28
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 172.2",
+      "shows": "NCH2 to lactam C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.314, 25.3",
+      "shows": "CH2C=O to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.314, 172.2",
+      "shows": "CH2C=O to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.717, 42.8",
+      "shows": "middle CH2 to propyl NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       19
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.717, 38.3",
+      "shows": "middle CH2 to NHCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.666, 172.2",
+      "shows": "ring CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       27
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.666, 32.0",
+      "shows": "ring CH2 to CH2C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       24
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.666, 28.0",
+      "shows": "ring CH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.615, 47.3",
+      "shows": "ring CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.615, 25.3",
+      "shows": "ring CH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.552, 27.5",
+      "shows": "ring CH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.552, 47.3",
+      "shows": "ring CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.552, 23.5",
+      "shows": "ring CH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.514, 90.0",
+      "shows": "CH3 to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       30
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.526, 74.7",
+      "shows": "CH3 to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "7.861, 5.932",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "5.944, 7.861",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.101, 1.717",
+      "shows": "NHCH2/middle CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "3.215, 1.742",
+      "shows": "propyl NCH2/middle CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "2.314, 1.666",
+      "shows": "CH2C=O/ring CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.615, 3.215",
+      "shows": "ring CH2/ring NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+      "observed": "1.666, 1.514",
+      "shows": "ring CH2/ring CH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M41",
+     "M42",
+     "M35",
+     "M28",
+     "M26",
+     "M25",
+     "M18",
+     "M17",
+     "M16",
+     "M12",
+     "M11",
+     "M7",
+     "M6",
+     "M4",
+     "M30",
+     "M10",
+     "M36",
+     "M3",
+     "M2"
+    ],
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN1CCCCCC1=O)[C@H]2O",
+    "source": "report"
+   },
+   {
+    "amount": "0.12",
+    "amount_basis": "H-6 7.677, H-5 5.655, H-3' 4.947 (1 H each) and H2-5' 3.715 (2 H): 0.27 to 0.31e6 per hydrogen against 2.43e6 for the product.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY/ROESY was recorded; configuration drawn as in the scheme.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.677 d, J 5.0, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.655 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.940 s, 1 H",
+      "shows": "H-1'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.947 d, J 7.0, 1 H",
+      "shows": "H-3'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.475 q, J 7.0, 1 H",
+      "shows": "H-4'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "3.715 d, J 7.0, 2 H",
+      "shows": "H2-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "1.541 s, 3 H",
+      "shows": "2'-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "139.50",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "100.08",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "19.54",
+      "shows": "2'-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.671, 140.6",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.652, 101.2",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.944, 90.5",
+      "shows": "H-1'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.942, 81.5",
+      "shows": "H-3'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.472, 81.5",
+      "shows": "H-4'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "3.71, 60.6",
+      "shows": "H2-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "1.539, 20.8",
+      "shows": "CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.684, 160.9",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.684, 89.5",
+      "shows": "H-6 to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.671, 100.3",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.652, 139.4",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.652, 160.9",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       19
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "5.944, 150.6",
+      "shows": "H-1' to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.942, 59.4",
+      "shows": "H-3' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       4
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.942, 155.1",
+      "shows": "H-3' to carbonate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       12
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.942, 89.5",
+      "shows": "H-3' to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       12
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.472, 89.5",
+      "shows": "H-4' to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.472, 59.4",
+      "shows": "H-4' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "3.71, 80.5",
+      "shows": "H2-5' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       7
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "1.539, 80.1",
+      "shows": "CH3 to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "7.671, 5.652",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.942, 4.484",
+      "shows": "H-3'/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "4.472, 3.723",
+      "shows": "H-4'/H2-5'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "3.71, 4.484",
+      "shows": "H2-5'/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "11.08 br s, 1 H",
+      "shows": "N3-H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "80.45",
+      "shows": "C-3' (weak line; HSQC 81.5)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "80.26",
+      "shows": "C-4' (weak line; HSQC 81.5)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+      "observed": "59.57",
+      "shows": "C-5' (weak line; HSQC 60.6)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (2',3'-cyclic carbonate)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M38",
+     "M32",
+     "M31",
+     "M29",
+     "M22",
+     "M35",
+     "M2"
+    ],
+    "smiles": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+    "source": "report"
+   },
+   {
+    "amount": "0.04 to 0.05",
+    "amount_basis": "H2NCH2 2.785 (2 H) 0.047; middle CH2 1.908 (2 H) 0.038, against the product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.785 t, J 7.0, 2 H",
+      "shows": "H2NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "1.908 quint, J 7.0, 2 H",
+      "shows": "middle CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "3.271 t, J 7.0, 2 H",
+      "shows": "propyl NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.352 t, J 7.0, 2 H",
+      "shows": "CH2C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "3.266, 43.8",
+      "shows": "propyl NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.783, 39.3",
+      "shows": "H2NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "1.907, 31.1",
+      "shows": "middle CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "3.278, 173.1",
+      "shows": "propyl NCH2 to lactam C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "3.266, 29.8",
+      "shows": "propyl NCH2 to middle CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.783, 29.8",
+      "shows": "H2NCH2 to middle CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.783, 42.3",
+      "shows": "H2NCH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "1.907, 42.3",
+      "shows": "middle CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "1.907, 37.9",
+      "shows": "middle CH2 to H2NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.352, 173.1",
+      "shows": "CH2C=O to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "3.266, 1.895",
+      "shows": "NCH2/middle CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "2.783, 1.92",
+      "shows": "H2NCH2/middle CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "NCCCN1CCCCCC1=O",
+      "observed": "1.907, 2.783",
+      "shows": "middle CH2/H2NCH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "reagent or its by-product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M14",
+     "M8",
+     "M13",
+     "M19",
+     "M5"
+    ],
+    "smiles": "NCCCN1CCCCCC1=O",
+    "source": "report"
+   },
+   {
+    "amount": "0.014",
+    "amount_basis": "0.000 s, 12 H, area 4.1e5",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.8734,
+    "size": "0.67 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.8612,
+    "size": "6.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.7687,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.7582,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (2',3'-cyclic carbonate)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.677,
+    "size": "1.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M37",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2604,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.147,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 5.9404,
+    "size": "8.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.7561,
+    "size": "0.55 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.7454,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (2',3'-cyclic carbonate)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.6555,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (2',3'-cyclic carbonate)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.9465,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.6088,
+    "size": "5.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (2',3'-cyclic carbonate)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 4.4751,
+    "size": "2.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 4.4019,
+    "size": "6.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M27",
+    "note": "Unknown: sharp singlet 4.380, no HSQC/HMBC/COSY peak",
+    "pattern": "s",
+    "ppm": 4.3799,
+    "size": "0.41 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.3155,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.3139,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.208,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 4.1043,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (2',3'-cyclic carbonate)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.7149,
+    "size": "3.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.5033,
+    "size": "32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.4913,
+    "size": "0.37 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "dt",
+    "ppm": 3.2395,
+    "size": "30 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.2159,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.1006,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.0974,
+    "size": "0.09 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.9382,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.7847,
+    "size": "1.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.352,
+    "size": "0.84 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.3171,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.3133,
+    "size": "0.12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.2433,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.0362,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.9077,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.7194,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.6634,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.6373,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.6112,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.5525,
+    "size": "39 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "2,2'-Anhydro product (Product 1)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.5471,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0007,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended 2,2'-anhydro nucleoside, but about a quarter of the nucleoside ended as a 5'-O-carbamate that carries ring-opened DBU, and some cyclic carbonate is left.\nMain compound: the 2,2'-anhydro product, 1 (the unit; no internal standard was named).\nMinor: the 5'-O-carbamate of the anhydro product with N-(3-aminopropyl)caprolactam, 0.41 mol per mol product; starting cyclic carbonate, 0.12; free N-(3-aminopropyl)caprolactam, 0.04 to 0.05 (probable); TMS 0.014.\nWhere the material went: of the nucleoside found, 65 % is product, 27 % the carbamate side product and 8 % unreacted carbonate. DBU itself and its conjugate acid are not seen (below 0.02); all DBU found is ring-opened (lactam C=O at 172.2-173.1), 0.41 bound as the carbamate and about 0.05 free. Acetonitrile was removed (below 0.01). Loadings were not given, so no yield is stated.\nDo the integrals add up? Yes within about 5 %: 6.13-6.16 holds 1.41 H (1 H-1' of the product + 0.41 of the carbamate); 5.92-5.96 holds 0.55 H (0.42 H-5 of the carbamate + 0.12 H-1' of starting material); 1.50-1.59 holds 5.9 H against 5.4 H from the three methyl singlets and one lactam CH2, the rest is water at 1.56.\nStill unexplained: a singlet at 4.38 (0.03 H). The broad lines at 2.94, 2.04, 2.24 and 4.61 are exchangeable OH/NH; their assignment to the product's two OH, the carbamate 3'-OH and NH is tentative (a D2O shake would confirm). The carbamate sits on O-5' by HMBC of H2-5' (4.32) to 154.7; H-4' lies in the same column, so LC-MS (expected [M+H]+ 437.2) and a 1H-15N HMBC would make this independent. Configuration is as drawn in the scheme, not measured (no NOESY). The 13C spectrum and HMBC read about 1.1 ppm lower than the HSQC.\nNot assigned: starting material quaternary and C-1'/C-3'/C-4'/C-5' carbons have no clear 13C line (too weak; seen by HSQC/HMBC only) ; its N-H is the weak broad line at 11.08; ring CH2 of free N-(3-aminopropyl)caprolactam lie under the carbamate's; the H-3'/H-4' COSY peaks of product and carbamate are not resolved from the diagonal.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended 2,2'-anhydro nucleoside, but about a quarter of the nucleoside ended as a 5'-O-carbamate that carries ring-opened DBU, and some cyclic carbonate is left.\nMain compound: the 2,2'-anhydro product, 1 (the unit; no internal standard was named).\nMinor: the 5'-O-carbamate of the anhydro product with N-(3-aminopropyl)caprolactam, 0.41 mol per mol product; starting cyclic carbonate, 0.12; free N-(3-aminopropyl)caprolactam, 0.04 to 0.05 (probable); TMS 0.014.\nWhere the material went: of the nucleoside found, 65 % is product, 27 % the carbamate side product and 8 % unreacted carbonate. DBU itself and its conjugate acid are not seen (below 0.02); all DBU found is ring-opened (lactam C=O at 172.2-173.1), 0.41 bound as the carbamate and about 0.05 free. Acetonitrile was removed (below 0.01). Loadings were not given, so no yield is stated.\nDo the integrals add up? Yes within about 5 %: 6.13-6.16 holds 1.41 H (1 H-1' of the product + 0.41 of the carbamate); 5.92-5.96 holds 0.55 H (0.42 H-5 of the carbamate + 0.12 H-1' of starting material); 1.50-1.59 holds 5.9 H against 5.4 H from the three methyl singlets and one lactam CH2, the rest is water at 1.56.\nStill unexplained: a singlet at 4.38 (0.03 H). The broad lines at 2.94, 2.04, 2.24 and 4.61 are exchangeable OH/NH; their assignment to the product's two OH, the carbamate 3'-OH and NH is tentative (a D2O shake would confirm). The carbamate sits on O-5' by HMBC of H2-5' (4.32) to 154.7; H-4' lies in the same column, so LC-MS (expected [M+H]+ 437.2) and a 1H-15N HMBC would make this independent. Configuration is as drawn in the scheme, not measured (no NOESY). The 13C spectrum and HMBC read about 1.1 ppm lower than the HSQC.\nNot assigned: starting material quaternary and C-1'/C-3'/C-4'/C-5' carbons have no clear 13C line (too weak; seen by HSQC/HMBC only) ; its N-H is the weak broad line at 11.08; ring CH2 of free N-(3-aminopropyl)caprolactam lie under the carbamate's; the H-3'/H-4' COSY peaks of product and carbamate are not resolved from the diagonal."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the carbamate side product ([M+H]+ 437.2), the product (241.1), starting material (285.1) and free aminopropyl caprolactam (171.1)."
+    },
+    {
+     "settle_by": "",
+     "text": "D2O shake and NOESY/ROESY in the same tube: Which broad lines are OH/NH, and the relative configuration of the anhydro ring."
+    },
+    {
+     "settle_by": "",
+     "text": "1H-15N HMBC or a spiked reference of N-(3-aminopropyl)caprolactam: The carbamate N-H connectivity and the identity of the minor free amine."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the DBU/acetonitrile cyclisation of the 2'-C-methyluridine 2',3'-carbonate (T1); 1H 500 MHz, 13C, HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS (0.000), CHCl3 at 7.260. HSQC 13C axis has CHCl3 at 77.4; the 1D 13C (CDCl3 centre at 76.05) and the HMBC read about 1.1 ppm lower; shifts given as recorded in each spectrum."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of 2,2'-Anhydro product (Product 1)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M11": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M12": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M13": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+   "M14": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+   "M15": "2,2'-Anhydro product (Product 1)",
+   "M16": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M17": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M18": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M19": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+   "M2": "2,2'-Anhydro product (Product 1)",
+   "M20": "2,2'-Anhydro product (Product 1)",
+   "M21": "2,2'-Anhydro product (Product 1)",
+   "M22": "Starting material 1 (2',3'-cyclic carbonate)",
+   "M23": "2,2'-Anhydro product (Product 1)",
+   "M24": "2,2'-Anhydro product (Product 1)",
+   "M25": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M26": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M28": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M29": "Starting material 1 (2',3'-cyclic carbonate)",
+   "M3": "2,2'-Anhydro product (Product 1)",
+   "M30": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M31": "Starting material 1 (2',3'-cyclic carbonate)",
+   "M32": "Starting material 1 (2',3'-cyclic carbonate)",
+   "M33": "2,2'-Anhydro product (Product 1)",
+   "M34": "2,2'-Anhydro product (Product 1)",
+   "M35": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M36": "2,2'-Anhydro product (Product 1)",
+   "M37": "solvent",
+   "M38": "Starting material 1 (2',3'-cyclic carbonate)",
+   "M39": "2,2'-Anhydro product (Product 1)",
+   "M4": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M40": "2,2'-Anhydro product (Product 1)",
+   "M41": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M42": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M5": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+   "M6": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M7": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+   "M8": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+   "M9": "2,2'-Anhydro product (Product 1)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the DBU/acetonitrile cyclisation of the 2'-C-methyluridine 2',3'-carbonate (T1); 1H 500 MHz, 13C, HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended 2,2'-anhydro nucleoside, but about a quarter of the nucleoside ended as a 5'-O-carbamate that carries ring-opened DBU, and some cyclic carbonate is left.\nMain compound: the 2,2'-anhydro product, 1 (the unit; no internal standard was named).\nMinor: the 5'-O-carbamate of the anhydro product with N-(3-aminopropyl)caprolactam, 0.41 mol per mol product; starting cyclic carbonate, 0.12; free N-(3-aminopropyl)caprolactam, 0.04 to 0.05 (probable); TMS 0.014.\nWhere the material went: of the nucleoside found, 65 % is product, 27 % the carbamate side product and 8 % unreacted carbonate. DBU itself and its conjugate acid are not seen (below 0.02); all DBU found is ring-opened (lactam C=O at 172.2-173.1), 0.41 bound as the carbamate and about 0.05 free. Acetonitrile was removed (below 0.01). Loadings were not given, so no yield is stated.\nDo the integrals add up? Yes within about 5 %: 6.13-6.16 holds 1.41 H (1 H-1' of the product + 0.41 of the carbamate); 5.92-5.96 holds 0.55 H (0.42 H-5 of the carbamate + 0.12 H-1' of starting material); 1.50-1.59 holds 5.9 H against 5.4 H from the three methyl singlets and one lactam CH2, the rest is water at 1.56.\nStill unexplained: a singlet at 4.38 (0.03 H). The broad lines at 2.94, 2.04, 2.24 and 4.61 are exchangeable OH/NH; their assignment to the product's two OH, the carbamate 3'-OH and NH is tentative (a D2O shake would confirm). The carbamate sits on O-5' by HMBC of H2-5' (4.32) to 154.7; H-4' lies in the same column, so LC-MS (expected [M+H]+ 437.2) and a 1H-15N HMBC would make this independent. Configuration is as drawn in the scheme, not measured (no NOESY). The 13C spectrum and HMBC read about 1.1 ppm lower than the HSQC.\nNot assigned: starting material quaternary and C-1'/C-3'/C-4'/C-5' carbons have no clear 13C line (too weak; seen by HSQC/HMBC only) ; its N-H is the weak broad line at 11.08; ring CH2 of free N-(3-aminopropyl)caprolactam lie under the carbamate's; the H-3'/H-4' COSY peaks of product and carbamate are not resolved from the diagonal.",
+  "unexplained": [],
+  "unit": "2,2'-Anhydro product (Product 1)",
+  "unknowns": [
+   {
+    "amount": "0.03",
+    "amount_basis": "area 6.2e4 counted as 1 H against the product",
+    "assignments": [],
+    "candidates": [],
+    "fragment": "sharp singlet 4.380, no HSQC/HMBC/COSY peak",
+    "name": "Unknown singlet at 4.38",
+    "named_by": "",
+    "signals": [
+     "M27"
+    ],
+    "tried": "Not a solvent of the residue table that fits the chemistry (nitromethane 4.33 does not match); too weak for 2D."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.12",
+    "candidate_id": "d268c1dc-725e-49c8-8dd7-5c95296d5f73",
+    "name": "Starting material 1 (C11H12N2O7)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "2466fce9-ee5e-4aeb-b3a1-5174347895f5",
+    "name": "Product 1 (C10H12N2O5)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No sharp singlet at 2.01-2.10 on the 2.04 hump; noise 3.5e5 against 2.43e6 area per product hydrogen.",
+    "candidate_id": "0a859989-26a9-40ec-a6ac-1b1e97917915",
+    "name": "Acetonitrile",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No CH2C=N triplet near 2.4-2.9 beyond those assigned, no amidine carbon near 161-166 in 13C or HMBC; bound from the smallest unassigned triplet-sized signal.",
+    "candidate_id": "2d840202-2281-4519-851e-6e7ba5ee922c",
+    "name": "1,8-diazabicyclo[5.4.0]undec-7-ene",
+    "verdict": "absent"
+   },
+   "C41": {
+    "basis": "recorded by the report: certain, 0.41",
+    "candidate_id": "67fe8d86-99fc-444c-b8c6-7b633a7ffbec",
+    "name": "5'-O-carbamate of the anhydro product with ring-opened DBU",
+    "verdict": "present"
+   },
+   "C42": {
+    "basis": "recorded by the report: certain, 0.04 to 0.05",
+    "candidate_id": "dc78358a-6436-44c8-bbff-0d3982619628",
+    "name": "N-(3-aminopropyl)caprolactam (hydrolysed DBU)",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "No amidinium carbon near 166 and no NCH2 multiplets at 3.4-3.6 apart from the product CH2OH doublet.",
+    "candidate_id": "c3fea9d1-e239-4626-bf34-0f5a6742484a",
+    "name": "Conjugate acid of the base",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "b0bdf14a-7325-4d3a-9b7d-48a048c437f3",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C7": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "3ef88ceb-1b24-4e8b-b2a8-b9676e3edd00",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C8": {
+    "basis": "recorded by the report: certain, 0.014",
+    "candidate_id": "c91e2530-f3e3-4720-bb00-cd3a11842554",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.6899346,
+  "turns": 6,
+  "input_tokens": 14,
+  "output_tokens": 24599,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

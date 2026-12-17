@@ -1,0 +1,127 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O10-tb",
+ "when": "2026-12-15 10:46:22",
+ "analysis_seconds": 589.4,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "11 of 13 compounds predicted; 9 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6308 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.000 ppm 13C); phase fine; tallest point 65 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.012 ppm 13C); signs usable; tallest point 940 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 313 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4187 times the noise.",
+  "1 structure is suggested for what the list leaves unexplained.",
+  "10 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C18H27NO5)",
+   "smiles": "CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+   "word": "Possibly",
+   "amount": 0.12318487900210677,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C22H31NO5)",
+   "smiles": "CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+   "word": "Possibly",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Dimethylformamide",
+   "smiles": "CN(C)C=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "1-Bromo-2-butyne",
+   "smiles": "CC#CCBr",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Fluoride ion",
+   "smiles": "[F-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Ester hydrolysis product (C14H19NO5)",
+   "smiles": "CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+   "word": "Possibly",
+   "amount": 0.1246336390425636,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Ester hydrolysis product (C18H23NO5)",
+   "smiles": "CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)O)cc1",
+   "word": "Possibly",
+   "amount": 0.11379967766948296,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Tert-butyl alcohol",
+   "smiles": "CC(C)(C)O",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": 0.7175617205736695,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

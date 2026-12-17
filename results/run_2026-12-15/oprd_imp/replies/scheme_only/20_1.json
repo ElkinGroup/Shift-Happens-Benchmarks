@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: COC(=O)C1=C(C)NC(C)=C(C(=O)OCCN(C)Cc2ccccc2)C1c1cccc([N+](=O)[O-])c1\nReagents: Cl . O=N[O-].[Na+]\nIntended product: COC(=O)c1c(C)nc(C)c(C(=O)OCCN(C)Cc2ccccc2)c1-c1cccc([N+](=O)[O-])c1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"COC(=O)C1=C(C)N(N=O)C(C)=C(C(=O)OCCN(C)Cc2ccccc2)C1c1cccc([N+](=O)[O-])c1\", \"COC(=O)c1c(C)nc(C)c(C(=O)OCCN(C)N=O)c1-c1cccc([N+](=O)[O-])c1\", \"O=Cc1ccccc1\", \"COC(=O)c1c(C)nc(C)c(C(=O)OCCN(N=O)Cc2ccccc2)c1-c1cccc([N+](=O)[O-])c1\", \"COC(=O)c1c(C)nc(C)c(C(=O)O)c1-c1cccc([N+](=O)[O-])c1\", \"Cc1nc(C)c(C(=O)OCCN(C)Cc2ccccc2)c(-c2cccc([N+](=O)[O-])c2)c1C(=O)O\", \"CN(CCO)Cc1ccccc1\", \"COC(=O)c1cc(C(=O)OCCN(C)Cc2ccccc2)c(C)nc1C\", \"COC(=O)c1c(C)[n+]([O-])c(C)c(C(=O)OCCN(C)Cc2ccccc2)c1-c1cccc([N+](=O)[O-])c1\"]",
+ "input_tokens": 246,
+ "output_tokens": 1194
+}

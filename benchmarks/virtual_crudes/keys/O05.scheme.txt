@@ -1,0 +1,9 @@
+name: O05
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3)[C@H]1O5
+product: Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314
+reagent: O=CC1CCC1
+reagent: CC(=O)O[BH-](OC(C)=O)OC(C)=O.C[N+](C)(C)C
+reagent: CC(=O)O
+reagent: CS(C)=O
+timepoint: crude (reaction): crude

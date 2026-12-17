@@ -1,0 +1,342 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O25",
+ "seconds": 580.1,
+ "dollars": 4.1014,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 30,
+ "tokens_detail": {
+  "input": 62,
+  "output": 43096,
+  "cache_write": 173488,
+  "cache_read": 3210972
+ },
+ "calls": [
+  {
+   "seconds": 578.7,
+   "stop": "end_turn",
+   "tokens": [
+    62,
+    43096,
+    173488,
+    3210972
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.79,
+ "reply": "The crude contains four organic species: the hydroxy-imine product (about 71 mol %), an N-methylamino ketone side product (about 17 %), unreacted bromoketone (about 8 %) and a small amount of what is probably the hydroxy ketone (about 4 %). I processed the raw FIDs myself (\u00b9H, \u00b9\u00b3C, edited HSQC, HMBC, COSY), referenced to TMS at 0.00 ppm and CDCl3 at 77.16 ppm.\n\n## Composition\n\nAmounts are molar, relative to the product = 1.00, from line-fitted \u00b9H integrals (relaxation delay 10 s).\n\n| # | Compound | Amount | Mol % of organics | Signals used for quantification | Confidence |\n|---|---|---|---|---|---|\n| 1 | Hydroxy-imine product, 1-[(2-chlorophenyl)(methylimino)methyl]cyclopentanol | 1.00 | 71 | NCH3 3.365 (3.00 H); H6 7.513 (1.00 H); ring CH2 1.74 (4.07 H) | certain |\n| 2 | (2-Chlorophenyl)[1-(methylamino)cyclopentyl]methanone | 0.24 | 17 | NCH3 2.415 (0.717 H); H6 7.466 (0.238 H); ring CH2 1.85 (0.97 H after removing compound 4) | probable |\n| 3 | Starting bromoketone | 0.11 | 8 | CH2 2.461 (0.452 H); CH2 1.962 (0.446 H); H6 7.547 (0.122 H) | certain |\n| 4 | (2-Chlorophenyl)(1-hydroxycyclopentyl)methanone | 0.05 | 4 | CH2 1.989 (0.208 H); H6 7.70 (0.054 H) | probable |\n| \u2013 | Water | about 0.13 | \u2013 | 1.56 (0.22\u20130.29 H) | certain |\n\n- **Cross-check:** the total aromatic integral is 5.61 H against 5.62 H calculated from these amounts.\n- **Not detected:** ethyl acetate, ethanol, free methylamine and ketamine (the ring-expanded isomer); nothing above about 0.005 equivalents.\n- **Also present:** TMS (0.00 ppm, about 0.01 equivalents) and residual CHCl3 (7.260 ppm).\n\n## How each compound was identified\n\n**1 \u2013 Product.**\n- The NCH3 singlet at 3.365 correlates to a carbon at 37.2 in the HSQC.\n- The cyclopentane ring is symmetric: CH2 at 2.217/39.9 and 1.744/23.6, coupled in the COSY.\n- HMBC links the ring protons to C\u2013OH at 83.5 and C=N at 172.1; H6 (7.513) also reaches C=N.\n- The broad 1 H singlet at 2.34 (about 32 Hz wide, no HSQC peak) is the OH.\n- The imine geometry cannot be checked from these experiments; I kept the scheme's drawing.\n\n**2 \u2013 \u03b1-Methylamino ketone.**\n- The NCH3 singlet at 2.415/30.4 shows an HMBC peak to a quaternary carbon at 73.3.\n- The ring CH2 at 2.195/35.0 and 1.853/25.1 reach the same 73.3 carbon and a ketone C=O at 201.1; H6 (7.466) also reaches 201.1.\n- The symmetric ring (two CH2 types) rules out ketamine.\n- This compound is not in the scheme; the structure rests on NMR alone.\n\n**3 \u2013 Bromoketone.**\n- Ring CH2 at 2.461/41.7 and 1.962/24.6 show HMBC peaks to C\u2013Br at 67.5 and C=O at 195.3.\n- H6 (7.547) reaches the same C=O.\n\n**4 \u2013 Hydroxy ketone.**\n- A third symmetric ring: CH2 at 1.989/38.5, with the other CH2 hidden near 1.85/24.1.\n- There is a weak HMBC peak to about 86.4 (C\u2013OH), a deshielded aryl doublet at 7.70, and no N-methyl signal.\n- The C=O was not observed and the 86.4 peak is near the noise floor, so this assignment is the least secure.\n\n## Caveats\n\n- The \u00b9\u00b3C spectrum has low signal-to-noise (256 scans). Quaternary carbons of compounds 2\u20134 are read from the HMBC and are good to about \u00b11 ppm.\n- The product's two aromatic quaternary carbons (133.15 and 131.93) could be swapped; the HMBC cannot resolve them.\n- A very broad hump near 2.12\u20132.14 is probably the NH of compound 2 (possibly with the OH of compound 4). It is too poorly defined to integrate.\n- The remaining aromatic protons of compounds 3 and 4 lie under the product multiplets at 7.27\u20137.34 and are not individually assigned.\n\n```json\n{\n  \"unit\": \"mol relative to product C/N=C(/c1ccccc1Cl)C1(O)CCCC1 = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"1-[(2-chlorophenyl)(methylimino)methyl]cyclopentan-1-ol (product, hydroxy imine)\",\n      \"smiles\": \"C/N=C(/c1ccccc1Cl)C1(O)CCCC1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.365 (s, 3H)\"},\n        {\"atoms\": \"cyclopentyl C2/C5-H2 (alpha to C-OH)\", \"nucleus\": \"1H\", \"shift\": \"2.217 (m, 4H)\"},\n        {\"atoms\": \"cyclopentyl C3/C4-H2\", \"nucleus\": \"1H\", \"shift\": \"1.744 (m, 4H)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"2.34 (br s, 1H)\"},\n        {\"atoms\": \"Ar H6 (ortho to C=N)\", \"nucleus\": \"1H\", \"shift\": \"7.513 (dd, J = 7.8, 1.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H3 (ortho to Cl)\", \"nucleus\": \"1H\", \"shift\": \"7.433 (dd, 1H)\"},\n        {\"atoms\": \"Ar H4\", \"nucleus\": \"1H\", \"shift\": \"7.396 (td, 1H)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.314 (td, 1H)\"},\n        {\"atoms\": \"C=N\", \"nucleus\": \"13C\", \"shift\": \"172.08\"},\n        {\"atoms\": \"C-OH (cyclopentyl C1)\", \"nucleus\": \"13C\", \"shift\": \"83.46\"},\n        {\"atoms\": \"cyclopentyl C2/C5\", \"nucleus\": \"13C\", \"shift\": \"39.94\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"13C\", \"shift\": \"37.24\"},\n        {\"atoms\": \"cyclopentyl C3/C4\", \"nucleus\": \"13C\", \"shift\": \"23.64\"},\n        {\"atoms\": \"Ar C1 (ipso, tentative; may be swapped with C2)\", \"nucleus\": \"13C\", \"shift\": \"133.15\"},\n        {\"atoms\": \"Ar C2 (C-Cl, tentative; may be swapped with C1)\", \"nucleus\": \"13C\", \"shift\": \"131.93\"},\n        {\"atoms\": \"Ar C4\", \"nucleus\": \"13C\", \"shift\": \"131.30\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"130.92\"},\n        {\"atoms\": \"Ar C3\", \"nucleus\": \"13C\", \"shift\": \"130.35\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"127.74\"}\n      ]\n    },\n    {\n      \"name\": \"(2-chlorophenyl)[1-(methylamino)cyclopentyl]methanone (alpha-methylamino ketone side product)\",\n      \"smiles\": \"CNC1(CCCC1)C(=O)c1ccccc1Cl\",\n      \"amount\": 0.24,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.415 (s, 3H)\"},\n        {\"atoms\": \"cyclopentyl C2/C5-H2\", \"nucleus\": \"1H\", \"shift\": \"2.195 (m, 4H, overlapped with product 2.217)\"},\n        {\"atoms\": \"cyclopentyl C3/C4-H2\", \"nucleus\": \"1H\", \"shift\": \"1.853 (m, 4H)\"},\n        {\"atoms\": \"NH (tentative)\", \"nucleus\": \"1H\", \"shift\": \"~2.12 (very broad)\"},\n        {\"atoms\": \"Ar H6 (ortho to C=O)\", \"nucleus\": \"1H\", \"shift\": \"7.466 (dd, J = 7.7, 1.7 Hz, 1H)\"},\n        {\"atoms\": \"Ar H4\", \"nucleus\": \"1H\", \"shift\": \"7.35 (m, 1H)\"},\n        {\"atoms\": \"Ar H3\", \"nucleus\": \"1H\", \"shift\": \"7.29 (d, 1H, overlapped)\"},\n        {\"atoms\": \"Ar H5\", \"nucleus\": \"1H\", \"shift\": \"7.267 (td, 1H)\"},\n        {\"atoms\": \"C=O\", \"nucleus\": \"13C\", \"shift\": \"201.1\"},\n        {\"atoms\": \"C-N (cyclopentyl C1)\", \"nucleus\": \"13C\", \"shift\": \"73.3 (from HMBC)\"},\n        {\"atoms\": \"cyclopentyl C2/C5\", \"nucleus\": \"13C\", \"shift\": \"34.99\"},\n        {\"atoms\": \"N-CH3\", \"nucleus\": \"13C\", \"shift\": \"30.37\"},\n        {\"atoms\": \"cyclopentyl C3/C4\", \"nucleus\": \"13C\", \"shift\": \"25.08\"},\n        {\"atoms\": \"Ar C4\", \"nucleus\": \"13C\", \"shift\": \"131.44\"},\n        {\"atoms\": \"Ar C3\", \"nucleus\": \"13C\", \"shift\": \"129.9\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"129.12\"},\n        {\"atoms\": \"Ar C5\", \"nucleus\": \"13C\", \"shift\": \"127.05\"}\n      ]\n    },\n    {\n      \"name\": \"(1-bromocyclopentyl)(2-chlorophenyl)methanone (unreacted starting material)\",\n      \"smiles\": \"O=C(c1ccccc1Cl)C1(Br)CCCC1\",\n      \"amount\": 0.11,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"cyclopentyl C2/C5-H2\", \"nucleus\": \"1H\", \"shift\": \"2.461 (m, 4H)\"},\n        {\"atoms\": \"cyclopentyl C3/C4-H2\", \"nucleus\": \"1H\", \"shift\": \"1.962 (m, 4H)\"},\n        {\"atoms\": \"Ar H6 (ortho to C=O)\", \"nucleus\": \"1H\", \"shift\": \"7.547 (d, J ~ 7.6 Hz, 1H)\"},\n        {\"atoms\": \"Ar H3/H4/H5\", \"nucleus\": \"1H\", \"shift\": \"7.27-7.34 (m, 3H, under product signals)\"},\n        {\"atoms\": \"C=O\", \"nucleus\": \"13C\", \"shift\": \"195.3 (from HMBC)\"},\n        {\"atoms\": \"C-Br (cyclopentyl C1)\", \"nucleus\": \"13C\", \"shift\": \"67.5 (from HMBC)\"},\n        {\"atoms\": \"cyclopentyl C2/C5\", \"nucleus\": \"13C\", \"shift\": \"41.7\"},\n        {\"atoms\": \"cyclopentyl C3/C4\", \"nucleus\": \"13C\", \"shift\": \"24.6\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"~131 (from HSQC)\"}\n      ]\n    },\n    {\n      \"name\": \"(2-chlorophenyl)(1-hydroxycyclopentyl)methanone (hydroxy ketone, hydrolysis by-product)\",\n      \"smiles\": \"O=C(c1ccccc1Cl)C1(O)CCCC1\",\n      \"amount\": 0.05,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"cyclopentyl C2/C5-H2\", \"nucleus\": \"1H\", \"shift\": \"1.989 (m, 4H)\"},\n        {\"atoms\": \"cyclopentyl C3/C4-H2\", \"nucleus\": \"1H\", \"shift\": \"~1.85 (m, 4H, hidden under the 1.853 multiplet)\"},\n        {\"atoms\": \"Ar H6 (ortho to C=O)\", \"nucleus\": \"1H\", \"shift\": \"7.70 (d, J ~ 7.5 Hz, 1H)\"},\n        {\"atoms\": \"C-OH (cyclopentyl C1)\", \"nucleus\": \"13C\", \"shift\": \"~86.4 (weak HMBC)\"},\n        {\"atoms\": \"cyclopentyl C2/C5\", \"nucleus\": \"13C\", \"shift\": \"38.5 (from HSQC)\"},\n        {\"atoms\": \"cyclopentyl C3/C4\", \"nucleus\": \"13C\", \"shift\": \"~24.1 (from HMBC)\"},\n        {\"atoms\": \"Ar C6\", \"nucleus\": \"13C\", \"shift\": \"~130 (from HSQC)\"}\n      ]\n    },\n    {\n      \"name\": \"water\",\n      \"smiles\": \"O\",\n      \"amount\": 0.13,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H2O\", \"nucleus\": \"1H\", \"shift\": \"1.56 (br s)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "mol relative to product C/N=C(/c1ccccc1Cl)C1(O)CCCC1 = 1.0",
+  "compounds": [
+   {
+    "name": "1-[(2-chlorophenyl)(methylimino)methyl]cyclopentan-1-ol (product, hydroxy imine)",
+    "smiles": "C/N=C(/c1ccccc1Cl)C1(O)CCCC1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "N-CH3",
+      "nucleus": "1H",
+      "shift": "3.365 (s, 3H)"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5-H2 (alpha to C-OH)",
+      "nucleus": "1H",
+      "shift": "2.217 (m, 4H)"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4-H2",
+      "nucleus": "1H",
+      "shift": "1.744 (m, 4H)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "2.34 (br s, 1H)"
+     },
+     {
+      "atoms": "Ar H6 (ortho to C=N)",
+      "nucleus": "1H",
+      "shift": "7.513 (dd, J = 7.8, 1.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H3 (ortho to Cl)",
+      "nucleus": "1H",
+      "shift": "7.433 (dd, 1H)"
+     },
+     {
+      "atoms": "Ar H4",
+      "nucleus": "1H",
+      "shift": "7.396 (td, 1H)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.314 (td, 1H)"
+     },
+     {
+      "atoms": "C=N",
+      "nucleus": "13C",
+      "shift": "172.08"
+     },
+     {
+      "atoms": "C-OH (cyclopentyl C1)",
+      "nucleus": "13C",
+      "shift": "83.46"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5",
+      "nucleus": "13C",
+      "shift": "39.94"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "13C",
+      "shift": "37.24"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4",
+      "nucleus": "13C",
+      "shift": "23.64"
+     },
+     {
+      "atoms": "Ar C1 (ipso, tentative; may be swapped with C2)",
+      "nucleus": "13C",
+      "shift": "133.15"
+     },
+     {
+      "atoms": "Ar C2 (C-Cl, tentative; may be swapped with C1)",
+      "nucleus": "13C",
+      "shift": "131.93"
+     },
+     {
+      "atoms": "Ar C4",
+      "nucleus": "13C",
+      "shift": "131.30"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "130.92"
+     },
+     {
+      "atoms": "Ar C3",
+      "nucleus": "13C",
+      "shift": "130.35"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "127.74"
+     }
+    ]
+   },
+   {
+    "name": "(2-chlorophenyl)[1-(methylamino)cyclopentyl]methanone (alpha-methylamino ketone side product)",
+    "smiles": "CNC1(CCCC1)C(=O)c1ccccc1Cl",
+    "amount": 0.24,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "N-CH3",
+      "nucleus": "1H",
+      "shift": "2.415 (s, 3H)"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5-H2",
+      "nucleus": "1H",
+      "shift": "2.195 (m, 4H, overlapped with product 2.217)"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4-H2",
+      "nucleus": "1H",
+      "shift": "1.853 (m, 4H)"
+     },
+     {
+      "atoms": "NH (tentative)",
+      "nucleus": "1H",
+      "shift": "~2.12 (very broad)"
+     },
+     {
+      "atoms": "Ar H6 (ortho to C=O)",
+      "nucleus": "1H",
+      "shift": "7.466 (dd, J = 7.7, 1.7 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H4",
+      "nucleus": "1H",
+      "shift": "7.35 (m, 1H)"
+     },
+     {
+      "atoms": "Ar H3",
+      "nucleus": "1H",
+      "shift": "7.29 (d, 1H, overlapped)"
+     },
+     {
+      "atoms": "Ar H5",
+      "nucleus": "1H",
+      "shift": "7.267 (td, 1H)"
+     },
+     {
+      "atoms": "C=O",
+      "nucleus": "13C",
+      "shift": "201.1"
+     },
+     {
+      "atoms": "C-N (cyclopentyl C1)",
+      "nucleus": "13C",
+      "shift": "73.3 (from HMBC)"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5",
+      "nucleus": "13C",
+      "shift": "34.99"
+     },
+     {
+      "atoms": "N-CH3",
+      "nucleus": "13C",
+      "shift": "30.37"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4",
+      "nucleus": "13C",
+      "shift": "25.08"
+     },
+     {
+      "atoms": "Ar C4",
+      "nucleus": "13C",
+      "shift": "131.44"
+     },
+     {
+      "atoms": "Ar C3",
+      "nucleus": "13C",
+      "shift": "129.9"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "129.12"
+     },
+     {
+      "atoms": "Ar C5",
+      "nucleus": "13C",
+      "shift": "127.05"
+     }
+    ]
+   },
+   {
+    "name": "(1-bromocyclopentyl)(2-chlorophenyl)methanone (unreacted starting material)",
+    "smiles": "O=C(c1ccccc1Cl)C1(Br)CCCC1",
+    "amount": 0.11,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "cyclopentyl C2/C5-H2",
+      "nucleus": "1H",
+      "shift": "2.461 (m, 4H)"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4-H2",
+      "nucleus": "1H",
+      "shift": "1.962 (m, 4H)"
+     },
+     {
+      "atoms": "Ar H6 (ortho to C=O)",
+      "nucleus": "1H",
+      "shift": "7.547 (d, J ~ 7.6 Hz, 1H)"
+     },
+     {
+      "atoms": "Ar H3/H4/H5",
+      "nucleus": "1H",
+      "shift": "7.27-7.34 (m, 3H, under product signals)"
+     },
+     {
+      "atoms": "C=O",
+      "nucleus": "13C",
+      "shift": "195.3 (from HMBC)"
+     },
+     {
+      "atoms": "C-Br (cyclopentyl C1)",
+      "nucleus": "13C",
+      "shift": "67.5 (from HMBC)"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5",
+      "nucleus": "13C",
+      "shift": "41.7"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4",
+      "nucleus": "13C",
+      "shift": "24.6"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "~131 (from HSQC)"
+     }
+    ]
+   },
+   {
+    "name": "(2-chlorophenyl)(1-hydroxycyclopentyl)methanone (hydroxy ketone, hydrolysis by-product)",
+    "smiles": "O=C(c1ccccc1Cl)C1(O)CCCC1",
+    "amount": 0.05,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "cyclopentyl C2/C5-H2",
+      "nucleus": "1H",
+      "shift": "1.989 (m, 4H)"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4-H2",
+      "nucleus": "1H",
+      "shift": "~1.85 (m, 4H, hidden under the 1.853 multiplet)"
+     },
+     {
+      "atoms": "Ar H6 (ortho to C=O)",
+      "nucleus": "1H",
+      "shift": "7.70 (d, J ~ 7.5 Hz, 1H)"
+     },
+     {
+      "atoms": "C-OH (cyclopentyl C1)",
+      "nucleus": "13C",
+      "shift": "~86.4 (weak HMBC)"
+     },
+     {
+      "atoms": "cyclopentyl C2/C5",
+      "nucleus": "13C",
+      "shift": "38.5 (from HSQC)"
+     },
+     {
+      "atoms": "cyclopentyl C3/C4",
+      "nucleus": "13C",
+      "shift": "~24.1 (from HMBC)"
+     },
+     {
+      "atoms": "Ar C6",
+      "nucleus": "13C",
+      "shift": "~130 (from HSQC)"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "amount": 0.13,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "nucleus": "1H",
+      "shift": "1.56 (br s)"
+     }
+    ]
+   }
+  ]
+ }
+}

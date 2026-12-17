@@ -1,0 +1,3133 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O16",
+ "seconds": 1316.7,
+ "dollars": 8.6596,
+ "turns": 27,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 42,
+  "output": 98054,
+  "cache_write": 201729,
+  "cache_read": 2323532
+ },
+ "dollars_second_pass": 6.4045,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 20 turns, ran its own code 20 times and made 2 other data requests in a second pass on what the first pass of 7 turns left open; both took 22 min, about $8.66. Its report is kept.",
+  "error": null,
+  "dollars": 8.659649799999999,
+  "turns": 27,
+  "seconds": 1315.4761350000044,
+  "record_id": "cc2080ac-8c6b-4813-9dcd-ace1c671f49e",
+  "compounds": 8,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 2.36 and no multiplets 7.15 to 7.25 above the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Toluene",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 3.49 with HSQC 50.4; the singlets at 3.72 and 3.78 show HMBC to sp2 carbons, so they are bound OCH3.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet near 1.28; the 1.446 singlet shows HMBC to 78.0 with the Boc NCH3 present in a 9:3 ratio.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "tert-Butyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No second tert-butyl singlet between 1.2 and 1.6 besides the Boc line.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation of the product",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CNC1CCN(c2nc(N)nc(NCC3CC3)c2C(C)(C)C)C1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No second tert-butyl singlet between 1.2 and 1.6.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation of the starting material",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C(=O)OC(C)(C)C)C1CCN(c2nc(N)nc(NCC3CC3)c2C(C)(C)C)C1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No second set of aromatic 13C lines beside benzoic acid above 4 times the noise (two equivalent CH carbons of 0.1 mol would stand near 3.5 times the noise), and no extra aromatic 1H multiplet; the OCH3 at 3.722 goes with a pyrimidine ring H, pyrrolidine and cyclopropylmethyl set of the same size.",
+    "at_most": 0.1,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methyl benzoate",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "COC(=O)c1ccccc1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 and 13C on CDCl3 at 77.16 as prepared by the app; no further offset applied.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. One hydrogen = 1.25e6 area units: NCH2-cyclopropyl 3.13 (2 H), pyrrolidine 3.34 (2 H), 3.55 (2 H), 2.02 (2 H) and NCH3 2.49 (3 H) agree within 5 %.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No measurement here reports on the stereocentre; the scheme draws one enantiomer.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "5.559 s, 1 H",
+      "shows": "H-5 pyrimidine",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "4.75 br, about 2 H",
+      "shows": "NH2 (broad, exchangeable; tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.552 t 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-5')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.340 d 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-2')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.132 d 7.0, 2 H",
+      "shows": "NHCH2-cyclopropyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.046 m, 1 H",
+      "shows": "pyrrolidine CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.491 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.021 q 7.0, 2 H",
+      "shows": "pyrrolidine CH2 (C-4')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.399 m, 1 H",
+      "shows": "cyclopropyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "0.476 d 7.0, 4 H",
+      "shows": "cyclopropyl CH2 x2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "165.2",
+      "shows": "C-6 (NH side)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "164.0",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "161.5",
+      "shows": "C-4 (pyrrolidine side)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "80.4",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "57.5",
+      "shows": "CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "51.1",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "47.1",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "44.5",
+      "shows": "NHCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "33.7",
+      "shows": "NCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "29.0",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "12.7",
+      "shows": "cyclopropyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "4.7",
+      "shows": "cyclopropyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "5.564, 80.6",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.558, 47.4",
+      "shows": "C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 51.5",
+      "shows": "C-2'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.126, 44.9",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.050, 57.6",
+      "shows": "CH-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.491, 33.8",
+      "shows": "NCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.022, 28.9",
+      "shows": "C-4'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.412, 12.9",
+      "shows": "cPr CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "0.473, 5.1",
+      "shows": "cPr CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "5.564, 165.2",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "5.564, 161.2",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.558, 161.6",
+      "shows": "H-5' to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.558, 57.4",
+      "shows": "H-5' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.558, 28.6",
+      "shows": "H-5' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 161.6",
+      "shows": "H-2' to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 47.0",
+      "shows": "H-2' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 28.6",
+      "shows": "H-2' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 57.4",
+      "shows": "H-2' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.126, 165.2",
+      "shows": "NCH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.126, 12.9",
+      "shows": "NCH2 to cPr CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.126, 4.8",
+      "shows": "NCH2 to cPr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.050, 33.6",
+      "shows": "CH to NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       19
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.050, 51.1",
+      "shows": "CH to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.491, 57.4",
+      "shows": "NCH3 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.022, 47.0",
+      "shows": "H-4' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.022, 57.4",
+      "shows": "H-4' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       19
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.022, 51.1",
+      "shows": "H-4' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11,
+       14,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "0.473, 44.3",
+      "shows": "cPr CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12,
+       14,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "0.473, 12.9",
+      "shows": "cPr CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.558, 2.022",
+      "shows": "H-5'/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.342, 3.063",
+      "shows": "H-2'/CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.050, 2.022",
+      "shows": "CH/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.126, 1.412",
+      "shows": "NCH2/cPr CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.399, 0.473",
+      "shows": "cPr CH/CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.014 m",
+      "shows": "pyrrolidine CH2 (C-4'), outer lines of the multiplet",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M4",
+     "M5",
+     "M7",
+     "M8",
+     "M18",
+     "M19",
+     "M20",
+     "M25",
+     "M26",
+     "M28",
+     "M32",
+     "M46",
+     "M39"
+    ],
+    "smiles": "CNC1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+    "source": "report"
+   },
+   {
+    "amount": "1.3 to 1.4",
+    "amount_basis": "ortho H 8.05 (2 H, 3.4e6 to 3.5e6) and meta H 7.44 (2 H, 3.35e6) against 1.25e6 per product hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.049 d 7.5, 2 H",
+      "shows": "H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.444 t 7.7, 2 H",
+      "shows": "H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.512 t 7.5, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "11.82 br",
+      "shows": "CO2H (broad, exchanging with the amine NH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "168.6",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "132.4",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "131.2",
+      "shows": "C-1 (tentative, no HMBC to this line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "129.4",
+      "shows": "C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "128.3",
+      "shows": "C-3/C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       9,
+       9
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.052, 129.8",
+      "shows": "C-2/6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.506, 132.7",
+      "shows": "C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6,
+       8,
+       8
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.442, 128.6",
+      "shows": "C-3/5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       2,
+       9,
+       2
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.052, 168.3",
+      "shows": "H-2/6 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7,
+       9,
+       7
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.052, 132.4",
+      "shows": "H-2/6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       9,
+       9,
+       5
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.052, 128.8",
+      "shows": "H-2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8,
+       8,
+       6
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.442, 128.8",
+      "shows": "H-3/5 to C-5/3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5,
+       7,
+       9
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "7.506, 129.3",
+      "shows": "H-4 to C-2/6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6,
+       9,
+       8
+      ],
+      "atoms_in": "O=C(O)c1ccccc1",
+      "observed": "8.052, 7.430",
+      "shows": "H-2/H-3",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Benzoic acid (free acid or benzoate of the amines)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M49",
+     "M50",
+     "M51",
+     "M52",
+     "M53",
+     "M54",
+     "M55",
+     "M56",
+     "M57"
+    ],
+    "smiles": "O=C(O)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.38 to 0.42",
+    "amount_basis": "Line fits against the product doublets 3.34 and 3.13 (2 H each): ring H 5.454 (1 H) 0.41, NCH3 2.460 (3 H) 0.41, pyrrolidine NCH2 3.625 and 3.655 (2 H each) 0.39 and 0.41, CH 2.976 (1 H) 0.41. The OCH3 line at 3.777 is two singlets 0.9 Hz apart: the larger (3.7776, 3 H) gives 0.38; the smaller (3.7757) belongs to another compound.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Nothing here reports on the stereocentre.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "5.454 s, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.778 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.655 t 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-5')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.625 d 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-2')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "2.976 quint 7.0, 1 H",
+      "shows": "CH-N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "2.460 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "1.996 q 7.0, 2 H",
+      "shows": "C-4' H2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "169.7",
+      "shows": "C-4 (OMe), HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "163.8",
+      "shows": "C-6 (pyrrolidine side), HMBC 163.9",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "79.1",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "57.2",
+      "shows": "CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "52.4",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "50.9",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "46.6",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "28.7",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "33.0",
+      "shows": "NCH3 (tentative)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "5.449, 79.4",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.773, 52.7",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.659, 47.0",
+      "shows": "C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 51.1",
+      "shows": "C-2'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "2.974, 57.6",
+      "shows": "CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "5.449, 169.7",
+      "shows": "H-5 to C-OMe",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.773, 169.7",
+      "shows": "OCH3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.659, 163.9",
+      "shows": "H-5' to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.659, 50.6",
+      "shows": "H-5' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.659, 56.9",
+      "shows": "H-5' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 163.9",
+      "shows": "H-2' to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 57.4",
+      "shows": "H-2' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 46.6",
+      "shows": "H-2' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 29.1",
+      "shows": "H-2' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "2.974, 50.6",
+      "shows": "CH to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "1.996, 50.6",
+      "shows": "H-4' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.621, 2.986",
+      "shows": "H-2'/CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "2.974, 1.996",
+      "shows": "CH/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+      "observed": "3.659, 2.022",
+      "shows": "H-5'/H-4'",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M43",
+     "M36",
+     "M34",
+     "M23",
+     "M24",
+     "M17",
+     "M20"
+    ],
+    "smiles": "CNC1CCN(c2cc(OC)nc(N)n2)C1",
+    "source": "report"
+   },
+   {
+    "amount": "0.20 to 0.22",
+    "amount_basis": "Line fits against the product doublets 3.34 and 3.13 (2 H each): ring H 5.784 (1 H) 0.207, OCH3 3.722 (3 H) 0.208, pyrrolidine NCH2 3.507 (2 H) 0.205, cyclopropylmethyl NCH2 3.245 (2 H) 0.208, cyclopropyl CH2 1.239 (4 H) 0.215, cyclopropyl CH 1.502 (1 H) 0.22; the overlapped NCH2 3.570 (0.18) and NCH3 2.480 (0.22) agree less exactly.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Nothing here reports on the stereocentre.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "5.784 s, 1 H",
+      "shows": "H-5 pyrimidine",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.722 s, 3 H",
+      "shows": "OCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.570 t 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-5')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507 d 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-2')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.245 d 7.0, 2 H",
+      "shows": "NHCH2-cyclopropyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.04 m, 1 H",
+      "shows": "pyrrolidine CH-N (from COSY, under the product CH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "2.480 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "2.02 m, 2 H",
+      "shows": "pyrrolidine CH2 (C-4'), under the product quartet",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.502 m, 1 H",
+      "shows": "cyclopropyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.239 d 7.0, 4 H",
+      "shows": "cyclopropyl CH2 x2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "166.7",
+      "shows": "C-2 (OCH3), weak line and HMBC 166.6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "165.2",
+      "shows": "C-4 (NH side), HMBC only, under the product line",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "164.1",
+      "shows": "C-6 (pyrrolidine side), HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "83.5",
+      "shows": "C-5 (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "53.7",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "52.3",
+      "shows": "C-2' (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "56.5",
+      "shows": "CH-N (from the HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "47.5",
+      "shows": "C-5' (from the HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "46.1",
+      "shows": "NHCH2 (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "11.7",
+      "shows": "cyclopropyl CH (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "4.5",
+      "shows": "cyclopropyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "5.779, 83.5",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.723, 53.9",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507, 52.3",
+      "shows": "C-2'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.240, 46.1",
+      "shows": "NHCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.501, 11.7",
+      "shows": "cPr CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       14,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.234, 4.7",
+      "shows": "cPr CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9,
+       8,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "5.779, 165.7",
+      "shows": "H-5 to C-4 and C-6 (one broad maximum; two components fitted at 163.5 and 165.9)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.723, 166.6",
+      "shows": "OCH3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507, 163.9",
+      "shows": "H-2' to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507, 56.5",
+      "shows": "H-2' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       5
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507, 47.5",
+      "shows": "H-2' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.570, 164.3",
+      "shows": "H-5' to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.570, 52.0",
+      "shows": "H-5' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.253, 165.2",
+      "shows": "NCH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.253, 4.4",
+      "shows": "NCH2 to cPr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.240, 11.1",
+      "shows": "NCH2 to cPr CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.501, 46.1",
+      "shows": "cPr CH to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.501, 4.8",
+      "shows": "cPr CH to cPr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12,
+       14,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.234, 11.1",
+      "shows": "cPr CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11,
+       14,
+       11
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.234, 46.1",
+      "shows": "cPr CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       14,
+       13
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.234, 4.4",
+      "shows": "cPr CH2 to cPr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       3
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.507, 3.037",
+      "shows": "H-2'/CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "3.240, 1.488",
+      "shows": "NCH2/cPr CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       12,
+       14
+      ],
+      "atoms_in": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+      "observed": "1.501, 1.234",
+      "shows": "cPr CH/CH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M47",
+     "M35",
+     "M31",
+     "M33",
+     "M10",
+     "M6",
+     "M27",
+     "M25",
+     "M20",
+     "M18"
+    ],
+    "smiles": "CNC1CCN(c2cc(NCC3CC3)nc(OC)n2)C1",
+    "source": "report"
+   },
+   {
+    "amount": "0.15 to 0.17",
+    "amount_basis": "Line fits against the product doublets 3.34 and 3.13 (2 H each): tert-butyl 1.446 (9 H) 0.157, NCH3 2.729 (3 H) 0.158, pyrrolidine NCH2 3.453 (2 H) 0.164 and 3.477 (2 H) 0.15, cyclopropylmethyl NCH2 3.211 (2 H) 0.17.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Nothing here reports on the stereocentre.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7,
+       8,
+       9
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.446 s, 9 H",
+      "shows": "C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.729 s, 3 H",
+      "shows": "NCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.453 d 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-2')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.477 t 7.0, 2 H",
+      "shows": "pyrrolidine NCH2 (C-5')",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.647 m, 1 H",
+      "shows": "CH-N(Boc) (from HSQC 3.647/56.4, under the methoxy compound's multiplet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.00 m, 2 H",
+      "shows": "C-4' H2 (hidden under the product quartet; from COSY to 3.47)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.211 d 7.0, 2 H",
+      "shows": "NHCH2-cyclopropyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "0.451 d 7.0, 4 H",
+      "shows": "cyclopropyl CH2 x2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "5.552 s, 1 H",
+      "shows": "H-5 (shoulder on the product ring H; tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8,
+       9
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "28.1",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "56.2",
+      "shows": "CH-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "156.2",
+      "shows": "N-C=O, HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "78.0",
+      "shows": "O-C(CH3)3, HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7,
+       8,
+       8,
+       9,
+       9
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.450, 28.5",
+      "shows": "tBu",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.732, 31.0",
+      "shows": "NCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.456, 51.9",
+      "shows": "C-2'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.481, 47.8",
+      "shows": "C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.647, 56.4",
+      "shows": "CH-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.215, 45.3",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6,
+       8,
+       6,
+       9,
+       6
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.450, 78.0",
+      "shows": "tBu to O-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.732, 156.2",
+      "shows": "NCH3 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       10
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "2.732, 56.0",
+      "shows": "NCH3 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.481, 56.0",
+      "shows": "H-5' to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.215, 164.8",
+      "shows": "NCH2 to pyrimidine C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "47.8",
+      "shows": "C-5' (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "45.3",
+      "shows": "NHCH2 (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "31.0",
+      "shows": "NCH3 (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "51.9",
+      "shows": "C-2' (from the HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "1.434 m, 1 H",
+      "shows": "cyclopropyl CH (from COSY, under the product CH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "161.2",
+      "shows": "C-4 pyrimidine (pyrrolidine side), HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "164.8",
+      "shows": "C-6 pyrimidine (NH side), HMBC only",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.481, 161.2",
+      "shows": "H-5' to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       14
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.456, 161.2",
+      "shows": "H-2' to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       12
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.456, 47.5",
+      "shows": "H-2' to C-5'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.469, 1.996",
+      "shows": "H-5'/H-4'",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+      "observed": "3.215, 1.438",
+      "shows": "NCH2/cPr CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M9",
+     "M22",
+     "M21",
+     "M29",
+     "M30",
+     "M3",
+     "M34",
+     "M18",
+     "M27",
+     "M46",
+     "M7"
+    ],
+    "smiles": "CN(C(=O)OC(C)(C)C)C1CCN(c2cc(NCC3CC3)nc(N)n2)C1",
+    "source": "report"
+   },
+   {
+    "amount": "0.09 to 0.12",
+    "amount_basis": "Line fits against the product doublets (2 H each): ring H 5.340 (1 H) 0.12, the second OCH3 singlet 3.7757 under the 3.777 line (3 H) 0.12 to 0.15, cyclopropylmethyl NCH2 3.213 (2 H) 0.10, cyclopropyl CH2 0.500 (4 H) 0.09.",
+    "at_most": null,
+    "claude_confidence": "possible",
+    "confidence": "possible",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COc1cc(NCC2CC2)nc(N)n1",
+      "observed": "5.340 s, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COc1cc(NCC2CC2)nc(N)n1",
+      "observed": "3.776 s, 3 H",
+      "shows": "OCH3 (second singlet under the 3.777 line)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "COc1cc(NCC2CC2)nc(N)n1",
+      "observed": "3.213 d 7.0, 2 H",
+      "shows": "NHCH2 (beside the starting material doublet 3.211)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "COc1cc(NCC2CC2)nc(N)n1",
+      "observed": "0.500 d 7.0, 4 H",
+      "shows": "cyclopropyl CH2 x2 (on the flank of the product doublet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "COc1cc(NCC2CC2)nc(N)n1",
+      "observed": "5.335, 77.7",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     }
+    ],
+    "forms_by": "",
+    "name": "N4-(Cyclopropylmethyl)-6-methoxypyrimidine-2,4-diamine (methoxy in place of the pyrrolidine)",
+    "reason": "",
+    "rests_on": [
+     "h_ratio",
+     "own_1h_multiplets"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M41",
+     "M36",
+     "M27",
+     "M5"
+    ],
+    "smiles": "COc1cc(NCC2CC2)nc(N)n1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M57",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.9903,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M56",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 11.8205,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M55",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 8.0638,
+    "size": "4.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M54",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.0492,
+    "size": "51 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M53",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5269,
+    "size": "5.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M52",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.512,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M51",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.4965,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M50",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.455,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzoic acid (free acid or benzoate of the amines)",
+    "id": "M49",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.4436,
+    "size": "51 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M48",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2602,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M47",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.7842,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M46",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.5595,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M45",
+    "note": "Unknown: A pyrrolidine on a pyrimidine: NCH2 doublet 3.685 (HSQC 52.3; COSY to CH 3.04; HMBC 46.6 and 28.2), CH2 quartet 1.911 (HSQC 28.9; COSY to 3.05 and 3.65; HMBC 56.9 and 47.0), and a ring H singlet 5.516 (HSQC about 81.3; weak HMBC 161.1 and 165.6, as in the product ring). The ring H and the doublet share a line width of 1.45 Hz and a size of 0.09. The third cyclopropylmethylamino set (3.213, 0.500) may belong here instead of to the methoxy compound without pyrrolidine.",
+    "pattern": "br",
+    "ppm": 5.5146,
+    "size": "12 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M44",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 5.4945,
+    "size": "4.2 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.4535,
+    "size": "8.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M42",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 5.4312,
+    "size": "3.2 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "N4-(Cyclopropylmethyl)-6-methoxypyrimidine-2,4-diamine (methoxy in place of the pyrrolidine)",
+    "id": "M41",
+    "note": "credited to N4-(Cyclopropylmethyl)-6-methoxypyrimidine-2,4-diamine (methoxy in place of the pyrrolidine), which the report holds only possible: the signal stays open",
+    "pattern": "s",
+    "ppm": 5.3397,
+    "size": "2.2 % of the largest",
+    "state": "contested"
+   },
+   {
+    "by": "",
+    "id": "M40",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 4.9004,
+    "size": "2.2 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.7492,
+    "size": "34 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M38",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 4.7231,
+    "size": "0.67 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M37",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 3.9326,
+    "size": "13 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.7771,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.7219,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.6437,
+    "size": "40 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.5701,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.5523,
+    "size": "39 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.5071,
+    "size": "8.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.4766,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.4525,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.3399,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.2258,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.1317,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "sext",
+    "ppm": 3.0465,
+    "size": "25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.9973,
+    "size": "0.08 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 2.9761,
+    "size": "8.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.7294,
+    "size": "8.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.725,
+    "size": "8.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.4813,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.0211,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.0139,
+    "size": "68 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.9849,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M16",
+    "note": "Unknown: A pyrrolidine on a pyrimidine: NCH2 doublet 3.685 (HSQC 52.3; COSY to CH 3.04; HMBC 46.6 and 28.2), CH2 quartet 1.911 (HSQC 28.9; COSY to 3.05 and 3.65; HMBC 56.9 and 47.0), and a ring H singlet 5.516 (HSQC about 81.3; weak HMBC 161.1 and 165.6, as in the product ring). The ring H and the doublet share a line width of 1.45 Hz and a size of 0.09. The third cyclopropylmethylamino set (3.213, 0.500) may belong here instead of to the methoxy compound without pyrrolidine.",
+    "pattern": "br",
+    "ppm": 1.9313,
+    "size": "4.3 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M15",
+    "note": "Unknown: A pyrrolidine on a pyrimidine: NCH2 doublet 3.685 (HSQC 52.3; COSY to CH 3.04; HMBC 46.6 and 28.2), CH2 quartet 1.911 (HSQC 28.9; COSY to 3.05 and 3.65; HMBC 56.9 and 47.0), and a ring H singlet 5.516 (HSQC about 81.3; weak HMBC 161.1 and 165.6, as in the product ring). The ring H and the doublet share a line width of 1.45 Hz and a size of 0.09. The third cyclopropylmethylamino set (3.213, 0.500) may belong here instead of to the methoxy compound without pyrrolidine.",
+    "pattern": "br",
+    "ppm": 1.9053,
+    "size": "5.7 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M14",
+    "note": "Unknown: A pyrrolidine on a pyrimidine: NCH2 doublet 3.685 (HSQC 52.3; COSY to CH 3.04; HMBC 46.6 and 28.2), CH2 quartet 1.911 (HSQC 28.9; COSY to 3.05 and 3.65; HMBC 56.9 and 47.0), and a ring H singlet 5.516 (HSQC about 81.3; weak HMBC 161.1 and 165.6, as in the product ring). The ring H and the doublet share a line width of 1.45 Hz and a size of 0.09. The third cyclopropylmethylamino set (3.213, 0.500) may belong here instead of to the methoxy compound without pyrrolidine.",
+    "pattern": "t",
+    "ppm": 1.9037,
+    "size": "7.6 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M13",
+    "note": "Unknown: Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "pattern": "br",
+    "ppm": 1.6249,
+    "size": "2.4 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M12",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5625,
+    "size": "8.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M11",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5597,
+    "size": "9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.5024,
+    "size": "3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.446,
+    "size": "27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.4231,
+    "size": "3.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "sext",
+    "ppm": 1.3985,
+    "size": "30 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.2389,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 0.4848,
+    "size": "44 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 0.4688,
+    "size": "40 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 0.4511,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0004,
+    "size": "6.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9949,
+    "size": "13 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the deprotected product with about 1.35 mol of benzoic acid per mol, most likely as the benzoate salt. Boc removal is incomplete, and methoxy-pyrimidines that the scheme does not draw carry about a third of the pyrimidine rings.\nMain compound: Product 1, amount 1 (the unit; no internal standard was named). Benzoic acid 1.3 to 1.4 mol per mol of product.\nMinor: the methoxy compound without the cyclopropylmethylamino group, 0.38 to 0.42; a methoxy compound that keeps both the pyrrolidine and the cyclopropylmethylamino group (drawn with OCH3 in place of the 2-amino group), 0.20 to 0.22; the Boc starting material, 0.15 to 0.17; possibly the methoxy compound without pyrrolidine, 0.09 to 0.12; an unnamed methylaminopyrrolidinyl pyrimidine, 0.08 to 0.10.\nChanged from the first pass: the \"second methylaminopyrrolidine species\" is not a salt form of the product. Its signals (3.507, 3.570, 2.480) have the same size, 0.21, as the ring H 5.784, the OCH3 3.722 and the cyclopropylmethyl set 3.245/1.50/1.24, and no other ring H of that size exists, so all are one compound. The methoxy compound without pyrrolidine therefore loses those signals and is kept only as a possible owner of a smaller set. The starting material ring H is moved from 5.340 to the shoulder 5.552, and the quartet 1.911 is moved from the starting material to the unnamed pyrrolidine compound.\nWhere the material went: the ring H singlets sum to 1.96 H per product. Product 51 %, methoxy compound without the cyclopropylmethylamino group 21 %, methoxy compound with both amines 11 %, Boc starting material 7 to 8 %, ring H 5.340 6 %, ring H 5.516 4 %. Toluene, methanol and tert-butyl alcohol were removed. Boc loss shows the acid step was done; the base wash cannot be judged because benzoic acid and broad acidic hydrogens (11.8 and 13.0 ppm) remain.\nDo the integrals add up? By line fits, with the product doublets 3.34 and 3.13 as 2 H each: 3.60 to 3.70 holds 2.1 H against 2.1 H assigned; the CH region 3.00 to 3.10 holds 1.28 H against 1.30 H; the cyclopropyl region 0.43 to 0.52 holds 5.1 H against 5.0 H; the NCH3 group 2.44 to 2.51 holds 5.3 H against 5.1 H assigned (0.2 H over, in a broad component at 2.485). The OCH3 line at 3.777 holds 1.58 H: 1.14 H for the main methoxy compound and 0.35 to 0.45 H in a second singlet 0.9 Hz to high field.\nStill unexplained: where the OCH3 of the 0.21 compound sits (C-2 as drawn, or C-4 with the cyclopropylmethylamino group at C-2); a NOESY contact between OCH3 3.72 and ring H 5.78 would decide. Which of the small ring H singlets 5.340 and 5.516 goes with the hidden OCH3 3.776, the third cyclopropylmethylamino set (3.213, 0.500) and the pyrrolidine set (3.685, 1.911): sizes of 0.08 to 0.15 do not decide, LC-MS would. Whether the main methoxy compound and the 0.21 compound formed here or came in with the starting material.\nNot assigned: NH and NH2 hydrogens of all compounds except the 4.75 hump (broad, exchanging). For the methoxy compound with both amines: NCH3 and C-4' carbons and the C-5' HSQC cross-peak (under the product peaks), and the C-4' hydrogens (under the product quartet). For the starting material: C-4' hydrogens and cyclopropyl CH (under product multiplets), ring H only as the shoulder 5.552, most 13C lines below the noise. For the main methoxy compound: NCH3 carbon (33.0 or 32.4) and C-2.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the deprotected product with about 1.35 mol of benzoic acid per mol, most likely as the benzoate salt. Boc removal is incomplete, and methoxy-pyrimidines that the scheme does not draw carry about a third of the pyrimidine rings.\nMain compound: Product 1, amount 1 (the unit; no internal standard was named). Benzoic acid 1.3 to 1.4 mol per mol of product.\nMinor: the methoxy compound without the cyclopropylmethylamino group, 0.38 to 0.42; a methoxy compound that keeps both the pyrrolidine and the cyclopropylmethylamino group (drawn with OCH3 in place of the 2-amino group), 0.20 to 0.22; the Boc starting material, 0.15 to 0.17; possibly the methoxy compound without pyrrolidine, 0.09 to 0.12; an unnamed methylaminopyrrolidinyl pyrimidine, 0.08 to 0.10.\nChanged from the first pass: the \"second methylaminopyrrolidine species\" is not a salt form of the product. Its signals (3.507, 3.570, 2.480) have the same size, 0.21, as the ring H 5.784, the OCH3 3.722 and the cyclopropylmethyl set 3.245/1.50/1.24, and no other ring H of that size exists, so all are one compound. The methoxy compound without pyrrolidine therefore loses those signals and is kept only as a possible owner of a smaller set. The starting material ring H is moved from 5.340 to the shoulder 5.552, and the quartet 1.911 is moved from the starting material to the unnamed pyrrolidine compound.\nWhere the material went: the ring H singlets sum to 1.96 H per product. Product 51 %, methoxy compound without the cyclopropylmethylamino group 21 %, methoxy compound with both amines 11 %, Boc starting material 7 to 8 %, ring H 5.340 6 %, ring H 5.516 4 %. Toluene, methanol and tert-butyl alcohol were removed. Boc loss shows the acid step was done; the base wash cannot be judged because benzoic acid and broad acidic hydrogens (11.8 and 13.0 ppm) remain.\nDo the integrals add up? By line fits, with the product doublets 3.34 and 3.13 as 2 H each: 3.60 to 3.70 holds 2.1 H against 2.1 H assigned; the CH region 3.00 to 3.10 holds 1.28 H against 1.30 H; the cyclopropyl region 0.43 to 0.52 holds 5.1 H against 5.0 H; the NCH3 group 2.44 to 2.51 holds 5.3 H against 5.1 H assigned (0.2 H over, in a broad component at 2.485). The OCH3 line at 3.777 holds 1.58 H: 1.14 H for the main methoxy compound and 0.35 to 0.45 H in a second singlet 0.9 Hz to high field.\nStill unexplained: where the OCH3 of the 0.21 compound sits (C-2 as drawn, or C-4 with the cyclopropylmethylamino group at C-2); a NOESY contact between OCH3 3.72 and ring H 5.78 would decide. Which of the small ring H singlets 5.340 and 5.516 goes with the hidden OCH3 3.776, the third cyclopropylmethylamino set (3.213, 0.500) and the pyrrolidine set (3.685, 1.911): sizes of 0.08 to 0.15 do not decide, LC-MS would. Whether the main methoxy compound and the 0.21 compound formed here or came in with the starting material.\nNot assigned: NH and NH2 hydrogens of all compounds except the 4.75 hump (broad, exchanging). For the methoxy compound with both amines: NCH3 and C-4' carbons and the C-5' HSQC cross-peak (under the product peaks), and the C-4' hydrogens (under the product quartet). For the starting material: C-4' hydrogens and cyclopropyl CH (under product multiplets), ring H only as the shoulder 5.552, most 13C lines below the noise. For the main methoxy compound: NCH3 carbon (33.0 or 32.4) and C-2."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Names the minor compounds: m/z 263 product, 363 Boc compound, 224 methoxy compound without the cyclopropylmethylamino group, 278 methoxy compound that keeps both amines, 195 methoxy compound without pyrrolidine, 210 or 249 for the unnamed pyrrolidine compound."
+    },
+    {
+     "settle_by": "",
+     "text": "1H spectrum after shaking the CDCl3 solution with aqueous NaHCO3/D2O: Removes benzoic acid and the exchangeable humps; a protonated form of the product would merge with the product signals."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY, and an HMBC with finer 13C digitisation between 158 and 172 ppm: Places the OCH3 of the 0.21 compound: no contact between OCH3 3.72 and ring H 5.78 for OCH3 at C-2, a contact for OCH3 at C-4; the HMBC separates the ring carbons 164.1, 165.2 and 166.7 that the ring H couples to, and shows which carbon the ring H 5.340 and the hidden OCH3 3.776 share."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after Boc removal (HCl, methanol/toluene), work-up and evaporation; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 and 13C on CDCl3 at 77.16 as prepared by the app; no further offset applied."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M11": "residue",
+   "M12": "residue",
+   "M17": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M18": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M19": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M2": "residue",
+   "M20": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M21": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+   "M22": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+   "M23": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M24": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M25": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M26": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M27": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M28": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M29": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+   "M3": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+   "M30": "Starting material 1 (N-Boc compound, C18H30N6O2)",
+   "M31": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M32": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M33": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M34": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M35": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M36": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M39": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M4": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M41": "N4-(Cyclopropylmethyl)-6-methoxypyrimidine-2,4-diamine (methoxy in place of the pyrrolidine)",
+   "M43": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+   "M46": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M47": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M48": "solvent",
+   "M49": "Benzoic acid (free acid or benzoate of the amines)",
+   "M5": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M50": "Benzoic acid (free acid or benzoate of the amines)",
+   "M51": "Benzoic acid (free acid or benzoate of the amines)",
+   "M52": "Benzoic acid (free acid or benzoate of the amines)",
+   "M53": "Benzoic acid (free acid or benzoate of the amines)",
+   "M54": "Benzoic acid (free acid or benzoate of the amines)",
+   "M55": "Benzoic acid (free acid or benzoate of the amines)",
+   "M56": "Benzoic acid (free acid or benzoate of the amines)",
+   "M57": "Benzoic acid (free acid or benzoate of the amines)",
+   "M6": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+   "M7": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M8": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+   "M9": "Starting material 1 (N-Boc compound, C18H30N6O2)"
+  },
+  "retracted": [],
+  "sample": "Crude after Boc removal (HCl, methanol/toluene), work-up and evaporation; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the deprotected product with about 1.35 mol of benzoic acid per mol, most likely as the benzoate salt. Boc removal is incomplete, and methoxy-pyrimidines that the scheme does not draw carry about a third of the pyrimidine rings.\nMain compound: Product 1, amount 1 (the unit; no internal standard was named). Benzoic acid 1.3 to 1.4 mol per mol of product.\nMinor: the methoxy compound without the cyclopropylmethylamino group, 0.38 to 0.42; a methoxy compound that keeps both the pyrrolidine and the cyclopropylmethylamino group (drawn with OCH3 in place of the 2-amino group), 0.20 to 0.22; the Boc starting material, 0.15 to 0.17; possibly the methoxy compound without pyrrolidine, 0.09 to 0.12; an unnamed methylaminopyrrolidinyl pyrimidine, 0.08 to 0.10.\nChanged from the first pass: the \"second methylaminopyrrolidine species\" is not a salt form of the product. Its signals (3.507, 3.570, 2.480) have the same size, 0.21, as the ring H 5.784, the OCH3 3.722 and the cyclopropylmethyl set 3.245/1.50/1.24, and no other ring H of that size exists, so all are one compound. The methoxy compound without pyrrolidine therefore loses those signals and is kept only as a possible owner of a smaller set. The starting material ring H is moved from 5.340 to the shoulder 5.552, and the quartet 1.911 is moved from the starting material to the unnamed pyrrolidine compound.\nWhere the material went: the ring H singlets sum to 1.96 H per product. Product 51 %, methoxy compound without the cyclopropylmethylamino group 21 %, methoxy compound with both amines 11 %, Boc starting material 7 to 8 %, ring H 5.340 6 %, ring H 5.516 4 %. Toluene, methanol and tert-butyl alcohol were removed. Boc loss shows the acid step was done; the base wash cannot be judged because benzoic acid and broad acidic hydrogens (11.8 and 13.0 ppm) remain.\nDo the integrals add up? By line fits, with the product doublets 3.34 and 3.13 as 2 H each: 3.60 to 3.70 holds 2.1 H against 2.1 H assigned; the CH region 3.00 to 3.10 holds 1.28 H against 1.30 H; the cyclopropyl region 0.43 to 0.52 holds 5.1 H against 5.0 H; the NCH3 group 2.44 to 2.51 holds 5.3 H against 5.1 H assigned (0.2 H over, in a broad component at 2.485). The OCH3 line at 3.777 holds 1.58 H: 1.14 H for the main methoxy compound and 0.35 to 0.45 H in a second singlet 0.9 Hz to high field.\nStill unexplained: where the OCH3 of the 0.21 compound sits (C-2 as drawn, or C-4 with the cyclopropylmethylamino group at C-2); a NOESY contact between OCH3 3.72 and ring H 5.78 would decide. Which of the small ring H singlets 5.340 and 5.516 goes with the hidden OCH3 3.776, the third cyclopropylmethylamino set (3.213, 0.500) and the pyrrolidine set (3.685, 1.911): sizes of 0.08 to 0.15 do not decide, LC-MS would. Whether the main methoxy compound and the 0.21 compound formed here or came in with the starting material.\nNot assigned: NH and NH2 hydrogens of all compounds except the 4.75 hump (broad, exchanging). For the methoxy compound with both amines: NCH3 and C-4' carbons and the C-5' HSQC cross-peak (under the product peaks), and the C-4' hydrogens (under the product quartet). For the starting material: C-4' hydrogens and cyclopropyl CH (under product multiplets), ring H only as the shoulder 5.552, most 13C lines below the noise. For the main methoxy compound: NCH3 carbon (33.0 or 32.4) and C-2.",
+  "unexplained": [],
+  "unit": "Product 1 (N-methylaminopyrrolidinyl pyrimidine, C13H22N6)",
+  "unknowns": [
+   {
+    "amount": "0.08 to 0.10",
+    "amount_basis": "Ring H 5.516 (1 H) 0.087, NCH2 3.685 (2 H) 0.084 and CH2 1.911 (2 H) 0.10 by line fits against the product doublets 3.34 and 3.13.",
+    "assignments": [],
+    "candidates": [
+     {
+      "settles": "LC-MS: m/z 210 for the hydroxy compound (hydroxide in place of the cyclopropylmethylamino group); it has no cyclopropyl signals.",
+      "smiles": "CNC1CCN(c2cc(O)nc(N)n2)C1"
+     },
+     {
+      "settles": "LC-MS: m/z 249 for the N-demethylated product; it has no NCH3.",
+      "smiles": "Nc1nc(NCC2CC2)cc(N2CCC(N)C2)n1"
+     },
+     {
+      "settles": "LC-MS shows only m/z 263, and the set merges with the product after a NaHCO3/D2O shake, if it is a protonated form of the product.",
+      "smiles": "CNC1CCN(c2cc(NCC3CC3)[nH+]c(N)n2)C1"
+     }
+    ],
+    "fragment": "A pyrrolidine on a pyrimidine: NCH2 doublet 3.685 (HSQC 52.3; COSY to CH 3.04; HMBC 46.6 and 28.2), CH2 quartet 1.911 (HSQC 28.9; COSY to 3.05 and 3.65; HMBC 56.9 and 47.0), and a ring H singlet 5.516 (HSQC about 81.3; weak HMBC 161.1 and 165.6, as in the product ring). The ring H and the doublet share a line width of 1.45 Hz and a size of 0.09. The third cyclopropylmethylamino set (3.213, 0.500) may belong here instead of to the methoxy compound without pyrrolidine.",
+    "name": "Minor methylaminopyrrolidinyl pyrimidine with ring H 5.516",
+    "named_by": "LC-MS of the crude (ESI+): Names the minor compounds: m/z 263 product, 363 Boc compound, 224 methoxy compound without the cyclopropylmethylamino group, 278 methoxy compound that keeps both amines, 195 methoxy compound without pyrrolidine, 210 or 249 for the unnamed pyrrolidine compound.",
+    "signals": [
+     "M45",
+     "M14",
+     "M15",
+     "M16"
+    ],
+    "tried": "Not the Boc starting material: its CH carbon is 56.2, this CH2 couples to a carbon near 57 and to a CH at 3.05. Not the two larger methoxy compounds, whose full sets are assigned. Its NCH3 and second NCH2 are hidden (a broad component at 2.485 and intensity near 3.65 are of the right size). A ring carbon near 81 excludes a chloro-pyrimidine (C-5 near 93)."
+   },
+   {
+    "amount": "",
+    "amount_basis": "Not counted as a compound: the humps are taken as NH, NH2 and OH of the amines, water and acid in exchange.",
+    "assignments": [],
+    "candidates": [],
+    "fragment": "Broad humps at 3.93, 4.90, 5.43 to 5.50 and 1.63 without HSQC partner, and a broad component at 2.485 between the two NCH3 singlets (about 0.4 H).",
+    "name": "Exchangeable humps and a broad line at 2.485",
+    "named_by": "1H spectrum after shaking the CDCl3 solution with aqueous NaHCO3/D2O: Removes benzoic acid and the exchangeable humps; a protonated form of the product would merge with the product signals.",
+    "signals": [
+     "M37",
+     "M40",
+     "M42",
+     "M44",
+     "M13",
+     "M38"
+    ],
+    "tried": "No HSQC or HMBC cross-peak in any of these columns; the 2.485 component may be the NCH3 of the minor pyrrolidine compound or line-shape misfit of the product NCH3."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.15 to 0.17",
+    "candidate_id": "a1f71fe3-d685-46f8-a8da-d407f6dc4dec",
+    "name": "Starting material 1 (C18H30N6O2)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "753f221e-b8d6-424d-bdd9-adcf87306e95",
+    "name": "Conjugate acid of the base (C18H31N6O2+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a4f53109-0421-41bf-917b-8194f4801a6c",
+    "name": "Conjugate acid of the base (C18H31N6O2+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C12": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "98e1eb72-63d0-4137-8dcc-9edd59385545",
+    "name": "Conjugate acid of the base (C13H23N6+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C13": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "ec22f5de-60ec-49b6-ab19-c674b3cfa142",
+    "name": "Conjugate acid of the base (C13H23N6+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C14": {
+    "basis": "No second tert-butyl singlet between 1.2 and 1.6.",
+    "candidate_id": "fa4a6008-ce6a-4e96-853b-764bae35ebe1",
+    "name": "Friedel-Crafts tert-butylation (C22H38N6O2)",
+    "verdict": "absent"
+   },
+   "C15": {
+    "basis": "No second tert-butyl singlet between 1.2 and 1.6 besides the Boc line.",
+    "candidate_id": "0f7deb98-02cb-438e-a6e4-5e511aa945a8",
+    "name": "Friedel-Crafts tert-butylation (C17H30N6)",
+    "verdict": "absent"
+   },
+   "C16": {
+    "basis": "No singlet near 1.28; the 1.446 singlet shows HMBC to 78.0 with the Boc NCH3 present in a 9:3 ratio.",
+    "candidate_id": "3fef9340-5799-418b-a0a3-ef5d60a7d2b4",
+    "name": "Tert-butyl alcohol",
+    "verdict": "absent"
+   },
+   "C17": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "f8b280b3-964c-4c7e-9413-d42846ff9d17",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "9e89fd5b-9aef-4a97-8937-f21068eabbb6",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1.3 to 1.4",
+    "candidate_id": "a344926b-7719-4f90-a255-b663f8793477",
+    "name": "Benzoic acid",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "53c80e5a-76fb-4cc9-ab63-b54a8c279acc",
+    "name": "Product 1 (C13H22N6)",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a9e9723d-bb18-40d6-9ec0-cc64b2c37b1b",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C41": {
+    "basis": "recorded by the report: certain, 0.38 to 0.42",
+    "candidate_id": "d3db40d6-66be-4997-96e4-5eb4e52b50c8",
+    "name": "4-Methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-2-amine (methoxy in place of the cyclopropylmethylamino group)",
+    "verdict": "present"
+   },
+   "C42": {
+    "basis": "recorded by the report: possible, 0.09 to 0.12",
+    "candidate_id": "7243f238-0e6a-440e-9e5c-2d2a6dfc1bc3",
+    "name": "N4-(Cyclopropylmethyl)-6-methoxypyrimidine-2,4-diamine (methoxy in place of the pyrrolidine)",
+    "verdict": "present"
+   },
+   "C43": {
+    "basis": "recorded by the report: certain, 0.20 to 0.22",
+    "candidate_id": "9f1a5e26-c339-407a-b490-1f63a0cf0bb1",
+    "name": "N-(Cyclopropylmethyl)-2-methoxy-6-[3-(methylamino)pyrrolidin-1-yl]pyrimidin-4-amine (methoxy in place of the 2-amino group)",
+    "verdict": "present"
+   },
+   "C5": {
+    "basis": "No singlet at 2.36 and no multiplets 7.15 to 7.25 above the noise.",
+    "candidate_id": "3b26b568-5a66-49d9-8a9f-80fd9d9e5f1b",
+    "name": "Toluene",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "No singlet at 3.49 with HSQC 50.4; the singlets at 3.72 and 3.78 show HMBC to sp2 carbons, so they are bound OCH3.",
+    "candidate_id": "5d8ce6e9-3236-4932-8c86-b20bf0742055",
+    "name": "Methanol",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "42a8a0ef-fb98-4816-830b-d4df8997176f",
+    "name": "Na+",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "63468c15-c1e2-4ace-a12f-0332db697826",
+    "name": "Hydroxide ion",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "23a67042-8bd5-4cee-bcee-627489a836a5",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 6.404492399999999,
+  "turns": 20,
+  "input_tokens": 42,
+  "output_tokens": 98054,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

@@ -1,0 +1,1550 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O21",
+ "seconds": 139.4,
+ "dollars": 1.0115,
+ "turns": 5,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 12,
+  "output": 13059,
+  "cache_write": 45694,
+  "cache_read": 160678
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 5 turns, ran its own code 4 times and made 1 other data request in 2 min, about $1.01. Its report is kept.",
+  "error": null,
+  "dollars": 1.0115316,
+  "turns": 5,
+  "seconds": 139.22408330001053,
+  "record_id": "c9fd99d9-d7e4-40cc-87ae-a82a000dba29",
+  "compounds": 6,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 4.66-4.72 above the broad NH hump (integral within noise) and no 13C line at 65.2; it is the expected co-product of the cyclic carbamate and was probably lost on work-up or evaporation.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Benzyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No multiplet at 3.70-3.80 (integral within noise) and no 13C line at 68.0 or 25.6.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetrahydrofuran",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1CCOC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 2.15-2.20 (6 H; integral within noise). The line at 2.008 is the outer line of the cyclic carbamate CH2 quartet.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetone",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No broad B-H signal between 0 and 3 ppm; no 11B spectrum was recorded, so no bound.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Borane",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "B",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS (0.000); 13C on CDCl3 (77.16); HSQC 13C axis moved +0.29 ppm by the app; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit. NCH triplet at 4.864 (1 H, area 2.26e6); CH2OH triplet at 3.557 gives the same per hydrogen (4.44e6 for 2 H).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No measurement here distinguishes the enantiomers; the centre is drawn without configuration.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.864 t, J 7.0, 1 H",
+      "shows": "NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "3.557 t, J 7.0, 2 H",
+      "shows": "CH2OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.969 q, J 7.0, 2 H",
+      "shows": "CH2 (C-2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "5.143 s, 2 H",
+      "shows": "OCH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.59 br, about 0.8 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.78 br, about 0.6 H",
+      "shows": "OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.32-7.35 m, 5 H",
+      "shows": "Cbz phenyl H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       11,
+       12,
+       13
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.24-7.31 m, 5 H",
+      "shows": "C-phenyl H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "155.98 (weak; HMBC 155.8)",
+      "shows": "C=O carbamate",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "142.63",
+      "shows": "C-phenyl ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "136.77",
+      "shows": "Cbz ipso",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "66.95",
+      "shows": "OCH2Ph",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "59.79",
+      "shows": "CH2OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "54.00",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "40.50",
+      "shows": "CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       13
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "126.43",
+      "shows": "C-phenyl ortho CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "128.46",
+      "shows": "C-phenyl meta CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "126.58",
+      "shows": "C-phenyl para CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "128.10",
+      "shows": "Cbz ortho CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "128.48",
+      "shows": "Cbz meta CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "128.27",
+      "shows": "Cbz para CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 54.4",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "3.558, 60.1",
+      "shows": "CH2OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 40.8",
+      "shows": "CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "5.145, 67.1",
+      "shows": "OCH2Ph",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18,
+       20,
+       20
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.328, 128.6",
+      "shows": "Cbz aromatic CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10,
+       12,
+       12
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.265, 128.6",
+      "shows": "C-phenyl meta CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       9,
+       4,
+       13
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 126.6",
+      "shows": "NCH to C-phenyl ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 40.3",
+      "shows": "NCH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 142.7",
+      "shows": "NCH to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 59.6",
+      "shows": "NCH to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 155.8",
+      "shows": "NCH to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "3.558, 40.3",
+      "shows": "CH2OH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "3.558, 53.8",
+      "shows": "CH2OH to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 142.7",
+      "shows": "CH2 to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 59.6",
+      "shows": "CH2 to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 53.8",
+      "shows": "CH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "5.145, 136.9",
+      "shows": "OCH2 to Cbz ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17,
+       15,
+       21
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "5.145, 127.9",
+      "shows": "OCH2 to Cbz ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "5.145, 155.8",
+      "shows": "OCH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       15,
+       21,
+       15
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.341, 66.8",
+      "shows": "Cbz ortho H to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8,
+       12,
+       8
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "7.252, 142.7",
+      "shows": "C-phenyl meta H to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "4.865, 1.971",
+      "shows": "NCH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "3.558, 1.971",
+      "shows": "CH2OH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 3.545",
+      "shows": "CH2 / CH2OH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+      "observed": "1.971, 4.865",
+      "shows": "CH2 / NCH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M19",
+     "M18",
+     "M13",
+     "M12",
+     "M8",
+     "M7",
+     "M21",
+     "M17",
+     "M6",
+     "M26",
+     "M27",
+     "M23"
+    ],
+    "smiles": "O=C(NC(CCO)c1ccccc1)OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.46",
+    "amount_basis": "CH2CO2H doublet at 2.803 counted as 2 H (area 2.07e6) against the product NCH triplet at 4.864 (1 H, 2.26e6). The OCH2 singlet at 5.074 (fit 1.88e6 for 2 H) gives 0.42.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measurable from these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.105 t, J 7.0, 1 H (between the two OCH2 singlets)",
+      "shows": "NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "2.803 d, J 7.0, 2 H",
+      "shows": "CH2CO2H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.074 s, 2 H",
+      "shows": "OCH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "12.34 br, about 0.4-0.5 H per product",
+      "shows": "CO2H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       14,
+       15,
+       16,
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "7.24-7.35 m, 10 H",
+      "shows": "aromatic H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "67.05",
+      "shows": "OCH2Ph",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "52.56",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "42.26",
+      "shows": "CH2CO2H",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       22
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "126.95",
+      "shows": "C-phenyl ortho CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "127.89",
+      "shows": "aromatic CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "128.59",
+      "shows": "aromatic CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "127.33",
+      "shows": "C-phenyl para CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.107, 52.7",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "2.809, 42.5",
+      "shows": "CH2CO2H",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.068, 67.5",
+      "shows": "OCH2Ph",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18,
+       22,
+       22
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "7.290, 127.0",
+      "shows": "C-phenyl ortho CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       18,
+       5,
+       22
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.107, 127.0",
+      "shows": "NCH to C-phenyl ortho",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       17
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.107, 142.3",
+      "shows": "NCH to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "2.809, 52.4",
+      "shows": "CH2 to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       17
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "2.809, 142.3",
+      "shows": "CH2 to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.068, 136.4",
+      "shows": "OCH2 to Cbz ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       5,
+       22,
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "7.290, 51.5",
+      "shows": "ortho H to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "5.107, 2.809",
+      "shows": "NCH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+      "observed": "2.809, 5.094",
+      "shows": "CH2 / NCH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M10",
+     "M11",
+     "M20",
+     "M22",
+     "M28",
+     "M25",
+     "M24"
+    ],
+    "smiles": "O=C(O)CC(NC(=O)OCc1ccccc1)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.18 to 0.19",
+    "amount_basis": "NCH triplet at 4.433 as 1 H (area 0.435e6) and OCH2 triplet at 4.368 as 2 H (0.80e6), against the product NCH triplet (1 H, 2.26e6).",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measurable from these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.433 t, J 7.0, 1 H",
+      "shows": "NCH (H-4)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.368 t, J 7.0, 2 H",
+      "shows": "OCH2 (H-6)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "1.988 q, J 6.9, 2 H",
+      "shows": "CH2 (H-5)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.53 br shoulder",
+      "shows": "NH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "54.36 (weak)",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       13
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "126.17",
+      "shows": "phenyl ortho CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.434, 54.8",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.370, 65.8",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "1.983, 31.0",
+      "shows": "CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.370, 30.9",
+      "shows": "OCH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       2
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.370, 153.5",
+      "shows": "OCH2 to ring C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.434, 1.996",
+      "shows": "NCH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "4.370, 1.996",
+      "shows": "OCH2 / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "1.983, 4.383",
+      "shows": "CH2 / OCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "65.8 (from the edited HSQC; 13C line at noise level)",
+      "shows": "OCH2 (C-6)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "31.0 (from the edited HSQC; no 13C line above noise)",
+      "shows": "CH2 (C-5)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C1NC(CCO1)c1ccccc1",
+      "observed": "153.5 (from HMBC only)",
+      "shows": "ring C=O",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M15",
+     "M14",
+     "M9",
+     "M16"
+    ],
+    "smiles": "O=C1NC(c2ccccc2)CCO1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M29",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.9844,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.3387,
+    "size": "5.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.3389,
+    "size": "6.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3252,
+    "size": "75 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3151,
+    "size": "77 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.2961,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2728,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.1194,
+    "size": "6.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.1087,
+    "size": "58 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 5.1054,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.8636,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.8606,
+    "size": "0.11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.5913,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.5264,
+    "size": "0.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.4332,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.3677,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.557,
+    "size": "30 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.5533,
+    "size": "0.49 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.8068,
+    "size": "0.17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.8026,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.9876,
+    "size": "1.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.969,
+    "size": "32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.9576,
+    "size": "0.54 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.7781,
+    "size": "9.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (known: Water)",
+    "id": "M5",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5593,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5488,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M3",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "d",
+    "ppm": -0.0073,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9905,
+    "size": "4.1 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended alcohol, benzyl (3-hydroxy-1-phenylpropyl)carbamate, with about a third of the material still unreduced acid and a smaller amount of a cyclic carbamate. The reduction was done but is incomplete.\nMain compound: the product alcohol, 1 (the unit; no internal standard was added, so all amounts are mol per mol of product).\nMinor: the starting acid, 0.46; 4-phenyl-1,3-oxazinan-2-one (probable), 0.18 to 0.19.\nWhere the material went: of the phenylpropyl skeletons seen, about 61 % are product, 28 % starting acid and 11 % cyclic carbamate. The cyclic carbamate should release 0.19 benzyl alcohol; none is found (at most 0.02), so it was lost on work-up or evaporation. THF and acetone are absent. No loading was given, so no yield.\nDo the integrals add up? Aromatic region 7.2-7.4: 16.2 H found against 15.5 H expected, the rest is residual CHCl3. Region 5.06-5.16: 3.8 H found against 3.4 H expected (two OCH2 singlets and the acid NCH); the 0.4 H excess is a broad hump there, most likely the NH of the starting acid. The CO2H hump at 12.34 holds 0.4 to 0.5 H, as the acid requires.\nStill unexplained: the cyclic carbamate rests on NMR connectivity only; LC-MS (expected [M+H]+ 178) would confirm it. Its NH is only tentatively placed on the 4.53 shoulder. The broad features at 12.98 and -0.99 are baseline roll. Enantiomeric purity cannot be read from these spectra.\nNot assigned: the acid and carbamate carbonyl carbons and both ipso carbons of the starting acid (no 13C line above noise; ipso seen only in HMBC at 142.3 and 136.4); the NH of the starting acid (under the 5.1 signals); the carbonyl, OCH2, CH2, ipso and most aromatic 13C lines of the cyclic carbamate (below the noise; taken from HSQC and HMBC); individual aromatic hydrogens of all three compounds overlap at 7.24-7.35 and are assigned as groups.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended alcohol, benzyl (3-hydroxy-1-phenylpropyl)carbamate, with about a third of the material still unreduced acid and a smaller amount of a cyclic carbamate. The reduction was done but is incomplete.\nMain compound: the product alcohol, 1 (the unit; no internal standard was added, so all amounts are mol per mol of product).\nMinor: the starting acid, 0.46; 4-phenyl-1,3-oxazinan-2-one (probable), 0.18 to 0.19.\nWhere the material went: of the phenylpropyl skeletons seen, about 61 % are product, 28 % starting acid and 11 % cyclic carbamate. The cyclic carbamate should release 0.19 benzyl alcohol; none is found (at most 0.02), so it was lost on work-up or evaporation. THF and acetone are absent. No loading was given, so no yield.\nDo the integrals add up? Aromatic region 7.2-7.4: 16.2 H found against 15.5 H expected, the rest is residual CHCl3. Region 5.06-5.16: 3.8 H found against 3.4 H expected (two OCH2 singlets and the acid NCH); the 0.4 H excess is a broad hump there, most likely the NH of the starting acid. The CO2H hump at 12.34 holds 0.4 to 0.5 H, as the acid requires.\nStill unexplained: the cyclic carbamate rests on NMR connectivity only; LC-MS (expected [M+H]+ 178) would confirm it. Its NH is only tentatively placed on the 4.53 shoulder. The broad features at 12.98 and -0.99 are baseline roll. Enantiomeric purity cannot be read from these spectra.\nNot assigned: the acid and carbamate carbonyl carbons and both ipso carbons of the starting acid (no 13C line above noise; ipso seen only in HMBC at 142.3 and 136.4); the NH of the starting acid (under the 5.1 signals); the carbonyl, OCH2, CH2, ipso and most aromatic 13C lines of the cyclic carbamate (below the noise; taken from HSQC and HMBC); individual aromatic hydrogens of all three compounds overlap at 7.24-7.35 and are assigned as groups."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the cyclic carbamate (C10H11NO2, [M+H]+ 178) and shows whether benzyl alcohol or other UV-active by-products are present."
+    },
+    {
+     "settle_by": "",
+     "text": "1H NMR in DMSO-d6: Separates the three NH signals and the OH so each can be assigned and integrated."
+    },
+    {
+     "settle_by": "",
+     "text": "Chiral HPLC against the racemate: Enantiomeric purity of the product, which these spectra cannot show."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the borane-THF reduction of N-Cbz-3-amino-3-phenylpropanoic acid; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS (0.000); 13C on CDCl3 (77.16); HSQC 13C axis moved +0.29 ppm by the app; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M11": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M12": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M13": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M14": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+   "M15": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+   "M16": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+   "M17": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M18": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M19": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M2": "artifact",
+   "M20": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M21": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M22": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M23": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M24": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M25": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M26": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M27": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M28": "3-(Benzyloxycarbonylamino)-3-phenylpropanoic acid (starting material)",
+   "M29": "artifact",
+   "M3": "residue",
+   "M4": "residue",
+   "M5": "solvent",
+   "M6": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M7": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M8": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+   "M9": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the borane-THF reduction of N-Cbz-3-amino-3-phenylpropanoic acid; 500 MHz 1H, 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended alcohol, benzyl (3-hydroxy-1-phenylpropyl)carbamate, with about a third of the material still unreduced acid and a smaller amount of a cyclic carbamate. The reduction was done but is incomplete.\nMain compound: the product alcohol, 1 (the unit; no internal standard was added, so all amounts are mol per mol of product).\nMinor: the starting acid, 0.46; 4-phenyl-1,3-oxazinan-2-one (probable), 0.18 to 0.19.\nWhere the material went: of the phenylpropyl skeletons seen, about 61 % are product, 28 % starting acid and 11 % cyclic carbamate. The cyclic carbamate should release 0.19 benzyl alcohol; none is found (at most 0.02), so it was lost on work-up or evaporation. THF and acetone are absent. No loading was given, so no yield.\nDo the integrals add up? Aromatic region 7.2-7.4: 16.2 H found against 15.5 H expected, the rest is residual CHCl3. Region 5.06-5.16: 3.8 H found against 3.4 H expected (two OCH2 singlets and the acid NCH); the 0.4 H excess is a broad hump there, most likely the NH of the starting acid. The CO2H hump at 12.34 holds 0.4 to 0.5 H, as the acid requires.\nStill unexplained: the cyclic carbamate rests on NMR connectivity only; LC-MS (expected [M+H]+ 178) would confirm it. Its NH is only tentatively placed on the 4.53 shoulder. The broad features at 12.98 and -0.99 are baseline roll. Enantiomeric purity cannot be read from these spectra.\nNot assigned: the acid and carbamate carbonyl carbons and both ipso carbons of the starting acid (no 13C line above noise; ipso seen only in HMBC at 142.3 and 136.4); the NH of the starting acid (under the 5.1 signals); the carbonyl, OCH2, CH2, ipso and most aromatic 13C lines of the cyclic carbamate (below the noise; taken from HSQC and HMBC); individual aromatic hydrogens of all three compounds overlap at 7.24-7.35 and are assigned as groups.",
+  "unexplained": [],
+  "unit": "Benzyl (3-hydroxy-1-phenylpropyl)carbamate (product)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.46",
+    "candidate_id": "ac4e0b88-6d00-4e1b-9ff8-86f3ca8a5672",
+    "name": "Starting material 1 (C17H17NO4)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "recorded by the report: certain, 0.18 to 0.19",
+    "candidate_id": "edd0397f-c5d0-43f6-a2fa-fd6019f7e740",
+    "name": "4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "058b47e4-0504-4593-b790-4f535bb969e5",
+    "name": "Product 1 (C17H19NO3)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No multiplet at 3.70-3.80 (integral within noise) and no 13C line at 68.0 or 25.6.",
+    "candidate_id": "1093ceb4-aab1-4725-8fcd-8e6b390bbea3",
+    "name": "Tetrahydrofuran",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No broad B-H signal between 0 and 3 ppm; no 11B spectrum was recorded, so no bound.",
+    "candidate_id": "3244b3c2-099f-4bde-9dc6-5decbf1a8e99",
+    "name": "Borane",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "No singlet at 2.15-2.20 (6 H; integral within noise). The line at 2.008 is the outer line of the cyclic carbamate CH2 quartet.",
+    "candidate_id": "2dce0f51-811f-4c65-bcd9-3c584725c95e",
+    "name": "Acetone",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "d12847ad-c5ab-4e31-b848-d129d9134b8b",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C7": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "dc96fba3-b3ab-4115-86bb-d53b3026a634",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C8": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "7e4019a9-4cdf-41fb-9986-355f81b705ec",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.0115316,
+  "turns": 5,
+  "input_tokens": 12,
+  "output_tokens": 13059,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

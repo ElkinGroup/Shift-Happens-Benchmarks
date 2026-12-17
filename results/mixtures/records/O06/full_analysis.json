@@ -1,0 +1,3686 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O06",
+ "seconds": 2120.3,
+ "dollars": 13.7404,
+ "turns": 52,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 80,
+  "output": 129453,
+  "cache_write": 244883,
+  "cache_read": 5558857
+ },
+ "dollars_second_pass": 8.7394,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 39 turns, ran its own code 40 times and made 2 other data requests in a second pass on what the first pass of 13 turns left open; both took 35 min, about $13.74. Its report is kept.",
+  "error": null,
+  "dollars": 13.7404302,
+  "turns": 52,
+  "seconds": 2118.7554906999867,
+  "record_id": "90f4db09-9517-4c8d-8f52-3ea5041d0128",
+  "compounds": 9,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 8.02, 2.96 or 2.88 above the baseline (noise about 0.0002 H per product H-3 per line); DMF was removed in the work-up.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Dimethylformamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)C=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The only CH2OH (3.57/62.2) is tied by COSY and HMBC to a chain with an O-CH2 at 67.5, not to a CH2Br.",
+    "at_most": 0.05,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "4-Bromobutan-1-ol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "OCCCCBr",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "A CH2OH (3.571/62.2) and a CH2Cl (3.569/44.5) triplet of equal size sit at 3.57, as this alcohol would show. The HO-CH2CH2 quintet at 1.657 shows HMBC only to 67.5 and 25.5, which fits an aryl 4-hydroxybutyl ether and not this alcohol; the bound is the whole CH2OH signal should that reading be wrong.",
+    "at_most": 0.27,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "4-Chlorobutan-1-ol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "OCCCCCl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Bound: the smaller CH2Br triplet at 3.430 (0.17 H) if it were the free reagent. It is not: both CH2Br signals show HMBC to carbons at 28 to 29, not to the reagent carbons reported at 31.1 and 30.0, and no 13C line stands at 31.1, 30.0 or 44.1.",
+    "at_most": 0.08,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1-Bromo-4-chlorobutane",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClCCCCBr",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No fourth H-4 doublet between 7.80 and 8.00 above 0.02 H per product H-3. The three 2-alkoxyquinoline rings found all have C-8 at 104.2 to 104.4 and H-6 near 7.0, as a 7-alkoxy ring; a free 7-OH moves C-8 by +2.9 and H-6 by -0.17 in the starting material against the product. This bound rests on that analogy.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-(4-Chlorobutoxy)quinolin-7-ol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Oc1ccc2ccc(OCCCCCl)nc2c1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 and 13C on CDCl3 at 77.16, as prepared; HSQC 13C reads 0.1 to 0.4 ppm high and both 2D carbon axes have 0.4 ppm points; shifts given as recorded.",
+  "compounds": [
+   {
+    "amount": "1.0",
+    "amount_basis": "The unit. H-3 doublet at 6.433 (1 H, 1.97e6 area units); H-5 at 7.328 reads 0.98 and the 6.78-6.83 window 1.02 on the same scale.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.433 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328 d, J 7.8, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.812 dd, J 7.8/1.5, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.877 d, J 1.6, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.039 t, J 6.7, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.786 quint, J 6.9, 2 H",
+      "shows": "OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.839 quint, J 6.8, 2 H",
+      "shows": "CH2CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "3.510 t, J 6.8, 2 H",
+      "shows": "CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "11.64 br s, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "157.85",
+      "shows": "C-2 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "115.85",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "136.33",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "114.60",
+      "shows": "C-4a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "129.54",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "113.93",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "160.90",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "98.66",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "140.91",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "66.68",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "26.88",
+      "shows": "OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "29.15",
+      "shows": "CH2CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "44.82",
+      "shows": "CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582, 136.8",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.427, 116.3",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328, 129.8",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.808, 114.2",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.871, 99.1",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.040, 67.1",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.793, 27.3",
+      "shows": "OCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.844, 29.3",
+      "shows": "CH2CH2Cl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "3.507, 44.9",
+      "shows": "CH2Cl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582, 158.0",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582, 140.9",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582, 129.7",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.427, 114.9",
+      "shows": "H-3 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.427, 158.0",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328, 160.7",
+      "shows": "H-5 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328, 140.9",
+      "shows": "H-5 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328, 136.4",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.871, 160.7",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.871, 114.9",
+      "shows": "H-8 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.871, 140.9",
+      "shows": "H-8 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.808, 160.7",
+      "shows": "H-6 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.808, 98.7",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "6.808, 115.3",
+      "shows": "H-6 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.040, 160.7",
+      "shows": "OCH2 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.040, 26.8",
+      "shows": "OCH2 to OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.040, 29.5",
+      "shows": "OCH2 to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.844, 66.8",
+      "shows": "CH2CH2Cl to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.844, 26.8",
+      "shows": "CH2CH2Cl to OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.844, 44.8",
+      "shows": "CH2CH2Cl to CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.780, 29.1",
+      "shows": "OCH2CH2 to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.780, 66.8",
+      "shows": "OCH2CH2 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "1.780, 44.8",
+      "shows": "OCH2CH2 to CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "3.507, 29.1",
+      "shows": "CH2Cl to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.582, 6.440",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "7.328, 6.820",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "4.040, 1.793",
+      "shows": "OCH2/OCH2CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+      "observed": "3.507, 1.844",
+      "shows": "CH2Cl/CH2CH2Cl",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "O-alkylation of the 7-hydroxyl by the bromide end of 1-bromo-4-chlorobutane.",
+    "name": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M28",
+     "M29",
+     "M37",
+     "M21",
+     "M6",
+     "M14",
+     "M42",
+     "M43",
+     "M31",
+     "M32",
+     "M39",
+     "M8"
+    ],
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2[nH]1",
+    "source": "report"
+   },
+   {
+    "amount": "0.26 (0.25 to 0.27)",
+    "amount_basis": "H-4 doublet at 7.737 (1 H, 0.274), H-3 doublet at 6.588 (1 H, 0.253), CH2 quintet at 2.035 (2 H, 0.21 each), all per product H-3.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.588 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.737 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.540 d, J 7.7, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.929 dd, J 7.7/1.6, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.026 d, J 1.6, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.242 t, J 7.0, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "1.91 m, 2 H",
+      "shows": "NCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.035 quint, J 7.0, 2 H",
+      "shows": "NCH2CH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.505 t, J 6.8, 2 H",
+      "shows": "N-chain CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.989 t, J 6.6, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "1.818 m, 2 H",
+      "shows": "OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "1.86 m, 2 H",
+      "shows": "O-chain CH2CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.569 t, J 6.9, 2 H",
+      "shows": "O-chain CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "161.65",
+      "shows": "C-2 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "115.13",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "136.00",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "130.28",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "115.08",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "160.72",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "98.27",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "142.21",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "42.37",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "24.94",
+      "shows": "NCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "30.60",
+      "shows": "NCH2CH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "44.74",
+      "shows": "N-chain CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "66.88",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "26.73",
+      "shows": "OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "29.54",
+      "shows": "O-chain CH2CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "44.48",
+      "shows": "O-chain CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.735, 136.4",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.592, 115.5",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.935, 115.1",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.024, 98.7",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.243, 42.5",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.034, 31.0",
+      "shows": "NCH2CH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.002, 67.1",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "1.818, 26.9",
+      "shows": "OCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.570, 44.9",
+      "shows": "O-chain CH2Cl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.735, 142.3",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.735, 130.2",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.592, 161.6",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.592, 136.0",
+      "shows": "H-3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.935, 130.2",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.036, 160.7",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.243, 161.6",
+      "shows": "NCH2 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.243, 142.3",
+      "shows": "NCH2 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.243, 30.4",
+      "shows": "NCH2 to NCH2CH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.034, 44.8",
+      "shows": "NCH2CH2CH2 to CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       18
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.034, 42.1",
+      "shows": "NCH2CH2CH2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.989, 160.7",
+      "shows": "OCH2 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.989, 26.4",
+      "shows": "OCH2 to OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.989, 29.1",
+      "shows": "OCH2 to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "7.735, 6.592",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "4.243, 1.920",
+      "shows": "NCH2/NCH2CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.034, 3.494",
+      "shows": "NCH2CH2CH2/CH2Cl",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "3.989, 1.818",
+      "shows": "OCH2/OCH2CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "6.935, 7.531",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.062",
+      "shows": "NCH2CH2CH2, outer line of the quintet",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+      "observed": "2.007",
+      "shows": "NCH2CH2CH2, outer line of the quintet",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "Second alkylation of the product (or of the N-alkylated starting material) at the lactam nitrogen.",
+    "name": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M34",
+     "M10",
+     "M20",
+     "M19",
+     "M7",
+     "M16",
+     "M30",
+     "M40",
+     "M35",
+     "M39",
+     "M25",
+     "M9",
+     "M8",
+     "M18"
+    ],
+    "smiles": "O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl",
+    "source": "report"
+   },
+   {
+    "amount": "0.25 (0.24 to 0.28)",
+    "amount_basis": "H-4 doublet at 7.942 (1 H, 0.277), H-8 doublet at 7.200 (1 H, 0.241), HOCH2CH2 quintet at 1.657 (2 H, 0.27 each), all per product H-3.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.942 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "6.893 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.533 d, J 7.7, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.011 dd, J 7.7/1.6, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.200 d, J 1.6, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.274 t, J 6.6, 2 H",
+      "shows": "2-OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.92 m, 2 H",
+      "shows": "2-OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.91 m, 2 H",
+      "shows": "CH2CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "3.532 t, J 6.8, 2 H",
+      "shows": "CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.052 t, 2 H (left shoulder of the product triplet)",
+      "shows": "7-OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.83 m, 2 H",
+      "shows": "7-OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.657 quint, J 7.0, 2 H",
+      "shows": "CH2CH2OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "3.571 t, J 6.9, 2 H",
+      "shows": "CH2OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "2.585 br, 1 H",
+      "shows": "OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "161.03",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "111.61",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "138.29",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "120.20",
+      "shows": "C-4a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "129.44",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "116.46",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "161.05",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "104.41",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "148.71",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "66.04",
+      "shows": "2-OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "25.92",
+      "shows": "2-OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "28.85",
+      "shows": "CH2CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "44.87",
+      "shows": "CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "67.50",
+      "shows": "7-OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "25.55",
+      "shows": "7-OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "29.82",
+      "shows": "CH2CH2OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "62.23",
+      "shows": "CH2OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 138.4",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "6.897, 111.8",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.531, 129.8",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.011, 116.7",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.201, 104.8",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.281, 66.3",
+      "shows": "2-OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.920, 26.1",
+      "shows": "2-OCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.907, 29.3",
+      "shows": "CH2CH2Cl",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "3.570, 62.6",
+      "shows": "CH2OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.653, 30.2",
+      "shows": "CH2CH2OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 161.2",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       21
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 149.0",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 129.3",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 120.3",
+      "shows": "H-4 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       7
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.201, 160.7",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.201, 148.6",
+      "shows": "H-8 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       10
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.201, 120.3",
+      "shows": "H-8 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       8
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.201, 116.2",
+      "shows": "H-8 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.011, 120.3",
+      "shows": "H-6 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       22
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.011, 104.6",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "6.897, 120.3",
+      "shows": "H-3 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.531, 160.7",
+      "shows": "H-5 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.269, 161.2",
+      "shows": "2-OCH2 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.269, 29.5",
+      "shows": "2-OCH2 to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.920, 65.9",
+      "shows": "2-OCH2CH2 to 2-OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.920, 45.2",
+      "shows": "2-OCH2CH2 to CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.653, 67.7",
+      "shows": "CH2CH2OH to 7-OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.653, 25.5",
+      "shows": "CH2CH2OH to 7-OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.818, 62.3",
+      "shows": "7-OCH2CH2 to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "3.570, 29.5",
+      "shows": "CH2OH to CH2CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.938, 6.897",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "7.011, 7.531",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "4.281, 1.920",
+      "shows": "2-OCH2/2-OCH2CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "3.570, 1.666",
+      "shows": "CH2OH/CH2CH2OH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+      "observed": "1.653, 1.844",
+      "shows": "CH2CH2OH/7-OCH2CH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "O-alkylation at the lactam oxygen (2-alkoxyquinoline) plus an ether at O-7; the 7-O chain ends in CH2OH, by hydrolysis of the chloride or by alkylation with 4-halobutanol formed in the wet DMF/carbonate medium.",
+    "name": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M5",
+     "M11",
+     "M22",
+     "M17",
+     "M15",
+     "M41",
+     "M36",
+     "M25",
+     "M9",
+     "M18",
+     "M33",
+     "M39",
+     "M35",
+     "M8"
+    ],
+    "smiles": "OCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+    "source": "report"
+   },
+   {
+    "amount": "0.14 (0.14 to 0.15)",
+    "amount_basis": "H-3 doublet at 6.170 (1 H, 0.147), H-5 doublet at 7.428 (1 H, 0.151), H-6 dd at 6.640 (1 H, 0.141), per product H-3.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.170 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.698 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.428 d, J 7.8, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.640 dd, J 7.8/1.5, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.784 d, J 1.5, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "12.06 br, 1 H (tentative)",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "158.65",
+      "shows": "C-2 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "114.41",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "137.04",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "131.06",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "112.21",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "101.60",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "141.09",
+      "shows": "C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 137.2",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.173, 114.7",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.430, 131.5",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.643, 112.6",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.782, 101.9",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 158.9",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 141.4",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 131.1",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 114.4",
+      "shows": "H-4 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.173, 158.9",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.173, 136.9",
+      "shows": "H-3 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       11
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.430, 141.4",
+      "shows": "H-5 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.430, 136.9",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.782, 160.7",
+      "shows": "H-8 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.782, 111.7",
+      "shows": "H-8 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       10
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.643, 101.9",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "6.643, 114.4",
+      "shows": "H-6 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.696, 6.160",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "O=c1ccc2ccc(O)cc2[nH]1",
+      "observed": "7.430, 6.643",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M27",
+     "M38",
+     "M44",
+     "M40",
+     "M30",
+     "M31"
+    ],
+    "smiles": "O=c1ccc2ccc(O)cc2[nH]1",
+    "source": "report"
+   },
+   {
+    "amount": "0.12 (0.10 to 0.15)",
+    "amount_basis": "Per product H-3: H-4 doublet at 7.858 (1 H, 0.10 by window to 0.15 by line fit), H-8 doublet at 7.227 (1 H, 0.12 to 0.13), 2-OCH2 multiplet at 4.174 (0.27 H as 2 H, 0.13), CH2Br triplet at 3.457 (0.28 H as 2 H, 0.14).",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.858 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "6.848 d, J 7.8, 1 H",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.546 d, J 7.8, 1 H (under the H-5 doublets of the two larger side products; 7.527 is the alternative)",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "6.972 dd, J 7.8/1.5, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.227 d, J 1.6, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "4.174 m (second-order triplet, J 6.8), 2 H",
+      "shows": "2-OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.88 m, 4 H (strongly coupled pair)",
+      "shows": "2-OCH2CH2 and CH2CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "about 3.56 t, 2 H (hidden under the 3.57 triplets; seen as 0.3 to 0.4 H of excess area)",
+      "shows": "CH2Cl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "about 4.04 t, 2 H (hidden under the product triplet)",
+      "shows": "7-OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "about 1.92 m, 2 H",
+      "shows": "7-OCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.957 quint, J 7.0, 2 H (lines 1.984, 1.971, 1.956)",
+      "shows": "CH2CH2Br",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "3.457 t, J 6.8, 2 H",
+      "shows": "CH2Br",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "138.60",
+      "shows": "C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "111.93",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "129.60 (on the flank of the product line)",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "116.53",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "104.21",
+      "shows": "C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "65.24",
+      "shows": "2-OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "26.16",
+      "shows": "2-OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "28.96",
+      "shows": "CH2CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "44.61",
+      "shows": "CH2Cl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "67.25",
+      "shows": "7-OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "28.37 (or 28.71)",
+      "shows": "7-OCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "29.04 (or 29.10)",
+      "shows": "CH2CH2Br",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "32.50 (or 32.56)",
+      "shows": "CH2Br",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.861, 138.9",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "6.846, 112.2",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.227, 104.4",
+      "shows": "H-8/C-8",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "6.973, 116.7",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "4.167, 65.4",
+      "shows": "2-OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "3.456, 32.6",
+      "shows": "CH2Br",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.971, 29.3",
+      "shows": "CH2CH2Br",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.861, 162.1",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       21
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.861, 148.6",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.861, 119.8",
+      "shows": "H-4 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.227, 149.0",
+      "shows": "H-8 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       20
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "6.973, 104.1",
+      "shows": "H-6 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "4.167, 29.1",
+      "shows": "2-OCH2 to CH2CH2Cl",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "4.167, 26.4",
+      "shows": "2-OCH2 to 2-OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "3.456, 29.1",
+      "shows": "CH2Br to CH2CH2Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.971, 66.8",
+      "shows": "CH2CH2Br to 7-OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.971, 28.6",
+      "shows": "CH2CH2Br to 7-OCH2CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.958, 32.7",
+      "shows": "CH2CH2Br to CH2Br",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "7.861, 6.846",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "3.456, 1.945",
+      "shows": "CH2Br/CH2CH2Br",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.971, 3.469",
+      "shows": "CH2CH2Br/CH2Br",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+      "observed": "1.984",
+      "shows": "CH2CH2Br, outer line of the quintet",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "O-alkylation at the lactam oxygen through the bromide end of the reagent, and ether formation at O-7 through its chloride end (or bromide-for-chloride exchange on the chain by the KBr set free).",
+    "name": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M23",
+     "M24",
+     "M13",
+     "M41",
+     "M32",
+     "M39",
+     "M36",
+     "M9",
+     "M18",
+     "M21"
+    ],
+    "smiles": "ClCCCCOc1ccc2ccc(OCCCCBr)cc2n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.016",
+    "amount_basis": "Singlet at 0.000 (12 H, 0.193 H per product H-3).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "possible",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-(4-Bromobutoxy)-7-(4-chlorobutoxy)quinoline",
+    "reason": "One of Third 2-alkoxyquinoline (smallest lactim ether), which no signal tells apart: only their sum is measured.",
+    "role": "side product",
+    "set": "Third 2-alkoxyquinoline (smallest lactim ether)",
+    "set_amount": "0.07 (0.05 to 0.085)",
+    "set_confidence": "certain",
+    "signals": [],
+    "smiles": "ClCCCCOc1ccc2ccc(OCCCCBr)nc2c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "possible",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2,7-Bis(4-chlorobutoxy)quinoline",
+    "reason": "One of Third 2-alkoxyquinoline (smallest lactim ether), which no signal tells apart: only their sum is measured.",
+    "role": "side product",
+    "set": "Third 2-alkoxyquinoline (smallest lactim ether)",
+    "set_amount": "0.07 (0.05 to 0.085)",
+    "set_confidence": "certain",
+    "signals": [],
+    "smiles": "ClCCCCOc1ccc2ccc(OCCCCCl)nc2c1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M45",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.9924,
+    "size": "6.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+    "id": "M44",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.0616,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 11.7114,
+    "size": "2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 11.6405,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.9189,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.7179,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.5664,
+    "size": "49 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.4279,
+    "size": "4.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.3282,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2213,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.016,
+    "size": "22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 6.9368,
+    "size": "6.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 6.8865,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.8617,
+    "size": "32 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 6.8103,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 6.6141,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.4427,
+    "size": "1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.4328,
+    "size": "27 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.1703,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M26",
+    "note": "Unknown: Broad hump at 4.71 (15 Hz wide, 0.11 H); no HSQC cross-peak, so an OH: by its shift a phenol OH.",
+    "pattern": "br",
+    "ppm": 4.7102,
+    "size": "4.2 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.2618,
+    "size": "36 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.1746,
+    "size": "6.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.1736,
+    "size": "6.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.0633,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.0389,
+    "size": "82 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.994,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.9888,
+    "size": "0.55 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.57,
+    "size": "44 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.5405,
+    "size": "0.17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.5181,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.5181,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.51,
+    "size": "57 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 3.4762,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Third 2-alkoxyquinoline (smallest lactim ether)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 3.437,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.5848,
+    "size": "7.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.0347,
+    "size": "9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.9094,
+    "size": "52 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.8327,
+    "size": "86 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.8178,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 1.7786,
+    "size": "56 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 1.6567,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5594,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M3",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5535,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0003,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.966,
+    "size": "6.9 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended 7-(4-chlorobutoxy)quinolin-2(1H)-one, about 54 mol % of the quinoline rings; the rest is three over-alkylated side products, one smaller one and unreacted starting material. No internal standard was added, so every amount is moles per mole of the product.\nMain compound: 7-(4-chlorobutoxy)quinolin-2(1H)-one, 1.0 (the unit).\nMinor: the N,O-dialkylated quinolinone 0.26; the 2-(4-chlorobutoxy)quinoline with a 4-hydroxybutoxy chain at O-7, 0.25; starting material 0.14; 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline 0.12 (new in this pass, probable); a third 2-alkoxyquinoline 0.07, either 2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline or 2,7-bis(4-chlorobutoxy)quinoline; TMS 0.016; residual CHCl3 about 0.08.\nWhere the material went: of the quinoline rings found (1.84 per product), 54 % are product, 14 % the N,O-dialkylated compound, 14 % the hydroxybutoxy lactim ether, 8 % starting material, 7 % the bromobutoxy lactim ether and 4 % the third lactim ether. The alkylation was done but is incomplete and over-run at the same time. DMF is gone (below 0.005). Free 1-bromo-4-chlorobutane is not seen (below 0.08). Bromide survives on two ether chains, 0.14 and 0.085 per product, so some alkylation went through the chloride end of the reagent or the chains exchanged halide.\nWhat changed from the first pass: the ring at 7.858/7.227 was a set of the 7-hydroxy or the bis(chlorobutoxy) lactim ether. It is now one compound, the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: its ring carbons are those of a 7-alkoxy ring, and the larger bromobutyl ether chain (CH2Br 3.457, OCH2 carbon 67.25) has no other ring to sit on. The third ring at 7.904 now has its own 2-OCH2 triplet (4.286, 0.17 H) and takes the smaller CH2Br triplet (3.430). The hump at 12.99 is baseline roll at the edge of the spectrum, like the one at -0.97. The line at 2.007 is the outer line of the N-chain quintet at 2.035, not a bromobutyl signal. The H-6 multiplet of the N,O-dialkylated compound at 6.929 is now marked shared: the H-3 doublet of the third lactim ether (6.917, 0.07 H) lies inside it.\nDo the integrals add up? Yes, within 0.3 H in each chain region, with two chains on each minor lactim ring. O/N-CH2, 3.90-4.35: 5.2 H found, 5.0 H claimed. CH2Cl, CH2Br and CH2OH, 3.38-3.62: 5.2 H found, 5.0 H claimed. Inner CH2, 1.60-2.10: 10.2 H found, 10.0 H claimed. Aromatic, 6.10-8.02: 9.3 to 10.2 H found (baseline dependent), 9.3 H claimed with CHCl3. A free 7-OH on the 0.12 ring, with the bromobutyl chains on unseen rings, would leave these regions about 1 H short of the claim.\nStill unexplained: no HMBC peak ties an OCH2 to either minor lactim ring, so the chain-to-ring pairing rests on amounts (0.13 and 0.14 against 0.12; 0.083 and 0.085 against 0.07) and on elimination; LC-MS would decide (bromo-chloro compounds m/z 386/388/390, two retention times if both regioisomers are there; bis-chloro 342/344/346). Which of the two dialkylated 0.25 rings carries the hydroxybutoxy chain rests on a 0.1 ppm HMBC difference (first pass); the same LC-MS run decides (342 against 324). The 4.71 hump (0.11 H) is a phenol OH, most simply the starting material's; a D2O shake or spiking would show it. HMBC peaks from the 3.51 column near 24.1 and 31.8 have no 13C line (first pass: read as the N-chain carbons 24.94 and 30.60). Weak baseline ripples at 0.2-0.45 and 8.4-8.5 (10 times the noise, broad) are not signals.\nNot assigned: C-4a of the N,O-dialkylated compound and C-4a and C-7 of the starting material (HMBC only, no 13C line); HSQC peaks of the NCH2CH2 carbon (24.94) and of the hidden 7-OCH2 (4.05/67.5) and its neighbor (1.83/25.5) of the hydroxybutoxy lactim ether, merged with larger cross-peaks; its C-2 and C-7 (161.03, 161.05) may be interchanged. For the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: C-2, C-7, C-8a and C-4a have no 13C line (HMBC only, at 162.1, 160.7, 148.6 and 119.8); CH2Cl (about 3.56), 7-OCH2 (about 4.04), 7-OCH2CH2 (about 1.92) and the 1.88 pair lie under larger signals and have no resolved 1H line or HSQC peak; the pairs 28.37/28.71, 29.04/29.10 and 32.50/32.56 are shared out between its bromobutyl chain and that of the third ring and may be interchanged; no chromatogram was recorded. The third lactim ether has no atom numbers because its structure is not fixed.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended 7-(4-chlorobutoxy)quinolin-2(1H)-one, about 54 mol % of the quinoline rings; the rest is three over-alkylated side products, one smaller one and unreacted starting material. No internal standard was added, so every amount is moles per mole of the product.\nMain compound: 7-(4-chlorobutoxy)quinolin-2(1H)-one, 1.0 (the unit).\nMinor: the N,O-dialkylated quinolinone 0.26; the 2-(4-chlorobutoxy)quinoline with a 4-hydroxybutoxy chain at O-7, 0.25; starting material 0.14; 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline 0.12 (new in this pass, probable); a third 2-alkoxyquinoline 0.07, either 2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline or 2,7-bis(4-chlorobutoxy)quinoline; TMS 0.016; residual CHCl3 about 0.08.\nWhere the material went: of the quinoline rings found (1.84 per product), 54 % are product, 14 % the N,O-dialkylated compound, 14 % the hydroxybutoxy lactim ether, 8 % starting material, 7 % the bromobutoxy lactim ether and 4 % the third lactim ether. The alkylation was done but is incomplete and over-run at the same time. DMF is gone (below 0.005). Free 1-bromo-4-chlorobutane is not seen (below 0.08). Bromide survives on two ether chains, 0.14 and 0.085 per product, so some alkylation went through the chloride end of the reagent or the chains exchanged halide.\nWhat changed from the first pass: the ring at 7.858/7.227 was a set of the 7-hydroxy or the bis(chlorobutoxy) lactim ether. It is now one compound, the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: its ring carbons are those of a 7-alkoxy ring, and the larger bromobutyl ether chain (CH2Br 3.457, OCH2 carbon 67.25) has no other ring to sit on. The third ring at 7.904 now has its own 2-OCH2 triplet (4.286, 0.17 H) and takes the smaller CH2Br triplet (3.430). The hump at 12.99 is baseline roll at the edge of the spectrum, like the one at -0.97. The line at 2.007 is the outer line of the N-chain quintet at 2.035, not a bromobutyl signal. The H-6 multiplet of the N,O-dialkylated compound at 6.929 is now marked shared: the H-3 doublet of the third lactim ether (6.917, 0.07 H) lies inside it.\nDo the integrals add up? Yes, within 0.3 H in each chain region, with two chains on each minor lactim ring. O/N-CH2, 3.90-4.35: 5.2 H found, 5.0 H claimed. CH2Cl, CH2Br and CH2OH, 3.38-3.62: 5.2 H found, 5.0 H claimed. Inner CH2, 1.60-2.10: 10.2 H found, 10.0 H claimed. Aromatic, 6.10-8.02: 9.3 to 10.2 H found (baseline dependent), 9.3 H claimed with CHCl3. A free 7-OH on the 0.12 ring, with the bromobutyl chains on unseen rings, would leave these regions about 1 H short of the claim.\nStill unexplained: no HMBC peak ties an OCH2 to either minor lactim ring, so the chain-to-ring pairing rests on amounts (0.13 and 0.14 against 0.12; 0.083 and 0.085 against 0.07) and on elimination; LC-MS would decide (bromo-chloro compounds m/z 386/388/390, two retention times if both regioisomers are there; bis-chloro 342/344/346). Which of the two dialkylated 0.25 rings carries the hydroxybutoxy chain rests on a 0.1 ppm HMBC difference (first pass); the same LC-MS run decides (342 against 324). The 4.71 hump (0.11 H) is a phenol OH, most simply the starting material's; a D2O shake or spiking would show it. HMBC peaks from the 3.51 column near 24.1 and 31.8 have no 13C line (first pass: read as the N-chain carbons 24.94 and 30.60). Weak baseline ripples at 0.2-0.45 and 8.4-8.5 (10 times the noise, broad) are not signals.\nNot assigned: C-4a of the N,O-dialkylated compound and C-4a and C-7 of the starting material (HMBC only, no 13C line); HSQC peaks of the NCH2CH2 carbon (24.94) and of the hidden 7-OCH2 (4.05/67.5) and its neighbor (1.83/25.5) of the hydroxybutoxy lactim ether, merged with larger cross-peaks; its C-2 and C-7 (161.03, 161.05) may be interchanged. For the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: C-2, C-7, C-8a and C-4a have no 13C line (HMBC only, at 162.1, 160.7, 148.6 and 119.8); CH2Cl (about 3.56), 7-OCH2 (about 4.04), 7-OCH2CH2 (about 1.92) and the 1.88 pair lie under larger signals and have no resolved 1H line or HSQC peak; the pairs 28.37/28.71, 29.04/29.10 and 32.50/32.56 are shared out between its bromobutyl chain and that of the third ring and may be interchanged; no chromatogram was recorded. The third lactim ether has no atom numbers because its structure is not fixed."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS (ESI+) of the crude with UV at 254 nm: Masses and halogen patterns name every ring: product 252/254; N,O-bis(chlorobutyl) 342/344/346; hydroxybutoxy lactim ether 324/326; the bromobutoxy-chlorobutoxy quinolines 386/388/390 (one peak or two regioisomers); 2,7-bis(4-chlorobutoxy)quinoline 342/344/346 at a second retention time; a 7-hydroxy lactim ether 252/254 beside the product."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY, or a band-selective HMBC of 158-163 ppm: Places each O-CH2 (3.99, 4.04-4.05, 4.17, 4.27, 4.29) next to H-6/H-8 or H-3 of its own ring, so each chain, and each bromide end, is tied to its ring and oxygen."
+    },
+    {
+     "settle_by": "",
+     "text": "D2O shake and a repeat 1H, then a 1H with a weighed internal standard: Whether the 4.71 hump is an OH and whose (it should follow the starting material), and absolute yields in place of ratios to the product."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the K2CO3/DMF alkylation of 7-hydroxyquinolin-2(1H)-one with 1-bromo-4-chlorobutane (T1); 500 MHz 1H, 126 MHz 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 and 13C on CDCl3 at 77.16, as prepared; HSQC 13C reads 0.1 to 0.4 ppm high and both 2D carbon axes have 0.4 ppm points; shifts given as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of 7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M11": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M12": "Third 2-alkoxyquinoline (smallest lactim ether)",
+   "M13": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+   "M14": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M15": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M16": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M17": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M18": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M19": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M21": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M22": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M23": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+   "M24": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+   "M25": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M27": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+   "M28": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M29": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M3": "residue",
+   "M30": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M31": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M32": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M33": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M34": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M35": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M36": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M37": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M38": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+   "M39": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M4": "residue",
+   "M40": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M41": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M42": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M43": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M44": "7-Hydroxyquinolin-2(1H)-one (Starting material 1)",
+   "M45": "artifact",
+   "M5": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+   "M6": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M7": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+   "M8": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+   "M9": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the K2CO3/DMF alkylation of 7-hydroxyquinolin-2(1H)-one with 1-bromo-4-chlorobutane (T1); 500 MHz 1H, 126 MHz 13C, edited HSQC, HMBC and COSY in CDCl3; no LC-MS.",
+  "sets": [
+   {
+    "amount": "0.07 (0.05 to 0.085)",
+    "amount_basis": "Per product H-3: H-4 doublet at 7.904 (1 H, 0.07 by line fit), H-8 doublet at 7.250 (1 H, 0.07), 2-OCH2 triplet at 4.286 (0.17 H as 2 H, 0.083); the smaller CH2Br triplet at 3.430 (0.17 H as 2 H, 0.085) matches it in size.",
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "evidence": [
+     {
+      "observed": "7.904 d, J 7.8, 1 H",
+      "shows": "H-4",
+      "technique": "1H"
+     },
+     {
+      "observed": "6.917 d, J 7.8, 1 H (lines 6.925 and 6.909)",
+      "shows": "H-3",
+      "technique": "1H"
+     },
+     {
+      "observed": "7.250 d, J 1.5, 1 H",
+      "shows": "H-8",
+      "technique": "1H"
+     },
+     {
+      "observed": "7.527 d, J 7.8, 1 H (tentative; 7.546 is the alternative)",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "observed": "4.286 t, J 6.7, 2 H (outer line at 4.300)",
+      "shows": "2-OCH2",
+      "technique": "1H"
+     },
+     {
+      "observed": "3.430 t, J 6.7, 2 H (if the bromide chain is on this ring)",
+      "shows": "CH2Br",
+      "technique": "1H"
+     },
+     {
+      "observed": "7.900, 138.4",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "3.431, 33.0",
+      "shows": "CH2Br",
+      "technique": "HSQC"
+     },
+     {
+      "observed": "7.900, 149.0",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "7.900, 120.7",
+      "shows": "H-4 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "3.418, 29.1",
+      "shows": "CH2Br to CH2CH2Br",
+      "technique": "HMBC"
+     },
+     {
+      "observed": "3.431, 1.920",
+      "shows": "CH2Br/CH2CH2Br",
+      "technique": "COSY"
+     },
+     {
+      "observed": "111.11",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "observed": "32.56 (or 32.50)",
+      "shows": "CH2Br",
+      "technique": "13C"
+     },
+     {
+      "observed": "28.71 (or 28.37)",
+      "shows": "a chain CH2 next to OCH2",
+      "technique": "13C"
+     },
+     {
+      "observed": "26.42",
+      "shows": "OCH2CH2 of a chlorobutoxy chain",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "O-alkylation at the lactam oxygen and at O-7; in the first member one alkylation went through the chloride end of the reagent and left a bromide-ended chain.",
+    "members": [
+     "2-(4-Bromobutoxy)-7-(4-chlorobutoxy)quinoline",
+     "2,7-Bis(4-chlorobutoxy)quinoline"
+    ],
+    "name": "Third 2-alkoxyquinoline (smallest lactim ether)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "signals": [
+     "M12",
+     "M41",
+     "M34",
+     "M36",
+     "M39",
+     "M25"
+    ],
+    "told_apart_by": "LC-MS (ESI+) of the crude with UV at 254 nm: Masses and halogen patterns name every ring: product 252/254; N,O-bis(chlorobutyl) 342/344/346; hydroxybutoxy lactim ether 324/326; the bromobutoxy-chlorobutoxy quinolines 386/388/390 (one peak or two regioisomers); 2,7-bis(4-chlorobutoxy)quinoline 342/344/346 at a second retention time; a 7-hydroxy lactim ether 252/254 beside the product."
+   }
+  ],
+  "summary": "The crude is mainly the intended 7-(4-chlorobutoxy)quinolin-2(1H)-one, about 54 mol % of the quinoline rings; the rest is three over-alkylated side products, one smaller one and unreacted starting material. No internal standard was added, so every amount is moles per mole of the product.\nMain compound: 7-(4-chlorobutoxy)quinolin-2(1H)-one, 1.0 (the unit).\nMinor: the N,O-dialkylated quinolinone 0.26; the 2-(4-chlorobutoxy)quinoline with a 4-hydroxybutoxy chain at O-7, 0.25; starting material 0.14; 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline 0.12 (new in this pass, probable); a third 2-alkoxyquinoline 0.07, either 2-(4-bromobutoxy)-7-(4-chlorobutoxy)quinoline or 2,7-bis(4-chlorobutoxy)quinoline; TMS 0.016; residual CHCl3 about 0.08.\nWhere the material went: of the quinoline rings found (1.84 per product), 54 % are product, 14 % the N,O-dialkylated compound, 14 % the hydroxybutoxy lactim ether, 8 % starting material, 7 % the bromobutoxy lactim ether and 4 % the third lactim ether. The alkylation was done but is incomplete and over-run at the same time. DMF is gone (below 0.005). Free 1-bromo-4-chlorobutane is not seen (below 0.08). Bromide survives on two ether chains, 0.14 and 0.085 per product, so some alkylation went through the chloride end of the reagent or the chains exchanged halide.\nWhat changed from the first pass: the ring at 7.858/7.227 was a set of the 7-hydroxy or the bis(chlorobutoxy) lactim ether. It is now one compound, the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: its ring carbons are those of a 7-alkoxy ring, and the larger bromobutyl ether chain (CH2Br 3.457, OCH2 carbon 67.25) has no other ring to sit on. The third ring at 7.904 now has its own 2-OCH2 triplet (4.286, 0.17 H) and takes the smaller CH2Br triplet (3.430). The hump at 12.99 is baseline roll at the edge of the spectrum, like the one at -0.97. The line at 2.007 is the outer line of the N-chain quintet at 2.035, not a bromobutyl signal. The H-6 multiplet of the N,O-dialkylated compound at 6.929 is now marked shared: the H-3 doublet of the third lactim ether (6.917, 0.07 H) lies inside it.\nDo the integrals add up? Yes, within 0.3 H in each chain region, with two chains on each minor lactim ring. O/N-CH2, 3.90-4.35: 5.2 H found, 5.0 H claimed. CH2Cl, CH2Br and CH2OH, 3.38-3.62: 5.2 H found, 5.0 H claimed. Inner CH2, 1.60-2.10: 10.2 H found, 10.0 H claimed. Aromatic, 6.10-8.02: 9.3 to 10.2 H found (baseline dependent), 9.3 H claimed with CHCl3. A free 7-OH on the 0.12 ring, with the bromobutyl chains on unseen rings, would leave these regions about 1 H short of the claim.\nStill unexplained: no HMBC peak ties an OCH2 to either minor lactim ring, so the chain-to-ring pairing rests on amounts (0.13 and 0.14 against 0.12; 0.083 and 0.085 against 0.07) and on elimination; LC-MS would decide (bromo-chloro compounds m/z 386/388/390, two retention times if both regioisomers are there; bis-chloro 342/344/346). Which of the two dialkylated 0.25 rings carries the hydroxybutoxy chain rests on a 0.1 ppm HMBC difference (first pass); the same LC-MS run decides (342 against 324). The 4.71 hump (0.11 H) is a phenol OH, most simply the starting material's; a D2O shake or spiking would show it. HMBC peaks from the 3.51 column near 24.1 and 31.8 have no 13C line (first pass: read as the N-chain carbons 24.94 and 30.60). Weak baseline ripples at 0.2-0.45 and 8.4-8.5 (10 times the noise, broad) are not signals.\nNot assigned: C-4a of the N,O-dialkylated compound and C-4a and C-7 of the starting material (HMBC only, no 13C line); HSQC peaks of the NCH2CH2 carbon (24.94) and of the hidden 7-OCH2 (4.05/67.5) and its neighbor (1.83/25.5) of the hydroxybutoxy lactim ether, merged with larger cross-peaks; its C-2 and C-7 (161.03, 161.05) may be interchanged. For the 7-(4-bromobutoxy)-2-(4-chlorobutoxy)quinoline: C-2, C-7, C-8a and C-4a have no 13C line (HMBC only, at 162.1, 160.7, 148.6 and 119.8); CH2Cl (about 3.56), 7-OCH2 (about 4.04), 7-OCH2CH2 (about 1.92) and the 1.88 pair lie under larger signals and have no resolved 1H line or HSQC peak; the pairs 28.37/28.71, 29.04/29.10 and 32.50/32.56 are shared out between its bromobutyl chain and that of the third ring and may be interchanged; no chromatogram was recorded. The third lactim ether has no atom numbers because its structure is not fixed.",
+  "unexplained": [],
+  "unit": "7-(4-Chlorobutoxy)quinolin-2(1H)-one (Product 1)",
+  "unknowns": [
+   {
+    "amount": "0.11 H per product H-3",
+    "amount_basis": "4.65-4.77 window (0.10 to 0.13 H per product H-3).",
+    "assignments": [
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "4.71 br",
+      "signal": "M26"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "D2O shake, or spiking the tube with the starting material: the hump should grow with the 6.170 doublet.",
+      "smiles": "O=c1ccc2ccc(O)cc2[nH]1"
+     }
+    ],
+    "fragment": "Broad hump at 4.71 (15 Hz wide, 0.11 H); no HSQC cross-peak, so an OH: by its shift a phenol OH.",
+    "name": "Unknown exchangeable hydrogen at 4.71",
+    "named_by": "D2O shake and a repeat 1H, then a 1H with a weighed internal standard: Whether the 4.71 hump is an OH and whose (it should follow the starting material), and absolute yields in place of ratios to the product.",
+    "signals": [
+     "M26"
+    ],
+    "tried": "It is most simply the 7-OH of the starting material: that compound is 0.14 to 0.16 and the other exchangeable hydrogens also read at about 70 % (product NH 0.70 H, starting-material NH at 12.06 0.10 H). It is not needed for the minor lactim ether, whose ring is a 7-alkoxy ring. A 2-alkoxyquinolin-7-ol would give the same hump; none is seen."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.14 (0.14 to 0.15)",
+    "candidate_id": "30181a3f-39a8-4e9f-a3c2-7052bca203cf",
+    "name": "Starting material 1 (C9H7NO2)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "c63f57ae-5aba-4f3c-8d4e-4c2573c66c8d",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C11": {
+    "basis": "recorded by the report: certain, 0.016",
+    "candidate_id": "bc1d4680-0ed9-49e1-a692-22425240fa66",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1.0",
+    "candidate_id": "8a07529c-3f4a-465a-8fbe-2cbf0d0b44d8",
+    "name": "Product 1 (C13H14ClNO2)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No singlet at 8.02, 2.96 or 2.88 above the baseline (noise about 0.0002 H per product H-3 per line); DMF was removed in the work-up.",
+    "candidate_id": "6c718877-efc3-4707-bfe0-870f93324626",
+    "name": "Dimethylformamide",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "d44c1eb9-0092-4005-90f5-055757fadcda",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "01928d72-036a-44eb-85ef-887dc0b886dc",
+    "name": "Carbonate ion",
+    "verdict": "not examined"
+   },
+   "C54": {
+    "basis": "recorded by the report: certain, 0.26 (0.25 to 0.27)",
+    "candidate_id": "b186f220-7675-417b-9ecf-a43026b42a1e",
+    "name": "1-(4-Chlorobutyl)-7-(4-chlorobutoxy)quinolin-2(1H)-one (N,O-dialkylated)",
+    "verdict": "present"
+   },
+   "C55": {
+    "basis": "recorded by the report: certain, 0.25 (0.24 to 0.28)",
+    "candidate_id": "a37553f6-64c5-4dd1-a8b5-3c88fd3eb328",
+    "name": "4-{[2-(4-Chlorobutoxy)quinolin-7-yl]oxy}butan-1-ol (lactim ether carrying a 4-hydroxybutoxy chain)",
+    "verdict": "present"
+   },
+   "C56": {
+    "basis": "No fourth H-4 doublet between 7.80 and 8.00 above 0.02 H per product H-3. The three 2-alkoxyquinoline rings found all have C-8 at 104.2 to 104.4 and H-6 near 7.0, as a 7-alkoxy ring; a free 7-OH moves C-8 by +2.9 and H-6 by -0.17 in the starting material against the product. This bound rests on that analogy.",
+    "candidate_id": "ccab9b1e-72de-417d-ad12-4c72263a1576",
+    "name": "2-(4-Chlorobutoxy)quinolin-7-ol",
+    "verdict": "absent"
+   },
+   "C57": {
+    "basis": "recorded by the report in Third 2-alkoxyquinoline (smallest lactim ether): certain, 0.07 (0.05 to 0.085) together",
+    "candidate_id": "f9861a30-b090-4047-ae15-3d6ea7000aa5",
+    "name": "2,7-Bis(4-chlorobutoxy)quinoline",
+    "verdict": "present"
+   },
+   "C58": {
+    "basis": "recorded by the report: certain, 0.12 (0.10 to 0.15)",
+    "candidate_id": "07729b31-0e46-47f3-b720-2944dc4c70e9",
+    "name": "7-(4-Bromobutoxy)-2-(4-chlorobutoxy)quinoline (minor lactim ether with a bromide-ended 7-O chain)",
+    "verdict": "present"
+   },
+   "C59": {
+    "basis": "recorded by the report in Third 2-alkoxyquinoline (smallest lactim ether): certain, 0.07 (0.05 to 0.085) together",
+    "candidate_id": "36285209-a8ad-4ba7-9f19-2e6964b72b07",
+    "name": "2-(4-Bromobutoxy)-7-(4-chlorobutoxy)quinoline",
+    "verdict": "present"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "9628cd31-05dd-4705-ba01-a24b95496676",
+    "name": "K+",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "Bound: the smaller CH2Br triplet at 3.430 (0.17 H) if it were the free reagent. It is not: both CH2Br signals show HMBC to carbons at 28 to 29, not to the reagent carbons reported at 31.1 and 30.0, and no 13C line stands at 31.1, 30.0 or 44.1.",
+    "candidate_id": "c6c2eac2-5735-43ff-90fe-01e00e796f70",
+    "name": "1-Bromo-4-chlorobutane",
+    "verdict": "absent"
+   },
+   "C8": {
+    "basis": "The only CH2OH (3.57/62.2) is tied by COSY and HMBC to a chain with an O-CH2 at 67.5, not to a CH2Br.",
+    "candidate_id": "dcbb2848-bb2b-4b8e-84f7-24d6816bd92a",
+    "name": "Alcohol from the alkyl halide (C4H9BrO)",
+    "verdict": "absent"
+   },
+   "C9": {
+    "basis": "A CH2OH (3.571/62.2) and a CH2Cl (3.569/44.5) triplet of equal size sit at 3.57, as this alcohol would show. The HO-CH2CH2 quintet at 1.657 shows HMBC only to 67.5 and 25.5, which fits an aryl 4-hydroxybutyl ether and not this alcohol; the bound is the whole CH2OH signal should that reading be wrong.",
+    "candidate_id": "b1cf359b-2487-4666-8f86-af67ba24f9fd",
+    "name": "Alcohol from the alkyl halide (C4H9ClO)",
+    "verdict": "absent"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 8.7393614,
+  "turns": 39,
+  "input_tokens": 80,
+  "output_tokens": 129453,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

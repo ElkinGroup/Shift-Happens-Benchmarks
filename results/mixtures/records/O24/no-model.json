@@ -1,0 +1,168 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O24-tb",
+ "when": "2026-12-15 11:13:45",
+ "analysis_seconds": 555.2,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "Not checked: Palladium. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Pd; nmrshiftdb2: No matching local reference environments for this structure).",
+  "13 of 16 compounds predicted; 12 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5885 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.252 ppm 13C); phase fine; tallest point 206 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.027 ppm 13C); signs usable; tallest point 816 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 421 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5352 times the noise.",
+  "1 structure is suggested for what the list leaves unexplained.",
+  "15 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C11H12BrNO2)",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(Br)c1",
+   "word": "Found",
+   "amount": 0.13115602661190498,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C18H17N3O3)",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(-n2ncc3cc(O)ccc32)c1",
+   "word": "Possibly",
+   "amount": 0.3985709471623537,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "1H-Indazol-5-ol",
+   "smiles": "Oc1ccc2[nH]ncc2c1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Phosphate(3\u2212) ion",
+   "smiles": "O=P([O-])([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "(E,E)-dibenzalacetone",
+   "smiles": "O=C(/C=C/c1ccccc1)/C=C/c1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Palladium",
+   "smiles": "[Pd]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "C30H47P",
+   "smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "C5H10O",
+   "smiles": "CC1CCOC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Phosphine oxide",
+   "smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(=O)(C(C)(C)C)C(C)(C)C)c(C(C)(C)C)c1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base",
+   "smiles": "Oc1ccc2[nH][nH+]cc2c1",
+   "word": "Possibly",
+   "amount": 1.8467542442286713,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "N-Arylation again (C22H23BrN2O4)",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(N(C(=O)c2cccc(Br)c2)[C@@H]2CCOC2)c1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "N-Arylation again (C18H17N3O3)",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(-n2cc3cc(O)ccc3n2)c1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "N-Arylation again (C29H28N4O5)",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1cccc(N(C(=O)c2cccc(-n3ncc4cc(O)ccc43)c2)[C@@H]2CCOC2)c1",
+   "word": "Possibly",
+   "amount": 0.31549659384075923,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Protodehalogenation product",
+   "smiles": "O=C(N[C@@H]1CCOC1)c1ccccc1",
+   "word": "Possibly",
+   "amount": 2.1604406126403535,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

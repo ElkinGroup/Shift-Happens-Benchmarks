@@ -1,0 +1,2079 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O11",
+ "seconds": 210.7,
+ "dollars": 1.355,
+ "turns": 5,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 12,
+  "output": 18674,
+  "cache_write": 57078,
+  "cache_read": 185653
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 5 turns, ran its own code 4 times and made 1 other data request in 4 min, about $1.35. Its report is kept.",
+  "error": null,
+  "dollars": 1.3549666,
+  "turns": 5,
+  "seconds": 210.22229859998333,
+  "record_id": "5ca45904-93e4-49e0-8273-1c225265d67c",
+  "compounds": 5,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No line above 5 times the noise at 9.1-9.35 ppm where its H-2 would stand; a product 1 H line is 800 times the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "8-Quinolinesulfonyl chloride",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=S(=O)(Cl)c1cccc2cccnc12",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No NCH3 singlet at 2.2-2.9 ppm above 3 times the noise.",
+    "at_most": 0.003,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N-methylmorpholine (or its hydrochloride)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN1CCOCC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 1.95-2.05 ppm above 3 times the noise.",
+    "at_most": 0.003,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetonitrile",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC#N",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "1.25-1.31 ppm: at most 4 times the noise above the wing of the Boc singlets (9 H).",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tert-butyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Both tert-butyl singlets have HSQC carbon 28.5 (Boc CH3, not aryl C(CH3)3 near 30-31) and no 1,2,4-trisubstituted benzene pattern is seen.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation of the product",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)c1cc(C(=O)N2CCNCC2)ccc1NS(=O)(=O)c1cccc2cccnc12",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No third tert-butyl singlet at 1.3-1.44 ppm and no 1,2,4-trisubstituted aniline pattern.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Friedel-Crafts tert-butylation of the starting material",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)c(C(C)(C)C)c2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No second aminobenzoyl doublet pair beyond a 20-times-noise line at 6.527 on the flank of the 6.52 doublet; no separate NCH2 triplet at 2.8-3.0 ppm.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Boc removal product of the starting material",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Nc1ccc(C(=O)N2CCNCC2)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No third quinoline spin system in the 1H or COSY; poorly soluble in CDCl3, so no bound.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "8-Quinolinesulfonic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=S(=O)(O)c1cccc2cccnc12",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (CHCl3 7.260). The 1D 13C and the HMBC carbon axis read about 0.8 ppm low (CDCl3 centre at 76.40) and the HSQC carbon axis about 0.2 high; shifts are given as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report (no internal standard). The piperazine triplet at 3.14 ppm, free of overlap, counted as 4 H gives 2.4e6 area per hydrogen; the 2 H doublet at 7.80 agrees.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.62 dd, J 4.2, 1.6 Hz, 1 H",
+      "shows": "quinoline H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.41 dd, J 7.8, 1.6 Hz, 1 H",
+      "shows": "quinoline H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.09 dd, J 7.8, 1.9 Hz, 1 H",
+      "shows": "quinoline H-7",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.03 dd, 1 H",
+      "shows": "quinoline H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       22
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.80 d, J 7.7 Hz, 2 H",
+      "shows": "benzoyl H ortho to C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.66 t, J 7.7 Hz, 1 H",
+      "shows": "quinoline H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.47 dd, 1 H",
+      "shows": "quinoline H-3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       21
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.43 d, J 7.7 Hz, 2 H",
+      "shows": "benzoyl H ortho to N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.06 br s, about 0.6-0.85 H",
+      "shows": "SO2NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24,
+       28
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.63 t, J 7.0 Hz, 4 H",
+      "shows": "piperazine CH2 next to the amide N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25,
+       27
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.14 t, J 7.0 Hz, 4 H",
+      "shows": "piperazine CH2 next to NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "1.71 br, about 0.5-0.7 H",
+      "shows": "piperazine NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "168.5",
+      "shows": "C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "149.7",
+      "shows": "quinoline C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "144.1",
+      "shows": "quinoline C-8a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "138.3",
+      "shows": "aryl C-N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "136.6",
+      "shows": "quinoline C-8",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "135.3",
+      "shows": "quinoline C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "131.8",
+      "shows": "quinoline C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "130.1",
+      "shows": "quinoline C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       22
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "128.4",
+      "shows": "aryl CH ortho to C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "128.5",
+      "shows": "aryl C ipso to C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "127.7",
+      "shows": "quinoline C-4a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "124.5",
+      "shows": "quinoline C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "122.4",
+      "shows": "quinoline C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5,
+       21
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "119.1",
+      "shows": "aryl CH ortho to N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25,
+       27
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "45.0",
+      "shows": "piperazine CH2 next to NH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       28
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "44.3",
+      "shows": "piperazine CH2 next to amide N",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.623, 150.8",
+      "shows": "H-2/C-2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.407, 136.4",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.090, 131.1",
+      "shows": "H-7/C-7",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.026, 132.7",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       22,
+       22
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 129.4",
+      "shows": "aryl CH o-CO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.658, 125.7",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.468, 123.3",
+      "shows": "H-3/C-3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5,
+       21,
+       21
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.430, 120.0",
+      "shows": "aryl CH o-N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24,
+       28,
+       28
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.634, 45.3",
+      "shows": "NCH2 amide side",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25,
+       27,
+       27
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.139, 46.2",
+      "shows": "NCH2 amine side",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.623, 135.2",
+      "shows": "H-2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.623, 144.2",
+      "shows": "H-2 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.623, 122.2",
+      "shows": "H-2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.407, 122.2",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.407, 131.6",
+      "shows": "H-4 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       20
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.407, 143.8",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.090, 124.5",
+      "shows": "H-7 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.090, 131.6",
+      "shows": "H-7 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.090, 136.1",
+      "shows": "H-7 to C-8",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.026, 135.2",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.026, 127.2",
+      "shows": "H-5 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.026, 124.5",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2,
+       22,
+       2
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 168.5",
+      "shows": "aryl H o-CO to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6,
+       22,
+       6
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 138.4",
+      "shows": "aryl H o-CO to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       22,
+       22,
+       4
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 128.5",
+      "shows": "aryl H o-CO to the other CH o-CO",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       22,
+       21
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 119.1",
+      "shows": "aryl H o-CO to CH o-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.658, 127.6",
+      "shows": "H-6 to C-4a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.658, 132.1",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.468, 149.6",
+      "shows": "H-3 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3,
+       21,
+       3
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.430, 128.5",
+      "shows": "aryl H o-N to C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       21,
+       21,
+       5
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.430, 119.1",
+      "shows": "aryl H o-N to the other CH o-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6,
+       21,
+       6
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.430, 138.4",
+      "shows": "aryl H o-N to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       2,
+       28,
+       2
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.634, 168.5",
+      "shows": "NCH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25,
+       28,
+       27
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.634, 44.5",
+      "shows": "NCH2 amide side to piperazine C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24,
+       27,
+       28
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.139, 44.5",
+      "shows": "NCH2 amine side to piperazine C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.623, 7.455",
+      "shows": "H-2/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.407, 7.455",
+      "shows": "H-4/H-3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.090, 7.658",
+      "shows": "H-7/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "8.026, 7.658",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       22,
+       21
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "7.798, 7.430",
+      "shows": "aryl H o-CO/H o-N",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25,
+       28,
+       27
+      ],
+      "atoms_in": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+      "observed": "3.634, 3.139",
+      "shows": "NCH2/NCH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (free piperazine sulfonamide)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M10",
+     "M12",
+     "M19",
+     "M8",
+     "M21",
+     "M23",
+     "M25",
+     "M26",
+     "M27",
+     "M29",
+     "M30",
+     "M9",
+     "M13"
+    ],
+    "smiles": "O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCNCC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.08 to 0.13",
+    "amount_basis": "Doublet at 7.79 (2 H, 0.45e6) gives 0.09; one of the two tert-butyl singlets (9 H) gives 0.12-0.13; satellite-like quinoline lines at 8.60, 8.38, 7.63 are 0.11-0.13 of the product lines by height.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "1.459 s, 9 H",
+      "shows": "C(CH3)3 (this singlet or the one at 1.485; the two Boc compounds are not told apart here)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       33
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "7.79 d, J 7.6 Hz, 2 H (lines 7.781, 7.796)",
+      "shows": "benzoyl H ortho to C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16,
+       32
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "7.40 d, J 7.6 Hz, 2 H (lines 7.390, 7.405)",
+      "shows": "benzoyl H ortho to N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "8.39 dd, 1 H (lines 8.378, 8.394)",
+      "shows": "quinoline H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "8.60 dd, 1 H, on the foot of the product H-2",
+      "shows": "quinoline H-2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "8.01, 1 H, only the upfield line 8.008 clear",
+      "shows": "quinoline H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "7.64 t, 1 H (lines 7.633, 7.648)",
+      "shows": "quinoline H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "3.253 t, J 7 Hz, 4 H",
+      "shows": "piperazine CH2 next to the Boc N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10,
+       34
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "about 3.62, 4 H, under the product triplet",
+      "shows": "piperazine CH2 next to the amide N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "6.66 br, about 0.1 H",
+      "shows": "SO2NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "27.5",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3,
+       4,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "1.463, 28.5",
+      "shows": "C(CH3)3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9,
+       35,
+       35
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "3.253, 43.7",
+      "shows": "NCH2 Boc side",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       6,
+       35,
+       6
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "3.253, 153.2",
+      "shows": "NCH2 to Boc C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17,
+       32,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "7.392, 138.4",
+      "shows": "aryl H o-N to C-N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       31
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "8.382, 143.8",
+      "shows": "H-4 to C-8a",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       29
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "8.382, 150.1",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       15,
+       32,
+       33
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "7.392, 7.785",
+      "shows": "aryl H o-N/H o-CO",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       35,
+       34
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "3.253, 3.621",
+      "shows": "NCH2 Boc side/NCH2 amide side",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+      "observed": "42.8",
+      "shows": "piperazine CH2 next to Boc N (1D line 42.8; HSQC 43.7)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Boc-protected product (sulfonamide, Boc still on)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hmbc_or_cosy"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M24",
+     "M28",
+     "M18",
+     "M4",
+     "M21",
+     "M30",
+     "M26",
+     "M23",
+     "M11",
+     "M12"
+    ],
+    "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(NS(=O)(=O)c3cccc4cccnc34)cc2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.12",
+    "amount_basis": "Doublets at 7.58 and 6.52 (2 H each, 0.59e6 each) and the triplet at 3.72 (4 H, 1.11e6) all give 0.12; one tert-butyl singlet (9 H) gives 0.12-0.13.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "1.485 s, 9 H",
+      "shows": "C(CH3)3 (this singlet or the one at 1.459)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       20
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "7.58 d, J 7.6 Hz, 2 H",
+      "shows": "benzoyl H ortho to C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "6.52 d, J 7.6 Hz, 2 H",
+      "shows": "benzoyl H ortho to NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "4.12 br, about 0.15-0.2 H found of 0.25 expected",
+      "shows": "NH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10,
+       21
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.72 t, J 7.0 Hz, 4 H",
+      "shows": "piperazine CH2 next to the amide N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.266 t, J 7 Hz, 4 H",
+      "shows": "piperazine CH2 next to the Boc N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "27.5",
+      "shows": "C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       20
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "129.2",
+      "shows": "aryl CH ortho to C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "149.8 (shoulder of the product C-2 line)",
+      "shows": "aryl C-NH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3,
+       4,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "1.488, 28.5",
+      "shows": "C(CH3)3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15,
+       20,
+       20
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "7.582, 130.3",
+      "shows": "aryl CH o-CO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16,
+       19,
+       19
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "6.516, 113.8",
+      "shows": "aryl CH o-NH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10,
+       21,
+       21
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.723, 44.1",
+      "shows": "NCH2 amide side",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2,
+       3,
+       2,
+       4,
+       2
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "1.488, 80.0",
+      "shows": "C(CH3)3 to OC quaternary",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12,
+       21,
+       12
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.723, 169.4",
+      "shows": "NCH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9,
+       21,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.723, 43.1",
+      "shows": "NCH2 amide side to NCH2 Boc side",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       22,
+       21
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.266, 42.7",
+      "shows": "NCH2 Boc side to piperazine C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       17,
+       20,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "7.582, 149.6",
+      "shows": "aryl H o-CO to C-NH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       20,
+       20,
+       15
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "7.582, 129.4",
+      "shows": "aryl H o-CO to the other CH o-CO",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17,
+       19,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "6.516, 150.1",
+      "shows": "aryl H o-NH2 to C-NH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       14,
+       19,
+       14
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "6.516, 120.0",
+      "shows": "aryl H o-NH2 to C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16,
+       20,
+       19
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "7.582, 6.516",
+      "shows": "aryl H/H",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9,
+       21,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.723, 3.266",
+      "shows": "NCH2/NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "113.8",
+      "shows": "aryl CH ortho to NH2 (carbon from the HSQC; no 1D line picked)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10,
+       21
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "43.0",
+      "shows": "piperazine CH2 next to amide N (1D line 43.0; HSQC 44.1)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "42.7",
+      "shows": "piperazine CH2 next to Boc N (1D line 42.7; HSQC 43.7)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9,
+       22,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+      "observed": "3.253, 43.7",
+      "shows": "NCH2 Boc side",
+      "technique": "HSQC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M22",
+     "M16",
+     "M17",
+     "M15",
+     "M14",
+     "M4",
+     "M11"
+    ],
+    "smiles": "CC(C)(C)OC(=O)N1CCN(C(=O)c2ccc(N)cc2)CC1",
+    "source": "report"
+   },
+   {
+    "amount": "0.01",
+    "amount_basis": "Singlet at 0.000 (12 H, 0.29e6).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M2"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "artifact",
+    "id": "M33",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 12.9925,
+    "size": "6.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M32",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 8.6588,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M31",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 8.637,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 8.6116,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 8.4083,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (sulfonamide, Boc still on)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.4029,
+    "size": "25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "dt",
+    "ppm": 8.0888,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.0305,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.7986,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (sulfonamide, Boc still on)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.7893,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.6588,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.5842,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.4437,
+    "size": "74 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M20",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2603,
+    "size": "1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.0613,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (sulfonamide, Boc still on)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.6624,
+    "size": "2.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 6.5266,
+    "size": "0.07 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.5146,
+    "size": "5.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.1214,
+    "size": "4.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.72,
+    "size": "9.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6269,
+    "size": "0.43 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 3.6229,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (sulfonamide, Boc still on)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.2561,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.1354,
+    "size": "86 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.1315,
+    "size": "0.69 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (free piperazine sulfonamide)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 1.7127,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M7",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5596,
+    "size": "3.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M6",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5544,
+    "size": "3.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M5",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.481,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Boc-protected product (sulfonamide, Boc still on)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.4719,
+    "size": "53 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0047,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9893,
+    "size": "6.7 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended product, the free-piperazine 8-quinolinesulfonamide: both drawn steps (sulfonylation and Boc removal) are shown by the data, but neither went to completion.\nMain compound: Product 1, 1.00 (the unit; no internal standard was added, so no absolute yield).\nMinor: starting material 1, 0.12 mol per mol of product; the Boc-protected product (sulfonylated but not deprotected), 0.08 to 0.13 mol per mol of product; TMS 0.01.\nWhere the material went: of the aniline substrate, about 81 % is product, about 9 % is the Boc-protected product and about 10 % is unreacted starting material (mole fractions of the three, sum 1.2 to 1.25). No sulfonyl chloride, N-methylmorpholine, acetonitrile or tert-butyl alcohol is left above 0.01; no Friedel-Crafts tert-butylation is seen.\nDo the integrals add up? Aromatic 8.7-7.3 ppm: 11.0 H per product found against 11 H of product plus about 1.2 H of the two minor compounds overlapping it, within 5 %. Piperazine 3.75-3.1 ppm: 10.2 H found against 8 H of product plus 1.9 H of the two Boc-piperazines. tert-Butyl: two singlets at 1.485 and 1.459, 2.2 H in total, against 2.0 to 2.2 H expected for the two Boc compounds.\nStill unexplained: which tert-butyl singlet (1.485 or 1.459) belongs to which Boc compound is not decided; spiking with starting material would decide. Whether the product piperazine is the free base or partly the hydrochloride is not decided: NCH2 at 3.14 ppm and an NH of only 0.5-0.7 H at 1.71 allow either; a chloride test or 1H after a D2O/base shake would tell. Weak broad rises at 12.99 and -0.99 ppm (10 times the noise) sit on a rolling baseline at the spectrum edges and are taken as artifacts. The Boc-protected product has no mass confirmation; LC-MS (expect [M+H]+ 497 beside 397 and 306) would settle it.\nNot assigned: for the Boc-protected product the quinoline H-3 and H-7, its 13C lines except the tert-butyl CH3, and most cross-peaks lie under the product's signals. For the starting material the carbons 112.9 (CH), 120 (C ipso), 153 and 169 (C=O), 80 (OC) are seen only in the HSQC or HMBC, not as 1D 13C lines. Product quinoline C-8 (136.6) and aryl C ipso (128.5) are tentative.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended product, the free-piperazine 8-quinolinesulfonamide: both drawn steps (sulfonylation and Boc removal) are shown by the data, but neither went to completion.\nMain compound: Product 1, 1.00 (the unit; no internal standard was added, so no absolute yield).\nMinor: starting material 1, 0.12 mol per mol of product; the Boc-protected product (sulfonylated but not deprotected), 0.08 to 0.13 mol per mol of product; TMS 0.01.\nWhere the material went: of the aniline substrate, about 81 % is product, about 9 % is the Boc-protected product and about 10 % is unreacted starting material (mole fractions of the three, sum 1.2 to 1.25). No sulfonyl chloride, N-methylmorpholine, acetonitrile or tert-butyl alcohol is left above 0.01; no Friedel-Crafts tert-butylation is seen.\nDo the integrals add up? Aromatic 8.7-7.3 ppm: 11.0 H per product found against 11 H of product plus about 1.2 H of the two minor compounds overlapping it, within 5 %. Piperazine 3.75-3.1 ppm: 10.2 H found against 8 H of product plus 1.9 H of the two Boc-piperazines. tert-Butyl: two singlets at 1.485 and 1.459, 2.2 H in total, against 2.0 to 2.2 H expected for the two Boc compounds.\nStill unexplained: which tert-butyl singlet (1.485 or 1.459) belongs to which Boc compound is not decided; spiking with starting material would decide. Whether the product piperazine is the free base or partly the hydrochloride is not decided: NCH2 at 3.14 ppm and an NH of only 0.5-0.7 H at 1.71 allow either; a chloride test or 1H after a D2O/base shake would tell. Weak broad rises at 12.99 and -0.99 ppm (10 times the noise) sit on a rolling baseline at the spectrum edges and are taken as artifacts. The Boc-protected product has no mass confirmation; LC-MS (expect [M+H]+ 497 beside 397 and 306) would settle it.\nNot assigned: for the Boc-protected product the quinoline H-3 and H-7, its 13C lines except the tert-butyl CH3, and most cross-peaks lie under the product's signals. For the starting material the carbons 112.9 (CH), 120 (C ipso), 153 and 169 (C=O), 80 (OC) are seen only in the HSQC or HMBC, not as 1D 13C lines. Product quinoline C-8 (136.6) and aryl C ipso (128.5) are tentative."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the Boc-protected product ([M+H]+ 497) beside product (397) and starting material (306), and shows any sulfonic acid not soluble in CDCl3."
+    },
+    {
+     "settle_by": "",
+     "text": "1H after spiking with starting material 1: Which tert-butyl singlet (1.485 or 1.459) is the starting material and which the Boc-protected product."
+    },
+    {
+     "settle_by": "",
+     "text": "1H after shaking the tube with D2O / aqueous K2CO3: Identifies the NH signals (7.06, 6.66, 4.12, 1.71) and whether the piperazine is free base or hydrochloride."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the sulfonylation / Boc removal (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (CHCl3 7.260). The 1D 13C and the HMBC carbon axis read about 0.8 ppm low (CDCl3 centre at 76.40) and the HSQC carbon axis about 0.2 high; shifts are given as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (free piperazine sulfonamide)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "Product 1 (free piperazine sulfonamide)",
+   "M11": "Boc-protected product (sulfonamide, Boc still on)",
+   "M12": "Product 1 (free piperazine sulfonamide)",
+   "M13": "Product 1 (free piperazine sulfonamide)",
+   "M14": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+   "M15": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+   "M16": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+   "M17": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+   "M18": "Boc-protected product (sulfonamide, Boc still on)",
+   "M19": "Product 1 (free piperazine sulfonamide)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "solvent",
+   "M21": "Product 1 (free piperazine sulfonamide)",
+   "M22": "Starting material 1 (Boc-piperazine 4-aminobenzamide)",
+   "M23": "Product 1 (free piperazine sulfonamide)",
+   "M24": "Boc-protected product (sulfonamide, Boc still on)",
+   "M25": "Product 1 (free piperazine sulfonamide)",
+   "M26": "Product 1 (free piperazine sulfonamide)",
+   "M27": "Product 1 (free piperazine sulfonamide)",
+   "M28": "Boc-protected product (sulfonamide, Boc still on)",
+   "M29": "Product 1 (free piperazine sulfonamide)",
+   "M3": "Tetramethylsilane (TMS)",
+   "M30": "Product 1 (free piperazine sulfonamide)",
+   "M31": "artifact",
+   "M32": "artifact",
+   "M33": "artifact",
+   "M4": "Boc-protected product (sulfonamide, Boc still on)",
+   "M5": "residue",
+   "M6": "residue",
+   "M7": "residue",
+   "M8": "Product 1 (free piperazine sulfonamide)",
+   "M9": "Product 1 (free piperazine sulfonamide)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the sulfonylation / Boc removal (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended product, the free-piperazine 8-quinolinesulfonamide: both drawn steps (sulfonylation and Boc removal) are shown by the data, but neither went to completion.\nMain compound: Product 1, 1.00 (the unit; no internal standard was added, so no absolute yield).\nMinor: starting material 1, 0.12 mol per mol of product; the Boc-protected product (sulfonylated but not deprotected), 0.08 to 0.13 mol per mol of product; TMS 0.01.\nWhere the material went: of the aniline substrate, about 81 % is product, about 9 % is the Boc-protected product and about 10 % is unreacted starting material (mole fractions of the three, sum 1.2 to 1.25). No sulfonyl chloride, N-methylmorpholine, acetonitrile or tert-butyl alcohol is left above 0.01; no Friedel-Crafts tert-butylation is seen.\nDo the integrals add up? Aromatic 8.7-7.3 ppm: 11.0 H per product found against 11 H of product plus about 1.2 H of the two minor compounds overlapping it, within 5 %. Piperazine 3.75-3.1 ppm: 10.2 H found against 8 H of product plus 1.9 H of the two Boc-piperazines. tert-Butyl: two singlets at 1.485 and 1.459, 2.2 H in total, against 2.0 to 2.2 H expected for the two Boc compounds.\nStill unexplained: which tert-butyl singlet (1.485 or 1.459) belongs to which Boc compound is not decided; spiking with starting material would decide. Whether the product piperazine is the free base or partly the hydrochloride is not decided: NCH2 at 3.14 ppm and an NH of only 0.5-0.7 H at 1.71 allow either; a chloride test or 1H after a D2O/base shake would tell. Weak broad rises at 12.99 and -0.99 ppm (10 times the noise) sit on a rolling baseline at the spectrum edges and are taken as artifacts. The Boc-protected product has no mass confirmation; LC-MS (expect [M+H]+ 497 beside 397 and 306) would settle it.\nNot assigned: for the Boc-protected product the quinoline H-3 and H-7, its 13C lines except the tert-butyl CH3, and most cross-peaks lie under the product's signals. For the starting material the carbons 112.9 (CH), 120 (C ipso), 153 and 169 (C=O), 80 (OC) are seen only in the HSQC or HMBC, not as 1D 13C lines. Product quinoline C-8 (136.6) and aryl C ipso (128.5) are tentative.",
+  "unexplained": [],
+  "unit": "Product 1 (free piperazine sulfonamide)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.12",
+    "candidate_id": "0bc995f1-305b-4605-8d06-d1933f58f251",
+    "name": "Starting material 1 (C16H23N3O3)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "No third quinoline spin system in the 1H or COSY; poorly soluble in CDCl3, so no bound.",
+    "candidate_id": "424f7f32-950c-4127-a194-7f15dba6b46e",
+    "name": "Sulfonic acid",
+    "verdict": "absent"
+   },
+   "C11": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "fb45d7c0-53df-4273-beb9-76ba27c5d209",
+    "name": "Conjugate acid of the base (C9H7ClNO2S+)",
+    "verdict": "not examined"
+   },
+   "C12": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "40c1b84f-a067-48d9-9ea0-c0bb1783c9c3",
+    "name": "Conjugate acid of the base (C5H12NO+)",
+    "verdict": "not examined"
+   },
+   "C13": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "376d952c-f60c-4ac3-b82d-7f2676a2a219",
+    "name": "Conjugate acid of the base (C20H21N4O3S+)",
+    "verdict": "not examined"
+   },
+   "C14": {
+    "basis": "No third tert-butyl singlet at 1.3-1.44 ppm and no 1,2,4-trisubstituted aniline pattern.",
+    "candidate_id": "8aafaf9f-e873-4a4b-8cbd-02386626b2f9",
+    "name": "Friedel-Crafts tert-butylation (C20H31N3O3)",
+    "verdict": "absent"
+   },
+   "C15": {
+    "basis": "Both tert-butyl singlets have HSQC carbon 28.5 (Boc CH3, not aryl C(CH3)3 near 30-31) and no 1,2,4-trisubstituted benzene pattern is seen.",
+    "candidate_id": "5fc84641-c755-454b-b2bd-c6c0a4ff1e20",
+    "name": "Friedel-Crafts tert-butylation (C24H28N4O3S)",
+    "verdict": "absent"
+   },
+   "C16": {
+    "basis": "No second aminobenzoyl doublet pair beyond a 20-times-noise line at 6.527 on the flank of the 6.52 doublet; no separate NCH2 triplet at 2.8-3.0 ppm.",
+    "candidate_id": "68810580-d47b-423c-bdbf-681302f09e68",
+    "name": "Boc removal product",
+    "verdict": "absent"
+   },
+   "C17": {
+    "basis": "1.25-1.31 ppm: at most 4 times the noise above the wing of the Boc singlets (9 H).",
+    "candidate_id": "5dc12951-b6b1-4d3e-9e3e-81ec159037f1",
+    "name": "Tert-butyl alcohol",
+    "verdict": "absent"
+   },
+   "C18": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "22494dd6-6aa1-4b5e-8664-01b7d635dbdd",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C19": {
+    "basis": "recorded by the report: certain, 0.01",
+    "candidate_id": "432be043-5ba6-4615-bd76-c9290b8e16ee",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "340397a1-c27f-4643-8959-6b72c606e672",
+    "name": "Product 1 (C20H20N4O3S)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "e70d6b96-e8e4-416b-a607-61a206474598",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C30": {
+    "basis": "recorded by the report: certain, 0.08 to 0.13",
+    "candidate_id": "7075321a-c710-41a3-a358-96fb08dd0f00",
+    "name": "Boc-protected product (sulfonamide, Boc still on)",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "No singlet at 1.95-2.05 ppm above 3 times the noise.",
+    "candidate_id": "008efe9d-2645-4b0d-8fd2-7b1da9010ebe",
+    "name": "Acetonitrile",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "No line above 5 times the noise at 9.1-9.35 ppm where its H-2 would stand; a product 1 H line is 800 times the noise.",
+    "candidate_id": "67cf3dd4-301c-481b-93cc-7503b3931eba",
+    "name": "8-Quinolinesulfonyl chloride",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "No NCH3 singlet at 2.2-2.9 ppm above 3 times the noise.",
+    "candidate_id": "7e00158b-6eda-4565-b2d6-75475f7f7787",
+    "name": "N-methylmorpholine",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "27e10399-885a-4333-ac43-6ee117264916",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "73651e88-785a-4593-b0ef-5e7796ac1ca0",
+    "name": "Carbonate ion",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "eeab1b4a-e775-4642-9888-f40ba8c5e857",
+    "name": "K+",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.3549666,
+  "turns": 5,
+  "input_tokens": 12,
+  "output_tokens": 18674,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

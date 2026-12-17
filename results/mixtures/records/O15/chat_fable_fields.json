@@ -1,0 +1,2140 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O15",
+ "seconds": 2158.4,
+ "dollars": 11.3501,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 59,
+ "tokens_detail": {
+  "input": 120,
+  "output": 172866,
+  "cache_write": 348569,
+  "cache_read": 4744001
+ },
+ "calls": [
+  {
+   "seconds": 1607.6,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    110563,
+    275442,
+    3108894
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 541.3,
+   "stop": "end_turn",
+   "tokens": [
+    18,
+    62303,
+    73127,
+    1635107
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains four pyrimidine species plus water: the product, its benzamide (aryl nitrile hydrated), a bis-arylation product and unreacted starting material. Every signal above noise in the 1H, 13C, HSQC, HMBC and COSY data is accounted for.\n\n| Compound | Amount (product = 1.0) | Confidence | Key evidence |\n|---|---|---|---|\n| Rilpivirine (product) | 1.00 | certain | Full 1H set and all 17 carbons seen; E-vinyl J = 16.0 Hz; two NH; no Boc |\n| Benzamide of the product (ArCN \u2192 ArCONH2) | 0.35 | certain | Ring CH at 129.0/118.1; 7.83 ppm protons correlate to C=O at 166.5 in HMBC; CONH2 (2H) plus two NH |\n| Bis-arylation product (one cyanophenyl N bridging two pyrimidines) | 0.135 | probable | 2:1 ratio of pyrimidine units to an N,N-disubstituted cyanophenyl ring (CH 125.3, C-CN 110.0); two 1H NH signals |\n| Starting material (Boc, Cl) | 0.13 | certain | Only Boc signal (1.560 ppm, 9H; 28.25; O-C 82.8); H5/C5 at 6.97/111.0; no NH, no cyanophenyl ring |\n| Water | 0.16 | probable | Broad line under the Boc singlet at 1.56 ppm |\n\n- **Conversion:** about 93% of the starting material has reacted. Of the pyrimidine units, 57% are product, 20% amide, 15% bis-adduct and 7% unreacted starting material.\n- **Not detected:** free 4-aminobenzonitrile, acetic acid, the des-Boc chloride, the N-Boc product and the Z-isomer, each at most 0.005\u20130.01.\n- **Least secure call:** the bis-adduct. The alternative is the des-Boc chloride at 0.27, but that would need one NH of 0.27 and would leave the cyanophenyl ring unexplained. LC-MS would settle it.\n- **Atom numbers:** RDKit was not installed in the sandbox, so I could not check the numbering with it as you asked. I checked it with my own SMILES-order parser instead (atom index = order of appearance, which is the order RDKit keeps), including that every HMBC pair is two or three bonds apart and every COSY pair is vicinal.\n- **Quantification:** amounts come from Lorentzian and AA'BB' line-shape fits of the 1H spectrum; independent signals of the same compound agree within 1\u20133%.\n\n```json\n{\"unit\": \"product (rilpivirine) = 1.0; all amounts are moles per mole of product\", \"mass_balance\": \"Four pyrimidine species account for every signal above noise. Per mole of product: product 1.00, benzamide (aryl nitrile hydrated) 0.35, N,N-bis(pyrimidinyl) over-arylation product 0.135 (it carries two SM-derived units, 0.27), unreacted Boc/chloro starting material 0.13. Of the SM-derived pyrimidine units (1.75 in total) 57% are product, 20% amide, 15% bis-adduct and 7% unreacted SM, so conversion is about 93%. No free 4-aminobenzonitrile, acetic acid, des-Boc chloride, N-Boc product or Z-isomer is detected (each at most 0.005-0.01); no tert-butyl by-product remains. Water (about 0.16) sits under the Boc singlet at 1.56 ppm. Amounts come from Lorentzian and AA'BB' line-shape fits of the 1H spectrum (10 s delay, 30 degree pulse); independent signals of one compound agree within 1-3%. The bis-adduct is the least secure call: it rests on a 2:1 ratio of pyrimidine/dimethylaryl units to an N,N-disubstituted cyanophenyl ring, two 1H NH signals at half the unit intensity, and no NH left over for a des-Boc chloride; LC-MS would confirm it.\\nNot assigned: (1) Amide: the 13C 1D lines of its quaternary carbons (C-CH3, C4, C1, vinyl CN, benzamide C1 and C ipso to C=O, C=O, pyrimidine C2) are below the noise (expected about 3 sigma) and are located only through HMBC; its CH3 HSQC and most CH3 HMBC peaks are not resolved from the product CH3 (0.015 ppm apart in F2). (2) Bis-adduct: quaternary 13C lines other than C-CH3 are below the noise (HMBC only); its CH3 carbon coincides with the product line at 18.01. (3) Starting material: 13C 1D lines of pyrimidine C5, C6, ArCH= (seen in HSQC at 111.0, 156.9, 148.8) and of all quaternary carbons are below the noise; C=O, CN and pyrimidine C2 give no HMBC peak. (4) Product: the H6 to C2 HMBC peak is not observed; the two NH singlets (6.33/6.39) cannot be told apart, and the same holds for the NH pairs of the amide and the bis-adduct. (5) COSY cross-peaks within the cyanophenyl AA'BB' systems of the product and the bis-adduct are not resolved from the diagonal. (6) HMBC F1 reads about 0.1 ppm low against the 13C spectrum; cross-peaks are quoted as measured. No 19F, 31P or chromatographic data were supplied.\", \"compounds\": [{\"name\": \"Rilpivirine (product)\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference; mean of seven resolved 1H signals (CH3, ArH, both vinyl H, H5, H6, AA'BB' ring), which agree within 1%\", \"confidence\": \"certain\", \"reason\": \"Complete 1H/13C set for the scheme product: E-acrylonitrile (J 16.0 Hz, HMBC to CN 118.5), 2,4-diaminopyrimidine H5/H6 (6.29/7.91, J 5.0 Hz), NH-linked 4-cyanophenyl AA'BB' (CH 118.2/133.2, C-CN 104.1), two 1H NH, no Boc; all 17 carbons seen in the 13C spectrum.\", \"forms_by\": \"SNAr of 4-aminobenzonitrile at C2-Cl of the starting material with loss of Boc under HCl/AcOH\", \"assignments\": [{\"atoms\": \"ArCH3 x2 (s, 6H)\", \"atom_numbers\": [1, 11], \"nucleus\": \"1H\", \"shift\": \"2.320\"}, {\"atoms\": \"=CH-CN (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"5.805\"}, {\"atoms\": \"pyrimidine H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"6.290\"}, {\"atoms\": \"NH (br s, 1H; the two NH at 6.33/6.39 are interchangeable)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"6.329\"}, {\"atoms\": \"NH (br s, 1H; interchangeable with 6.33)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"6.388\"}, {\"atoms\": \"ArCH= (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.191\"}, {\"atoms\": \"dimethylaryl H3/H5 (s, 2H)\", \"atom_numbers\": [3, 9], \"nucleus\": \"1H\", \"shift\": \"7.217\"}, {\"atoms\": \"cyanophenyl H ortho to NH (AA'BB', J 7.8 Hz, 2H)\", \"atom_numbers\": [21, 27], \"nucleus\": \"1H\", \"shift\": \"7.573\"}, {\"atoms\": \"cyanophenyl H ortho to CN (AA'BB', 2H)\", \"atom_numbers\": [22, 26], \"nucleus\": \"1H\", \"shift\": \"7.601\"}, {\"atoms\": \"pyrimidine H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.910\"}, {\"atoms\": \"ArCH3\", \"atom_numbers\": [1, 11], \"nucleus\": \"13C\", \"shift\": \"18.01\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"94.05\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"102.03\"}, {\"atoms\": \"cyanophenyl C-CN (ipso)\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"104.12\"}, {\"atoms\": \"cyanophenyl CH ortho to NH\", \"atom_numbers\": [21, 27], \"nucleus\": \"13C\", \"shift\": \"118.16\"}, {\"atoms\": \"vinyl C#N\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"118.53\"}, {\"atoms\": \"aryl C#N\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"118.69\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 9], \"nucleus\": \"13C\", \"shift\": \"127.09\"}, {\"atoms\": \"dimethylaryl C4 (vinyl-bearing)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"131.25\"}, {\"atoms\": \"dimethylaryl C-CH3 (2C)\", \"atom_numbers\": [2, 10], \"nucleus\": \"13C\", \"shift\": \"131.43\"}, {\"atoms\": \"cyanophenyl CH ortho to CN\", \"atom_numbers\": [22, 26], \"nucleus\": \"13C\", \"shift\": \"133.22\"}, {\"atoms\": \"dimethylaryl C1 (C-N)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"142.19\"}, {\"atoms\": \"cyanophenyl C1 (C-N)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"142.77\"}, {\"atoms\": \"ArCH=\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"149.08\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"155.06\"}, {\"atoms\": \"pyrimidine C2\", \"atom_numbers\": [18], \"nucleus\": \"13C\", \"shift\": \"158.28\"}, {\"atoms\": \"pyrimidine C4\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"162.28\"}, {\"atoms\": \"CH3\", \"atom_numbers\": [1, 1, 11, 11], \"nucleus\": \"HSQC\", \"shift\": \"2.320, 18.02\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"5.805, 94.05\"}, {\"atoms\": \"pyrimidine H5/C5\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"6.290, 102.02\"}, {\"atoms\": \"ArCH=\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.191, 149.06\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 3, 9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.217, 127.10\"}, {\"atoms\": \"cyanophenyl CH ortho to NH\", \"atom_numbers\": [21, 21, 27, 27], \"nucleus\": \"HSQC\", \"shift\": \"7.573, 118.15\"}, {\"atoms\": \"cyanophenyl CH ortho to CN\", \"atom_numbers\": [22, 22, 26, 26], \"nucleus\": \"HSQC\", \"shift\": \"7.601, 133.22\"}, {\"atoms\": \"pyrimidine H6/C6\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.910, 155.06\"}, {\"atoms\": \"CH3 -> aryl CH\", \"atom_numbers\": [1, 3, 11, 9], \"nucleus\": \"HMBC\", \"shift\": \"2.320, 126.97\"}, {\"atoms\": \"CH3 -> C-CH3\", \"atom_numbers\": [1, 2, 11, 10], \"nucleus\": \"HMBC\", \"shift\": \"2.320, 131.34\"}, {\"atoms\": \"CH3 -> C1 (C-N)\", \"atom_numbers\": [1, 12, 11, 12], \"nucleus\": \"HMBC\", \"shift\": \"2.320, 142.29\"}, {\"atoms\": \"=CH-CN -> C#N\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"5.805, 118.44\"}, {\"atoms\": \"=CH-CN -> aryl C4\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"5.805, 131.14\"}, {\"atoms\": \"=CH-CN -> ArCH=\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"5.805, 149.03\"}, {\"atoms\": \"H5 -> C6\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"6.290, 154.92\"}, {\"atoms\": \"H5 -> C4\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"6.290, 162.21\"}, {\"atoms\": \"ArCH= -> =CH-CN\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.191, 93.95\"}, {\"atoms\": \"ArCH= -> C#N\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.191, 118.40\"}, {\"atoms\": \"ArCH= -> aryl CH\", \"atom_numbers\": [5, 3, 5, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.191, 126.92\"}, {\"atoms\": \"aryl H -> CH3\", \"atom_numbers\": [3, 1, 9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.217, 17.89\"}, {\"atoms\": \"aryl H -> C-CH3 (one unresolved peak with C4)\", \"atom_numbers\": [3, 2, 9, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.217, 131.29\"}, {\"atoms\": \"aryl H -> C4 (same unresolved peak)\", \"atom_numbers\": [3, 4, 9, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.217, 131.29\"}, {\"atoms\": \"aryl H -> C1\", \"atom_numbers\": [3, 12, 9, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.217, 142.23\"}, {\"atoms\": \"aryl H -> ArCH=\", \"atom_numbers\": [3, 5, 9, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.217, 148.96\"}, {\"atoms\": \"H ortho to NH -> C-CN ipso\", \"atom_numbers\": [21, 23, 27, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.573, 104.05\"}, {\"atoms\": \"H ortho to NH -> the other CH ortho to NH\", \"atom_numbers\": [21, 27, 27, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.573, 118.11\"}, {\"atoms\": \"H ortho to NH -> adjacent CH\", \"atom_numbers\": [21, 22, 27, 26], \"nucleus\": \"HMBC\", \"shift\": \"7.573, 133.13\"}, {\"atoms\": \"H ortho to CN -> C-CN ipso\", \"atom_numbers\": [22, 23, 26, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.601, 104.01\"}, {\"atoms\": \"H ortho to CN -> C#N\", \"atom_numbers\": [22, 24, 26, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.601, 118.21\"}, {\"atoms\": \"H ortho to CN -> the other CH ortho to CN\", \"atom_numbers\": [22, 26, 26, 22], \"nucleus\": \"HMBC\", \"shift\": \"7.601, 133.12\"}, {\"atoms\": \"H ortho to CN -> C1 (C-N)\", \"atom_numbers\": [22, 20, 26, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.601, 142.65\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [16, 14], \"nucleus\": \"HMBC\", \"shift\": \"7.910, 162.17\"}, {\"atoms\": \"=CH-CN / ArCH=\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"5.805, 7.185\"}, {\"atoms\": \"ArCH= / =CH-CN\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"7.191, 5.799\"}, {\"atoms\": \"H5 / H6\", \"atom_numbers\": [15, 16], \"nucleus\": \"COSY\", \"shift\": \"6.290, 7.904\"}, {\"atoms\": \"H6 / H5\", \"atom_numbers\": [16, 15], \"nucleus\": \"COSY\", \"shift\": \"7.910, 6.283\"}]}, {\"name\": \"Rilpivirine benzamide: 4-[[4-[4-[(E)-2-cyanoethenyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzamide\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1\", \"role\": \"side product (nitrile hydration)\", \"amount\": 0.35, \"amount_basis\": \"CH3 0.350, ArH 0.350, =CH-CN 0.342, ArCH= 0.348, H5 0.349, H6 0.351, AA'BB' ring 0.350 (per H, product H = 1)\", \"confidence\": \"certain\", \"reason\": \"Product-like set with intact acrylonitrile (5.96/7.30, J 16 Hz, HMBC to CN 118.8), but the para ring has CH at 129.0/118.1 instead of 133.2/118.2 and its 7.83 protons correlate to a carbonyl at 166.5; four exchangeable H in a 2:1:1 pattern (CONH2 5.74, NH 6.03, NH 7.57). An acid would show three.\", \"forms_by\": \"acid-mediated hydration of the aryl nitrile of the product (HCl/H2O/AcOH)\", \"assignments\": [{\"atoms\": \"ArCH3 x2 (s, 6H)\", \"atom_numbers\": [1, 11], \"nucleus\": \"1H\", \"shift\": \"2.335\"}, {\"atoms\": \"C(=O)NH2 (br s, 2H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"5.743\"}, {\"atoms\": \"=CH-CN (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"5.957\"}, {\"atoms\": \"NH (br s, 1H; interchangeable with the NH at 7.57)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"6.033\"}, {\"atoms\": \"pyrimidine H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"6.463\"}, {\"atoms\": \"dimethylaryl H3/H5 (s, 2H)\", \"atom_numbers\": [3, 9], \"nucleus\": \"1H\", \"shift\": \"7.278\"}, {\"atoms\": \"ArCH= (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.301\"}, {\"atoms\": \"benzamide H ortho to NH (AA'BB', J 7.8 Hz, 2H; under the product ring multiplet)\", \"atom_numbers\": [21, 28], \"nucleus\": \"1H\", \"shift\": \"7.552\"}, {\"atoms\": \"NH (br s, 1H; under the product ring multiplet, from line-shape fit)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.569\"}, {\"atoms\": \"benzamide H ortho to C=O (AA'BB', 2H)\", \"atom_numbers\": [22, 27], \"nucleus\": \"1H\", \"shift\": \"7.826\"}, {\"atoms\": \"pyrimidine H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"7.956\"}, {\"atoms\": \"ArCH3\", \"atom_numbers\": [1, 11], \"nucleus\": \"13C\", \"shift\": \"18.10\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"93.54\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"101.65\"}, {\"atoms\": \"benzamide CH ortho to NH\", \"atom_numbers\": [21, 28], \"nucleus\": \"13C\", \"shift\": \"118.08\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 9], \"nucleus\": \"13C\", \"shift\": \"127.26\"}, {\"atoms\": \"benzamide CH ortho to C=O\", \"atom_numbers\": [22, 27], \"nucleus\": \"13C\", \"shift\": \"129.00\"}, {\"atoms\": \"ArCH=\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"148.91\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"155.27\"}, {\"atoms\": \"pyrimidine C4 (weak, ~5 sigma)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"162.73\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"5.957, 93.53\"}, {\"atoms\": \"pyrimidine H5/C5\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"6.463, 101.66\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 3, 9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.278, 127.30\"}, {\"atoms\": \"ArCH= (outer doublet line; overlaps the bis-adduct ArCH=)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.317, 148.77\"}, {\"atoms\": \"benzamide CH ortho to NH\", \"atom_numbers\": [21, 21, 28, 28], \"nucleus\": \"HSQC\", \"shift\": \"7.552, 118.13\"}, {\"atoms\": \"benzamide CH ortho to C=O\", \"atom_numbers\": [22, 22, 27, 27], \"nucleus\": \"HSQC\", \"shift\": \"7.826, 129.00\"}, {\"atoms\": \"pyrimidine H6/C6\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.956, 155.21\"}, {\"atoms\": \"CH3 -> C1 (C-N) (shoulder on the product peak)\", \"atom_numbers\": [1, 12, 11, 12], \"nucleus\": \"HMBC\", \"shift\": \"2.34, 140.6\"}, {\"atoms\": \"=CH-CN -> C#N\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"5.957, 118.75\"}, {\"atoms\": \"=CH-CN -> aryl C4\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"5.957, 131.22\"}, {\"atoms\": \"=CH-CN -> ArCH=\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"5.957, 148.81\"}, {\"atoms\": \"H5 -> C4\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"6.463, 162.63\"}, {\"atoms\": \"aryl H -> CH3\", \"atom_numbers\": [3, 1, 9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.278, 17.99\"}, {\"atoms\": \"aryl H -> C-CH3 (one unresolved peak with C4)\", \"atom_numbers\": [3, 2, 9, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.278, 131.51\"}, {\"atoms\": \"aryl H -> C4 (same unresolved peak)\", \"atom_numbers\": [3, 4, 9, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.278, 131.51\"}, {\"atoms\": \"aryl H -> C1\", \"atom_numbers\": [3, 12, 9, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.278, 141.11\"}, {\"atoms\": \"aryl H -> ArCH=\", \"atom_numbers\": [3, 5, 9, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.278, 148.70\"}, {\"atoms\": \"ArCH= -> =CH-CN\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.317, 93.50\"}, {\"atoms\": \"ArCH= -> C#N\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.317, 118.55\"}, {\"atoms\": \"ArCH= -> aryl CH\", \"atom_numbers\": [5, 3, 5, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.317, 127.15\"}, {\"atoms\": \"H ortho to NH -> C ipso to C=O\", \"atom_numbers\": [21, 23, 28, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.552, 128.32\"}, {\"atoms\": \"H ortho to C=O -> adjacent CH\", \"atom_numbers\": [22, 21, 27, 28], \"nucleus\": \"HMBC\", \"shift\": \"7.826, 117.97\"}, {\"atoms\": \"H ortho to C=O -> C ipso to C=O\", \"atom_numbers\": [22, 23, 27, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.826, 127.52\"}, {\"atoms\": \"H ortho to C=O -> C1 (C-N)\", \"atom_numbers\": [22, 20, 27, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.826, 142.19\"}, {\"atoms\": \"H ortho to C=O -> C=O\", \"atom_numbers\": [22, 24, 27, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.826, 166.45\"}, {\"atoms\": \"H6 -> C5\", \"atom_numbers\": [16, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.956, 101.64\"}, {\"atoms\": \"H6 -> C2\", \"atom_numbers\": [16, 18], \"nucleus\": \"HMBC\", \"shift\": \"7.956, 159.33\"}, {\"atoms\": \"=CH-CN / ArCH=\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"5.957, 7.296\"}, {\"atoms\": \"ArCH= / =CH-CN\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"7.317, 5.956\"}, {\"atoms\": \"H5 / H6\", \"atom_numbers\": [15, 16], \"nucleus\": \"COSY\", \"shift\": \"6.463, 7.952\"}, {\"atoms\": \"H6 / H5\", \"atom_numbers\": [16, 15], \"nucleus\": \"COSY\", \"shift\": \"7.956, 6.457\"}, {\"atoms\": \"H ortho to C=O / H ortho to NH\", \"atom_numbers\": [22, 21, 27, 28], \"nucleus\": \"COSY\", \"shift\": \"7.826, 7.548\"}, {\"atoms\": \"H ortho to NH / H ortho to C=O\", \"atom_numbers\": [21, 22, 28, 27], \"nucleus\": \"COSY\", \"shift\": \"7.552, 7.797\"}]}, {\"name\": \"Bis-arylation product: 4-[bis[4-[4-[(E)-2-cyanoethenyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzonitrile\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(N(c2ccc(C#N)cc2)c2nccc(Nc3c(C)cc(/C=C/C#N)cc3C)n2)n1\", \"role\": \"side product (over-arylation)\", \"amount\": 0.135, \"amount_basis\": \"half of the per-unit value 0.2705 (CH3 0.269, ArH 0.269, vinyl 0.269/0.277, H5 0.271, H6 0.273); cyanophenyl ring 0.133 per molecule; NH 0.1345 and 0.129\", \"confidence\": \"probable\", \"reason\": \"A third dimethylaryl-pyrimidine unit (H5/H6 6.43/8.11, no Boc) at 0.27 comes with a cyanophenyl AA'BB' ring at exactly half that amount whose CH ortho to N is at 125.3 and C-CN at 110.0 (N,N-disubstituted, not NH-aryl: compare 118.2/104.1 in the product), with the same line width as the unit, and with two 1H NH singlets of 0.13 each. A des-Boc chloride would need one NH of 0.27 and leave the ring unexplained. No MS, so probable.\", \"forms_by\": \"second SNAr of the product's cyanoanilino NH (or of 4-aminobenzonitrile twice) on a further chloropyrimidine, Boc lost\", \"assignments\": [{\"atoms\": \"ArCH3 x4 (s, 12H)\", \"atom_numbers\": [1, 11, 36, 45], \"nucleus\": \"1H\", \"shift\": \"2.376\"}, {\"atoms\": \"=CH-CN x2 (d, J 15.8 Hz, 2H)\", \"atom_numbers\": [6, 40], \"nucleus\": \"1H\", \"shift\": \"5.989\"}, {\"atoms\": \"pyrimidine H5 x2 (d, J 5.0 Hz, 2H)\", \"atom_numbers\": [15, 31], \"nucleus\": \"1H\", \"shift\": \"6.433\"}, {\"atoms\": \"NH (br s, 1H; the two NH appear separately, 6.97 and 7.38, either way round)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"6.972\"}, {\"atoms\": \"ArCH= x2 (d, J 16.0 Hz, 2H)\", \"atom_numbers\": [5, 39], \"nucleus\": \"1H\", \"shift\": \"7.289\"}, {\"atoms\": \"dimethylaryl H3/H5 x2 (s, 4H)\", \"atom_numbers\": [3, 9, 37, 43], \"nucleus\": \"1H\", \"shift\": \"7.298\"}, {\"atoms\": \"NH (br s, 1H)\", \"atom_numbers\": [33], \"nucleus\": \"1H\", \"shift\": \"7.375\"}, {\"atoms\": \"cyanophenyl H ortho to N (AA'BB', J 7.8 Hz, 2H)\", \"atom_numbers\": [21, 27], \"nucleus\": \"1H\", \"shift\": \"7.675\"}, {\"atoms\": \"cyanophenyl H ortho to CN (AA'BB', 2H)\", \"atom_numbers\": [22, 26], \"nucleus\": \"1H\", \"shift\": \"7.752\"}, {\"atoms\": \"pyrimidine H6 x2 (d, J 5.0 Hz, 2H)\", \"atom_numbers\": [16, 30], \"nucleus\": \"1H\", \"shift\": \"8.114\"}, {\"atoms\": \"ArCH3 (coincides with the product CH3 line)\", \"atom_numbers\": [1, 11, 36, 45], \"nucleus\": \"13C\", \"shift\": \"18.01\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6, 40], \"nucleus\": \"13C\", \"shift\": \"97.60\"}, {\"atoms\": \"pyrimidine C5\", \"atom_numbers\": [15, 31], \"nucleus\": \"13C\", \"shift\": \"103.62\"}, {\"atoms\": \"cyanophenyl CH ortho to N\", \"atom_numbers\": [21, 27], \"nucleus\": \"13C\", \"shift\": \"125.31\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 9, 37, 43], \"nucleus\": \"13C\", \"shift\": \"127.49\"}, {\"atoms\": \"dimethylaryl C-CH3\", \"atom_numbers\": [2, 10, 35, 44], \"nucleus\": \"13C\", \"shift\": \"130.66\"}, {\"atoms\": \"cyanophenyl CH ortho to CN\", \"atom_numbers\": [22, 26], \"nucleus\": \"13C\", \"shift\": \"133.69\"}, {\"atoms\": \"ArCH=\", \"atom_numbers\": [5, 39], \"nucleus\": \"13C\", \"shift\": \"147.77\"}, {\"atoms\": \"pyrimidine C6\", \"atom_numbers\": [16, 30], \"nucleus\": \"13C\", \"shift\": \"154.15\"}, {\"atoms\": \"CH3\", \"atom_numbers\": [1, 1, 11, 11, 36, 36, 45, 45], \"nucleus\": \"HSQC\", \"shift\": \"2.376, 17.99\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6, 6, 40, 40], \"nucleus\": \"HSQC\", \"shift\": \"5.989, 97.63\"}, {\"atoms\": \"pyrimidine H5/C5\", \"atom_numbers\": [15, 15, 31, 31], \"nucleus\": \"HSQC\", \"shift\": \"6.433, 103.58\"}, {\"atoms\": \"ArCH= (outer doublet line; pulled towards the amide ArCH=)\", \"atom_numbers\": [5, 5, 39, 39], \"nucleus\": \"HSQC\", \"shift\": \"7.273, 148.06\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 3, 9, 9, 37, 37, 43, 43], \"nucleus\": \"HSQC\", \"shift\": \"7.298, 127.41\"}, {\"atoms\": \"cyanophenyl CH ortho to N\", \"atom_numbers\": [21, 21, 27, 27], \"nucleus\": \"HSQC\", \"shift\": \"7.675, 125.33\"}, {\"atoms\": \"cyanophenyl CH ortho to CN\", \"atom_numbers\": [22, 22, 26, 26], \"nucleus\": \"HSQC\", \"shift\": \"7.752, 133.69\"}, {\"atoms\": \"pyrimidine H6/C6\", \"atom_numbers\": [16, 16, 30, 30], \"nucleus\": \"HSQC\", \"shift\": \"8.114, 154.15\"}, {\"atoms\": \"CH3 -> aryl CH\", \"atom_numbers\": [1, 3, 11, 9, 36, 37, 45, 43], \"nucleus\": \"HMBC\", \"shift\": \"2.376, 127.43\"}, {\"atoms\": \"CH3 -> C-CH3\", \"atom_numbers\": [1, 2, 11, 10, 36, 35, 45, 44], \"nucleus\": \"HMBC\", \"shift\": \"2.376, 130.73\"}, {\"atoms\": \"CH3 -> C1 (C-N)\", \"atom_numbers\": [1, 12, 11, 12, 36, 34, 45, 34], \"nucleus\": \"HMBC\", \"shift\": \"2.376, 141.27\"}, {\"atoms\": \"=CH-CN -> C#N\", \"atom_numbers\": [6, 7, 40, 41], \"nucleus\": \"HMBC\", \"shift\": \"5.989, 117.38\"}, {\"atoms\": \"=CH-CN -> aryl C4 (weak)\", \"atom_numbers\": [6, 4, 40, 38], \"nucleus\": \"HMBC\", \"shift\": \"5.989, 130.41\"}, {\"atoms\": \"=CH-CN -> ArCH=\", \"atom_numbers\": [6, 5, 40, 39], \"nucleus\": \"HMBC\", \"shift\": \"5.989, 147.74\"}, {\"atoms\": \"H5 -> C4 (weak)\", \"atom_numbers\": [15, 14, 31, 32], \"nucleus\": \"HMBC\", \"shift\": \"6.433, 161.45\"}, {\"atoms\": \"aryl H -> CH3\", \"atom_numbers\": [3, 1, 9, 11, 37, 36, 43, 45], \"nucleus\": \"HMBC\", \"shift\": \"7.298, 17.93\"}, {\"atoms\": \"aryl H -> C-CH3 (one unresolved peak with C4)\", \"atom_numbers\": [3, 2, 9, 10, 37, 35, 43, 44], \"nucleus\": \"HMBC\", \"shift\": \"7.298, 130.25\"}, {\"atoms\": \"aryl H -> C4 (same unresolved peak)\", \"atom_numbers\": [3, 4, 9, 4, 37, 38, 43, 38], \"nucleus\": \"HMBC\", \"shift\": \"7.298, 130.25\"}, {\"atoms\": \"aryl H -> C1\", \"atom_numbers\": [3, 12, 9, 12, 37, 34, 43, 34], \"nucleus\": \"HMBC\", \"shift\": \"7.298, 141.17\"}, {\"atoms\": \"aryl H -> ArCH=\", \"atom_numbers\": [3, 5, 9, 5, 37, 39, 43, 39], \"nucleus\": \"HMBC\", \"shift\": \"7.298, 147.92\"}, {\"atoms\": \"H ortho to N -> C-CN ipso\", \"atom_numbers\": [21, 23, 27, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.675, 110.02\"}, {\"atoms\": \"H ortho to N -> the other CH ortho to N\", \"atom_numbers\": [21, 27, 27, 21], \"nucleus\": \"HMBC\", \"shift\": \"7.675, 125.49\"}, {\"atoms\": \"H ortho to CN -> C-CN ipso\", \"atom_numbers\": [22, 23, 26, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.752, 110.09\"}, {\"atoms\": \"H ortho to CN -> C#N\", \"atom_numbers\": [22, 24, 26, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.752, 117.81\"}, {\"atoms\": \"H ortho to CN -> adjacent CH\", \"atom_numbers\": [22, 21, 26, 27], \"nucleus\": \"HMBC\", \"shift\": \"7.752, 125.28\"}, {\"atoms\": \"H ortho to CN -> the other CH ortho to CN\", \"atom_numbers\": [22, 26, 26, 22], \"nucleus\": \"HMBC\", \"shift\": \"7.752, 133.61\"}, {\"atoms\": \"H ortho to CN -> C1 (C-N)\", \"atom_numbers\": [22, 20, 26, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.752, 141.76\"}, {\"atoms\": \"H6 -> C5\", \"atom_numbers\": [16, 15, 30, 31], \"nucleus\": \"HMBC\", \"shift\": \"8.114, 103.38\"}, {\"atoms\": \"H6 -> C2\", \"atom_numbers\": [16, 18, 30, 28], \"nucleus\": \"HMBC\", \"shift\": \"8.114, 156.72\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [16, 14, 30, 32], \"nucleus\": \"HMBC\", \"shift\": \"8.114, 160.93\"}, {\"atoms\": \"=CH-CN / ArCH=\", \"atom_numbers\": [6, 5, 40, 39], \"nucleus\": \"COSY\", \"shift\": \"5.989, 7.280\"}, {\"atoms\": \"ArCH= / =CH-CN\", \"atom_numbers\": [5, 6, 39, 40], \"nucleus\": \"COSY\", \"shift\": \"7.273, 5.982\"}, {\"atoms\": \"H5 / H6\", \"atom_numbers\": [15, 16, 31, 30], \"nucleus\": \"COSY\", \"shift\": \"6.433, 8.107\"}, {\"atoms\": \"H6 / H5\", \"atom_numbers\": [16, 15, 30, 31], \"nucleus\": \"COSY\", \"shift\": \"8.114, 6.425\"}]}, {\"name\": \"Starting material: tert-butyl N-(2-chloropyrimidin-4-yl)-N-[4-[(E)-2-cyanoethenyl]-2,6-dimethylphenyl]carbamate\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1\", \"role\": \"starting material (unreacted)\", \"amount\": 0.13, \"amount_basis\": \"t-Bu 0.1297 (after removing the broad water line beneath it), CH3 0.129, ArH 0.128, =CH-CN 0.129, ArCH= 0.129, H5 0.131, H6 0.131\", \"confidence\": \"certain\", \"reason\": \"Only species with a Boc group (1.560, 9H; 28.25; O-C 82.8 by HMBC); pyrimidine H5/C5 strongly deshielded (6.97/111.0) as expected for N-Boc; no NH and no cyanophenyl ring at its narrow line width (0.89 Hz against 1.1 Hz for the ring signals), so it is not the N-Boc product.\", \"forms_by\": \"unreacted\", \"assignments\": [{\"atoms\": \"OC(CH3)3 (s, 9H)\", \"atom_numbers\": [18, 19, 20], \"nucleus\": \"1H\", \"shift\": \"1.560\"}, {\"atoms\": \"ArCH3 x2 (s, 6H)\", \"atom_numbers\": [1, 11], \"nucleus\": \"1H\", \"shift\": \"2.189\"}, {\"atoms\": \"=CH-CN (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"6.178\"}, {\"atoms\": \"pyrimidine H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"6.968\"}, {\"atoms\": \"ArCH= (d, J 16.0 Hz, 1H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.174\"}, {\"atoms\": \"dimethylaryl H3/H5 (s, 2H)\", \"atom_numbers\": [3, 9], \"nucleus\": \"1H\", \"shift\": \"7.396\"}, {\"atoms\": \"pyrimidine H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"8.157\"}, {\"atoms\": \"ArCH3\", \"atom_numbers\": [1, 11], \"nucleus\": \"13C\", \"shift\": \"18.93\"}, {\"atoms\": \"OC(CH3)3\", \"atom_numbers\": [18, 19, 20], \"nucleus\": \"13C\", \"shift\": \"28.25\"}, {\"atoms\": \"=CH-CN (about 4 sigma)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"98.98\"}, {\"atoms\": \"dimethylaryl CH (about 5 sigma)\", \"atom_numbers\": [3, 9], \"nucleus\": \"13C\", \"shift\": \"127.85\"}, {\"atoms\": \"OC(CH3)3\", \"atom_numbers\": [18, 18, 19, 19, 20, 20], \"nucleus\": \"HSQC\", \"shift\": \"1.560, 28.25\"}, {\"atoms\": \"ArCH3\", \"atom_numbers\": [1, 1, 11, 11], \"nucleus\": \"HSQC\", \"shift\": \"2.189, 18.90\"}, {\"atoms\": \"=CH-CN\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"6.178, 98.99\"}, {\"atoms\": \"pyrimidine H5/C5\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"6.968, 111.02\"}, {\"atoms\": \"ArCH= (outer doublet line; beside the product ArCH=)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.158, 148.77\"}, {\"atoms\": \"dimethylaryl CH\", \"atom_numbers\": [3, 3, 9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.396, 127.79\"}, {\"atoms\": \"pyrimidine H6/C6\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"8.157, 156.90\"}, {\"atoms\": \"C(CH3)3 -> the other CH3 carbons\", \"atom_numbers\": [18, 19, 18, 20, 19, 18, 19, 20, 20, 18, 20, 19], \"nucleus\": \"HMBC\", \"shift\": \"1.560, 28.12\"}, {\"atoms\": \"C(CH3)3 -> O-C quaternary\", \"atom_numbers\": [18, 17, 19, 17, 20, 17], \"nucleus\": \"HMBC\", \"shift\": \"1.560, 82.79\"}, {\"atoms\": \"CH3 -> aryl CH\", \"atom_numbers\": [1, 3, 11, 9], \"nucleus\": \"HMBC\", \"shift\": \"2.189, 127.76\"}, {\"atoms\": \"CH3 -> C-CH3\", \"atom_numbers\": [1, 2, 11, 10], \"nucleus\": \"HMBC\", \"shift\": \"2.189, 137.82\"}, {\"atoms\": \"H5 -> C4 (C4 rather than C2 by the 2-bond path; not proven)\", \"atom_numbers\": [22, 21], \"nucleus\": \"HMBC\", \"shift\": \"6.968, 158.53\"}, {\"atoms\": \"aryl H -> CH3\", \"atom_numbers\": [3, 1, 9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.396, 18.73\"}, {\"atoms\": \"aryl H -> C-CH3\", \"atom_numbers\": [3, 2, 9, 10], \"nucleus\": \"HMBC\", \"shift\": \"7.396, 137.75\"}, {\"atoms\": \"aryl H -> ArCH=\", \"atom_numbers\": [3, 5, 9, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.396, 148.09\"}, {\"atoms\": \"H6 -> C4\", \"atom_numbers\": [23, 21], \"nucleus\": \"HMBC\", \"shift\": \"8.157, 158.20\"}, {\"atoms\": \"=CH-CN / ArCH=\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"6.178, 7.167\"}, {\"atoms\": \"ArCH= / =CH-CN\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"7.158, 6.172\"}, {\"atoms\": \"H5 / H6\", \"atom_numbers\": [22, 23], \"nucleus\": \"COSY\", \"shift\": \"6.968, 8.144\"}, {\"atoms\": \"H6 / H5\", \"atom_numbers\": [23, 22], \"nucleus\": \"COSY\", \"shift\": \"8.157, 6.962\"}]}, {\"name\": \"Water\", \"smiles\": \"O\", \"role\": \"residual water in CDCl3\", \"amount\": 0.16, \"amount_basis\": \"broad component (about 4 Hz wide) fitted under the Boc singlet at 1.560 ppm, 0.32 H per product H, taken as 2H\", \"confidence\": \"probable\", \"reason\": \"Broad line exactly at the water position in CDCl3; the narrow 9H Boc line fitted on top matches the starting material on its own.\", \"forms_by\": \"work-up / solvent\", \"assignments\": [{\"atoms\": \"H2O (br s)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560\"}]}], \"sets\": [], \"unknowns\": [], \"absent\": [{\"name\": \"Des-Boc chloride intermediate (3-[4-[(2-chloropyrimidin-4-yl)amino]-3,5-dimethylphenyl]acrylonitrile)\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1\", \"at_most\": 0.01, \"amount_basis\": \"no fifth set of pyrimidine doublets or ArCH3 singlet; a 1H doublet at 0.01 would be about 6 sigma. This holds only if the 6.43/8.11 set is the bis-adduct as assigned; otherwise that set would be this compound at 0.27.\"}, {\"name\": \"N-Boc product (Boc retained after SNAr)\", \"smiles\": \"Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Nc2ccc(C#N)cc2)n1\", \"at_most\": 0.01, \"amount_basis\": \"single t-Bu line fully accounted for by the starting material; no second Boc singlet or extra pyrimidine set\"}, {\"name\": \"4-Aminobenzonitrile\", \"smiles\": \"N#Cc1ccc(N)cc1\", \"at_most\": 0.01, \"amount_basis\": \"no AA'BB' doublet near 6.65 ppm and no HSQC CH near 114 ppm above noise\"}, {\"name\": \"Acetic acid\", \"smiles\": \"CC(=O)O\", \"at_most\": 0.005, \"amount_basis\": \"no singlet at 2.0-2.15 ppm above noise (a 3H singlet at 0.005 would be about 9 sigma)\"}, {\"name\": \"Z-isomer of the product\", \"smiles\": \"Cc1cc(/C=C\\\\C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1\", \"at_most\": 0.01, \"amount_basis\": \"every vinyl doublet has J = 16 Hz; no 12 Hz doublet at 5.3-5.6 ppm\"}]}\n```",
+ "report": {
+  "unit": "product (rilpivirine) = 1.0; all amounts are moles per mole of product",
+  "mass_balance": "Four pyrimidine species account for every signal above noise. Per mole of product: product 1.00, benzamide (aryl nitrile hydrated) 0.35, N,N-bis(pyrimidinyl) over-arylation product 0.135 (it carries two SM-derived units, 0.27), unreacted Boc/chloro starting material 0.13. Of the SM-derived pyrimidine units (1.75 in total) 57% are product, 20% amide, 15% bis-adduct and 7% unreacted SM, so conversion is about 93%. No free 4-aminobenzonitrile, acetic acid, des-Boc chloride, N-Boc product or Z-isomer is detected (each at most 0.005-0.01); no tert-butyl by-product remains. Water (about 0.16) sits under the Boc singlet at 1.56 ppm. Amounts come from Lorentzian and AA'BB' line-shape fits of the 1H spectrum (10 s delay, 30 degree pulse); independent signals of one compound agree within 1-3%. The bis-adduct is the least secure call: it rests on a 2:1 ratio of pyrimidine/dimethylaryl units to an N,N-disubstituted cyanophenyl ring, two 1H NH signals at half the unit intensity, and no NH left over for a des-Boc chloride; LC-MS would confirm it.\nNot assigned: (1) Amide: the 13C 1D lines of its quaternary carbons (C-CH3, C4, C1, vinyl CN, benzamide C1 and C ipso to C=O, C=O, pyrimidine C2) are below the noise (expected about 3 sigma) and are located only through HMBC; its CH3 HSQC and most CH3 HMBC peaks are not resolved from the product CH3 (0.015 ppm apart in F2). (2) Bis-adduct: quaternary 13C lines other than C-CH3 are below the noise (HMBC only); its CH3 carbon coincides with the product line at 18.01. (3) Starting material: 13C 1D lines of pyrimidine C5, C6, ArCH= (seen in HSQC at 111.0, 156.9, 148.8) and of all quaternary carbons are below the noise; C=O, CN and pyrimidine C2 give no HMBC peak. (4) Product: the H6 to C2 HMBC peak is not observed; the two NH singlets (6.33/6.39) cannot be told apart, and the same holds for the NH pairs of the amide and the bis-adduct. (5) COSY cross-peaks within the cyanophenyl AA'BB' systems of the product and the bis-adduct are not resolved from the diagonal. (6) HMBC F1 reads about 0.1 ppm low against the 13C spectrum; cross-peaks are quoted as measured. No 19F, 31P or chromatographic data were supplied.",
+  "compounds": [
+   {
+    "name": "Rilpivirine (product)",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; mean of seven resolved 1H signals (CH3, ArH, both vinyl H, H5, H6, AA'BB' ring), which agree within 1%",
+    "confidence": "certain",
+    "reason": "Complete 1H/13C set for the scheme product: E-acrylonitrile (J 16.0 Hz, HMBC to CN 118.5), 2,4-diaminopyrimidine H5/H6 (6.29/7.91, J 5.0 Hz), NH-linked 4-cyanophenyl AA'BB' (CH 118.2/133.2, C-CN 104.1), two 1H NH, no Boc; all 17 carbons seen in the 13C spectrum.",
+    "forms_by": "SNAr of 4-aminobenzonitrile at C2-Cl of the starting material with loss of Boc under HCl/AcOH",
+    "assignments": [
+     {
+      "atoms": "ArCH3 x2 (s, 6H)",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "2.320"
+     },
+     {
+      "atoms": "=CH-CN (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "5.805"
+     },
+     {
+      "atoms": "pyrimidine H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "6.290"
+     },
+     {
+      "atoms": "NH (br s, 1H; the two NH at 6.33/6.39 are interchangeable)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.329"
+     },
+     {
+      "atoms": "NH (br s, 1H; interchangeable with 6.33)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "6.388"
+     },
+     {
+      "atoms": "ArCH= (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.191"
+     },
+     {
+      "atoms": "dimethylaryl H3/H5 (s, 2H)",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.217"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to NH (AA'BB', J 7.8 Hz, 2H)",
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "7.573"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to CN (AA'BB', 2H)",
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.601"
+     },
+     {
+      "atoms": "pyrimidine H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.910"
+     },
+     {
+      "atoms": "ArCH3",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "18.01"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "94.05"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "102.03"
+     },
+     {
+      "atoms": "cyanophenyl C-CN (ipso)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "104.12"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to NH",
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "118.16"
+     },
+     {
+      "atoms": "vinyl C#N",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "118.53"
+     },
+     {
+      "atoms": "aryl C#N",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "118.69"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "127.09"
+     },
+     {
+      "atoms": "dimethylaryl C4 (vinyl-bearing)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "131.25"
+     },
+     {
+      "atoms": "dimethylaryl C-CH3 (2C)",
+      "atom_numbers": [
+       2,
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "131.43"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to CN",
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "133.22"
+     },
+     {
+      "atoms": "dimethylaryl C1 (C-N)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "142.19"
+     },
+     {
+      "atoms": "cyanophenyl C1 (C-N)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "142.77"
+     },
+     {
+      "atoms": "ArCH=",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "149.08"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "155.06"
+     },
+     {
+      "atoms": "pyrimidine C2",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "158.28"
+     },
+     {
+      "atoms": "pyrimidine C4",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "162.28"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.320, 18.02"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.805, 94.05"
+     },
+     {
+      "atoms": "pyrimidine H5/C5",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.290, 102.02"
+     },
+     {
+      "atoms": "ArCH=",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.191, 149.06"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.217, 127.10"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to NH",
+      "atom_numbers": [
+       21,
+       21,
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.573, 118.15"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to CN",
+      "atom_numbers": [
+       22,
+       22,
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.601, 133.22"
+     },
+     {
+      "atoms": "pyrimidine H6/C6",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.910, 155.06"
+     },
+     {
+      "atoms": "CH3 -> aryl CH",
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.320, 126.97"
+     },
+     {
+      "atoms": "CH3 -> C-CH3",
+      "atom_numbers": [
+       1,
+       2,
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.320, 131.34"
+     },
+     {
+      "atoms": "CH3 -> C1 (C-N)",
+      "atom_numbers": [
+       1,
+       12,
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.320, 142.29"
+     },
+     {
+      "atoms": "=CH-CN -> C#N",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.805, 118.44"
+     },
+     {
+      "atoms": "=CH-CN -> aryl C4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.805, 131.14"
+     },
+     {
+      "atoms": "=CH-CN -> ArCH=",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.805, 149.03"
+     },
+     {
+      "atoms": "H5 -> C6",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.290, 154.92"
+     },
+     {
+      "atoms": "H5 -> C4",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.290, 162.21"
+     },
+     {
+      "atoms": "ArCH= -> =CH-CN",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.191, 93.95"
+     },
+     {
+      "atoms": "ArCH= -> C#N",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.191, 118.40"
+     },
+     {
+      "atoms": "ArCH= -> aryl CH",
+      "atom_numbers": [
+       5,
+       3,
+       5,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.191, 126.92"
+     },
+     {
+      "atoms": "aryl H -> CH3",
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.217, 17.89"
+     },
+     {
+      "atoms": "aryl H -> C-CH3 (one unresolved peak with C4)",
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.217, 131.29"
+     },
+     {
+      "atoms": "aryl H -> C4 (same unresolved peak)",
+      "atom_numbers": [
+       3,
+       4,
+       9,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.217, 131.29"
+     },
+     {
+      "atoms": "aryl H -> C1",
+      "atom_numbers": [
+       3,
+       12,
+       9,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.217, 142.23"
+     },
+     {
+      "atoms": "aryl H -> ArCH=",
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.217, 148.96"
+     },
+     {
+      "atoms": "H ortho to NH -> C-CN ipso",
+      "atom_numbers": [
+       21,
+       23,
+       27,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.573, 104.05"
+     },
+     {
+      "atoms": "H ortho to NH -> the other CH ortho to NH",
+      "atom_numbers": [
+       21,
+       27,
+       27,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.573, 118.11"
+     },
+     {
+      "atoms": "H ortho to NH -> adjacent CH",
+      "atom_numbers": [
+       21,
+       22,
+       27,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.573, 133.13"
+     },
+     {
+      "atoms": "H ortho to CN -> C-CN ipso",
+      "atom_numbers": [
+       22,
+       23,
+       26,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.601, 104.01"
+     },
+     {
+      "atoms": "H ortho to CN -> C#N",
+      "atom_numbers": [
+       22,
+       24,
+       26,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.601, 118.21"
+     },
+     {
+      "atoms": "H ortho to CN -> the other CH ortho to CN",
+      "atom_numbers": [
+       22,
+       26,
+       26,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.601, 133.12"
+     },
+     {
+      "atoms": "H ortho to CN -> C1 (C-N)",
+      "atom_numbers": [
+       22,
+       20,
+       26,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.601, 142.65"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.910, 162.17"
+     },
+     {
+      "atoms": "=CH-CN / ArCH=",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "5.805, 7.185"
+     },
+     {
+      "atoms": "ArCH= / =CH-CN",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "7.191, 5.799"
+     },
+     {
+      "atoms": "H5 / H6",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "6.290, 7.904"
+     },
+     {
+      "atoms": "H6 / H5",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.910, 6.283"
+     }
+    ]
+   },
+   {
+    "name": "Rilpivirine benzamide: 4-[[4-[4-[(E)-2-cyanoethenyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzamide",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C(N)=O)cc2)n1",
+    "role": "side product (nitrile hydration)",
+    "amount": 0.35,
+    "amount_basis": "CH3 0.350, ArH 0.350, =CH-CN 0.342, ArCH= 0.348, H5 0.349, H6 0.351, AA'BB' ring 0.350 (per H, product H = 1)",
+    "confidence": "certain",
+    "reason": "Product-like set with intact acrylonitrile (5.96/7.30, J 16 Hz, HMBC to CN 118.8), but the para ring has CH at 129.0/118.1 instead of 133.2/118.2 and its 7.83 protons correlate to a carbonyl at 166.5; four exchangeable H in a 2:1:1 pattern (CONH2 5.74, NH 6.03, NH 7.57). An acid would show three.",
+    "forms_by": "acid-mediated hydration of the aryl nitrile of the product (HCl/H2O/AcOH)",
+    "assignments": [
+     {
+      "atoms": "ArCH3 x2 (s, 6H)",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "2.335"
+     },
+     {
+      "atoms": "C(=O)NH2 (br s, 2H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "5.743"
+     },
+     {
+      "atoms": "=CH-CN (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "5.957"
+     },
+     {
+      "atoms": "NH (br s, 1H; interchangeable with the NH at 7.57)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.033"
+     },
+     {
+      "atoms": "pyrimidine H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "6.463"
+     },
+     {
+      "atoms": "dimethylaryl H3/H5 (s, 2H)",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.278"
+     },
+     {
+      "atoms": "ArCH= (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.301"
+     },
+     {
+      "atoms": "benzamide H ortho to NH (AA'BB', J 7.8 Hz, 2H; under the product ring multiplet)",
+      "atom_numbers": [
+       21,
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "7.552"
+     },
+     {
+      "atoms": "NH (br s, 1H; under the product ring multiplet, from line-shape fit)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.569"
+     },
+     {
+      "atoms": "benzamide H ortho to C=O (AA'BB', 2H)",
+      "atom_numbers": [
+       22,
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "7.826"
+     },
+     {
+      "atoms": "pyrimidine H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.956"
+     },
+     {
+      "atoms": "ArCH3",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "18.10"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "93.54"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "101.65"
+     },
+     {
+      "atoms": "benzamide CH ortho to NH",
+      "atom_numbers": [
+       21,
+       28
+      ],
+      "nucleus": "13C",
+      "shift": "118.08"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "127.26"
+     },
+     {
+      "atoms": "benzamide CH ortho to C=O",
+      "atom_numbers": [
+       22,
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "129.00"
+     },
+     {
+      "atoms": "ArCH=",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "148.91"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "155.27"
+     },
+     {
+      "atoms": "pyrimidine C4 (weak, ~5 sigma)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "162.73"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.957, 93.53"
+     },
+     {
+      "atoms": "pyrimidine H5/C5",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.463, 101.66"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.278, 127.30"
+     },
+     {
+      "atoms": "ArCH= (outer doublet line; overlaps the bis-adduct ArCH=)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.317, 148.77"
+     },
+     {
+      "atoms": "benzamide CH ortho to NH",
+      "atom_numbers": [
+       21,
+       21,
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.552, 118.13"
+     },
+     {
+      "atoms": "benzamide CH ortho to C=O",
+      "atom_numbers": [
+       22,
+       22,
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.826, 129.00"
+     },
+     {
+      "atoms": "pyrimidine H6/C6",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.956, 155.21"
+     },
+     {
+      "atoms": "CH3 -> C1 (C-N) (shoulder on the product peak)",
+      "atom_numbers": [
+       1,
+       12,
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.34, 140.6"
+     },
+     {
+      "atoms": "=CH-CN -> C#N",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.957, 118.75"
+     },
+     {
+      "atoms": "=CH-CN -> aryl C4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.957, 131.22"
+     },
+     {
+      "atoms": "=CH-CN -> ArCH=",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.957, 148.81"
+     },
+     {
+      "atoms": "H5 -> C4",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.463, 162.63"
+     },
+     {
+      "atoms": "aryl H -> CH3",
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.278, 17.99"
+     },
+     {
+      "atoms": "aryl H -> C-CH3 (one unresolved peak with C4)",
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.278, 131.51"
+     },
+     {
+      "atoms": "aryl H -> C4 (same unresolved peak)",
+      "atom_numbers": [
+       3,
+       4,
+       9,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.278, 131.51"
+     },
+     {
+      "atoms": "aryl H -> C1",
+      "atom_numbers": [
+       3,
+       12,
+       9,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.278, 141.11"
+     },
+     {
+      "atoms": "aryl H -> ArCH=",
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.278, 148.70"
+     },
+     {
+      "atoms": "ArCH= -> =CH-CN",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.317, 93.50"
+     },
+     {
+      "atoms": "ArCH= -> C#N",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.317, 118.55"
+     },
+     {
+      "atoms": "ArCH= -> aryl CH",
+      "atom_numbers": [
+       5,
+       3,
+       5,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.317, 127.15"
+     },
+     {
+      "atoms": "H ortho to NH -> C ipso to C=O",
+      "atom_numbers": [
+       21,
+       23,
+       28,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.552, 128.32"
+     },
+     {
+      "atoms": "H ortho to C=O -> adjacent CH",
+      "atom_numbers": [
+       22,
+       21,
+       27,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.826, 117.97"
+     },
+     {
+      "atoms": "H ortho to C=O -> C ipso to C=O",
+      "atom_numbers": [
+       22,
+       23,
+       27,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.826, 127.52"
+     },
+     {
+      "atoms": "H ortho to C=O -> C1 (C-N)",
+      "atom_numbers": [
+       22,
+       20,
+       27,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.826, 142.19"
+     },
+     {
+      "atoms": "H ortho to C=O -> C=O",
+      "atom_numbers": [
+       22,
+       24,
+       27,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.826, 166.45"
+     },
+     {
+      "atoms": "H6 -> C5",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.956, 101.64"
+     },
+     {
+      "atoms": "H6 -> C2",
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.956, 159.33"
+     },
+     {
+      "atoms": "=CH-CN / ArCH=",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "5.957, 7.296"
+     },
+     {
+      "atoms": "ArCH= / =CH-CN",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "7.317, 5.956"
+     },
+     {
+      "atoms": "H5 / H6",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "6.463, 7.952"
+     },
+     {
+      "atoms": "H6 / H5",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.956, 6.457"
+     },
+     {
+      "atoms": "H ortho to C=O / H ortho to NH",
+      "atom_numbers": [
+       22,
+       21,
+       27,
+       28
+      ],
+      "nucleus": "COSY",
+      "shift": "7.826, 7.548"
+     },
+     {
+      "atoms": "H ortho to NH / H ortho to C=O",
+      "atom_numbers": [
+       21,
+       22,
+       28,
+       27
+      ],
+      "nucleus": "COSY",
+      "shift": "7.552, 7.797"
+     }
+    ]
+   },
+   {
+    "name": "Bis-arylation product: 4-[bis[4-[4-[(E)-2-cyanoethenyl]-2,6-dimethylanilino]pyrimidin-2-yl]amino]benzonitrile",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(N(c2ccc(C#N)cc2)c2nccc(Nc3c(C)cc(/C=C/C#N)cc3C)n2)n1",
+    "role": "side product (over-arylation)",
+    "amount": 0.135,
+    "amount_basis": "half of the per-unit value 0.2705 (CH3 0.269, ArH 0.269, vinyl 0.269/0.277, H5 0.271, H6 0.273); cyanophenyl ring 0.133 per molecule; NH 0.1345 and 0.129",
+    "confidence": "probable",
+    "reason": "A third dimethylaryl-pyrimidine unit (H5/H6 6.43/8.11, no Boc) at 0.27 comes with a cyanophenyl AA'BB' ring at exactly half that amount whose CH ortho to N is at 125.3 and C-CN at 110.0 (N,N-disubstituted, not NH-aryl: compare 118.2/104.1 in the product), with the same line width as the unit, and with two 1H NH singlets of 0.13 each. A des-Boc chloride would need one NH of 0.27 and leave the ring unexplained. No MS, so probable.",
+    "forms_by": "second SNAr of the product's cyanoanilino NH (or of 4-aminobenzonitrile twice) on a further chloropyrimidine, Boc lost",
+    "assignments": [
+     {
+      "atoms": "ArCH3 x4 (s, 12H)",
+      "atom_numbers": [
+       1,
+       11,
+       36,
+       45
+      ],
+      "nucleus": "1H",
+      "shift": "2.376"
+     },
+     {
+      "atoms": "=CH-CN x2 (d, J 15.8 Hz, 2H)",
+      "atom_numbers": [
+       6,
+       40
+      ],
+      "nucleus": "1H",
+      "shift": "5.989"
+     },
+     {
+      "atoms": "pyrimidine H5 x2 (d, J 5.0 Hz, 2H)",
+      "atom_numbers": [
+       15,
+       31
+      ],
+      "nucleus": "1H",
+      "shift": "6.433"
+     },
+     {
+      "atoms": "NH (br s, 1H; the two NH appear separately, 6.97 and 7.38, either way round)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.972"
+     },
+     {
+      "atoms": "ArCH= x2 (d, J 16.0 Hz, 2H)",
+      "atom_numbers": [
+       5,
+       39
+      ],
+      "nucleus": "1H",
+      "shift": "7.289"
+     },
+     {
+      "atoms": "dimethylaryl H3/H5 x2 (s, 4H)",
+      "atom_numbers": [
+       3,
+       9,
+       37,
+       43
+      ],
+      "nucleus": "1H",
+      "shift": "7.298"
+     },
+     {
+      "atoms": "NH (br s, 1H)",
+      "atom_numbers": [
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.375"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to N (AA'BB', J 7.8 Hz, 2H)",
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "7.675"
+     },
+     {
+      "atoms": "cyanophenyl H ortho to CN (AA'BB', 2H)",
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "7.752"
+     },
+     {
+      "atoms": "pyrimidine H6 x2 (d, J 5.0 Hz, 2H)",
+      "atom_numbers": [
+       16,
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "8.114"
+     },
+     {
+      "atoms": "ArCH3 (coincides with the product CH3 line)",
+      "atom_numbers": [
+       1,
+       11,
+       36,
+       45
+      ],
+      "nucleus": "13C",
+      "shift": "18.01"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6,
+       40
+      ],
+      "nucleus": "13C",
+      "shift": "97.60"
+     },
+     {
+      "atoms": "pyrimidine C5",
+      "atom_numbers": [
+       15,
+       31
+      ],
+      "nucleus": "13C",
+      "shift": "103.62"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to N",
+      "atom_numbers": [
+       21,
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "125.31"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       9,
+       37,
+       43
+      ],
+      "nucleus": "13C",
+      "shift": "127.49"
+     },
+     {
+      "atoms": "dimethylaryl C-CH3",
+      "atom_numbers": [
+       2,
+       10,
+       35,
+       44
+      ],
+      "nucleus": "13C",
+      "shift": "130.66"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to CN",
+      "atom_numbers": [
+       22,
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "133.69"
+     },
+     {
+      "atoms": "ArCH=",
+      "atom_numbers": [
+       5,
+       39
+      ],
+      "nucleus": "13C",
+      "shift": "147.77"
+     },
+     {
+      "atoms": "pyrimidine C6",
+      "atom_numbers": [
+       16,
+       30
+      ],
+      "nucleus": "13C",
+      "shift": "154.15"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11,
+       36,
+       36,
+       45,
+       45
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.376, 17.99"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6,
+       6,
+       40,
+       40
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.989, 97.63"
+     },
+     {
+      "atoms": "pyrimidine H5/C5",
+      "atom_numbers": [
+       15,
+       15,
+       31,
+       31
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.433, 103.58"
+     },
+     {
+      "atoms": "ArCH= (outer doublet line; pulled towards the amide ArCH=)",
+      "atom_numbers": [
+       5,
+       5,
+       39,
+       39
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.273, 148.06"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9,
+       37,
+       37,
+       43,
+       43
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.298, 127.41"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to N",
+      "atom_numbers": [
+       21,
+       21,
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.675, 125.33"
+     },
+     {
+      "atoms": "cyanophenyl CH ortho to CN",
+      "atom_numbers": [
+       22,
+       22,
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.752, 133.69"
+     },
+     {
+      "atoms": "pyrimidine H6/C6",
+      "atom_numbers": [
+       16,
+       16,
+       30,
+       30
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.114, 154.15"
+     },
+     {
+      "atoms": "CH3 -> aryl CH",
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9,
+       36,
+       37,
+       45,
+       43
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.376, 127.43"
+     },
+     {
+      "atoms": "CH3 -> C-CH3",
+      "atom_numbers": [
+       1,
+       2,
+       11,
+       10,
+       36,
+       35,
+       45,
+       44
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.376, 130.73"
+     },
+     {
+      "atoms": "CH3 -> C1 (C-N)",
+      "atom_numbers": [
+       1,
+       12,
+       11,
+       12,
+       36,
+       34,
+       45,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.376, 141.27"
+     },
+     {
+      "atoms": "=CH-CN -> C#N",
+      "atom_numbers": [
+       6,
+       7,
+       40,
+       41
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.989, 117.38"
+     },
+     {
+      "atoms": "=CH-CN -> aryl C4 (weak)",
+      "atom_numbers": [
+       6,
+       4,
+       40,
+       38
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.989, 130.41"
+     },
+     {
+      "atoms": "=CH-CN -> ArCH=",
+      "atom_numbers": [
+       6,
+       5,
+       40,
+       39
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.989, 147.74"
+     },
+     {
+      "atoms": "H5 -> C4 (weak)",
+      "atom_numbers": [
+       15,
+       14,
+       31,
+       32
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.433, 161.45"
+     },
+     {
+      "atoms": "aryl H -> CH3",
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11,
+       37,
+       36,
+       43,
+       45
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.298, 17.93"
+     },
+     {
+      "atoms": "aryl H -> C-CH3 (one unresolved peak with C4)",
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10,
+       37,
+       35,
+       43,
+       44
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.298, 130.25"
+     },
+     {
+      "atoms": "aryl H -> C4 (same unresolved peak)",
+      "atom_numbers": [
+       3,
+       4,
+       9,
+       4,
+       37,
+       38,
+       43,
+       38
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.298, 130.25"
+     },
+     {
+      "atoms": "aryl H -> C1",
+      "atom_numbers": [
+       3,
+       12,
+       9,
+       12,
+       37,
+       34,
+       43,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.298, 141.17"
+     },
+     {
+      "atoms": "aryl H -> ArCH=",
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5,
+       37,
+       39,
+       43,
+       39
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.298, 147.92"
+     },
+     {
+      "atoms": "H ortho to N -> C-CN ipso",
+      "atom_numbers": [
+       21,
+       23,
+       27,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.675, 110.02"
+     },
+     {
+      "atoms": "H ortho to N -> the other CH ortho to N",
+      "atom_numbers": [
+       21,
+       27,
+       27,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.675, 125.49"
+     },
+     {
+      "atoms": "H ortho to CN -> C-CN ipso",
+      "atom_numbers": [
+       22,
+       23,
+       26,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.752, 110.09"
+     },
+     {
+      "atoms": "H ortho to CN -> C#N",
+      "atom_numbers": [
+       22,
+       24,
+       26,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.752, 117.81"
+     },
+     {
+      "atoms": "H ortho to CN -> adjacent CH",
+      "atom_numbers": [
+       22,
+       21,
+       26,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.752, 125.28"
+     },
+     {
+      "atoms": "H ortho to CN -> the other CH ortho to CN",
+      "atom_numbers": [
+       22,
+       26,
+       26,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.752, 133.61"
+     },
+     {
+      "atoms": "H ortho to CN -> C1 (C-N)",
+      "atom_numbers": [
+       22,
+       20,
+       26,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.752, 141.76"
+     },
+     {
+      "atoms": "H6 -> C5",
+      "atom_numbers": [
+       16,
+       15,
+       30,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.114, 103.38"
+     },
+     {
+      "atoms": "H6 -> C2",
+      "atom_numbers": [
+       16,
+       18,
+       30,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.114, 156.72"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       16,
+       14,
+       30,
+       32
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.114, 160.93"
+     },
+     {
+      "atoms": "=CH-CN / ArCH=",
+      "atom_numbers": [
+       6,
+       5,
+       40,
+       39
+      ],
+      "nucleus": "COSY",
+      "shift": "5.989, 7.280"
+     },
+     {
+      "atoms": "ArCH= / =CH-CN",
+      "atom_numbers": [
+       5,
+       6,
+       39,
+       40
+      ],
+      "nucleus": "COSY",
+      "shift": "7.273, 5.982"
+     },
+     {
+      "atoms": "H5 / H6",
+      "atom_numbers": [
+       15,
+       16,
+       31,
+       30
+      ],
+      "nucleus": "COSY",
+      "shift": "6.433, 8.107"
+     },
+     {
+      "atoms": "H6 / H5",
+      "atom_numbers": [
+       16,
+       15,
+       30,
+       31
+      ],
+      "nucleus": "COSY",
+      "shift": "8.114, 6.425"
+     }
+    ]
+   },
+   {
+    "name": "Starting material: tert-butyl N-(2-chloropyrimidin-4-yl)-N-[4-[(E)-2-cyanoethenyl]-2,6-dimethylphenyl]carbamate",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Cl)n1",
+    "role": "starting material (unreacted)",
+    "amount": 0.13,
+    "amount_basis": "t-Bu 0.1297 (after removing the broad water line beneath it), CH3 0.129, ArH 0.128, =CH-CN 0.129, ArCH= 0.129, H5 0.131, H6 0.131",
+    "confidence": "certain",
+    "reason": "Only species with a Boc group (1.560, 9H; 28.25; O-C 82.8 by HMBC); pyrimidine H5/C5 strongly deshielded (6.97/111.0) as expected for N-Boc; no NH and no cyanophenyl ring at its narrow line width (0.89 Hz against 1.1 Hz for the ring signals), so it is not the N-Boc product.",
+    "forms_by": "unreacted",
+    "assignments": [
+     {
+      "atoms": "OC(CH3)3 (s, 9H)",
+      "atom_numbers": [
+       18,
+       19,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     },
+     {
+      "atoms": "ArCH3 x2 (s, 6H)",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "2.189"
+     },
+     {
+      "atoms": "=CH-CN (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "6.178"
+     },
+     {
+      "atoms": "pyrimidine H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "6.968"
+     },
+     {
+      "atoms": "ArCH= (d, J 16.0 Hz, 1H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.174"
+     },
+     {
+      "atoms": "dimethylaryl H3/H5 (s, 2H)",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.396"
+     },
+     {
+      "atoms": "pyrimidine H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "8.157"
+     },
+     {
+      "atoms": "ArCH3",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "18.93"
+     },
+     {
+      "atoms": "OC(CH3)3",
+      "atom_numbers": [
+       18,
+       19,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "28.25"
+     },
+     {
+      "atoms": "=CH-CN (about 4 sigma)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "98.98"
+     },
+     {
+      "atoms": "dimethylaryl CH (about 5 sigma)",
+      "atom_numbers": [
+       3,
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "127.85"
+     },
+     {
+      "atoms": "OC(CH3)3",
+      "atom_numbers": [
+       18,
+       18,
+       19,
+       19,
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.560, 28.25"
+     },
+     {
+      "atoms": "ArCH3",
+      "atom_numbers": [
+       1,
+       1,
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.189, 18.90"
+     },
+     {
+      "atoms": "=CH-CN",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.178, 98.99"
+     },
+     {
+      "atoms": "pyrimidine H5/C5",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.968, 111.02"
+     },
+     {
+      "atoms": "ArCH= (outer doublet line; beside the product ArCH=)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.158, 148.77"
+     },
+     {
+      "atoms": "dimethylaryl CH",
+      "atom_numbers": [
+       3,
+       3,
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.396, 127.79"
+     },
+     {
+      "atoms": "pyrimidine H6/C6",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.157, 156.90"
+     },
+     {
+      "atoms": "C(CH3)3 -> the other CH3 carbons",
+      "atom_numbers": [
+       18,
+       19,
+       18,
+       20,
+       19,
+       18,
+       19,
+       20,
+       20,
+       18,
+       20,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.560, 28.12"
+     },
+     {
+      "atoms": "C(CH3)3 -> O-C quaternary",
+      "atom_numbers": [
+       18,
+       17,
+       19,
+       17,
+       20,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.560, 82.79"
+     },
+     {
+      "atoms": "CH3 -> aryl CH",
+      "atom_numbers": [
+       1,
+       3,
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.189, 127.76"
+     },
+     {
+      "atoms": "CH3 -> C-CH3",
+      "atom_numbers": [
+       1,
+       2,
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.189, 137.82"
+     },
+     {
+      "atoms": "H5 -> C4 (C4 rather than C2 by the 2-bond path; not proven)",
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.968, 158.53"
+     },
+     {
+      "atoms": "aryl H -> CH3",
+      "atom_numbers": [
+       3,
+       1,
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.396, 18.73"
+     },
+     {
+      "atoms": "aryl H -> C-CH3",
+      "atom_numbers": [
+       3,
+       2,
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.396, 137.75"
+     },
+     {
+      "atoms": "aryl H -> ArCH=",
+      "atom_numbers": [
+       3,
+       5,
+       9,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.396, 148.09"
+     },
+     {
+      "atoms": "H6 -> C4",
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.157, 158.20"
+     },
+     {
+      "atoms": "=CH-CN / ArCH=",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "6.178, 7.167"
+     },
+     {
+      "atoms": "ArCH= / =CH-CN",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "7.158, 6.172"
+     },
+     {
+      "atoms": "H5 / H6",
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "nucleus": "COSY",
+      "shift": "6.968, 8.144"
+     },
+     {
+      "atoms": "H6 / H5",
+      "atom_numbers": [
+       23,
+       22
+      ],
+      "nucleus": "COSY",
+      "shift": "8.157, 6.962"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "role": "residual water in CDCl3",
+    "amount": 0.16,
+    "amount_basis": "broad component (about 4 Hz wide) fitted under the Boc singlet at 1.560 ppm, 0.32 H per product H, taken as 2H",
+    "confidence": "probable",
+    "reason": "Broad line exactly at the water position in CDCl3; the narrow 9H Boc line fitted on top matches the starting material on its own.",
+    "forms_by": "work-up / solvent",
+    "assignments": [
+     {
+      "atoms": "H2O (br s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "Des-Boc chloride intermediate (3-[4-[(2-chloropyrimidin-4-yl)amino]-3,5-dimethylphenyl]acrylonitrile)",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Cl)n1",
+    "at_most": 0.01,
+    "amount_basis": "no fifth set of pyrimidine doublets or ArCH3 singlet; a 1H doublet at 0.01 would be about 6 sigma. This holds only if the 6.43/8.11 set is the bis-adduct as assigned; otherwise that set would be this compound at 0.27."
+   },
+   {
+    "name": "N-Boc product (Boc retained after SNAr)",
+    "smiles": "Cc1cc(/C=C/C#N)cc(C)c1N(C(=O)OC(C)(C)C)c1ccnc(Nc2ccc(C#N)cc2)n1",
+    "at_most": 0.01,
+    "amount_basis": "single t-Bu line fully accounted for by the starting material; no second Boc singlet or extra pyrimidine set"
+   },
+   {
+    "name": "4-Aminobenzonitrile",
+    "smiles": "N#Cc1ccc(N)cc1",
+    "at_most": 0.01,
+    "amount_basis": "no AA'BB' doublet near 6.65 ppm and no HSQC CH near 114 ppm above noise"
+   },
+   {
+    "name": "Acetic acid",
+    "smiles": "CC(=O)O",
+    "at_most": 0.005,
+    "amount_basis": "no singlet at 2.0-2.15 ppm above noise (a 3H singlet at 0.005 would be about 9 sigma)"
+   },
+   {
+    "name": "Z-isomer of the product",
+    "smiles": "Cc1cc(/C=C\\C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+    "at_most": 0.01,
+    "amount_basis": "every vinyl doublet has J = 16 Hz; no 12 Hz doublet at 5.3-5.6 ppm"
+   }
+  ]
+ }
+}

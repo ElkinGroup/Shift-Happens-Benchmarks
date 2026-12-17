@@ -1,0 +1,104 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O22-tb",
+ "when": "2026-12-15 11:07:50",
+ "analysis_seconds": 542.6,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/3 HSQC: The spectrum's chemical-shift scale appears offset: the 20 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -0.73 ppm (\u00b9\u00b3C).",
+  "6 of 8 compounds predicted; 6 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6016 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.254 ppm 13C); phase fine; tallest point 199 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.762 ppm 13C); signs usable; tallest point 786 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 382 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4644 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "10 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C11H14N2O2S)",
+   "smiles": "CNS(=O)(=O)CCc1ccc2[nH]ccc2c1",
+   "word": "Found",
+   "amount": 0.5271263620448738,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C17H23N3O2S)",
+   "smiles": "CNS(=O)(=O)CCc1ccc2[nH]cc(C3=CCN(C)CC3)c2c1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Methanol",
+   "smiles": "CO",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "1-Methyl-4-piperidone",
+   "smiles": "CN1CCC(=O)CC1",
+   "word": "Possibly",
+   "amount": 0.07290513991124624,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydroxide ion",
+   "smiles": "[OH-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base",
+   "smiles": "C[NH+]1CCC(=O)CC1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

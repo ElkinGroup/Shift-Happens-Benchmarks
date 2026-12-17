@@ -1,0 +1,3196 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O14",
+ "seconds": 2781.5,
+ "dollars": 17.7906,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 75,
+ "tokens_detail": {
+  "input": 152,
+  "output": 220614,
+  "cache_write": 492551,
+  "cache_read": 20196487
+ },
+ "calls": [
+  {
+   "seconds": 1581.4,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    98831,
+    330117,
+    10341739
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 1114.1,
+   "stop": "end_turn",
+   "tokens": [
+    50,
+    121783,
+    162434,
+    9854748
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains six naphthyl ether species and nothing else above about 0.5 mol%: the aldehyde is the main component (52 mol%), with about 92% of the bromide converted.\n\n| Compound | Amount (product = 1.00) | mol% | Key evidence | Confidence |\n|---|---|---|---|---|\n| Product aldehyde, ArCHO | 1.00 | 52 | CHO 10.143 / 192.30; full HSQC/HMBC/COSY assignment | certain |\n| Debrominated arene, ArH | 0.36 | 19 | seven aromatic CH, including two ddd at 7.41 / 7.32; C\u20112 155.6 | certain |\n| Naphthol, ArOH | 0.23 | 12 | C\u20112 150.9 (HMBC from H\u20114 7.816); broad OH 6.145 (0.23 H); C\u20111 107.9, C\u20113 118.6 | probable |\n| Unreacted bromide, ArBr | 0.15 | 8 | H\u20111 7.919, H\u20113 7.513; C\u2013Br 118.0 (HMBC) | certain |\n| Butylated arene, ArBu | 0.12 | 6 | ArCH2 2.634 / 35.6 with HMBC to C\u20111, C\u20112, C\u20113; butyl chain traced | certain |\n| Benzylic alcohol, ArCH2OH | 0.05 | 3 | CH2 singlet 4.755 on a CH2 carbon at 65.8; broad OH 2.458 (0.05 H) | probable |\n\nThe amounts close the balance three ways: the OCH quintets sum to 1.89, the ethyl CH3 triplets to 1.92, and the aromatic integral is 11.9 H against 11.8 calculated. DMF, TMEDA, toluene, hexane and n\u2011BuBr are not detectable, and there is no BuLi or ArLi adduct of the aldehyde.\n\nThings to know before relying on this:\n- **RDKit was not available in the sandbox.** Atom numbers follow SMILES atom order and were checked with a small parser I wrote, not with RDKit itself.\n- **Overlapped 2D peaks.** The 13C dimension of the HSQC and HMBC has only 1.6\u20131.8 ppm resolution. Where peaks merge, the coordinates come from frequency analysis of the map's own t1 data and are marked \"t1 analysis\"; the rest are map maxima.\n- **Naphthol and benzylic alcohol rest on NMR alone.** There is no MS to confirm them.\n- **Cis geometry is taken from the scheme.** The data do not test it.\n- **Cyclohexane ring sides.** The two sides of each ring give separate CH2 lines; which side is C\u20112'/C\u20113' and which is C\u20116'/C\u20115' is arbitrary.\n- **Minor-species cyclohexyl signals are only partly assigned.** Several entries are marked tentative, and the unassigned positions are listed on the \"Not assigned:\" line.\n\nA formatted copy of the JSON is saved as `O14_nmr_assignment.json`.\n\n```json\n{\"unit\":\"product aldehyde 6-[(cis-4-ethylcyclohexyl)oxy]naphthalene-2-carbaldehyde = 1.0 (mol per mol product, from 1H integrals, d1 = 10 s)\",\"mass_balance\":\"Reference: product aldehyde = 1.00 (CHO 10.143, 1H). Six 6-(cis-4-ethylcyclohexyloxy)naphthalene species account for the whole spectrum: product ArCHO 1.00 (52 mol%), debrominated ArH 0.36 (19%), naphthol ArOH 0.23 (12%), unreacted ArBr 0.15 (8%), butylated ArBu 0.12 (6%), benzylic alcohol ArCH2OH 0.05 (3%); sum 1.91. Conversion of ArBr about 92%; the aldehyde is about 57% of the converted material; about 40% of the ArLi generated was lost to protonation (ArH), O2 oxidation (ArOH) and coupling with n-BuBr (ArBu), and about 5% of the aldehyde formed was reduced to ArCH2OH. Closure checks: six OCH quintets sum to 1.89, six ethyl-CH3 triplets to 5.76 H (= 1.92 x 3), aromatic integral 11.9 H vs 11.8 calculated. Nothing else above about 0.5 mol%: DMF, TMEDA, toluene, hexane and n-BuBr are not detectable (evaporated/washed out); no BuLi adduct of the aldehyde and no diarylcarbinol. Only solvent CHCl3 7.260 / CDCl3 77.16 and TMS 0.000 remain unassigned-by-design. Uncertainties: amounts +/-0.01-0.02 (line fitting of overlapped multiplets); ArOH and ArCH2OH rest on NMR only (no MS); cis geometry is taken from the scheme, not tested. Shifts printed for overlapped 2D peaks come from frequency analysis of the map's own t1 interferograms (F1 digital resolution is only 1.6-1.8 ppm), all others are map maxima. Ring CH2 on the two sides of each cyclohexane give separate lines in these data; which side is C-2'/C-3' and which C-6'/C-5' is arbitrary. Atom numbers follow SMILES atom order and were checked with a small parser written for this job, because RDKit was not installed in the sandbox - not checked with RDKit itself.\\nNot assigned: product - COSY H-5/H-7 (on the diagonal), HMBC to C-2'/C-6' and C-3'/C-5' partly merged in F1. ArH - C-4a only tentative (128.66 shoulder); HSQC of CH3 (under product CH3). ArOH - C-4a, C-8a (below noise); H-1/H-5 only +/-0.01 ppm (under product H-7); HSQC of H-5, H-7, H-8 and COSY/HMBC of H-5 (merged with product/ArH); 1H of ethyl CH2 not located; C-2', C-6', ethyl CH2 carbons matched by intensity only. ArBr - C-2 118.0, C-6 155.1, C-4a 133.2, C-8a 129.1 seen only in HMBC, not in 1D 13C (below noise); C-5'/H2-5' and CH3 carbon not located (overlap); C-3' and ethyl CH2 tentative. ArBu - quaternary carbons (C-2 139.2 only via HMBC), C-4 (about 126.2, under product C-3), C-8, C-1', ring CH2 and ethyl carbons/protons (below noise or buried under the major cyclohexyl signals). ArCH2OH - every 1D 13C line (0.05 eq is below noise; CH2 carbon 65.8 from HSQC only), aromatic 1H (0.05 H each, buried), cyclohexyl CH/CH2. No 19F/31P spectra and no chromatogram were supplied.\",\"compounds\":[{\"name\":\"6-[(cis-4-ethylcyclohexyl)oxy]naphthalene-2-carbaldehyde (product)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"reference = 1.00: CHO singlet 10.143 (1H, line fit), agrees with H-1 8.319 (0.999), H-8 7.965 (1.000), OCH quintet 4.458 (0.999), CH3 triplet 0.886 (3.005/3)\",\"confidence\":\"certain\",\"reason\":\"CHO 10.14/192.3 with HMBC to C-1/C-2/C-3; complete 2,6-disubstituted naphthalene spin system and cyclohexyl ether assigned by HSQC/HMBC/COSY; largest species\",\"forms_by\":\"Br/Li exchange of the aryl bromide with n-BuLi/TMEDA, formylation of ArLi with DMF, hydrolysis of the hemiaminal on work-up\",\"assignments\":[{\"atoms\":\"CHO (s, 1H)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"10.143\"},{\"atoms\":\"H-1 (d, J=1.6 Hz, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"8.319\"},{\"atoms\":\"H-8 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.965\"},{\"atoms\":\"H-4 (d, J=7.8 Hz, 1H; roofed to H-3)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"7.891\"},{\"atoms\":\"H-3 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.831\"},{\"atoms\":\"H-5 (d, J=1.5 Hz, 1H)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"7.240\"},{\"atoms\":\"H-7 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.210\"},{\"atoms\":\"OCH H-1' (quintet, J=7.0 Hz, 1H)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.458\"},{\"atoms\":\"H2-2' (q-like, 2H; ring CH2 next to OCH, side a)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"1.861\"},{\"atoms\":\"H2-6' (q-like, 2H; ring CH2 next to OCH, side b)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"1.831\"},{\"atoms\":\"H2-5' (q-like, 2H; side b)\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"1.581\"},{\"atoms\":\"H2-3' (q-like, 2H; side a)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"1.565\"},{\"atoms\":\"CH2 of ethyl (quintet, 2H)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"1.330\"},{\"atoms\":\"H-4' ring CH (m, 1H)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.224\"},{\"atoms\":\"CH3 (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.886\"},{\"atoms\":\"CHO\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"192.30\"},{\"atoms\":\"C-6 (C-O)\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"158.21\"},{\"atoms\":\"C-4a\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"139.85\"},{\"atoms\":\"C-1\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"132.57\"},{\"atoms\":\"C-2 (C-CHO)\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"131.13\"},{\"atoms\":\"C-8\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"129.87\"},{\"atoms\":\"C-8a\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"127.84\"},{\"atoms\":\"C-4\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"127.46\"},{\"atoms\":\"C-3\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"126.15\"},{\"atoms\":\"C-7\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"123.66\"},{\"atoms\":\"C-5\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"110.60\"},{\"atoms\":\"C-1' (OCH)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"76.45\"},{\"atoms\":\"C-4' (CH)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"38.31\"},{\"atoms\":\"C-2' (side a)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"31.59\"},{\"atoms\":\"C-6' (side b)\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"30.79\"},{\"atoms\":\"C-5' (side b)\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"29.12\"},{\"atoms\":\"C-3' (side a)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"28.44\"},{\"atoms\":\"CH2 of ethyl\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"27.97\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"11.57\"},{\"atoms\":\"CHO\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"10.144, 192.29\"},{\"atoms\":\"H-1/C-1\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"8.320, 132.56\"},{\"atoms\":\"H-8/C-8\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.965, 129.86\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[17,17],\"nucleus\":\"HSQC\",\"shift\":\"7.891, 127.44\"},{\"atoms\":\"H-3/C-3\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.833, 126.15\"},{\"atoms\":\"H-5/C-5\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"7.240, 110.50\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.211, 123.65\"},{\"atoms\":\"H-1'/C-1'\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.459, 76.45\"},{\"atoms\":\"H-4'/C-4'\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.224, 38.29\"},{\"atoms\":\"H2-2'/C-2' (CH2, negative)\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"1.861, 31.47\"},{\"atoms\":\"H2-6'/C-6' (CH2, negative)\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"1.831, 30.83\"},{\"atoms\":\"H2-5'/C-5' (CH2; one map maximum 1.580/28.95 with C-3', resolved by t1 analysis)\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"1.581, 29.15\"},{\"atoms\":\"H2-3'/C-3' (CH2; resolved from C-5' by t1 analysis)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"1.565, 28.40\"},{\"atoms\":\"ethyl CH2 (negative)\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"1.331, 27.97\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"0.884, 11.52\"},{\"atoms\":\"CHO -> C-1\",\"atom_numbers\":[14,12],\"nucleus\":\"HMBC\",\"shift\":\"10.143, 132.54\"},{\"atoms\":\"CHO -> C-2\",\"atom_numbers\":[14,13],\"nucleus\":\"HMBC\",\"shift\":\"10.143, 131.16\"},{\"atoms\":\"CHO -> C-3\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"10.143, 126.14\"},{\"atoms\":\"H-1 -> CHO\",\"atom_numbers\":[12,14],\"nucleus\":\"HMBC\",\"shift\":\"8.319, 192.35\"},{\"atoms\":\"H-1 -> C-4a\",\"atom_numbers\":[12,18],\"nucleus\":\"HMBC\",\"shift\":\"8.319, 139.80\"},{\"atoms\":\"H-1 -> C-8 (merged with C-2 131.1)\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"8.319, 130.17\"},{\"atoms\":\"H-1 -> C-3\",\"atom_numbers\":[12,16],\"nucleus\":\"HMBC\",\"shift\":\"8.319, 125.8\"},{\"atoms\":\"H-8 -> C-6\",\"atom_numbers\":[10,8],\"nucleus\":\"HMBC\",\"shift\":\"7.965, 158.22\"},{\"atoms\":\"H-8 -> C-4a\",\"atom_numbers\":[10,18],\"nucleus\":\"HMBC\",\"shift\":\"7.965, 139.83\"},{\"atoms\":\"H-8 -> C-1\",\"atom_numbers\":[10,12],\"nucleus\":\"HMBC\",\"shift\":\"7.965, 132.44\"},{\"atoms\":\"H-8 -> C-8a\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.964, 127.92\"},{\"atoms\":\"H-8 -> C-7\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.964, 123.59\"},{\"atoms\":\"H-4 -> C-4a\",\"atom_numbers\":[17,18],\"nucleus\":\"HMBC\",\"shift\":\"7.890, 139.81\"},{\"atoms\":\"H-4 -> C-2\",\"atom_numbers\":[17,13],\"nucleus\":\"HMBC\",\"shift\":\"7.890, 131.2\"},{\"atoms\":\"H-4 -> C-8a\",\"atom_numbers\":[17,11],\"nucleus\":\"HMBC\",\"shift\":\"7.890, 128.0\"},{\"atoms\":\"H-4 -> C-3\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"7.890, 125.60\"},{\"atoms\":\"H-4 -> C-5\",\"atom_numbers\":[17,19],\"nucleus\":\"HMBC\",\"shift\":\"7.890, 110.61\"},{\"atoms\":\"H-3 -> CHO\",\"atom_numbers\":[16,14],\"nucleus\":\"HMBC\",\"shift\":\"7.832, 192.30\"},{\"atoms\":\"H-3 -> C-4a\",\"atom_numbers\":[16,18],\"nucleus\":\"HMBC\",\"shift\":\"7.831, 139.84\"},{\"atoms\":\"H-3 -> C-1\",\"atom_numbers\":[16,12],\"nucleus\":\"HMBC\",\"shift\":\"7.831, 133.28\"},{\"atoms\":\"H-3 -> C-2\",\"atom_numbers\":[16,13],\"nucleus\":\"HMBC\",\"shift\":\"7.830, 130.07\"},{\"atoms\":\"H-5 -> C-4a\",\"atom_numbers\":[19,18],\"nucleus\":\"HMBC\",\"shift\":\"7.239, 139.88\"},{\"atoms\":\"H-5 -> C-4\",\"atom_numbers\":[19,17],\"nucleus\":\"HMBC\",\"shift\":\"7.240, 127.51\"},{\"atoms\":\"H-5 -> C-7\",\"atom_numbers\":[19,9],\"nucleus\":\"HMBC\",\"shift\":\"7.239, 123.41\"},{\"atoms\":\"H-7 -> C-6\",\"atom_numbers\":[9,8],\"nucleus\":\"HMBC\",\"shift\":\"7.210, 158.16\"},{\"atoms\":\"H-7 -> C-8\",\"atom_numbers\":[9,10],\"nucleus\":\"HMBC\",\"shift\":\"7.210, 130.55\"},{\"atoms\":\"H-1' -> C-6\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"4.458, 158.21\"},{\"atoms\":\"H-1' -> C-2'/C-6' (one merged maximum)\",\"atom_numbers\":[6,5],\"nucleus\":\"HMBC\",\"shift\":\"4.458, 31.33\"},{\"atoms\":\"H-1' -> C-3'/C-5' (one merged maximum)\",\"atom_numbers\":[6,4],\"nucleus\":\"HMBC\",\"shift\":\"4.458, 28.28\"},{\"atoms\":\"H2-2' -> C-1'\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"1.860, 76.45\"},{\"atoms\":\"H2-2' -> C-4'\",\"atom_numbers\":[5,3],\"nucleus\":\"HMBC\",\"shift\":\"1.865, 38.35\"},{\"atoms\":\"H2-2' -> C-6'\",\"atom_numbers\":[5,20],\"nucleus\":\"HMBC\",\"shift\":\"1.858, 30.53\"},{\"atoms\":\"H2-6' -> C-4'\",\"atom_numbers\":[20,3],\"nucleus\":\"HMBC\",\"shift\":\"1.830, 38.30\"},{\"atoms\":\"H2-6' -> C-2'\",\"atom_numbers\":[20,5],\"nucleus\":\"HMBC\",\"shift\":\"1.831, 31.91\"},{\"atoms\":\"H2-6' -> C-5'\",\"atom_numbers\":[20,21],\"nucleus\":\"HMBC\",\"shift\":\"1.831, 28.81\"},{\"atoms\":\"H2-5' -> C-1'\",\"atom_numbers\":[21,6],\"nucleus\":\"HMBC\",\"shift\":\"1.581, 76.45\"},{\"atoms\":\"H2-5' -> C-4'\",\"atom_numbers\":[21,3],\"nucleus\":\"HMBC\",\"shift\":\"1.584, 38.27\"},{\"atoms\":\"H2-5' -> C-6'\",\"atom_numbers\":[21,20],\"nucleus\":\"HMBC\",\"shift\":\"1.581, 30.86\"},{\"atoms\":\"H2-3' -> C-4'\",\"atom_numbers\":[4,3],\"nucleus\":\"HMBC\",\"shift\":\"1.561, 38.25\"},{\"atoms\":\"H2-3' -> ethyl CH2\",\"atom_numbers\":[4,2],\"nucleus\":\"HMBC\",\"shift\":\"1.563, 27.73\"},{\"atoms\":\"H2-3' -> C-2'\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"1.565, 31.7\"},{\"atoms\":\"ethyl CH2 -> C-4'\",\"atom_numbers\":[2,3],\"nucleus\":\"HMBC\",\"shift\":\"1.330, 38.32\"},{\"atoms\":\"ethyl CH2 -> C-3'/C-5' (merged)\",\"atom_numbers\":[2,4],\"nucleus\":\"HMBC\",\"shift\":\"1.329, 28.56\"},{\"atoms\":\"ethyl CH2 -> CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"HMBC\",\"shift\":\"1.330, 11.59\"},{\"atoms\":\"H-4' -> C-2'/C-6' (merged)\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"1.223, 31.16\"},{\"atoms\":\"H-4' -> ethyl CH2 (merged with C-3'/C-5')\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"1.223, 27.91\"},{\"atoms\":\"CH3 -> C-4'\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"0.886, 38.28\"},{\"atoms\":\"CH3 -> ethyl CH2\",\"atom_numbers\":[1,2],\"nucleus\":\"HMBC\",\"shift\":\"0.887, 27.97\"},{\"atoms\":\"H-1/H-3 (4J)\",\"atom_numbers\":[12,16],\"nucleus\":\"COSY\",\"shift\":\"8.319, 7.83\"},{\"atoms\":\"H-4/H-3\",\"atom_numbers\":[17,16],\"nucleus\":\"COSY\",\"shift\":\"7.899, 7.85\"},{\"atoms\":\"H-8/H-7\",\"atom_numbers\":[10,9],\"nucleus\":\"COSY\",\"shift\":\"7.964, 7.21\"},{\"atoms\":\"H2-2'/H-1'\",\"atom_numbers\":[5,6],\"nucleus\":\"COSY\",\"shift\":\"1.862, 4.46\"},{\"atoms\":\"H2-6'/H-1'\",\"atom_numbers\":[20,6],\"nucleus\":\"COSY\",\"shift\":\"1.828, 4.46\"},{\"atoms\":\"H2-2'/H2-3'\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"1.862, 1.56\"},{\"atoms\":\"H2-6'/H2-5'\",\"atom_numbers\":[20,21],\"nucleus\":\"COSY\",\"shift\":\"1.828, 1.57\"},{\"atoms\":\"H2-3'/H-4'\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"1.561, 1.22\"},{\"atoms\":\"H2-5'/H-4'\",\"atom_numbers\":[21,3],\"nucleus\":\"COSY\",\"shift\":\"1.585, 1.23\"},{\"atoms\":\"H-4'/ethyl CH2\",\"atom_numbers\":[3,2],\"nucleus\":\"COSY\",\"shift\":\"1.224, 1.33\"},{\"atoms\":\"ethyl CH2/CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"1.330, 0.88\"}]},{\"name\":\"2-[(cis-4-ethylcyclohexyl)oxy]naphthalene (protodebrominated arene, ArH)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3ccccc3c2)CC1\",\"role\":\"by-product (hydrodehalogenation)\",\"amount\":0.36,\"amount_basis\":\"mean of OCH quintet 4.173 (0.359, fit), CH3 triplet 0.865 (1.051/3 = 0.350), H-4 doublet 7.732 (0.38), H-6 7.319 (0.35-0.38); H-7 7.408 gives 0.41 (contains a hidden ~0.05 H)\",\"confidence\":\"certain\",\"reason\":\"seven aromatic CH incl. the two ddd at 7.41/7.32 (unsubstituted ring), C-2 155.6, C-1 109.9, no substituent carbon; full cyclohexyl set; 13C lines at ~0.37 x product height; narrower lines (1.3 Hz) tie the signals together\",\"forms_by\":\"ArLi that was not formylated and was protonated (adventitious water / acidic C-H during the reaction, or surviving ArLi at the quench)\",\"assignments\":[{\"atoms\":\"H-8 (dd, J=7.8, 1.5 Hz, 1H; strongly coupled with H-5)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"7.769\"},{\"atoms\":\"H-5 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.764\"},{\"atoms\":\"H-4 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.732\"},{\"atoms\":\"H-7 (ddd, J=7.8, 7.8, 1.6 Hz, 1H)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"7.408\"},{\"atoms\":\"H-6 (ddd, J=7.8, 7.8, 1.6 Hz, 1H)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"7.319\"},{\"atoms\":\"H-1 (d, J=1.6 Hz, 1H; under product H-7)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"7.213\"},{\"atoms\":\"H-3 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.041\"},{\"atoms\":\"OCH H-1' (quintet, J=7.0 Hz, 1H)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.173\"},{\"atoms\":\"H2-2' (q-like, 2H; side a)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"1.893\"},{\"atoms\":\"H2-6' (q-like, 2H; side b)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"1.791\"},{\"atoms\":\"H2-3' (q-like, 2H; side a)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"1.622\"},{\"atoms\":\"H2-5' (q-like, 2H; side b)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"1.485\"},{\"atoms\":\"CH2 of ethyl (quintet, 2H)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"1.373\"},{\"atoms\":\"H-4' ring CH (m, 1H)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.195\"},{\"atoms\":\"CH3 (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.865\"},{\"atoms\":\"C-2 (C-O)\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"155.62\"},{\"atoms\":\"C-8a\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"134.73\"},{\"atoms\":\"C-4\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"128.68\"},{\"atoms\":\"C-4a (weak shoulder, tentative)\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"128.66\"},{\"atoms\":\"C-5\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"127.69\"},{\"atoms\":\"C-7\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"126.45\"},{\"atoms\":\"C-8\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"126.40\"},{\"atoms\":\"C-6\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"123.86\"},{\"atoms\":\"C-3\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"119.87\"},{\"atoms\":\"C-1\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"109.85\"},{\"atoms\":\"C-1' (OCH)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"76.31\"},{\"atoms\":\"C-4' (CH)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"36.31\"},{\"atoms\":\"C-6' (side b)\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"30.46\"},{\"atoms\":\"C-2' (side a)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"29.77\"},{\"atoms\":\"C-3' (side a)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"28.88\"},{\"atoms\":\"C-5' (side b)\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"28.47\"},{\"atoms\":\"CH2 of ethyl\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"27.81\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"11.36\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.733, 128.58\"},{\"atoms\":\"H-8/C-8 (map maximum 7.768/126.80 is H-8+H-5 merged; t1 analysis)\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.772, 126.2\"},{\"atoms\":\"H-5/C-5 (t1 analysis of the merged peak)\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.763, 127.85\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"7.409, 126.49\"},{\"atoms\":\"H-6/C-6\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"7.321, 123.85\"},{\"atoms\":\"H-3/C-3 (merged with naphthol H-7/C-7)\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.040, 120.17\"},{\"atoms\":\"H-1/C-1 (shoulder of product H-5/C-5; t1 analysis)\",\"atom_numbers\":[17,17],\"nucleus\":\"HSQC\",\"shift\":\"7.213, 109.9\"},{\"atoms\":\"H-1'/C-1'\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.174, 76.35\"},{\"atoms\":\"H-4'/C-4'\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.191, 36.42\"},{\"atoms\":\"H2-2'/C-2'\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"1.893, 29.90\"},{\"atoms\":\"H2-6'/C-6'\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"1.790, 30.41\"},{\"atoms\":\"H2-3'/C-3'\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"1.621, 28.86\"},{\"atoms\":\"H2-5'/C-5'\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"1.483, 28.47\"},{\"atoms\":\"ethyl CH2\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"1.375, 27.81\"},{\"atoms\":\"H-4 -> C-2\",\"atom_numbers\":[10,8],\"nucleus\":\"HMBC\",\"shift\":\"7.730, 155.37\"},{\"atoms\":\"H-4 -> C-8a\",\"atom_numbers\":[10,16],\"nucleus\":\"HMBC\",\"shift\":\"7.729, 134.74\"},{\"atoms\":\"H-4 -> C-3\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.735, 120.11\"},{\"atoms\":\"H-4 -> C-4a\",\"atom_numbers\":[10,11],\"nucleus\":\"HMBC\",\"shift\":\"7.732, 128.63\"},{\"atoms\":\"H-5 -> C-8a (H-5/H-8 columns merged)\",\"atom_numbers\":[12,16],\"nucleus\":\"HMBC\",\"shift\":\"7.765, 134.56\"},{\"atoms\":\"H-5 -> C-4\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"7.765, 128.76\"},{\"atoms\":\"H-8 -> C-6\",\"atom_numbers\":[15,13],\"nucleus\":\"HMBC\",\"shift\":\"7.765, 123.95\"},{\"atoms\":\"H-8 -> C-1\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"7.768, 109.88\"},{\"atoms\":\"H-7 -> C-8a\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"7.406, 134.70\"},{\"atoms\":\"H-7 -> C-8\",\"atom_numbers\":[14,15],\"nucleus\":\"HMBC\",\"shift\":\"7.407, 126.51\"},{\"atoms\":\"H-6 -> C-8 (merged with C-4a)\",\"atom_numbers\":[13,15],\"nucleus\":\"HMBC\",\"shift\":\"7.321, 128.00\"},{\"atoms\":\"H-3 -> C-1 (merged with naphthol H-7 -> C-5)\",\"atom_numbers\":[9,17],\"nucleus\":\"HMBC\",\"shift\":\"7.038, 110.11\"},{\"atoms\":\"H-3 -> C-4a\",\"atom_numbers\":[9,11],\"nucleus\":\"HMBC\",\"shift\":\"7.044, 128.32\"},{\"atoms\":\"H-1 -> C-8a\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"7.213, 134.53\"},{\"atoms\":\"H-1' -> C-2'/C-6'\",\"atom_numbers\":[6,18],\"nucleus\":\"HMBC\",\"shift\":\"4.177, 30.54\"},{\"atoms\":\"H2-2' -> C-1'\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"1.897, 76.29\"},{\"atoms\":\"H2-2' -> C-6'\",\"atom_numbers\":[5,18],\"nucleus\":\"HMBC\",\"shift\":\"1.895, 30.70\"},{\"atoms\":\"H2-3' -> C-1'\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"1.625, 76.22\"},{\"atoms\":\"H2-3' -> C-4'\",\"atom_numbers\":[4,3],\"nucleus\":\"HMBC\",\"shift\":\"1.621, 36.66\"},{\"atoms\":\"H2-5' -> C-1'\",\"atom_numbers\":[19,6],\"nucleus\":\"HMBC\",\"shift\":\"1.482, 76.13\"},{\"atoms\":\"H2-5' -> C-4'\",\"atom_numbers\":[19,3],\"nucleus\":\"HMBC\",\"shift\":\"1.483, 36.39\"},{\"atoms\":\"H2-6' -> C-5'\",\"atom_numbers\":[18,19],\"nucleus\":\"HMBC\",\"shift\":\"1.789, 28.28\"},{\"atoms\":\"ethyl CH2 -> C-4'\",\"atom_numbers\":[2,3],\"nucleus\":\"HMBC\",\"shift\":\"1.372, 36.79\"},{\"atoms\":\"ethyl CH2 -> CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"HMBC\",\"shift\":\"1.376, 11.36\"},{\"atoms\":\"ethyl CH2 -> C-3'/C-5' (merged)\",\"atom_numbers\":[2,4],\"nucleus\":\"HMBC\",\"shift\":\"1.374, 28.77\"},{\"atoms\":\"H-4' -> C-6'/C-2' (merged)\",\"atom_numbers\":[3,18],\"nucleus\":\"HMBC\",\"shift\":\"1.189, 30.32\"},{\"atoms\":\"H-4' -> CH3\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"1.188, 11.29\"},{\"atoms\":\"H-7/H-8 (F1 unresolved from H-5)\",\"atom_numbers\":[14,15],\"nucleus\":\"COSY\",\"shift\":\"7.407, 7.77\"},{\"atoms\":\"H-6/H-5 (F1 unresolved from H-8)\",\"atom_numbers\":[13,12],\"nucleus\":\"COSY\",\"shift\":\"7.320, 7.77\"},{\"atoms\":\"H-6/H-7\",\"atom_numbers\":[13,14],\"nucleus\":\"COSY\",\"shift\":\"7.319, 7.41\"},{\"atoms\":\"H-3/H-4\",\"atom_numbers\":[9,10],\"nucleus\":\"COSY\",\"shift\":\"7.040, 7.73\"},{\"atoms\":\"H2-2'/H-1'\",\"atom_numbers\":[5,6],\"nucleus\":\"COSY\",\"shift\":\"1.892, 4.17\"},{\"atoms\":\"H2-6'/H-1'\",\"atom_numbers\":[18,6],\"nucleus\":\"COSY\",\"shift\":\"1.792, 4.17\"},{\"atoms\":\"H2-2'/H2-3'\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"1.894, 1.61\"},{\"atoms\":\"H2-5'/H2-6'\",\"atom_numbers\":[19,18],\"nucleus\":\"COSY\",\"shift\":\"1.478, 1.77\"},{\"atoms\":\"H2-3'/H-4'\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"1.629, 1.18\"},{\"atoms\":\"H2-5'/H-4'\",\"atom_numbers\":[19,3],\"nucleus\":\"COSY\",\"shift\":\"1.478, 1.19\"},{\"atoms\":\"ethyl CH2/CH3\",\"atom_numbers\":[2,1],\"nucleus\":\"COSY\",\"shift\":\"1.375, 0.87\"},{\"atoms\":\"ethyl CH2/H-4'\",\"atom_numbers\":[2,3],\"nucleus\":\"COSY\",\"shift\":\"1.373, 1.20\"}]},{\"name\":\"6-[(cis-4-ethylcyclohexyl)oxy]naphthalen-2-ol (naphthol, ArOH)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(O)ccc3c2)CC1\",\"role\":\"by-product (oxidation of the aryllithium)\",\"amount\":0.23,\"amount_basis\":\"OCH quintet 4.192 (0.23, fit), CH3 triplet 0.878 (0.708/3 = 0.236), broad OH 6.145 (0.233, Lorentzian fit), H-4 doublet 7.816 (0.22-0.24)\",\"confidence\":\"probable\",\"reason\":\"2,6-disubstituted naphthalene whose C-2 is a heteroatom-bearing carbon at 150.9 (HMBC from H-4) with shielded ortho CH (C-1 107.9, C-3 118.6; H-3 7.02) and one exchange-broadened 1H singlet (6.15, no HSQC partner) of the same integral as its OCH; no MS to confirm O vs other heteroatom\",\"forms_by\":\"ArLi + O2 (air ingress) -> ArOOLi/ArOLi, protonated on work-up\",\"assignments\":[{\"atoms\":\"H-4 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.816\"},{\"atoms\":\"H-8 (d, J=7.8 Hz, 1H; lines 7.752/7.737 inside the ArH multiplets)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.744\"},{\"atoms\":\"H-5 (d, ~1.5 Hz, 1H; hidden under product H-7, approximate)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"7.218\"},{\"atoms\":\"H-1 (d, ~1.5 Hz, 1H; hidden under product H-7, approximate)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.208\"},{\"atoms\":\"H-7 (dd, 1H; coincides with ArH H-3)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.040\"},{\"atoms\":\"H-3 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"7.023\"},{\"atoms\":\"OH (br s, 37 Hz wide, 1H)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"6.145\"},{\"atoms\":\"OCH H-1' (quintet, J=7.0 Hz, 1H)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.192\"},{\"atoms\":\"H2-6' (q-like, 2H; partly under product 1.83)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"1.825\"},{\"atoms\":\"H2-2' (2H; under ArH 1.79, from COSY/HSQC, approximate)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"1.78\"},{\"atoms\":\"H2-5' (q-like, 2H)\",\"atom_numbers\":[20],\"nucleus\":\"1H\",\"shift\":\"1.537\"},{\"atoms\":\"H2-3' (q-like, 2H)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"1.515\"},{\"atoms\":\"H-4' ring CH (m, 1H; from HSQC)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.21\"},{\"atoms\":\"CH3 (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.878\"},{\"atoms\":\"C-6 (C-OR; 3.5 sigma line, confirmed by HMBC from OCH)\",\"atom_numbers\":[8],\"nucleus\":\"13C\",\"shift\":\"153.91\"},{\"atoms\":\"C-2 (C-OH; 3.5 sigma line, confirmed by HMBC from H-4)\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"150.90\"},{\"atoms\":\"C-4\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"128.36\"},{\"atoms\":\"C-8\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"127.63\"},{\"atoms\":\"C-7\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"120.63\"},{\"atoms\":\"C-3\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"118.63\"},{\"atoms\":\"C-5\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"110.22\"},{\"atoms\":\"C-1\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"107.85\"},{\"atoms\":\"C-1' (OCH; beside CDCl3)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"77.09\"},{\"atoms\":\"C-4' (CH)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"36.88\"},{\"atoms\":\"C-6' (tentative, by intensity)\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"30.83\"},{\"atoms\":\"C-2' (tentative, by intensity)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"30.05\"},{\"atoms\":\"C-3'\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"28.93\"},{\"atoms\":\"C-5'\",\"atom_numbers\":[20],\"nucleus\":\"13C\",\"shift\":\"28.65\"},{\"atoms\":\"CH2 of ethyl (tentative, by intensity)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"27.73\"},{\"atoms\":\"CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"11.40\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.815, 128.33\"},{\"atoms\":\"H-3/C-3 (shoulder; t1 analysis)\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.023, 118.63\"},{\"atoms\":\"H-1/C-1\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.213, 107.88\"},{\"atoms\":\"H-1'/C-1' (t1 analysis; map maximum merged with ArH at 4.174/76.35)\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.192, 77.0\"},{\"atoms\":\"H2-3'/C-3'\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"1.517, 28.76\"},{\"atoms\":\"H2-5'/C-5' (t1 analysis)\",\"atom_numbers\":[20,20],\"nucleus\":\"HSQC\",\"shift\":\"1.537, 28.66\"},{\"atoms\":\"H-4'/C-4' (t1 analysis; shoulder of ArH 1.191/36.42)\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.21, 36.7\"},{\"atoms\":\"H-4 -> C-2\",\"atom_numbers\":[16,13],\"nucleus\":\"HMBC\",\"shift\":\"7.815, 150.90\"},{\"atoms\":\"H-1' -> C-6\",\"atom_numbers\":[6,8],\"nucleus\":\"HMBC\",\"shift\":\"4.190, 153.98\"},{\"atoms\":\"H-3 -> C-1\",\"atom_numbers\":[15,12],\"nucleus\":\"HMBC\",\"shift\":\"7.025, 107.73\"},{\"atoms\":\"H-7 -> C-6\",\"atom_numbers\":[9,8],\"nucleus\":\"HMBC\",\"shift\":\"7.038, 153.36\"},{\"atoms\":\"H-1 -> C-3\",\"atom_numbers\":[12,15],\"nucleus\":\"HMBC\",\"shift\":\"7.212, 118.62\"},{\"atoms\":\"H-8 -> C-1\",\"atom_numbers\":[10,12],\"nucleus\":\"HMBC\",\"shift\":\"7.744, 108.02\"},{\"atoms\":\"H2-3' -> C-1'\",\"atom_numbers\":[4,6],\"nucleus\":\"HMBC\",\"shift\":\"1.515, 77.07\"},{\"atoms\":\"H-4/H-3 (t1 analysis)\",\"atom_numbers\":[16,15],\"nucleus\":\"COSY\",\"shift\":\"7.808, 7.02\"},{\"atoms\":\"H-8/H-7\",\"atom_numbers\":[10,9],\"nucleus\":\"COSY\",\"shift\":\"7.746, 7.04\"},{\"atoms\":\"H-1'/H2-2',H2-6'\",\"atom_numbers\":[6,5],\"nucleus\":\"COSY\",\"shift\":\"4.195, 1.80\"},{\"atoms\":\"H2-3'/H2-2'\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"1.516, 1.79\"},{\"atoms\":\"H2-3'/H-4'\",\"atom_numbers\":[4,3],\"nucleus\":\"COSY\",\"shift\":\"1.509, 1.21\"}]},{\"name\":\"2-bromo-6-[(cis-4-ethylcyclohexyl)oxy]naphthalene (starting material)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1\",\"role\":\"unreacted starting material\",\"amount\":0.15,\"amount_basis\":\"H-1 7.919 (0.149), H-4 7.620 (0.150), H-3 7.513 (0.150), H-5 7.152 (0.151), OCH quintet 4.260 (0.144), CH3 triplet 0.869 (0.485/3 = 0.162)\",\"confidence\":\"certain\",\"reason\":\"6-H 2,6-disubstituted naphthalene with deshielded H-1 (7.92) and H-3 (7.51), C-Br carbon at 118.0 (HMBC from H-3), C-6 155.1; every aromatic CH resolved in 1H and HSQC; matches the charged bromide\",\"forms_by\":\"incomplete Br/Li exchange (about 8 mol% of the naphthyl material remains)\",\"assignments\":[{\"atoms\":\"H-1 (d, J=1.6 Hz, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.919\"},{\"atoms\":\"H-8 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.669\"},{\"atoms\":\"H-4 (d, J=7.8 Hz, 1H; roofed to H-3)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.620\"},{\"atoms\":\"H-3 (dd, J=7.8, 1.6 Hz, 1H)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"7.513\"},{\"atoms\":\"H-5 (d, J=1.6 Hz, 1H)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"7.152\"},{\"atoms\":\"H-7 (dd, J=7.8, 1.5 Hz, 1H)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"6.982\"},{\"atoms\":\"OCH H-1' (quintet, J=6.9 Hz, 1H)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.260\"},{\"atoms\":\"H2-2' (q-like, 2H)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"1.752\"},{\"atoms\":\"H2-6' (q-like, 2H)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"1.727\"},{\"atoms\":\"H2-3' (q-like, 2H; tentative)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"1.445\"},{\"atoms\":\"CH2 of ethyl (2H; tentative, from HSQC)\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"1.289\"},{\"atoms\":\"H-4' ring CH (1H; from HSQC)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.18\"},{\"atoms\":\"CH3 (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.869\"},{\"atoms\":\"C-3\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"130.64\"},{\"atoms\":\"C-1\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"129.72\"},{\"atoms\":\"C-8\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"128.22\"},{\"atoms\":\"C-4\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"128.12\"},{\"atoms\":\"C-7\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"122.36\"},{\"atoms\":\"C-5\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"109.03\"},{\"atoms\":\"C-1' (OCH)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"75.42\"},{\"atoms\":\"C-4' (CH)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"37.89\"},{\"atoms\":\"C-2'\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"31.24\"},{\"atoms\":\"C-6' (one of the pair 30.92/30.88)\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"30.90\"},{\"atoms\":\"C-3' (tentative)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"28.36\"},{\"atoms\":\"CH2 of ethyl (tentative)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"28.05\"},{\"atoms\":\"H-1/C-1\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.921, 129.76\"},{\"atoms\":\"H-8/C-8\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.669, 128.21\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.621, 128.10\"},{\"atoms\":\"H-3/C-3\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.515, 130.64\"},{\"atoms\":\"H-5/C-5\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"7.153, 109.01\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"6.984, 122.29\"},{\"atoms\":\"H-1'/C-1'\",\"atom_numbers\":[6,6],\"nucleus\":\"HSQC\",\"shift\":\"4.261, 75.52\"},{\"atoms\":\"H2-2'/C-2'\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"1.751, 31.34\"},{\"atoms\":\"H2-6'/C-6'\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"1.730, 30.92\"},{\"atoms\":\"H2-3'/C-3' (tentative)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"1.447, 28.32\"},{\"atoms\":\"ethyl CH2 (tentative)\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"1.285, 28.30\"},{\"atoms\":\"H-4'/C-4' (t1 analysis)\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.18, 37.9\"},{\"atoms\":\"H-3 -> C-2 (C-Br)\",\"atom_numbers\":[15,13],\"nucleus\":\"HMBC\",\"shift\":\"7.511, 118.01\"},{\"atoms\":\"H-3 -> C-4a\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"7.513, 133.07\"},{\"atoms\":\"H-4 -> C-4a\",\"atom_numbers\":[16,17],\"nucleus\":\"HMBC\",\"shift\":\"7.622, 133.25\"},{\"atoms\":\"H-8 -> C-4a\",\"atom_numbers\":[10,17],\"nucleus\":\"HMBC\",\"shift\":\"7.668, 133.24\"},{\"atoms\":\"H-8 -> C-7\",\"atom_numbers\":[10,9],\"nucleus\":\"HMBC\",\"shift\":\"7.670, 122.33\"},{\"atoms\":\"H-5 -> C-4a\",\"atom_numbers\":[18,17],\"nucleus\":\"HMBC\",\"shift\":\"7.151, 133.18\"},{\"atoms\":\"H-5 -> C-7\",\"atom_numbers\":[18,9],\"nucleus\":\"HMBC\",\"shift\":\"7.153, 122.45\"},{\"atoms\":\"H-5 -> C-6\",\"atom_numbers\":[18,8],\"nucleus\":\"HMBC\",\"shift\":\"7.149, 155.06\"},{\"atoms\":\"H-7 -> C-6\",\"atom_numbers\":[9,8],\"nucleus\":\"HMBC\",\"shift\":\"6.982, 155.16\"},{\"atoms\":\"H-7 -> C-8a\",\"atom_numbers\":[9,11],\"nucleus\":\"HMBC\",\"shift\":\"6.979, 129.06\"},{\"atoms\":\"H-1 -> C-4a\",\"atom_numbers\":[12,17],\"nucleus\":\"HMBC\",\"shift\":\"7.921, 133.46\"},{\"atoms\":\"H2-2' -> C-1'\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"1.750, 75.85\"},{\"atoms\":\"H2-6' -> C-1'\",\"atom_numbers\":[19,6],\"nucleus\":\"HMBC\",\"shift\":\"1.723, 75.60\"},{\"atoms\":\"H-8/H-7\",\"atom_numbers\":[10,9],\"nucleus\":\"COSY\",\"shift\":\"7.667, 6.98\"},{\"atoms\":\"H-3/H-4 (t1 analysis)\",\"atom_numbers\":[15,16],\"nucleus\":\"COSY\",\"shift\":\"7.513, 7.63\"},{\"atoms\":\"H-1'/H2-2',H2-6'\",\"atom_numbers\":[6,5],\"nucleus\":\"COSY\",\"shift\":\"4.260, 1.75\"}]},{\"name\":\"2-butyl-6-[(cis-4-ethylcyclohexyl)oxy]naphthalene (ArBu)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CCCC)ccc3c2)CC1\",\"role\":\"by-product (butylation)\",\"amount\":0.12,\"amount_basis\":\"ArCH2 triplet 2.634 (0.237/2 = 0.118), butyl CH3 triplet 0.975 (0.358/3 = 0.119), H-1 7.564 (0.118), OCH quintet 4.170 (0.119), ethyl CH3 triplet 0.855 (0.121)\",\"confidence\":\"certain\",\"reason\":\"n-butyl chain 2.63/35.6 - 1.60/33.0 - 1.33/22.1 - 0.98/13.9 traced by COSY/HSQC/HMBC; ArCH2 shows HMBC to C-2 139.2, C-1 126.3, C-3 129.6 and H-1 (7.56) shows HMBC back to ArCH2, so the chain sits where Br was\",\"forms_by\":\"ArLi + n-BuBr (generated by the Br/Li exchange) -> C-C coupling\",\"assignments\":[{\"atoms\":\"H-8 (d, J=7.8 Hz, 1H; lines 7.734/7.718 under ArH H-4, approximate)\",\"atom_numbers\":[10],\"nucleus\":\"1H\",\"shift\":\"7.726\"},{\"atoms\":\"H-4 (d, J=7.8 Hz, 1H)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"7.692\"},{\"atoms\":\"H-1 (d, J=1.6 Hz, 1H)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.564\"},{\"atoms\":\"H-5 (d, ~1.5 Hz, 1H; next to CHCl3)\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"7.269\"},{\"atoms\":\"H-3 (dd, 1H; right half under CHCl3)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"7.267\"},{\"atoms\":\"H-7 (dd, J=7.8, 1.5 Hz, 1H; coincides with ArCH2OH H-7)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.010\"},{\"atoms\":\"OCH H-1' (quintet, J=7.0 Hz, 1H; inside the ArH quintet)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.170\"},{\"atoms\":\"ArCH2 (t, J=7.0 Hz, 2H)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"2.634\"},{\"atoms\":\"CH2 beta of butyl (2H; from HSQC/COSY)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"1.596\"},{\"atoms\":\"CH2 gamma of butyl (2H; from HSQC/COSY)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"1.328\"},{\"atoms\":\"CH3 of butyl (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"0.975\"},{\"atoms\":\"H-4' ring CH (1H; tentative, from HSQC)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"1.352\"},{\"atoms\":\"CH3 of ethyl (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.855\"},{\"atoms\":\"C-3\",\"atom_numbers\":[18],\"nucleus\":\"13C\",\"shift\":\"129.55\"},{\"atoms\":\"C-1\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"126.26\"},{\"atoms\":\"C-7\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"120.98\"},{\"atoms\":\"C-5\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"108.87\"},{\"atoms\":\"ArCH2\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"35.55\"},{\"atoms\":\"CH2 beta\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"33.01\"},{\"atoms\":\"CH2 gamma\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"22.15\"},{\"atoms\":\"CH3 of butyl\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"13.90\"},{\"atoms\":\"C-4' (CH; tentative)\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"36.28\"},{\"atoms\":\"H-1/C-1\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.567, 126.35\"},{\"atoms\":\"H-4/C-4\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"7.693, 126.24\"},{\"atoms\":\"H-3/C-3\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"7.267, 129.55\"},{\"atoms\":\"H-5/C-5 (t1 analysis)\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"7.271, 109.0\"},{\"atoms\":\"H-7/C-7\",\"atom_numbers\":[9,9],\"nucleus\":\"HSQC\",\"shift\":\"7.011, 120.98\"},{\"atoms\":\"ArCH2\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"2.634, 35.57\"},{\"atoms\":\"CH2 beta\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"1.595, 33.03\"},{\"atoms\":\"CH2 gamma\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"1.328, 22.13\"},{\"atoms\":\"CH3 of butyl\",\"atom_numbers\":[17,17],\"nucleus\":\"HSQC\",\"shift\":\"0.977, 13.90\"},{\"atoms\":\"H-4'/C-4' (tentative)\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"1.351, 36.26\"},{\"atoms\":\"H-1 -> ArCH2\",\"atom_numbers\":[12,14],\"nucleus\":\"HMBC\",\"shift\":\"7.565, 35.50\"},{\"atoms\":\"ArCH2 -> C-2\",\"atom_numbers\":[14,13],\"nucleus\":\"HMBC\",\"shift\":\"2.632, 139.22\"},{\"atoms\":\"ArCH2 -> C-3\",\"atom_numbers\":[14,18],\"nucleus\":\"HMBC\",\"shift\":\"2.633, 129.61\"},{\"atoms\":\"ArCH2 -> C-1\",\"atom_numbers\":[14,12],\"nucleus\":\"HMBC\",\"shift\":\"2.635, 126.35\"},{\"atoms\":\"ArCH2 -> CH2 beta\",\"atom_numbers\":[14,15],\"nucleus\":\"HMBC\",\"shift\":\"2.633, 33.03\"},{\"atoms\":\"ArCH2 -> CH2 gamma\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"2.633, 22.28\"},{\"atoms\":\"CH2 beta -> C-2\",\"atom_numbers\":[15,13],\"nucleus\":\"HMBC\",\"shift\":\"1.593, 139.20\"},{\"atoms\":\"CH2 beta -> CH2 gamma\",\"atom_numbers\":[15,16],\"nucleus\":\"HMBC\",\"shift\":\"1.593, 22.44\"},{\"atoms\":\"CH2 beta -> CH3\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"1.595, 13.95\"},{\"atoms\":\"CH3 -> CH2 beta\",\"atom_numbers\":[17,15],\"nucleus\":\"HMBC\",\"shift\":\"0.977, 33.09\"},{\"atoms\":\"CH3 -> CH2 gamma\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"0.976, 22.04\"},{\"atoms\":\"H-3 -> C-4a\",\"atom_numbers\":[18,20],\"nucleus\":\"HMBC\",\"shift\":\"7.267, 132.82\"},{\"atoms\":\"H-4 -> C-2\",\"atom_numbers\":[19,13],\"nucleus\":\"HMBC\",\"shift\":\"7.691, 139.02\"},{\"atoms\":\"H-7 -> C-8a\",\"atom_numbers\":[9,11],\"nucleus\":\"HMBC\",\"shift\":\"7.006, 128.68\"},{\"atoms\":\"ArCH2/CH2 beta\",\"atom_numbers\":[14,15],\"nucleus\":\"COSY\",\"shift\":\"2.633, 1.59\"},{\"atoms\":\"CH3/CH2 gamma\",\"atom_numbers\":[17,16],\"nucleus\":\"COSY\",\"shift\":\"0.974, 1.33\"},{\"atoms\":\"H-4/H-3\",\"atom_numbers\":[19,18],\"nucleus\":\"COSY\",\"shift\":\"7.692, 7.26\"}]},{\"name\":\"{6-[(cis-4-ethylcyclohexyl)oxy]naphthalen-2-yl}methanol (ArCH2OH)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(CO)ccc3c2)CC1\",\"role\":\"by-product (reduced product)\",\"amount\":0.05,\"amount_basis\":\"CH2 singlet 4.755 (0.102/2 = 0.051), broad OH 2.458 (0.051), CH3 triplet 0.828 (0.151/3 = 0.050), OCH quintet 4.258 (0.04)\",\"confidence\":\"probable\",\"reason\":\"sharp 2H singlet 4.755 on a CH2 carbon at 65.8 (edited HSQC) with HMBC to aromatic carbons 136.7/127.8/124.8 = benzylic CH2-OH on the naphthalene; broad 1H OH at 2.46 of half the CH2 integral; a sixth OCH quintet and ethyl triplet of matching size; aromatic signals too weak/overlapped to see\",\"forms_by\":\"reduction of the product aldehyde (hydride transfer to ArCHO from a lithium alkoxide/hemiaminal or from n-BuLi) - mechanism not established\",\"assignments\":[{\"atoms\":\"ArCH2OH (s, 2H)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"4.755\"},{\"atoms\":\"OH (br s, 18 Hz wide, 1H)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"2.458\"},{\"atoms\":\"OCH H-1' (quintet, 1H; weak shoulder set on the SM quintet)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"4.258\"},{\"atoms\":\"CH3 (t, J=7.0 Hz, 3H)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"0.828\"},{\"atoms\":\"ArCH2OH (CH2, negative; carbon 65.8 seen only here)\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"4.755, 65.76\"},{\"atoms\":\"CH2 -> C-2\",\"atom_numbers\":[14,13],\"nucleus\":\"HMBC\",\"shift\":\"4.754, 136.69\"},{\"atoms\":\"CH2 -> C-1 (C-1/C-3 not distinguished)\",\"atom_numbers\":[14,12],\"nucleus\":\"HMBC\",\"shift\":\"4.756, 127.81\"},{\"atoms\":\"CH2 -> C-3 (C-1/C-3 not distinguished)\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"4.758, 124.78\"}]}],\"sets\":[],\"unknowns\":[],\"absent\":[{\"name\":\"N,N-dimethylformamide\",\"smiles\":\"CN(C)C=O\",\"at_most\":0.001,\"amount_basis\":\"no NCH3 singlets at 2.96/2.88 (3-sigma limit for a 3H singlet 0.0003 eq); no CHO at 8.02\"},{\"name\":\"TMEDA\",\"smiles\":\"CN(C)CCN(C)C\",\"at_most\":0.001,\"amount_basis\":\"no singlets at 2.24 (12H) / 2.38 (4H); window 2.2-2.42 flat except the broad ArCH2OH OH at 2.46\"},{\"name\":\"toluene\",\"smiles\":\"Cc1ccccc1\",\"at_most\":0.001,\"amount_basis\":\"no CH3 singlet at 2.36\"},{\"name\":\"hexane\",\"smiles\":\"CCCCCC\",\"at_most\":0.01,\"amount_basis\":\"CH3 region 0.80-0.93 is reproduced by the six ethyl triplets to 0.1% residual (product CH3 3.005 H); no 13C at 22.7/14.1\"},{\"name\":\"1-bromobutane\",\"smiles\":\"CCCCBr\",\"at_most\":0.002,\"amount_basis\":\"no CH2Br triplet at 3.41 (window 3.36-3.46 at noise)\"},{\"name\":\"1-{6-[(4-ethylcyclohexyl)oxy]naphthalen-2-yl}pentan-1-ol (n-BuLi adduct of the aldehyde)\",\"smiles\":\"CC[C@H]1CC[C@@H](Oc2ccc3cc(C(O)CCCC)ccc3c2)CC1\",\"at_most\":0.003,\"amount_basis\":\"no CH(OH) multiplet 4.6-5.0 other than the ArCH2OH singlet; no CH carbon near 74 in HSQC\"},{\"name\":\"bis{6-[(4-ethylcyclohexyl)oxy]naphthalen-2-yl}methanol (ArLi adduct of the aldehyde)\",\"smiles\":\"CCC1CCC(Oc2ccc3cc(C(O)c4ccc5cc(OC6CCC(CC)CC6)ccc5c4)ccc3c2)CC1\",\"at_most\":0.005,\"amount_basis\":\"no sharp CH singlet 5.9-6.4 on top of the broad naphthol OH; no HSQC cross-peak at 6.0-6.3\"}]}\n```",
+ "report": {
+  "unit": "product aldehyde 6-[(cis-4-ethylcyclohexyl)oxy]naphthalene-2-carbaldehyde = 1.0 (mol per mol product, from 1H integrals, d1 = 10 s)",
+  "mass_balance": "Reference: product aldehyde = 1.00 (CHO 10.143, 1H). Six 6-(cis-4-ethylcyclohexyloxy)naphthalene species account for the whole spectrum: product ArCHO 1.00 (52 mol%), debrominated ArH 0.36 (19%), naphthol ArOH 0.23 (12%), unreacted ArBr 0.15 (8%), butylated ArBu 0.12 (6%), benzylic alcohol ArCH2OH 0.05 (3%); sum 1.91. Conversion of ArBr about 92%; the aldehyde is about 57% of the converted material; about 40% of the ArLi generated was lost to protonation (ArH), O2 oxidation (ArOH) and coupling with n-BuBr (ArBu), and about 5% of the aldehyde formed was reduced to ArCH2OH. Closure checks: six OCH quintets sum to 1.89, six ethyl-CH3 triplets to 5.76 H (= 1.92 x 3), aromatic integral 11.9 H vs 11.8 calculated. Nothing else above about 0.5 mol%: DMF, TMEDA, toluene, hexane and n-BuBr are not detectable (evaporated/washed out); no BuLi adduct of the aldehyde and no diarylcarbinol. Only solvent CHCl3 7.260 / CDCl3 77.16 and TMS 0.000 remain unassigned-by-design. Uncertainties: amounts +/-0.01-0.02 (line fitting of overlapped multiplets); ArOH and ArCH2OH rest on NMR only (no MS); cis geometry is taken from the scheme, not tested. Shifts printed for overlapped 2D peaks come from frequency analysis of the map's own t1 interferograms (F1 digital resolution is only 1.6-1.8 ppm), all others are map maxima. Ring CH2 on the two sides of each cyclohexane give separate lines in these data; which side is C-2'/C-3' and which C-6'/C-5' is arbitrary. Atom numbers follow SMILES atom order and were checked with a small parser written for this job, because RDKit was not installed in the sandbox - not checked with RDKit itself.\nNot assigned: product - COSY H-5/H-7 (on the diagonal), HMBC to C-2'/C-6' and C-3'/C-5' partly merged in F1. ArH - C-4a only tentative (128.66 shoulder); HSQC of CH3 (under product CH3). ArOH - C-4a, C-8a (below noise); H-1/H-5 only +/-0.01 ppm (under product H-7); HSQC of H-5, H-7, H-8 and COSY/HMBC of H-5 (merged with product/ArH); 1H of ethyl CH2 not located; C-2', C-6', ethyl CH2 carbons matched by intensity only. ArBr - C-2 118.0, C-6 155.1, C-4a 133.2, C-8a 129.1 seen only in HMBC, not in 1D 13C (below noise); C-5'/H2-5' and CH3 carbon not located (overlap); C-3' and ethyl CH2 tentative. ArBu - quaternary carbons (C-2 139.2 only via HMBC), C-4 (about 126.2, under product C-3), C-8, C-1', ring CH2 and ethyl carbons/protons (below noise or buried under the major cyclohexyl signals). ArCH2OH - every 1D 13C line (0.05 eq is below noise; CH2 carbon 65.8 from HSQC only), aromatic 1H (0.05 H each, buried), cyclohexyl CH/CH2. No 19F/31P spectra and no chromatogram were supplied.",
+  "compounds": [
+   {
+    "name": "6-[(cis-4-ethylcyclohexyl)oxy]naphthalene-2-carbaldehyde (product)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference = 1.00: CHO singlet 10.143 (1H, line fit), agrees with H-1 8.319 (0.999), H-8 7.965 (1.000), OCH quintet 4.458 (0.999), CH3 triplet 0.886 (3.005/3)",
+    "confidence": "certain",
+    "reason": "CHO 10.14/192.3 with HMBC to C-1/C-2/C-3; complete 2,6-disubstituted naphthalene spin system and cyclohexyl ether assigned by HSQC/HMBC/COSY; largest species",
+    "forms_by": "Br/Li exchange of the aryl bromide with n-BuLi/TMEDA, formylation of ArLi with DMF, hydrolysis of the hemiaminal on work-up",
+    "assignments": [
+     {
+      "atoms": "CHO (s, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "10.143"
+     },
+     {
+      "atoms": "H-1 (d, J=1.6 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "8.319"
+     },
+     {
+      "atoms": "H-8 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.965"
+     },
+     {
+      "atoms": "H-4 (d, J=7.8 Hz, 1H; roofed to H-3)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.891"
+     },
+     {
+      "atoms": "H-3 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.831"
+     },
+     {
+      "atoms": "H-5 (d, J=1.5 Hz, 1H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.240"
+     },
+     {
+      "atoms": "H-7 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.210"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, J=7.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.458"
+     },
+     {
+      "atoms": "H2-2' (q-like, 2H; ring CH2 next to OCH, side a)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.861"
+     },
+     {
+      "atoms": "H2-6' (q-like, 2H; ring CH2 next to OCH, side b)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "1.831"
+     },
+     {
+      "atoms": "H2-5' (q-like, 2H; side b)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "1.581"
+     },
+     {
+      "atoms": "H2-3' (q-like, 2H; side a)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.565"
+     },
+     {
+      "atoms": "CH2 of ethyl (quintet, 2H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "1.330"
+     },
+     {
+      "atoms": "H-4' ring CH (m, 1H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.224"
+     },
+     {
+      "atoms": "CH3 (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.886"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "192.30"
+     },
+     {
+      "atoms": "C-6 (C-O)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "158.21"
+     },
+     {
+      "atoms": "C-4a",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "139.85"
+     },
+     {
+      "atoms": "C-1",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "132.57"
+     },
+     {
+      "atoms": "C-2 (C-CHO)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "131.13"
+     },
+     {
+      "atoms": "C-8",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "129.87"
+     },
+     {
+      "atoms": "C-8a",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "127.84"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "127.46"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "126.15"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "123.66"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "110.60"
+     },
+     {
+      "atoms": "C-1' (OCH)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "76.45"
+     },
+     {
+      "atoms": "C-4' (CH)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "38.31"
+     },
+     {
+      "atoms": "C-2' (side a)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "31.59"
+     },
+     {
+      "atoms": "C-6' (side b)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "30.79"
+     },
+     {
+      "atoms": "C-5' (side b)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "29.12"
+     },
+     {
+      "atoms": "C-3' (side a)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.44"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "27.97"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "11.57"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "10.144, 192.29"
+     },
+     {
+      "atoms": "H-1/C-1",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.320, 132.56"
+     },
+     {
+      "atoms": "H-8/C-8",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.965, 129.86"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.891, 127.44"
+     },
+     {
+      "atoms": "H-3/C-3",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.833, 126.15"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.240, 110.50"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.211, 123.65"
+     },
+     {
+      "atoms": "H-1'/C-1'",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.459, 76.45"
+     },
+     {
+      "atoms": "H-4'/C-4'",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.224, 38.29"
+     },
+     {
+      "atoms": "H2-2'/C-2' (CH2, negative)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.861, 31.47"
+     },
+     {
+      "atoms": "H2-6'/C-6' (CH2, negative)",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.831, 30.83"
+     },
+     {
+      "atoms": "H2-5'/C-5' (CH2; one map maximum 1.580/28.95 with C-3', resolved by t1 analysis)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.581, 29.15"
+     },
+     {
+      "atoms": "H2-3'/C-3' (CH2; resolved from C-5' by t1 analysis)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.565, 28.40"
+     },
+     {
+      "atoms": "ethyl CH2 (negative)",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.331, 27.97"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "0.884, 11.52"
+     },
+     {
+      "atoms": "CHO -> C-1",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.143, 132.54"
+     },
+     {
+      "atoms": "CHO -> C-2",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.143, 131.16"
+     },
+     {
+      "atoms": "CHO -> C-3",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.143, 126.14"
+     },
+     {
+      "atoms": "H-1 -> CHO",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.319, 192.35"
+     },
+     {
+      "atoms": "H-1 -> C-4a",
+      "atom_numbers": [
+       12,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.319, 139.80"
+     },
+     {
+      "atoms": "H-1 -> C-8 (merged with C-2 131.1)",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.319, 130.17"
+     },
+     {
+      "atoms": "H-1 -> C-3",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.319, 125.8"
+     },
+     {
+      "atoms": "H-8 -> C-6",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.965, 158.22"
+     },
+     {
+      "atoms": "H-8 -> C-4a",
+      "atom_numbers": [
+       10,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.965, 139.83"
+     },
+     {
+      "atoms": "H-8 -> C-1",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.965, 132.44"
+     },
+     {
+      "atoms": "H-8 -> C-8a",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.964, 127.92"
+     },
+     {
+      "atoms": "H-8 -> C-7",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.964, 123.59"
+     },
+     {
+      "atoms": "H-4 -> C-4a",
+      "atom_numbers": [
+       17,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.890, 139.81"
+     },
+     {
+      "atoms": "H-4 -> C-2",
+      "atom_numbers": [
+       17,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.890, 131.2"
+     },
+     {
+      "atoms": "H-4 -> C-8a",
+      "atom_numbers": [
+       17,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.890, 128.0"
+     },
+     {
+      "atoms": "H-4 -> C-3",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.890, 125.60"
+     },
+     {
+      "atoms": "H-4 -> C-5",
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.890, 110.61"
+     },
+     {
+      "atoms": "H-3 -> CHO",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.832, 192.30"
+     },
+     {
+      "atoms": "H-3 -> C-4a",
+      "atom_numbers": [
+       16,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.831, 139.84"
+     },
+     {
+      "atoms": "H-3 -> C-1",
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.831, 133.28"
+     },
+     {
+      "atoms": "H-3 -> C-2",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.830, 130.07"
+     },
+     {
+      "atoms": "H-5 -> C-4a",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.239, 139.88"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.240, 127.51"
+     },
+     {
+      "atoms": "H-5 -> C-7",
+      "atom_numbers": [
+       19,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.239, 123.41"
+     },
+     {
+      "atoms": "H-7 -> C-6",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.210, 158.16"
+     },
+     {
+      "atoms": "H-7 -> C-8",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.210, 130.55"
+     },
+     {
+      "atoms": "H-1' -> C-6",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.458, 158.21"
+     },
+     {
+      "atoms": "H-1' -> C-2'/C-6' (one merged maximum)",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.458, 31.33"
+     },
+     {
+      "atoms": "H-1' -> C-3'/C-5' (one merged maximum)",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.458, 28.28"
+     },
+     {
+      "atoms": "H2-2' -> C-1'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.860, 76.45"
+     },
+     {
+      "atoms": "H2-2' -> C-4'",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.865, 38.35"
+     },
+     {
+      "atoms": "H2-2' -> C-6'",
+      "atom_numbers": [
+       5,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.858, 30.53"
+     },
+     {
+      "atoms": "H2-6' -> C-4'",
+      "atom_numbers": [
+       20,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.830, 38.30"
+     },
+     {
+      "atoms": "H2-6' -> C-2'",
+      "atom_numbers": [
+       20,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.831, 31.91"
+     },
+     {
+      "atoms": "H2-6' -> C-5'",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.831, 28.81"
+     },
+     {
+      "atoms": "H2-5' -> C-1'",
+      "atom_numbers": [
+       21,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.581, 76.45"
+     },
+     {
+      "atoms": "H2-5' -> C-4'",
+      "atom_numbers": [
+       21,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.584, 38.27"
+     },
+     {
+      "atoms": "H2-5' -> C-6'",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.581, 30.86"
+     },
+     {
+      "atoms": "H2-3' -> C-4'",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.561, 38.25"
+     },
+     {
+      "atoms": "H2-3' -> ethyl CH2",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.563, 27.73"
+     },
+     {
+      "atoms": "H2-3' -> C-2'",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.565, 31.7"
+     },
+     {
+      "atoms": "ethyl CH2 -> C-4'",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.330, 38.32"
+     },
+     {
+      "atoms": "ethyl CH2 -> C-3'/C-5' (merged)",
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.329, 28.56"
+     },
+     {
+      "atoms": "ethyl CH2 -> CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.330, 11.59"
+     },
+     {
+      "atoms": "H-4' -> C-2'/C-6' (merged)",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.223, 31.16"
+     },
+     {
+      "atoms": "H-4' -> ethyl CH2 (merged with C-3'/C-5')",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.223, 27.91"
+     },
+     {
+      "atoms": "CH3 -> C-4'",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.886, 38.28"
+     },
+     {
+      "atoms": "CH3 -> ethyl CH2",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.887, 27.97"
+     },
+     {
+      "atoms": "H-1/H-3 (4J)",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "8.319, 7.83"
+     },
+     {
+      "atoms": "H-4/H-3",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "7.899, 7.85"
+     },
+     {
+      "atoms": "H-8/H-7",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.964, 7.21"
+     },
+     {
+      "atoms": "H2-2'/H-1'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.862, 4.46"
+     },
+     {
+      "atoms": "H2-6'/H-1'",
+      "atom_numbers": [
+       20,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.828, 4.46"
+     },
+     {
+      "atoms": "H2-2'/H2-3'",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.862, 1.56"
+     },
+     {
+      "atoms": "H2-6'/H2-5'",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "1.828, 1.57"
+     },
+     {
+      "atoms": "H2-3'/H-4'",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.561, 1.22"
+     },
+     {
+      "atoms": "H2-5'/H-4'",
+      "atom_numbers": [
+       21,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.585, 1.23"
+     },
+     {
+      "atoms": "H-4'/ethyl CH2",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "1.224, 1.33"
+     },
+     {
+      "atoms": "ethyl CH2/CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "1.330, 0.88"
+     }
+    ]
+   },
+   {
+    "name": "2-[(cis-4-ethylcyclohexyl)oxy]naphthalene (protodebrominated arene, ArH)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3ccccc3c2)CC1",
+    "role": "by-product (hydrodehalogenation)",
+    "amount": 0.36,
+    "amount_basis": "mean of OCH quintet 4.173 (0.359, fit), CH3 triplet 0.865 (1.051/3 = 0.350), H-4 doublet 7.732 (0.38), H-6 7.319 (0.35-0.38); H-7 7.408 gives 0.41 (contains a hidden ~0.05 H)",
+    "confidence": "certain",
+    "reason": "seven aromatic CH incl. the two ddd at 7.41/7.32 (unsubstituted ring), C-2 155.6, C-1 109.9, no substituent carbon; full cyclohexyl set; 13C lines at ~0.37 x product height; narrower lines (1.3 Hz) tie the signals together",
+    "forms_by": "ArLi that was not formylated and was protonated (adventitious water / acidic C-H during the reaction, or surviving ArLi at the quench)",
+    "assignments": [
+     {
+      "atoms": "H-8 (dd, J=7.8, 1.5 Hz, 1H; strongly coupled with H-5)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.769"
+     },
+     {
+      "atoms": "H-5 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.764"
+     },
+     {
+      "atoms": "H-4 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.732"
+     },
+     {
+      "atoms": "H-7 (ddd, J=7.8, 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.408"
+     },
+     {
+      "atoms": "H-6 (ddd, J=7.8, 7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.319"
+     },
+     {
+      "atoms": "H-1 (d, J=1.6 Hz, 1H; under product H-7)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.213"
+     },
+     {
+      "atoms": "H-3 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.041"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, J=7.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.173"
+     },
+     {
+      "atoms": "H2-2' (q-like, 2H; side a)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.893"
+     },
+     {
+      "atoms": "H2-6' (q-like, 2H; side b)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "1.791"
+     },
+     {
+      "atoms": "H2-3' (q-like, 2H; side a)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.622"
+     },
+     {
+      "atoms": "H2-5' (q-like, 2H; side b)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "1.485"
+     },
+     {
+      "atoms": "CH2 of ethyl (quintet, 2H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "1.373"
+     },
+     {
+      "atoms": "H-4' ring CH (m, 1H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.195"
+     },
+     {
+      "atoms": "CH3 (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.865"
+     },
+     {
+      "atoms": "C-2 (C-O)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "155.62"
+     },
+     {
+      "atoms": "C-8a",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "134.73"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "128.68"
+     },
+     {
+      "atoms": "C-4a (weak shoulder, tentative)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "128.66"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "127.69"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "126.45"
+     },
+     {
+      "atoms": "C-8",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "126.40"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "123.86"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "119.87"
+     },
+     {
+      "atoms": "C-1",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "109.85"
+     },
+     {
+      "atoms": "C-1' (OCH)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "76.31"
+     },
+     {
+      "atoms": "C-4' (CH)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "36.31"
+     },
+     {
+      "atoms": "C-6' (side b)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "30.46"
+     },
+     {
+      "atoms": "C-2' (side a)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "29.77"
+     },
+     {
+      "atoms": "C-3' (side a)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.88"
+     },
+     {
+      "atoms": "C-5' (side b)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "28.47"
+     },
+     {
+      "atoms": "CH2 of ethyl",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "27.81"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "11.36"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.733, 128.58"
+     },
+     {
+      "atoms": "H-8/C-8 (map maximum 7.768/126.80 is H-8+H-5 merged; t1 analysis)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.772, 126.2"
+     },
+     {
+      "atoms": "H-5/C-5 (t1 analysis of the merged peak)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.763, 127.85"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.409, 126.49"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.321, 123.85"
+     },
+     {
+      "atoms": "H-3/C-3 (merged with naphthol H-7/C-7)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.040, 120.17"
+     },
+     {
+      "atoms": "H-1/C-1 (shoulder of product H-5/C-5; t1 analysis)",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.213, 109.9"
+     },
+     {
+      "atoms": "H-1'/C-1'",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.174, 76.35"
+     },
+     {
+      "atoms": "H-4'/C-4'",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.191, 36.42"
+     },
+     {
+      "atoms": "H2-2'/C-2'",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.893, 29.90"
+     },
+     {
+      "atoms": "H2-6'/C-6'",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.790, 30.41"
+     },
+     {
+      "atoms": "H2-3'/C-3'",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.621, 28.86"
+     },
+     {
+      "atoms": "H2-5'/C-5'",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.483, 28.47"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.375, 27.81"
+     },
+     {
+      "atoms": "H-4 -> C-2",
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.730, 155.37"
+     },
+     {
+      "atoms": "H-4 -> C-8a",
+      "atom_numbers": [
+       10,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.729, 134.74"
+     },
+     {
+      "atoms": "H-4 -> C-3",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.735, 120.11"
+     },
+     {
+      "atoms": "H-4 -> C-4a",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.732, 128.63"
+     },
+     {
+      "atoms": "H-5 -> C-8a (H-5/H-8 columns merged)",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.765, 134.56"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.765, 128.76"
+     },
+     {
+      "atoms": "H-8 -> C-6",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.765, 123.95"
+     },
+     {
+      "atoms": "H-8 -> C-1",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.768, 109.88"
+     },
+     {
+      "atoms": "H-7 -> C-8a",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.406, 134.70"
+     },
+     {
+      "atoms": "H-7 -> C-8",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.407, 126.51"
+     },
+     {
+      "atoms": "H-6 -> C-8 (merged with C-4a)",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.321, 128.00"
+     },
+     {
+      "atoms": "H-3 -> C-1 (merged with naphthol H-7 -> C-5)",
+      "atom_numbers": [
+       9,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.038, 110.11"
+     },
+     {
+      "atoms": "H-3 -> C-4a",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.044, 128.32"
+     },
+     {
+      "atoms": "H-1 -> C-8a",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.213, 134.53"
+     },
+     {
+      "atoms": "H-1' -> C-2'/C-6'",
+      "atom_numbers": [
+       6,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.177, 30.54"
+     },
+     {
+      "atoms": "H2-2' -> C-1'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.897, 76.29"
+     },
+     {
+      "atoms": "H2-2' -> C-6'",
+      "atom_numbers": [
+       5,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.895, 30.70"
+     },
+     {
+      "atoms": "H2-3' -> C-1'",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.625, 76.22"
+     },
+     {
+      "atoms": "H2-3' -> C-4'",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.621, 36.66"
+     },
+     {
+      "atoms": "H2-5' -> C-1'",
+      "atom_numbers": [
+       19,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.482, 76.13"
+     },
+     {
+      "atoms": "H2-5' -> C-4'",
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.483, 36.39"
+     },
+     {
+      "atoms": "H2-6' -> C-5'",
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.789, 28.28"
+     },
+     {
+      "atoms": "ethyl CH2 -> C-4'",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.372, 36.79"
+     },
+     {
+      "atoms": "ethyl CH2 -> CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.376, 11.36"
+     },
+     {
+      "atoms": "ethyl CH2 -> C-3'/C-5' (merged)",
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.374, 28.77"
+     },
+     {
+      "atoms": "H-4' -> C-6'/C-2' (merged)",
+      "atom_numbers": [
+       3,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.189, 30.32"
+     },
+     {
+      "atoms": "H-4' -> CH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.188, 11.29"
+     },
+     {
+      "atoms": "H-7/H-8 (F1 unresolved from H-5)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.407, 7.77"
+     },
+     {
+      "atoms": "H-6/H-5 (F1 unresolved from H-8)",
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "7.320, 7.77"
+     },
+     {
+      "atoms": "H-6/H-7",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "7.319, 7.41"
+     },
+     {
+      "atoms": "H-3/H-4",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "7.040, 7.73"
+     },
+     {
+      "atoms": "H2-2'/H-1'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.892, 4.17"
+     },
+     {
+      "atoms": "H2-6'/H-1'",
+      "atom_numbers": [
+       18,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.792, 4.17"
+     },
+     {
+      "atoms": "H2-2'/H2-3'",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.894, 1.61"
+     },
+     {
+      "atoms": "H2-5'/H2-6'",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "1.478, 1.77"
+     },
+     {
+      "atoms": "H2-3'/H-4'",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.629, 1.18"
+     },
+     {
+      "atoms": "H2-5'/H-4'",
+      "atom_numbers": [
+       19,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.478, 1.19"
+     },
+     {
+      "atoms": "ethyl CH2/CH3",
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "nucleus": "COSY",
+      "shift": "1.375, 0.87"
+     },
+     {
+      "atoms": "ethyl CH2/H-4'",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.373, 1.20"
+     }
+    ]
+   },
+   {
+    "name": "6-[(cis-4-ethylcyclohexyl)oxy]naphthalen-2-ol (naphthol, ArOH)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(O)ccc3c2)CC1",
+    "role": "by-product (oxidation of the aryllithium)",
+    "amount": 0.23,
+    "amount_basis": "OCH quintet 4.192 (0.23, fit), CH3 triplet 0.878 (0.708/3 = 0.236), broad OH 6.145 (0.233, Lorentzian fit), H-4 doublet 7.816 (0.22-0.24)",
+    "confidence": "probable",
+    "reason": "2,6-disubstituted naphthalene whose C-2 is a heteroatom-bearing carbon at 150.9 (HMBC from H-4) with shielded ortho CH (C-1 107.9, C-3 118.6; H-3 7.02) and one exchange-broadened 1H singlet (6.15, no HSQC partner) of the same integral as its OCH; no MS to confirm O vs other heteroatom",
+    "forms_by": "ArLi + O2 (air ingress) -> ArOOLi/ArOLi, protonated on work-up",
+    "assignments": [
+     {
+      "atoms": "H-4 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.816"
+     },
+     {
+      "atoms": "H-8 (d, J=7.8 Hz, 1H; lines 7.752/7.737 inside the ArH multiplets)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.744"
+     },
+     {
+      "atoms": "H-5 (d, ~1.5 Hz, 1H; hidden under product H-7, approximate)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.218"
+     },
+     {
+      "atoms": "H-1 (d, ~1.5 Hz, 1H; hidden under product H-7, approximate)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.208"
+     },
+     {
+      "atoms": "H-7 (dd, 1H; coincides with ArH H-3)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.040"
+     },
+     {
+      "atoms": "H-3 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.023"
+     },
+     {
+      "atoms": "OH (br s, 37 Hz wide, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "6.145"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, J=7.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.192"
+     },
+     {
+      "atoms": "H2-6' (q-like, 2H; partly under product 1.83)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "1.825"
+     },
+     {
+      "atoms": "H2-2' (2H; under ArH 1.79, from COSY/HSQC, approximate)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.78"
+     },
+     {
+      "atoms": "H2-5' (q-like, 2H)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "1.537"
+     },
+     {
+      "atoms": "H2-3' (q-like, 2H)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.515"
+     },
+     {
+      "atoms": "H-4' ring CH (m, 1H; from HSQC)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.21"
+     },
+     {
+      "atoms": "CH3 (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.878"
+     },
+     {
+      "atoms": "C-6 (C-OR; 3.5 sigma line, confirmed by HMBC from OCH)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "153.91"
+     },
+     {
+      "atoms": "C-2 (C-OH; 3.5 sigma line, confirmed by HMBC from H-4)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "150.90"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "128.36"
+     },
+     {
+      "atoms": "C-8",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "127.63"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "120.63"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "118.63"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "110.22"
+     },
+     {
+      "atoms": "C-1",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "107.85"
+     },
+     {
+      "atoms": "C-1' (OCH; beside CDCl3)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "77.09"
+     },
+     {
+      "atoms": "C-4' (CH)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "36.88"
+     },
+     {
+      "atoms": "C-6' (tentative, by intensity)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "30.83"
+     },
+     {
+      "atoms": "C-2' (tentative, by intensity)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "30.05"
+     },
+     {
+      "atoms": "C-3'",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.93"
+     },
+     {
+      "atoms": "C-5'",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "28.65"
+     },
+     {
+      "atoms": "CH2 of ethyl (tentative, by intensity)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "27.73"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "11.40"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.815, 128.33"
+     },
+     {
+      "atoms": "H-3/C-3 (shoulder; t1 analysis)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.023, 118.63"
+     },
+     {
+      "atoms": "H-1/C-1",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.213, 107.88"
+     },
+     {
+      "atoms": "H-1'/C-1' (t1 analysis; map maximum merged with ArH at 4.174/76.35)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.192, 77.0"
+     },
+     {
+      "atoms": "H2-3'/C-3'",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.517, 28.76"
+     },
+     {
+      "atoms": "H2-5'/C-5' (t1 analysis)",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.537, 28.66"
+     },
+     {
+      "atoms": "H-4'/C-4' (t1 analysis; shoulder of ArH 1.191/36.42)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.21, 36.7"
+     },
+     {
+      "atoms": "H-4 -> C-2",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.815, 150.90"
+     },
+     {
+      "atoms": "H-1' -> C-6",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.190, 153.98"
+     },
+     {
+      "atoms": "H-3 -> C-1",
+      "atom_numbers": [
+       15,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.025, 107.73"
+     },
+     {
+      "atoms": "H-7 -> C-6",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.038, 153.36"
+     },
+     {
+      "atoms": "H-1 -> C-3",
+      "atom_numbers": [
+       12,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.212, 118.62"
+     },
+     {
+      "atoms": "H-8 -> C-1",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.744, 108.02"
+     },
+     {
+      "atoms": "H2-3' -> C-1'",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.515, 77.07"
+     },
+     {
+      "atoms": "H-4/H-3 (t1 analysis)",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.808, 7.02"
+     },
+     {
+      "atoms": "H-8/H-7",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.746, 7.04"
+     },
+     {
+      "atoms": "H-1'/H2-2',H2-6'",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.195, 1.80"
+     },
+     {
+      "atoms": "H2-3'/H2-2'",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "1.516, 1.79"
+     },
+     {
+      "atoms": "H2-3'/H-4'",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.509, 1.21"
+     }
+    ]
+   },
+   {
+    "name": "2-bromo-6-[(cis-4-ethylcyclohexyl)oxy]naphthalene (starting material)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1",
+    "role": "unreacted starting material",
+    "amount": 0.15,
+    "amount_basis": "H-1 7.919 (0.149), H-4 7.620 (0.150), H-3 7.513 (0.150), H-5 7.152 (0.151), OCH quintet 4.260 (0.144), CH3 triplet 0.869 (0.485/3 = 0.162)",
+    "confidence": "certain",
+    "reason": "6-H 2,6-disubstituted naphthalene with deshielded H-1 (7.92) and H-3 (7.51), C-Br carbon at 118.0 (HMBC from H-3), C-6 155.1; every aromatic CH resolved in 1H and HSQC; matches the charged bromide",
+    "forms_by": "incomplete Br/Li exchange (about 8 mol% of the naphthyl material remains)",
+    "assignments": [
+     {
+      "atoms": "H-1 (d, J=1.6 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.919"
+     },
+     {
+      "atoms": "H-8 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.669"
+     },
+     {
+      "atoms": "H-4 (d, J=7.8 Hz, 1H; roofed to H-3)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.620"
+     },
+     {
+      "atoms": "H-3 (dd, J=7.8, 1.6 Hz, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.513"
+     },
+     {
+      "atoms": "H-5 (d, J=1.6 Hz, 1H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.152"
+     },
+     {
+      "atoms": "H-7 (dd, J=7.8, 1.5 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "6.982"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, J=6.9 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.260"
+     },
+     {
+      "atoms": "H2-2' (q-like, 2H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.752"
+     },
+     {
+      "atoms": "H2-6' (q-like, 2H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "1.727"
+     },
+     {
+      "atoms": "H2-3' (q-like, 2H; tentative)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "1.445"
+     },
+     {
+      "atoms": "CH2 of ethyl (2H; tentative, from HSQC)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "1.289"
+     },
+     {
+      "atoms": "H-4' ring CH (1H; from HSQC)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.18"
+     },
+     {
+      "atoms": "CH3 (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.869"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "130.64"
+     },
+     {
+      "atoms": "C-1",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "129.72"
+     },
+     {
+      "atoms": "C-8",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "128.22"
+     },
+     {
+      "atoms": "C-4",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "128.12"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "122.36"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "109.03"
+     },
+     {
+      "atoms": "C-1' (OCH)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "75.42"
+     },
+     {
+      "atoms": "C-4' (CH)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "37.89"
+     },
+     {
+      "atoms": "C-2'",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "31.24"
+     },
+     {
+      "atoms": "C-6' (one of the pair 30.92/30.88)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "30.90"
+     },
+     {
+      "atoms": "C-3' (tentative)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "28.36"
+     },
+     {
+      "atoms": "CH2 of ethyl (tentative)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "28.05"
+     },
+     {
+      "atoms": "H-1/C-1",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.921, 129.76"
+     },
+     {
+      "atoms": "H-8/C-8",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.669, 128.21"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.621, 128.10"
+     },
+     {
+      "atoms": "H-3/C-3",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.515, 130.64"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.153, 109.01"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.984, 122.29"
+     },
+     {
+      "atoms": "H-1'/C-1'",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.261, 75.52"
+     },
+     {
+      "atoms": "H2-2'/C-2'",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.751, 31.34"
+     },
+     {
+      "atoms": "H2-6'/C-6'",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.730, 30.92"
+     },
+     {
+      "atoms": "H2-3'/C-3' (tentative)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.447, 28.32"
+     },
+     {
+      "atoms": "ethyl CH2 (tentative)",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.285, 28.30"
+     },
+     {
+      "atoms": "H-4'/C-4' (t1 analysis)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.18, 37.9"
+     },
+     {
+      "atoms": "H-3 -> C-2 (C-Br)",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.511, 118.01"
+     },
+     {
+      "atoms": "H-3 -> C-4a",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.513, 133.07"
+     },
+     {
+      "atoms": "H-4 -> C-4a",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.622, 133.25"
+     },
+     {
+      "atoms": "H-8 -> C-4a",
+      "atom_numbers": [
+       10,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.668, 133.24"
+     },
+     {
+      "atoms": "H-8 -> C-7",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.670, 122.33"
+     },
+     {
+      "atoms": "H-5 -> C-4a",
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.151, 133.18"
+     },
+     {
+      "atoms": "H-5 -> C-7",
+      "atom_numbers": [
+       18,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.153, 122.45"
+     },
+     {
+      "atoms": "H-5 -> C-6",
+      "atom_numbers": [
+       18,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.149, 155.06"
+     },
+     {
+      "atoms": "H-7 -> C-6",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.982, 155.16"
+     },
+     {
+      "atoms": "H-7 -> C-8a",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.979, 129.06"
+     },
+     {
+      "atoms": "H-1 -> C-4a",
+      "atom_numbers": [
+       12,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.921, 133.46"
+     },
+     {
+      "atoms": "H2-2' -> C-1'",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.750, 75.85"
+     },
+     {
+      "atoms": "H2-6' -> C-1'",
+      "atom_numbers": [
+       19,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.723, 75.60"
+     },
+     {
+      "atoms": "H-8/H-7",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "7.667, 6.98"
+     },
+     {
+      "atoms": "H-3/H-4 (t1 analysis)",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "7.513, 7.63"
+     },
+     {
+      "atoms": "H-1'/H2-2',H2-6'",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.260, 1.75"
+     }
+    ]
+   },
+   {
+    "name": "2-butyl-6-[(cis-4-ethylcyclohexyl)oxy]naphthalene (ArBu)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(CCCC)ccc3c2)CC1",
+    "role": "by-product (butylation)",
+    "amount": 0.12,
+    "amount_basis": "ArCH2 triplet 2.634 (0.237/2 = 0.118), butyl CH3 triplet 0.975 (0.358/3 = 0.119), H-1 7.564 (0.118), OCH quintet 4.170 (0.119), ethyl CH3 triplet 0.855 (0.121)",
+    "confidence": "certain",
+    "reason": "n-butyl chain 2.63/35.6 - 1.60/33.0 - 1.33/22.1 - 0.98/13.9 traced by COSY/HSQC/HMBC; ArCH2 shows HMBC to C-2 139.2, C-1 126.3, C-3 129.6 and H-1 (7.56) shows HMBC back to ArCH2, so the chain sits where Br was",
+    "forms_by": "ArLi + n-BuBr (generated by the Br/Li exchange) -> C-C coupling",
+    "assignments": [
+     {
+      "atoms": "H-8 (d, J=7.8 Hz, 1H; lines 7.734/7.718 under ArH H-4, approximate)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "7.726"
+     },
+     {
+      "atoms": "H-4 (d, J=7.8 Hz, 1H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.692"
+     },
+     {
+      "atoms": "H-1 (d, J=1.6 Hz, 1H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.564"
+     },
+     {
+      "atoms": "H-5 (d, ~1.5 Hz, 1H; next to CHCl3)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.269"
+     },
+     {
+      "atoms": "H-3 (dd, 1H; right half under CHCl3)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.267"
+     },
+     {
+      "atoms": "H-7 (dd, J=7.8, 1.5 Hz, 1H; coincides with ArCH2OH H-7)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.010"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, J=7.0 Hz, 1H; inside the ArH quintet)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.170"
+     },
+     {
+      "atoms": "ArCH2 (t, J=7.0 Hz, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "2.634"
+     },
+     {
+      "atoms": "CH2 beta of butyl (2H; from HSQC/COSY)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "1.596"
+     },
+     {
+      "atoms": "CH2 gamma of butyl (2H; from HSQC/COSY)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "1.328"
+     },
+     {
+      "atoms": "CH3 of butyl (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "0.975"
+     },
+     {
+      "atoms": "H-4' ring CH (1H; tentative, from HSQC)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.352"
+     },
+     {
+      "atoms": "CH3 of ethyl (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.855"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "13C",
+      "shift": "129.55"
+     },
+     {
+      "atoms": "C-1",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "126.26"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "120.98"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "108.87"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "35.55"
+     },
+     {
+      "atoms": "CH2 beta",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "33.01"
+     },
+     {
+      "atoms": "CH2 gamma",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "22.15"
+     },
+     {
+      "atoms": "CH3 of butyl",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "13.90"
+     },
+     {
+      "atoms": "C-4' (CH; tentative)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "36.28"
+     },
+     {
+      "atoms": "H-1/C-1",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.567, 126.35"
+     },
+     {
+      "atoms": "H-4/C-4",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.693, 126.24"
+     },
+     {
+      "atoms": "H-3/C-3",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.267, 129.55"
+     },
+     {
+      "atoms": "H-5/C-5 (t1 analysis)",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.271, 109.0"
+     },
+     {
+      "atoms": "H-7/C-7",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.011, 120.98"
+     },
+     {
+      "atoms": "ArCH2",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.634, 35.57"
+     },
+     {
+      "atoms": "CH2 beta",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.595, 33.03"
+     },
+     {
+      "atoms": "CH2 gamma",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.328, 22.13"
+     },
+     {
+      "atoms": "CH3 of butyl",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "0.977, 13.90"
+     },
+     {
+      "atoms": "H-4'/C-4' (tentative)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.351, 36.26"
+     },
+     {
+      "atoms": "H-1 -> ArCH2",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.565, 35.50"
+     },
+     {
+      "atoms": "ArCH2 -> C-2",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.632, 139.22"
+     },
+     {
+      "atoms": "ArCH2 -> C-3",
+      "atom_numbers": [
+       14,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.633, 129.61"
+     },
+     {
+      "atoms": "ArCH2 -> C-1",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.635, 126.35"
+     },
+     {
+      "atoms": "ArCH2 -> CH2 beta",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.633, 33.03"
+     },
+     {
+      "atoms": "ArCH2 -> CH2 gamma",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.633, 22.28"
+     },
+     {
+      "atoms": "CH2 beta -> C-2",
+      "atom_numbers": [
+       15,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.593, 139.20"
+     },
+     {
+      "atoms": "CH2 beta -> CH2 gamma",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.593, 22.44"
+     },
+     {
+      "atoms": "CH2 beta -> CH3",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.595, 13.95"
+     },
+     {
+      "atoms": "CH3 -> CH2 beta",
+      "atom_numbers": [
+       17,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.977, 33.09"
+     },
+     {
+      "atoms": "CH3 -> CH2 gamma",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.976, 22.04"
+     },
+     {
+      "atoms": "H-3 -> C-4a",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.267, 132.82"
+     },
+     {
+      "atoms": "H-4 -> C-2",
+      "atom_numbers": [
+       19,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.691, 139.02"
+     },
+     {
+      "atoms": "H-7 -> C-8a",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.006, 128.68"
+     },
+     {
+      "atoms": "ArCH2/CH2 beta",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "2.633, 1.59"
+     },
+     {
+      "atoms": "CH3/CH2 gamma",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "0.974, 1.33"
+     },
+     {
+      "atoms": "H-4/H-3",
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "nucleus": "COSY",
+      "shift": "7.692, 7.26"
+     }
+    ]
+   },
+   {
+    "name": "{6-[(cis-4-ethylcyclohexyl)oxy]naphthalen-2-yl}methanol (ArCH2OH)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(CO)ccc3c2)CC1",
+    "role": "by-product (reduced product)",
+    "amount": 0.05,
+    "amount_basis": "CH2 singlet 4.755 (0.102/2 = 0.051), broad OH 2.458 (0.051), CH3 triplet 0.828 (0.151/3 = 0.050), OCH quintet 4.258 (0.04)",
+    "confidence": "probable",
+    "reason": "sharp 2H singlet 4.755 on a CH2 carbon at 65.8 (edited HSQC) with HMBC to aromatic carbons 136.7/127.8/124.8 = benzylic CH2-OH on the naphthalene; broad 1H OH at 2.46 of half the CH2 integral; a sixth OCH quintet and ethyl triplet of matching size; aromatic signals too weak/overlapped to see",
+    "forms_by": "reduction of the product aldehyde (hydride transfer to ArCHO from a lithium alkoxide/hemiaminal or from n-BuLi) - mechanism not established",
+    "assignments": [
+     {
+      "atoms": "ArCH2OH (s, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "4.755"
+     },
+     {
+      "atoms": "OH (br s, 18 Hz wide, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "2.458"
+     },
+     {
+      "atoms": "OCH H-1' (quintet, 1H; weak shoulder set on the SM quintet)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.258"
+     },
+     {
+      "atoms": "CH3 (t, J=7.0 Hz, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "0.828"
+     },
+     {
+      "atoms": "ArCH2OH (CH2, negative; carbon 65.8 seen only here)",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.755, 65.76"
+     },
+     {
+      "atoms": "CH2 -> C-2",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.754, 136.69"
+     },
+     {
+      "atoms": "CH2 -> C-1 (C-1/C-3 not distinguished)",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.756, 127.81"
+     },
+     {
+      "atoms": "CH2 -> C-3 (C-1/C-3 not distinguished)",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.758, 124.78"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "N,N-dimethylformamide",
+    "smiles": "CN(C)C=O",
+    "at_most": 0.001,
+    "amount_basis": "no NCH3 singlets at 2.96/2.88 (3-sigma limit for a 3H singlet 0.0003 eq); no CHO at 8.02"
+   },
+   {
+    "name": "TMEDA",
+    "smiles": "CN(C)CCN(C)C",
+    "at_most": 0.001,
+    "amount_basis": "no singlets at 2.24 (12H) / 2.38 (4H); window 2.2-2.42 flat except the broad ArCH2OH OH at 2.46"
+   },
+   {
+    "name": "toluene",
+    "smiles": "Cc1ccccc1",
+    "at_most": 0.001,
+    "amount_basis": "no CH3 singlet at 2.36"
+   },
+   {
+    "name": "hexane",
+    "smiles": "CCCCCC",
+    "at_most": 0.01,
+    "amount_basis": "CH3 region 0.80-0.93 is reproduced by the six ethyl triplets to 0.1% residual (product CH3 3.005 H); no 13C at 22.7/14.1"
+   },
+   {
+    "name": "1-bromobutane",
+    "smiles": "CCCCBr",
+    "at_most": 0.002,
+    "amount_basis": "no CH2Br triplet at 3.41 (window 3.36-3.46 at noise)"
+   },
+   {
+    "name": "1-{6-[(4-ethylcyclohexyl)oxy]naphthalen-2-yl}pentan-1-ol (n-BuLi adduct of the aldehyde)",
+    "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(C(O)CCCC)ccc3c2)CC1",
+    "at_most": 0.003,
+    "amount_basis": "no CH(OH) multiplet 4.6-5.0 other than the ArCH2OH singlet; no CH carbon near 74 in HSQC"
+   },
+   {
+    "name": "bis{6-[(4-ethylcyclohexyl)oxy]naphthalen-2-yl}methanol (ArLi adduct of the aldehyde)",
+    "smiles": "CCC1CCC(Oc2ccc3cc(C(O)c4ccc5cc(OC6CCC(CC)CC6)ccc5c4)ccc3c2)CC1",
+    "at_most": 0.005,
+    "amount_basis": "no sharp CH singlet 5.9-6.4 on top of the broad naphthol OH; no HSQC cross-peak at 6.0-6.3"
+   }
+  ]
+ }
+}

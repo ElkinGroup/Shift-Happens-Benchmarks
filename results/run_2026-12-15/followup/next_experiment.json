@@ -1,0 +1,46 @@
+{
+ "environment": {
+  "app": "1.0.0",
+  "python": "3.13.1",
+  "rdkit": "2026.03.6",
+  "numpy": "2.5.3",
+  "platform": "Windows"
+ },
+ "rule": "joint-claim-v9",
+ "recommender": "next-experiment-v5",
+ "picker": "counted-2d-scan-v3",
+ "candidates": 12,
+ "mixtures": 5,
+ "peaks_per_map": [
+  71,
+  60,
+  50,
+  55,
+  63
+ ],
+ "verdicts": {
+  "absent | found": 1,
+  "absent | indistinguishable": 14,
+  "absent | not_found": 20,
+  "absent | unclear": 5,
+  "present | found": 13,
+  "present | indistinguishable": 5,
+  "present | unclear": 2
+ },
+ "wrong_calls": [
+  "Terpenes 1: isocaryophyllene (absent | found)"
+ ],
+ "candidates_promised_an_own_signal": [
+  "alpha-humulene",
+  "alpha-terpineol",
+  "alpha-terpinolene",
+  "gamma-terpinene",
+  "linalool",
+  "myrcene"
+ ],
+ "promised": {
+  "settled_correctly": 22,
+  "settled_wrongly": 0,
+  "left_open": 8
+ }
+}

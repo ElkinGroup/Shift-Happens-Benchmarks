@@ -1,0 +1,2382 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O23",
+ "seconds": 191.0,
+ "dollars": 1.35,
+ "turns": 6,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 14,
+  "output": 18883,
+  "cache_write": 54757,
+  "cache_read": 235003
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 6 turns, ran its own code 5 times and made 1 other data request in 3 min, about $1.35. Its report is kept.",
+  "error": null,
+  "dollars": 1.3500026,
+  "turns": 6,
+  "seconds": 190.68996960000368,
+  "record_id": "4fdfc9b7-4fd6-46f5-bd6f-2fac61369564",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "Every pyranone H-5 doublet between 6.3 and 6.9 ppm and every OCH2 singlet between 4.85 and 5.2 ppm is assigned to another compound; no further doublet above about 15 times the noise there. An acid coinciding exactly with another compound cannot be excluded by 1H alone.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Aldehyde oxidation product (carboxylic acid)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(O)c1occc(=O)c1OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No line at 3.74 or 1.85 ppm; both windows integrate to zero within the noise.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetrahydrofuran",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1CCOC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 8.02, 2.96/2.88 ppm beside the single NMe2 line at 2.972.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "N,N-Dimethylformamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)C=O",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS (0.000), no offset. 13C moved +0.82 ppm by the app (CDCl3 centre); HSQC 13C reads about 0.5 ppm below the 1D 13C lines; shifts given as recorded in each spectrum.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report (no internal standard). CHO 10.069 (1 H), H-6 7.458 (1 H), H-5 6.866 (1 H) each 2.9-3.1e6 area units; OCH2 5.106 5.7-6.2e6 for 2 H.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "10.069 s, 1 H",
+      "shows": "CHO",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.458 d, J 5.0, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.866 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.106 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14,
+       15,
+       16,
+       17
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.32-7.40 m, 5 H",
+      "shows": "phenyl H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.367 m",
+      "shows": "phenyl H (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       16
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.321 m",
+      "shows": "phenyl H (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "182.6",
+      "shows": "CHO",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "175.9",
+      "shows": "C-4 (C=O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "153.5",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "151.0",
+      "shows": "C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "142.4",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "136.4",
+      "shows": "ipso C",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "129.2",
+      "shows": "phenyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "128.7",
+      "shows": "phenyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "129.1",
+      "shows": "phenyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "117.5",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "76.2",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "10.071, 181.9",
+      "shows": "CHO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.455, 152.8",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.871, 117.1",
+      "shows": "H-5/C-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.107, 75.7",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       17,
+       17
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.354, 128.2",
+      "shows": "phenyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14,
+       16,
+       16
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.316, 128.6",
+      "shows": "phenyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "10.071, 151.2",
+      "shows": "CHO to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       9
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "10.071, 142.2",
+      "shows": "CHO to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.455, 151.2",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.455, 117.5",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.455, 175.9",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       9
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.871, 142.2",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.871, 175.9",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.871, 153.4",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.107, 136.4",
+      "shows": "OCH2 to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       17
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.107, 128.7",
+      "shows": "OCH2 to ortho C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11,
+       17,
+       11
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.366, 76.2",
+      "shows": "ortho H to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "atoms_in": "O=Cc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.455, 6.871",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M36",
+     "M31",
+     "M20",
+     "M14",
+     "M13",
+     "M29",
+     "M30",
+     "M28"
+    ],
+    "smiles": "O=Cc1occc(=O)c1OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.33 to 0.35",
+    "amount_basis": "CHO 10.277 (1 H, 1.06e6), =CH 7.725 (1 H, 1.03e6), H-6 7.608 (1 H, 1.01e6), H-5 6.554 and 6.516 (1 H each, 0.96e6), OCH2 5.147 and 4.891 (2 H each, 1.9-2.1e6), against the product CHO 3.07e6.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOESY or ROESY was recorded; the E/Z geometry of the trisubstituted C=C is not shown by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "10.277 s, 1 H",
+      "shows": "CHO",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.725 s, 1 H",
+      "shows": "=CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.608 d, J 5.0, 1 H",
+      "shows": "H-6, one pyranone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.516 d, J 5.0, 1 H",
+      "shows": "H-5, same pyranone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554 d, J 5.0, 1 H",
+      "shows": "H-5, other pyranone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.341 d, 1 H, under the phenyl multiplet",
+      "shows": "H-6, other pyranone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.147 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "4.891 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.30-7.40 m, 5 H",
+      "shows": "phenyl H of the 5.147 benzyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16,
+       17,
+       18,
+       19
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.22-7.30 m, 5 H",
+      "shows": "phenyl H of the 4.891 benzyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       19
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.237 m",
+      "shows": "phenyl H of the 4.891 benzyl (part)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "190.2",
+      "shows": "CHO",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "139.1",
+      "shows": "=CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "153.1",
+      "shows": "C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "114.8",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "113.6",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "75.4",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "74.4",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "10.274, 189.7",
+      "shows": "CHO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.722, 138.5",
+      "shows": "=CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.608, 152.0",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.341, 152.4",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554, 114.3",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.516, 113.0",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.145, 74.1",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "4.891, 74.9",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "10.274, 134.1",
+      "shows": "CHO to C-alpha",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       20
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "10.274, 151.2",
+      "shows": "CHO to pyranone C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.722, 190.3",
+      "shows": "=CH to CHO",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.722, 134.1",
+      "shows": "=CH to C-alpha",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.722, 151.2",
+      "shows": "=CH to pyranone C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.722, 136.8",
+      "shows": "=CH to pyranone C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.608, 173.2",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.608, 113.9",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       24
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.516, 173.7",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       22
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.516, 152.5",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       26
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.516, 136.8",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554, 175.5",
+      "shows": "H-5 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554, 153.0",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554, 136.8",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.341, 175.5",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.341, 114.8",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.341, 149.4",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.145, 137.3",
+      "shows": "OCH2 to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       30,
+       28,
+       34
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.145, 128.3",
+      "shows": "OCH2 to ortho C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "4.891, 136.8",
+      "shows": "OCH2 to ipso / C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       15,
+       13,
+       19
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "4.891, 128.7",
+      "shows": "OCH2 to ortho C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       13,
+       19,
+       13
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.227, 75.3",
+      "shows": "ortho H to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       14,
+       19,
+       14
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.227, 136.8",
+      "shows": "ortho H to ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.608, 6.516",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.554, 7.354",
+      "shows": "H-5/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "134.1",
+      "shows": "C-alpha (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "151.2",
+      "shows": "pyranone C-2 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "149.4",
+      "shows": "pyranone C-2 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       26
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "136.8",
+      "shows": "C-3 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "175.5",
+      "shows": "C-4 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "173.7",
+      "shows": "C-4 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "152.0",
+      "shows": "C-6 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "137.3",
+      "shows": "ipso (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16,
+       17,
+       18,
+       19,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      "atoms_in": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+      "observed": "128.7",
+      "shows": "phenyl CH (from HSQC/HMBC)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M37",
+     "M34",
+     "M33",
+     "M18",
+     "M15",
+     "M10",
+     "M9",
+     "M28",
+     "M29",
+     "M22",
+     "M23"
+    ],
+    "smiles": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.16 to 0.17",
+    "amount_basis": "CHO 9.724 (1 H, 0.50e6), CH2 3.625 (2 H, 1.03e6), H-5 6.619 (1 H, 0.50e6), OCH2 5.087 (2 H, about 1.1e6), against the product CHO 3.07e6.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "9.724 t, J 2.0, 1 H",
+      "shows": "CHO",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "3.625 d, J 2.0, 2 H",
+      "shows": "CH2CHO",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.540 d, J 5.0, 1 H",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.619 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.087 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.30-7.40 m, 5 H",
+      "shows": "phenyl H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "114.5",
+      "shows": "C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "9.728, 196.3",
+      "shows": "CHO",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "3.621, 44.1",
+      "shows": "CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.544, 153.2",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.617, 113.8",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "9.728, 44.3",
+      "shows": "CHO to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "9.728, 153.9",
+      "shows": "CHO to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "3.621, 154.3",
+      "shows": "CH2 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       3,
+       10
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "3.621, 140.0",
+      "shows": "CH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.544, 174.1",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.544, 154.3",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.617, 153.9",
+      "shows": "H-5 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       10
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "6.617, 139.5",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.094, 140.0",
+      "shows": "OCH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14,
+       12,
+       18
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "5.081, 128.7",
+      "shows": "OCH2 to ortho C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "9.728, 3.621",
+      "shows": "CHO/CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "7.544, 6.617",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "196.3",
+      "shows": "CHO (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "44.1",
+      "shows": "CH2 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "153.2",
+      "shows": "C-6 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "153.9",
+      "shows": "C-2 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "140.0",
+      "shows": "C-3 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "174.1",
+      "shows": "C-4 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "atoms_in": "O=CCc1occc(=O)c1OCc1ccccc1",
+      "observed": "128.2",
+      "shows": "phenyl CH (from HSQC)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M35",
+     "M8",
+     "M7",
+     "M19",
+     "M12",
+     "M32",
+     "M29"
+    ],
+    "smiles": "O=CCc1occc(=O)c1OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.11 to 0.14",
+    "amount_basis": "N(CH3)2 2.972 (6 H, 2.5e6), =CH 5.189 d (1 H, about 0.33e6), H-5 6.326 (1 H, 0.39e6), OCH2 5.048 (2 H, 0.73-0.76e6), against the product CHO 3.07e6.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "The two olefinic doublets share J = 16 Hz, a trans coupling.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "2.972 s, 6 H",
+      "shows": "N(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.520 d, J 16, 1 H",
+      "shows": "NCH=",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.189 d, J 16.0, 1 H",
+      "shows": "=CH-pyranone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.326 d, J 5.0, 1 H",
+      "shows": "H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.252 d, 1 H, under the phenyl multiplet and CHCl3",
+      "shows": "H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.048 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.25-7.40 m, 5 H",
+      "shows": "phenyl H",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "42.2",
+      "shows": "N(CH3)2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "2.974, 41.6",
+      "shows": "N(CH3)2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.519, 148.3",
+      "shows": "NCH=",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.195, 88.0",
+      "shows": "=CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.325, 110.1",
+      "shows": "H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.252, 152.0",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.043, 74.5",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "2.974, 149.4",
+      "shows": "NCH3 to NCH=",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "2.974, 42.5",
+      "shows": "NCH3 to the other NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.519, 42.0",
+      "shows": "NCH= to NCH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.252, 110.8",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       12
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "6.338, 135.9",
+      "shows": "H-5 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16,
+       14,
+       20
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "5.043, 128.7",
+      "shows": "OCH2 to ortho C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.519, 5.195",
+      "shows": "NCH=/=CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "7.252, 6.338",
+      "shows": "H-6/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "148.3",
+      "shows": "NCH= (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "88.0",
+      "shows": "=CH (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "152.0",
+      "shows": "C-6 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "110.1",
+      "shows": "C-5 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "74.5",
+      "shows": "OCH2 (from HSQC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "135.9",
+      "shows": "C-3 (from HMBC)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "atoms_in": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+      "observed": "128.6",
+      "shows": "phenyl CH (from HSQC)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (enamine)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M6",
+     "M5",
+     "M16",
+     "M17",
+     "M11",
+     "M32",
+     "M24",
+     "M29"
+    ],
+    "smiles": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.16",
+    "amount_basis": "1.559 s, 0.99e6 for 2 H, against the product CHO 3.07e6.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "probable",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "O",
+      "observed": "1.559 s",
+      "shows": "H2O",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M4",
+     "M3"
+    ],
+    "smiles": "O",
+    "source": "report"
+   },
+   {
+    "amount": "0.013",
+    "amount_basis": "0.000 s, 0.47e6 for 12 H.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2",
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 10.277,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 10.0685,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 9.7239,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.7252,
+    "size": "4.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.6096,
+    "size": "4.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.531,
+    "size": "4.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.4584,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3669,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.3529,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3205,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.3025,
+    "size": "7.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.2831,
+    "size": "3.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M25",
+    "note": "owned by the report",
+    "pattern": "t",
+    "ppm": 7.2639,
+    "size": "6.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.2519,
+    "size": "8.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.2365,
+    "size": "7.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.2322,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.222,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.8663,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.619,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 6.5319,
+    "size": "9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.3261,
+    "size": "1.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.1893,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.1474,
+    "size": "8.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.1056,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.1015,
+    "size": "4.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.0867,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.0476,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.891,
+    "size": "8.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.8868,
+    "size": "8.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.6247,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6153,
+    "size": "0.25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.9716,
+    "size": "9.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (enamine)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.967,
+    "size": "9.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Water",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.559,
+    "size": "3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Water",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 1.5439,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0002,
+    "size": "2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0043,
+    "size": "2.3 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended aldehyde (Product 1), but only about 60 % of the pyranone units are in it. An aldol condensation dimer, the hydrolysed enamine (pyranyl acetaldehyde) and unreacted enamine make up the rest.\nMain compound: Product 1, set to 1 (no internal standard was added, so all amounts are moles per mole of Product 1).\nMinor: aldol condensation dimer 0.33-0.35 (probable; it holds two pyranone units); pyranyl acetaldehyde 0.16-0.17; starting enamine 0.11-0.14; water 0.16; TMS 0.013.\nWhere the material went: of the pyranone units seen, about 51 % are Product 1, 34 % are in the dimer (half of them came through Product 1, half through the acetaldehyde), 8 % are the pyranyl acetaldehyde and 6 % are unreacted enamine. The oxidative cleavage was done but is incomplete; water hydrolysed part of the enamine to the acetaldehyde, which then condensed with the product. No carboxylic acid, THF or DMF is seen. Absolute yield cannot be given: no loading and no standard.\nDo the integrals add up? Yes. The aromatic region 7.20-7.42 ppm holds 32.6e6 area units; the phenyl groups (29.5e6 for 5 H of each benzyl), the two pyranone H-6 doublets hidden there (1.4e6) and residual CHCl3 (about 1.7e6) explain it. The four OCH2 singlets, the NMe2 line and each pyranone doublet agree with their compound's other signals within 10 %; the enamine reads 0.33-0.42e6 per H depending on the signal.\nStill unexplained: nothing of weight. Ripples of 6-10 times the noise (4.80, 7.69, 10.33, 3.57, near -0.05 and 13.0 ppm; 0.2 % of the area together) are baseline slopes and feet of the large lines, not compounds. The dimer's formula rests on NMR connectivity only; LC-MS (expected [M+H]+ 457.1) would confirm it. Its C=C geometry is open; a NOESY (CHO to =CH contact) would decide it. Which pyranone ring of the dimer (7.61/6.52/5.15 or 7.34/6.55/4.89) sits on which olefinic carbon is not fixed: the HMBC carbons near 136.8 and 151 ppm coincide.\nNot assigned: the minor compounds' quaternary and phenyl carbons have no resolved 13C lines (given from HMBC only where seen); individual phenyl hydrogens of all four benzyl groups overlap at 7.22-7.40 ppm and are given as groups; the acetaldehyde OCH2 HSQC peak is hidden under the product's at 5.107/75.7.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended aldehyde (Product 1), but only about 60 % of the pyranone units are in it. An aldol condensation dimer, the hydrolysed enamine (pyranyl acetaldehyde) and unreacted enamine make up the rest.\nMain compound: Product 1, set to 1 (no internal standard was added, so all amounts are moles per mole of Product 1).\nMinor: aldol condensation dimer 0.33-0.35 (probable; it holds two pyranone units); pyranyl acetaldehyde 0.16-0.17; starting enamine 0.11-0.14; water 0.16; TMS 0.013.\nWhere the material went: of the pyranone units seen, about 51 % are Product 1, 34 % are in the dimer (half of them came through Product 1, half through the acetaldehyde), 8 % are the pyranyl acetaldehyde and 6 % are unreacted enamine. The oxidative cleavage was done but is incomplete; water hydrolysed part of the enamine to the acetaldehyde, which then condensed with the product. No carboxylic acid, THF or DMF is seen. Absolute yield cannot be given: no loading and no standard.\nDo the integrals add up? Yes. The aromatic region 7.20-7.42 ppm holds 32.6e6 area units; the phenyl groups (29.5e6 for 5 H of each benzyl), the two pyranone H-6 doublets hidden there (1.4e6) and residual CHCl3 (about 1.7e6) explain it. The four OCH2 singlets, the NMe2 line and each pyranone doublet agree with their compound's other signals within 10 %; the enamine reads 0.33-0.42e6 per H depending on the signal.\nStill unexplained: nothing of weight. Ripples of 6-10 times the noise (4.80, 7.69, 10.33, 3.57, near -0.05 and 13.0 ppm; 0.2 % of the area together) are baseline slopes and feet of the large lines, not compounds. The dimer's formula rests on NMR connectivity only; LC-MS (expected [M+H]+ 457.1) would confirm it. Its C=C geometry is open; a NOESY (CHO to =CH contact) would decide it. Which pyranone ring of the dimer (7.61/6.52/5.15 or 7.34/6.55/4.89) sits on which olefinic carbon is not fixed: the HMBC carbons near 136.8 and 151 ppm coincide.\nNot assigned: the minor compounds' quaternary and phenyl carbons have no resolved 13C lines (given from HMBC only where seen); individual phenyl hydrogens of all four benzyl groups overlap at 7.22-7.40 ppm and are given as groups; the acetaldehyde OCH2 HSQC peak is hidden under the product's at 5.107/75.7."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms the aldol dimer (C27H20O7, [M+H]+ 457.1) and the pyranyl acetaldehyde ([M+H]+ 245.1), and shows any carboxylic acid ([M+H]+ 247.1) hidden under other signals."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY of the crude or of the isolated dimer: E or Z geometry of the dimer C=C and which pyranone ring sits on which olefinic carbon."
+    },
+    {
+     "settle_by": "",
+     "text": "1H with a weighed internal standard (for example 1,3,5-trimethoxybenzene): Absolute yield of Product 1 and recovery of pyranone material."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Periodate cleavage of the enamine to the pyranone aldehyde; crude after work-up (T1). 1H 500 MHz, 13C 126 MHz, HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS (0.000), no offset. 13C moved +0.82 ppm by the app (CDCl3 centre); HSQC 13C reads about 0.5 ppm below the 1D 13C lines; shifts given as recorded in each spectrum."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M11": "Starting material 1 (enamine)",
+   "M12": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M13": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M14": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M15": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M16": "Starting material 1 (enamine)",
+   "M17": "Starting material 1 (enamine)",
+   "M18": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M19": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M22": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M23": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M24": "Starting material 1 (enamine)",
+   "M25": "solvent",
+   "M28": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M29": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M3": "Water",
+   "M30": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M31": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M32": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M33": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M34": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M35": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M36": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+   "M37": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+   "M4": "Water",
+   "M5": "Starting material 1 (enamine)",
+   "M6": "Starting material 1 (enamine)",
+   "M7": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M8": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+   "M9": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)"
+  },
+  "retracted": [],
+  "sample": "Periodate cleavage of the enamine to the pyranone aldehyde; crude after work-up (T1). 1H 500 MHz, 13C 126 MHz, HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended aldehyde (Product 1), but only about 60 % of the pyranone units are in it. An aldol condensation dimer, the hydrolysed enamine (pyranyl acetaldehyde) and unreacted enamine make up the rest.\nMain compound: Product 1, set to 1 (no internal standard was added, so all amounts are moles per mole of Product 1).\nMinor: aldol condensation dimer 0.33-0.35 (probable; it holds two pyranone units); pyranyl acetaldehyde 0.16-0.17; starting enamine 0.11-0.14; water 0.16; TMS 0.013.\nWhere the material went: of the pyranone units seen, about 51 % are Product 1, 34 % are in the dimer (half of them came through Product 1, half through the acetaldehyde), 8 % are the pyranyl acetaldehyde and 6 % are unreacted enamine. The oxidative cleavage was done but is incomplete; water hydrolysed part of the enamine to the acetaldehyde, which then condensed with the product. No carboxylic acid, THF or DMF is seen. Absolute yield cannot be given: no loading and no standard.\nDo the integrals add up? Yes. The aromatic region 7.20-7.42 ppm holds 32.6e6 area units; the phenyl groups (29.5e6 for 5 H of each benzyl), the two pyranone H-6 doublets hidden there (1.4e6) and residual CHCl3 (about 1.7e6) explain it. The four OCH2 singlets, the NMe2 line and each pyranone doublet agree with their compound's other signals within 10 %; the enamine reads 0.33-0.42e6 per H depending on the signal.\nStill unexplained: nothing of weight. Ripples of 6-10 times the noise (4.80, 7.69, 10.33, 3.57, near -0.05 and 13.0 ppm; 0.2 % of the area together) are baseline slopes and feet of the large lines, not compounds. The dimer's formula rests on NMR connectivity only; LC-MS (expected [M+H]+ 457.1) would confirm it. Its C=C geometry is open; a NOESY (CHO to =CH contact) would decide it. Which pyranone ring of the dimer (7.61/6.52/5.15 or 7.34/6.55/4.89) sits on which olefinic carbon is not fixed: the HMBC carbons near 136.8 and 151 ppm coincide.\nNot assigned: the minor compounds' quaternary and phenyl carbons have no resolved 13C lines (given from HMBC only where seen); individual phenyl hydrogens of all four benzyl groups overlap at 7.22-7.40 ppm and are given as groups; the acetaldehyde OCH2 HSQC peak is hidden under the product's at 5.107/75.7.",
+  "unexplained": [],
+  "unit": "Product 1 (3-benzyloxy-4-oxo-4H-pyran-2-carbaldehyde)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.11 to 0.14",
+    "candidate_id": "214875c9-96de-40f1-a334-96a850423d2d",
+    "name": "Starting material 1 (C16H17NO3)",
+    "verdict": "present"
+   },
+   "C18": {
+    "basis": "recorded by the report: certain, 0.33 to 0.35",
+    "candidate_id": "a8e9f421-229a-426e-a2e3-12af0bd2e404",
+    "name": "Aldol condensation dimer (2,3-bis(3-benzyloxy-4-oxo-4H-pyran-2-yl)propenal)",
+    "verdict": "present"
+   },
+   "C19": {
+    "basis": "recorded by the report: certain, 0.16 to 0.17",
+    "candidate_id": "72f7f96d-ec85-4510-ba1d-668895d53a57",
+    "name": "Pyranyl acetaldehyde (2-(3-benzyloxy-4-oxo-4H-pyran-2-yl)acetaldehyde)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "f77e87f3-74f8-401b-b967-182852efb816",
+    "name": "Product 1 (C13H10O4)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "recorded by the report: probable, 0.16",
+    "candidate_id": "f3f738b8-1b6b-432e-a720-8d180cc60b3a",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "No line at 3.74 or 1.85 ppm; both windows integrate to zero within the noise.",
+    "candidate_id": "f82330b3-423b-40e5-b92d-bfbffda3a2fa",
+    "name": "Tetrahydrofuran",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "76a0734f-9a8a-442f-856f-7413392a22bd",
+    "name": "Na+",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "834cda85-f446-4cca-adf0-ddc71423612b",
+    "name": "Periodate ion",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "Every pyranone H-5 doublet between 6.3 and 6.9 ppm and every OCH2 singlet between 4.85 and 5.2 ppm is assigned to another compound; no further doublet above about 15 times the noise there. An acid coinciding exactly with another compound cannot be excluded by 1H alone.",
+    "candidate_id": "3db484e8-b1c6-4f60-82c8-5b692df63605",
+    "name": "Aldehyde oxidation product",
+    "verdict": "absent"
+   },
+   "C8": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "1ec00bfb-7da4-4979-8881-2ed8bbdc0c7b",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C9": {
+    "basis": "recorded by the report: certain, 0.013",
+    "candidate_id": "10b1c879-4cd6-443f-9776-bdf36b34b568",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.3500026,
+  "turns": 6,
+  "input_tokens": 14,
+  "output_tokens": 18883,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

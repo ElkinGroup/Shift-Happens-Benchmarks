@@ -1,0 +1,11 @@
+name: O25
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: O=C(c1ccccc1Cl)C1(Br)CCCC1
+product: C/N=C(/c1ccccc1Cl)C1(O)CCCC1
+reagent: CN
+reagent: O=C([O-])[O-].[K+].[K+]
+reagent: O=S(=O)([O-])[O-].[Na+].[Na+]
+reagent: CCOC(C)=O.Cl
+reagent: O
+reagent: CCO
+timepoint: crude (reaction): crude

@@ -1,0 +1,2237 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O17",
+ "seconds": 1061.9,
+ "dollars": 7.0994,
+ "turns": 27,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 40,
+  "output": 62646,
+  "cache_write": 149022,
+  "cache_read": 1741980
+ },
+ "dollars_second_pass": 4.3448,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 19 turns, ran its own code 19 times and made 2 other data requests in a second pass on what the first pass of 8 turns left open; both took 18 min, about $7.10. Its report is kept.",
+  "error": null,
+  "dollars": 7.099432199999999,
+  "turns": 27,
+  "seconds": 1060.677917299996,
+  "record_id": "6cb80865-fd2d-4f20-9d2d-61edfcfff076",
+  "compounds": 7,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No line above 5 times the noise at 2.09, 2.94 or 3.02 ppm (tallest point 4.6 times noise; a 3 H singlet of 0.001 mol would stand near 9 times noise).",
+    "at_most": 0.001,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Dimethylacetamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(=O)N(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 3.49 ppm; the tallest point between 3.40 and 3.55 is 11 times noise, on the foot of the 3.605 line.",
+    "at_most": 0.002,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Not told apart from the neutral starting material by these spectra; no extra H-6 set downfield of 8.5 ppm.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Conjugate acid of the base (C16H16ClN2O4+)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "COC(=O)CNC(=O)c1[nH+]cc(-c2cccc(Cl)c2)cc1OC",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Not told apart from neutral vadadustat by these spectra; no extra H-6 set downfield of 8.5 ppm.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Conjugate acid of the base (C14H12ClN2O4+)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O=C(O)CNC(=O)c1[nH+]cc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No free ester OCH3: nothing above 4 times the noise between 3.45 and 3.93 ppm outside the assigned singlets, and the edited HSQC shows OCH3 peaks at 52.7 only at 3.697 and 3.608 (none at 3.964, height 3 times noise). The 3.605 and 3.703 lines hold at most 0.03e6 and 0.1e6 area units more than their own compounds need, which is 0.01 of a 3 H singlet per vadadustat.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Vadadustat methyl ester",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "It has no signal of its own to bound it. It was a candidate for the 3.670 CH2, but it has one CH2 only and cannot give the second CH2 at 3.965 with its HMBC peak to 167.0; there is also no ammonia source.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Vadadustat primary amide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "NC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; HSQC 13C axis reads about 0.3 ppm above the 1D 13C lines; shifts given as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. Glycine CH2 singlet 4.026 (2 H, fitted 6.3e6 area units, 3.16e6 per H) and H-2' triplet 7.806 (1 H, 3.07e6) agree; the 8.277 H-6 line (3.6e6) also holds H-6 of the glycylglycine ester amide.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "12.50 br s, 1 H",
+      "shows": "OH (C-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "10.72 br, 1 H",
+      "shows": "COOH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.277 d, J 1.5 Hz, 1 H",
+      "shows": "H-6 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.806 t, J 1.6 Hz, 1 H",
+      "shows": "H-2'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.613 dt, J 7.8, 1.7 Hz, 1 H (upfield half at 7.605)",
+      "shows": "H-6'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.590 d, J 1.5 Hz, 1 H",
+      "shows": "H-4 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.525 t, J 7.8 Hz, 1 H",
+      "shows": "H-5'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.48 ddd, J 8, 1.7, 1 Hz, 1 H",
+      "shows": "H-4'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "6.09 br, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.026 s, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "170.58",
+      "shows": "COOH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "168.06",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "156.08",
+      "shows": "C-3 (C-OH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "138.66",
+      "shows": "C-5 (pyridine)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "138.10",
+      "shows": "C-6 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "137.82",
+      "shows": "C-1'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "133.94",
+      "shows": "C-3' (C-Cl)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "133.20",
+      "shows": "C-2 (pyridine)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "130.27",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "128.45",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "127.23",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "125.23",
+      "shows": "C-6'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "124.83",
+      "shows": "C-4 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "41.85",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.280, 138.5",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.798, 127.4",
+      "shows": "H-2'/C-2'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       19,
+       19
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.595, 125.3",
+      "shows": "H-6'/C-6' and H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.519, 130.7",
+      "shows": "H-5'/C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.481, 128.6",
+      "shows": "H-4'/C-4'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.027, 42.1",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.280, 133.3",
+      "shows": "H-6 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.280, 138.7",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       19
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.280, 123.9",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       13
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.811, 125.2",
+      "shows": "H-2' to C-6'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       15
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.811, 128.4",
+      "shows": "H-2' to C-4'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.811, 133.8",
+      "shows": "H-2' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.595, 156.2",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       8
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.595, 133.3",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.620, 138.2",
+      "shows": "H-6' to C-5 (pyridine)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.608, 127.9",
+      "shows": "H-6' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.519, 138.2",
+      "shows": "H-5' to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.519, 133.8",
+      "shows": "H-5' to C-3'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.481, 127.0",
+      "shows": "H-4' to C-2'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.027, 170.6",
+      "shows": "NCH2 to COOH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.027, 167.9",
+      "shows": "NCH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       19
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.280, 7.608",
+      "shows": "H-6 / H-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       19,
+       10
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.595, 8.268",
+      "shows": "H-4 / H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.526 m",
+      "shows": "H-5' (second table entry of the same multiplet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.621 m (J 1.7 Hz lines 7.624, 7.621, 7.618)",
+      "shows": "H-6' (downfield half of the doublet of triplets)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19,
+       11
+      ],
+      "atoms_in": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.582, 138.7",
+      "shows": "H-4 to C-5 or C-6 (138.7 and 138.1 are not resolved in the HMBC)",
+      "technique": "HMBC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Vadadustat",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M34",
+     "M32",
+     "M28",
+     "M29",
+     "M24",
+     "M25",
+     "M26",
+     "M23",
+     "M15",
+     "M36",
+     "M40",
+     "M41",
+     "M42",
+     "M30",
+     "M11"
+    ],
+    "smiles": "O=C(O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   },
+   {
+    "amount": "0.32",
+    "amount_basis": "Aryl OCH3 singlet 4.039 (3 H, fitted 3.09e6) and NCH2 singlet 3.971 (2 H, 2.0e6) both give 1.0e6 per H against 3.1e6 per H for vadadustat.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "10.95 br, 1 H",
+      "shows": "COOH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "8.441 d, J 1.5 Hz, 1 H",
+      "shows": "H-6 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.781 t, J 1.7 Hz, 1 H",
+      "shows": "H-2'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.559 d, J 1.5 Hz, 1 H",
+      "shows": "H-4 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "5.97 br, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "4.039 s, 3 H",
+      "shows": "OCH3 (aryl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "3.971 s, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "163.73",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "154.43",
+      "shows": "C-3 (C-OMe)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "139.44",
+      "shows": "C-6 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "122.60",
+      "shows": "C-4 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "55.86",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "42.42",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "8.433, 139.7",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.557, 122.9",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "4.040, 56.0",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "3.977, 42.1",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "4.040, 154.4",
+      "shows": "OCH3 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "3.977, 171.0",
+      "shows": "NCH2 to COOH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       5
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "8.433, 136.9",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       4
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "8.433, 122.1",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.557, 137.3",
+      "shows": "H-4 to C-1'",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       13
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.557, 8.420",
+      "shows": "H-4 / H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.42 to 7.47 m (t 7.454, J 7.8 Hz, and ddd 7.44), 2 H",
+      "shows": "H-5' and H-4' (H-6' not placed)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "130.07",
+      "shows": "C-5'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "128.07",
+      "shows": "C-4'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.430, 130.3",
+      "shows": "H-5'/C-5'",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+      "observed": "7.442, 128.2",
+      "shows": "H-4'/C-4'",
+      "technique": "HSQC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M37",
+     "M14",
+     "M27",
+     "M22",
+     "M35",
+     "M31",
+     "M11"
+    ],
+    "smiles": "COc1cc(-c2cccc(Cl)c2)cnc1C(=O)NCC(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "0.21",
+    "amount_basis": "CH2 singlets 4.128 and 3.768 (2 H each, 1.27 to 1.38e6) and ester OCH3 3.605 (3 H, 1.99 to 2.09e6) give 0.65e6 per H; H-4 doublet 7.395 gives 0.58e6; vadadustat is 3.1e6 per H.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "12.29 br, 1 H",
+      "shows": "OH (C-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.27 d, 1 H (under the vadadustat H-6 line)",
+      "shows": "H-6 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.641 t, J 1.7 Hz, 1 H",
+      "shows": "H-2'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.395 d, J 1.5 Hz, 1 H",
+      "shows": "H-4 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10,
+       6
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "6.75 br and 6.68 br, 1 H each",
+      "shows": "two NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.128 s, 2 H",
+      "shows": "NCH2 (glycyl next to the picolinamide)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.768 s, 2 H",
+      "shows": "NCH2 (glycine ester)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.605 s, 3 H",
+      "shows": "OCH3 (ester)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "123.94",
+      "shows": "C-4 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       5
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "42.59",
+      "shows": "two NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "52.30",
+      "shows": "OCH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.392, 124.1",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.129, 42.9",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.774, 42.9",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.608, 52.7",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.129, 169.7",
+      "shows": "NCH2 to glycyl C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "4.129, 167.0",
+      "shows": "NCH2 to picolinamide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.774, 171.5",
+      "shows": "NCH2 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.608, 170.6",
+      "shows": "OCH3 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.392, 156.2",
+      "shows": "H-4 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       15
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.392, 138.2",
+      "shows": "H-4 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       15
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.392, 8.268",
+      "shows": "H-4 / H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "127.89",
+      "shows": "C-2'",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.646, 127.8",
+      "shows": "H-2'/C-2'",
+      "technique": "HSQC"
+     }
+    ],
+    "forms_by": "",
+    "name": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M12",
+     "M10",
+     "M7",
+     "M6",
+     "M21",
+     "M39",
+     "M16",
+     "M17",
+     "M18",
+     "M34"
+    ],
+    "smiles": "COC(=O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   },
+   {
+    "amount": "0.13 to 0.15",
+    "amount_basis": "Ester OCH3 singlet 3.703 (3 H, 1.19 to 1.26e6, 0.41e6 per H) and NCH2 singlet 3.999 (2 H, fitted 0.63 to 0.91e6) against 3.1e6 per H for vadadustat; the aryl OCH3 3.966 overlaps the 3.971 line and reads 15 % high.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "8.432 d, J 1.5 Hz, 1 H",
+      "shows": "H-6 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "7.789 t, 1 H",
+      "shows": "H-2'",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "7.51 d, 1 H (under the major multiplet)",
+      "shows": "H-4 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "5.85 br, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.999 s, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.966 s, 3 H",
+      "shows": "OCH3 (aryl)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.703 s, 3 H",
+      "shows": "OCH3 (ester)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "121.69",
+      "shows": "C-4 (pyridine CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "52.55",
+      "shows": "OCH3 (ester)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "55.86",
+      "shows": "OCH3 (aryl)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "7.506, 122.0",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.964, 56.0",
+      "shows": "OCH3 (aryl)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.697, 52.7",
+      "shows": "OCH3 (ester)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.964, 154.4",
+      "shows": "aryl OCH3 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "3.697, 170.6",
+      "shows": "ester OCH3 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "4.002, 163.4",
+      "shows": "NCH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       11
+      ],
+      "atoms_in": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+      "observed": "7.506, 8.445",
+      "shows": "H-4 / H-6",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (C16H15ClN2O4)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M9",
+     "M13",
+     "M35",
+     "M31",
+     "M25",
+     "M11"
+    ],
+    "smiles": "COC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1OC",
+    "source": "report"
+   },
+   {
+    "amount": "0.045",
+    "amount_basis": "H-6 doublet 8.203 (1 H, 0.131e6 area units), H-4 doublet 7.317 (1 H, 0.130e6) and CH2 singlet 3.670 (2 H, 0.282e6) give 0.134e6 per H against 2.9 to 3.0e6 per H for vadadustat (CH2 singlet 4.026, 5.8 to 5.9e6 for 2 H).",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "11.83 br, 1 H",
+      "shows": "OH (C-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.203 d, J 1.5 Hz, 1 H",
+      "shows": "H-6 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.317 d, J 1.6 Hz, 1 H",
+      "shows": "H-4 (pyridine)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "6.34 br, about 1 H",
+      "shows": "one amide NH (tentative; which of the two is not known)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.965 s, 2 H",
+      "shows": "NCH2 next to the picolinamide (hidden under the starting material aryl OCH3 line)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.670 s, 2 H",
+      "shows": "NCH2 next to COOH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.204, 139.3",
+      "shows": "H-6/C-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.316, 124.9",
+      "shows": "H-4/C-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.672, 43.3",
+      "shows": "NCH2 next to COOH (CH2 phase)",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.672, 168.8",
+      "shows": "NCH2 (next to COOH) to glycyl C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.672, 171.9",
+      "shows": "NCH2 (next to COOH) to COOH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "3.964, 167.0",
+      "shows": "NCH2 (next to the picolinamide) to picolinamide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       24
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.316, 155.8",
+      "shows": "H-4 to C-3 (C-OH)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       12
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.316, 133.8",
+      "shows": "H-4 to C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.204, 138.2",
+      "shows": "H-6 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       23
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.204, 124.3",
+      "shows": "H-6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       23
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "8.204, 7.328",
+      "shows": "H-6 / H-4",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+      "observed": "7.408, single line, 0.03e6 area units",
+      "shows": "one line of a phenyl multiplet (tentative; H-5' assumed, could belong to another minor compound)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M33",
+     "M20",
+     "M8",
+     "M38",
+     "M11"
+    ],
+    "smiles": "O=C(O)CNC(=O)CNC(=O)c1ncc(-c2cccc(Cl)c2)cc1O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Vadadustat",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.5217,
+    "size": "0.44 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.4969,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 12.487,
+    "size": "5.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.2859,
+    "size": "2.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 11.8324,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 10.9528,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 10.7209,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 8.438,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.2774,
+    "size": "25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 8.2026,
+    "size": "0.92 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.8056,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.7842,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.6206,
+    "size": "8.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.6053,
+    "size": "15 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.5955,
+    "size": "56 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.5743,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5322,
+    "size": "3.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.5256,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.5244,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.4935,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.4574,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.395,
+    "size": "8.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.3169,
+    "size": "0.68 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M19",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2602,
+    "size": "1.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.7544,
+    "size": "1.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 6.6806,
+    "size": "1.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.6806,
+    "size": "18 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.0863,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.9723,
+    "size": "6.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C16H15ClN2O4)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.8509,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.1281,
+    "size": "9.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Vadadustat",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 4.0114,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.768,
+    "size": "9.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C16H15ClN2O4)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.7033,
+    "size": "9.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6701,
+    "size": "2.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6054,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6008,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (medium: water)",
+    "id": "M5",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5594,
+    "size": "5.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.548,
+    "size": "2.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M3",
+    "note": "the report gave it no owner",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "3.7 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "artifact",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0046,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9847,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly vadadustat, the drawn product, but about 40 % of the aryl-pyridine material is something else. Both drawn steps (ether cleavage and ester hydrolysis) are shown done for the main compound; in a third of a mole per mole the ether survived. The second pass names the small unknown as the free acid of the glycylglycine ester amide (probable).\nMain compound: vadadustat, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the ester hydrolysis product that keeps its aryl O-methyl group, 0.32; the glycylglycine methyl ester amide of the hydroxypyridine acid, 0.21 (probable); starting material, 0.13 to 0.15 (probable); the glycylglycine free acid amide, 0.045 (probable).\nWhere the material went: of all aryl-pyridine units found (sum 1.7 per vadadustat), 58 % is vadadustat, 19 % the O-methyl acid, 12 % the glycylglycine ester amide, 8 % starting material, 3 % the glycylglycine acid amide. Vadadustat methyl ester is not found (at most 0.01). Dimethylacetamide and methanol are not seen.\nDo the integrals add up? Yes within 5 %. The three H-6 groups (8.44, 8.28, 8.20) sum to 5.17e6 area units and the aromatic region 7.30 to 7.85 holds 26.2e6, that is 5.07 H per H-6 against 5 expected. The CH2 singlets sum to more units of 2 H than the H-6 count because the two glycylglycine compounds have two CH2 each. The line pair 3.966/3.971 holds 0.23 to 0.37e6 more than the starting material OCH3 and the O-methyl acid CH2 need; the hidden CH2 of the glycylglycine acid (2 H, 0.27e6) accounts for it.\nChanged from the first pass: the lines at 7.621 are the downfield half of vadadustat's H-6' doublet of triplets (centre 7.613, J 7.8 Hz, on carbon 125.5), not H-2' of the glycylglycine ester amide; that H-2' is the 7.641 triplet (edited HSQC 127.8).\nStill unexplained: (1) Both glycylglycine compounds rest on NMR only. For the ester, the two CH2 groups read the shared glycyl C=O 1.4 ppm apart in the HMBC (169.7 and 168.3). For the acid, the second CH2 is hidden under a larger line, and an acid end cannot be told from a primary amide end. LC-MS would decide both (M+H 378 for the ester, 364 for the acid, 363 for a primary amide end). (2) Which of the two O-methyl aryl sets is the acid and which the ester rests on amounts only (the 0.32 set has no ester OCH3 of its size).\nNot assigned: for the minor compounds the phenyl H-4', H-5', H-6' (7.42 to 7.58) and most quaternary carbons are not assigned, because they lie under the vadadustat multiplets or below the 13C noise. For the glycylglycine acid amide, H-2' and the other phenyl hydrogens, the COOH, the second NH and every 1D 13C line are not assigned (hidden under larger signals or below the noise at 0.045); its carbons are known only from the HSQC and HMBC. The starting material's CH2 HSQC peak at 3.999 is not resolved from the 4.027/42.1 peak. The vadadustat carbons at 138.66, 138.10 and 137.82 (C-5, C-6, C-1') are close and C-5 and C-1' could be exchanged. Broad humps under 7.6 and 8.3 ppm and the single small lines at 7.424 and 7.408 were not assigned.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly vadadustat, the drawn product, but about 40 % of the aryl-pyridine material is something else. Both drawn steps (ether cleavage and ester hydrolysis) are shown done for the main compound; in a third of a mole per mole the ether survived. The second pass names the small unknown as the free acid of the glycylglycine ester amide (probable).\nMain compound: vadadustat, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the ester hydrolysis product that keeps its aryl O-methyl group, 0.32; the glycylglycine methyl ester amide of the hydroxypyridine acid, 0.21 (probable); starting material, 0.13 to 0.15 (probable); the glycylglycine free acid amide, 0.045 (probable).\nWhere the material went: of all aryl-pyridine units found (sum 1.7 per vadadustat), 58 % is vadadustat, 19 % the O-methyl acid, 12 % the glycylglycine ester amide, 8 % starting material, 3 % the glycylglycine acid amide. Vadadustat methyl ester is not found (at most 0.01). Dimethylacetamide and methanol are not seen.\nDo the integrals add up? Yes within 5 %. The three H-6 groups (8.44, 8.28, 8.20) sum to 5.17e6 area units and the aromatic region 7.30 to 7.85 holds 26.2e6, that is 5.07 H per H-6 against 5 expected. The CH2 singlets sum to more units of 2 H than the H-6 count because the two glycylglycine compounds have two CH2 each. The line pair 3.966/3.971 holds 0.23 to 0.37e6 more than the starting material OCH3 and the O-methyl acid CH2 need; the hidden CH2 of the glycylglycine acid (2 H, 0.27e6) accounts for it.\nChanged from the first pass: the lines at 7.621 are the downfield half of vadadustat's H-6' doublet of triplets (centre 7.613, J 7.8 Hz, on carbon 125.5), not H-2' of the glycylglycine ester amide; that H-2' is the 7.641 triplet (edited HSQC 127.8).\nStill unexplained: (1) Both glycylglycine compounds rest on NMR only. For the ester, the two CH2 groups read the shared glycyl C=O 1.4 ppm apart in the HMBC (169.7 and 168.3). For the acid, the second CH2 is hidden under a larger line, and an acid end cannot be told from a primary amide end. LC-MS would decide both (M+H 378 for the ester, 364 for the acid, 363 for a primary amide end). (2) Which of the two O-methyl aryl sets is the acid and which the ester rests on amounts only (the 0.32 set has no ester OCH3 of its size).\nNot assigned: for the minor compounds the phenyl H-4', H-5', H-6' (7.42 to 7.58) and most quaternary carbons are not assigned, because they lie under the vadadustat multiplets or below the 13C noise. For the glycylglycine acid amide, H-2' and the other phenyl hydrogens, the COOH, the second NH and every 1D 13C line are not assigned (hidden under larger signals or below the noise at 0.045); its carbons are known only from the HSQC and HMBC. The starting material's CH2 HSQC peak at 3.999 is not resolved from the 4.027/42.1 peak. The vadadustat carbons at 138.66, 138.10 and 137.82 (C-5, C-6, C-1') are close and C-5 and C-1' could be exchanged. Broad humps under 7.6 and 8.3 ppm and the single small lines at 7.424 and 7.408 were not assigned."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms vadadustat (M+H 307), the O-methyl acid (321) and starting material (335), and tests the two glycylglycine compounds: 378 for the methyl ester, 364 for the free acid (363 if its end were a primary amide)."
+    },
+    {
+     "settle_by": "",
+     "text": "1H NMR and COSY in DMSO-d6 with a weighed internal standard: Gives absolute amounts and a yield, resolves the NH triplets so each CH2 is tied to its NH, and moves the hidden CH2 of the glycylglycine acid out from under the 3.966 OCH3 line."
+    },
+    {
+     "settle_by": "",
+     "text": "HMBC with more scans and finer 13C resolution in the carbonyl region: Whether the two CH2 groups of each glycylglycine compound share one glycyl C=O, as the structures require."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the AlCl3 / aqueous HCl demethylation and ester hydrolysis giving vadadustat (timepoint T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; HSQC 13C axis reads about 0.3 ppm above the 1D 13C lines; shifts given as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Vadadustat."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M10": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M11": "Vadadustat",
+   "M12": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M13": "Starting material 1 (C16H15ClN2O4)",
+   "M14": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M15": "Vadadustat",
+   "M16": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M17": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M18": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M19": "solvent",
+   "M2": "artifact",
+   "M20": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+   "M21": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M22": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M23": "Vadadustat",
+   "M24": "Vadadustat",
+   "M25": "Vadadustat",
+   "M26": "Vadadustat",
+   "M27": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M28": "Vadadustat",
+   "M29": "Vadadustat",
+   "M30": "Vadadustat",
+   "M31": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M32": "Vadadustat",
+   "M33": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+   "M34": "Vadadustat",
+   "M35": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M36": "Vadadustat",
+   "M37": "Ester hydrolysis product (3-O-methyl vadadustat, free acid)",
+   "M38": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+   "M39": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M4": "residue",
+   "M40": "Vadadustat",
+   "M41": "Vadadustat",
+   "M42": "Vadadustat",
+   "M5": "solvent",
+   "M6": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M7": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+   "M8": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+   "M9": "Starting material 1 (C16H15ClN2O4)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the AlCl3 / aqueous HCl demethylation and ester hydrolysis giving vadadustat (timepoint T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly vadadustat, the drawn product, but about 40 % of the aryl-pyridine material is something else. Both drawn steps (ether cleavage and ester hydrolysis) are shown done for the main compound; in a third of a mole per mole the ether survived. The second pass names the small unknown as the free acid of the glycylglycine ester amide (probable).\nMain compound: vadadustat, 1 (the unit; no internal standard was added, so no yield can be given).\nMinor: the ester hydrolysis product that keeps its aryl O-methyl group, 0.32; the glycylglycine methyl ester amide of the hydroxypyridine acid, 0.21 (probable); starting material, 0.13 to 0.15 (probable); the glycylglycine free acid amide, 0.045 (probable).\nWhere the material went: of all aryl-pyridine units found (sum 1.7 per vadadustat), 58 % is vadadustat, 19 % the O-methyl acid, 12 % the glycylglycine ester amide, 8 % starting material, 3 % the glycylglycine acid amide. Vadadustat methyl ester is not found (at most 0.01). Dimethylacetamide and methanol are not seen.\nDo the integrals add up? Yes within 5 %. The three H-6 groups (8.44, 8.28, 8.20) sum to 5.17e6 area units and the aromatic region 7.30 to 7.85 holds 26.2e6, that is 5.07 H per H-6 against 5 expected. The CH2 singlets sum to more units of 2 H than the H-6 count because the two glycylglycine compounds have two CH2 each. The line pair 3.966/3.971 holds 0.23 to 0.37e6 more than the starting material OCH3 and the O-methyl acid CH2 need; the hidden CH2 of the glycylglycine acid (2 H, 0.27e6) accounts for it.\nChanged from the first pass: the lines at 7.621 are the downfield half of vadadustat's H-6' doublet of triplets (centre 7.613, J 7.8 Hz, on carbon 125.5), not H-2' of the glycylglycine ester amide; that H-2' is the 7.641 triplet (edited HSQC 127.8).\nStill unexplained: (1) Both glycylglycine compounds rest on NMR only. For the ester, the two CH2 groups read the shared glycyl C=O 1.4 ppm apart in the HMBC (169.7 and 168.3). For the acid, the second CH2 is hidden under a larger line, and an acid end cannot be told from a primary amide end. LC-MS would decide both (M+H 378 for the ester, 364 for the acid, 363 for a primary amide end). (2) Which of the two O-methyl aryl sets is the acid and which the ester rests on amounts only (the 0.32 set has no ester OCH3 of its size).\nNot assigned: for the minor compounds the phenyl H-4', H-5', H-6' (7.42 to 7.58) and most quaternary carbons are not assigned, because they lie under the vadadustat multiplets or below the 13C noise. For the glycylglycine acid amide, H-2' and the other phenyl hydrogens, the COOH, the second NH and every 1D 13C line are not assigned (hidden under larger signals or below the noise at 0.045); its carbons are known only from the HSQC and HMBC. The starting material's CH2 HSQC peak at 3.999 is not resolved from the 4.027/42.1 peak. The vadadustat carbons at 138.66, 138.10 and 137.82 (C-5, C-6, C-1') are close and C-5 and C-1' could be exchanged. Broad humps under 7.6 and 8.3 ppm and the single small lines at 7.424 and 7.408 were not assigned.",
+  "unexplained": [],
+  "unit": "Vadadustat",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.13 to 0.15",
+    "candidate_id": "71d08be3-19d5-4b6b-856d-2d5775b17c85",
+    "name": "Starting material 1 (C16H15ClN2O4)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "No singlet at 3.49 ppm; the tallest point between 3.40 and 3.55 is 11 times noise, on the foot of the 3.605 line.",
+    "candidate_id": "cd262493-1ece-4b0a-b0ac-93623c8989d4",
+    "name": "Methanol",
+    "verdict": "absent"
+   },
+   "C11": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "7e6381ae-b7f4-4bb0-8dbd-377178076ebb",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C12": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "7763d71f-83ba-4e28-bf97-0eb9edad3a99",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "e6533489-1ede-478f-8f0d-46f784e026e4",
+    "name": "Vadadustat",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "86ba593d-625d-4972-897a-164c7f93dbe7",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C32": {
+    "basis": "recorded by the report: certain, 0.21",
+    "candidate_id": "53f07a62-b8f8-4c59-9d1c-9644da180dce",
+    "name": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine methyl ester",
+    "verdict": "present"
+   },
+   "C33": {
+    "basis": "recorded by the report: certain, 0.045",
+    "candidate_id": "f0f11d16-ee01-4ffe-b885-f1368c8222a4",
+    "name": "N-[5-(3-chlorophenyl)-3-hydroxypicolinoyl]glycylglycine (free acid)",
+    "verdict": "present"
+   },
+   "C4": {
+    "basis": "No line above 5 times the noise at 2.09, 2.94 or 3.02 ppm (tallest point 4.6 times noise; a 3 H singlet of 0.001 mol would stand near 9 times noise).",
+    "candidate_id": "673cb0ac-b6ae-4010-b619-c2738a9e525c",
+    "name": "Dimethylacetamide",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "49091c00-c6b5-42d5-9a10-16a84eeaaf91",
+    "name": "AlCl3",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "3acf0df7-23eb-4a91-b6ea-91ce405b258a",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "Not told apart from the neutral starting material by these spectra; no extra H-6 set downfield of 8.5 ppm.",
+    "candidate_id": "8f78d5c5-f5a7-4014-ab51-8bc3b29a2d5d",
+    "name": "Conjugate acid of the base (C16H16ClN2O4+)",
+    "verdict": "absent"
+   },
+   "C8": {
+    "basis": "Not told apart from neutral vadadustat by these spectra; no extra H-6 set downfield of 8.5 ppm.",
+    "candidate_id": "9662648b-7a2f-45a2-a093-03249572fe27",
+    "name": "Conjugate acid of the base (C14H12ClN2O4+)",
+    "verdict": "absent"
+   },
+   "C9": {
+    "basis": "recorded by the report: certain, 0.32",
+    "candidate_id": "58c01644-341b-4e14-99c8-6a924bc5b5ac",
+    "name": "Ester hydrolysis product",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 4.3447759999999995,
+  "turns": 19,
+  "input_tokens": 40,
+  "output_tokens": 62646,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

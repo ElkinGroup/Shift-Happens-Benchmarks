@@ -1,0 +1,1409 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O01",
+ "seconds": 1094.9,
+ "dollars": 5.939,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 42,
+ "tokens_detail": {
+  "input": 88,
+  "output": 103330,
+  "cache_write": 135919,
+  "cache_read": 2229415
+ },
+ "calls": [
+  {
+   "seconds": 1046.0,
+   "stop": "end_turn",
+   "tokens": [
+    88,
+    103330,
+    135919,
+    2229415
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "**What the crude contains (mol per mol product)**\n\n| # | Compound | Amount | Confidence |\n|---|---|---|---|\n| A | Product, Boc\u2011Ser(OMe)\u2011NHBn | 1.00 | certain |\n| B | iBuO\u2011CO\u2011Ser(OMe)\u2011NHBn (isobutyl carbamate in place of Boc) | 0.36 | probable |\n| E | Isobutyl N\u2011benzylcarbamate | 0.16 | probable |\n| C | Starting acid, Boc\u2011Ser(OMe)\u2011OH | 0.135 | certain |\n| F | Unknown Ser(OMe) species with two extra CH2 singlets, no Boc, no isobutyl | \u22480.04 | unknown |\n\nAbout 65 % of the Ser(OMe) skeleton is product, 23 % is B, 9 % is unreacted acid and 2\u20133 % is F. N\u2011methylmorpholine, isobutyl chloroformate, DCM and isobutanol are not detected.\n\n- **B is the main surprise.** It has no tert\u2011butyl signal (Boc total is 9 \u00d7 (A + C) exactly), but carries an isobutyl group, a benzylamide and a carbamate C=O on the \u03b1\u2011nitrogen. The scheme does not explain how the Boc was replaced; the spectra give the structure, not the route.\n- **E** is the usual mixed\u2011anhydride urethane from benzylamine attacking the carbonate carbonyl.\n- **Quantification** is by Lorentzian line fitting of the 1H spectrum (D1 = 10 s, 30\u00b0 pulse). The 13C spectrum (zgpg30, D1 = 2 s, low S/N) was used for assignment only.\n- **Atom numbers:** RDKit was not installed in the sandbox, so I could not run the RDKit check you asked for. The numbers come from a small SMILES parser that counts heavy atoms in the order written, which is the order RDKit uses for these hydrogen\u2011free SMILES.\n- **Processing caveat:** the raw 2D data needed re\u2011phasing (HSQC F2 by about 75\u00b0, not the 11\u00b0 in the procs file) and F1 reversal for HMBC/COSY. Cross\u2011peak coordinates are read from the maps after that.\n\n```json\n{\n  \"unit\": \"mol per mol of product COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1 (= 1.0)\",\n  \"mass_balance\": \"Product 1.00; des-Boc isobutyl-carbamate analogue B 0.36; isobutyl N-benzylcarbamate E 0.16; unreacted Boc-Ser(OMe)-OH 0.135; unknown F about 0.04. Ser(OMe) skeleton total 1.53, of which 65 % product, 23 % B, 9 % starting acid, 2-3 % F. Benzyl groups: 1.00 + 0.36 + 0.16 (+ F). Isobutyl groups: 0.36 (B) + 0.16 (E). Boc total = 9 x (A + C) exactly, so B and F carry no Boc. NMM, isobutyl chloroformate, DCM and isobutanol not detected. Also present: CHCl3 7.260 / 77.16, TMS 0.000, water 1.56 (about 0.17 mol). Enantiomeric purity cannot be read from these achiral spectra. Amounts from Lorentzian fits of the 1H spectrum (D1 10 s); 13C not used for amounts. Atom numbers checked with a hand-written SMILES atom-order parser because RDKit was not available.\\nNot assigned: A - aromatic COSY (para/meta) not resolved from the diagonal; NH protons give no 2D peaks. B - 1D 13C lines of C6 (156.0), C13 (168.9) and C17 (137.6) are below the noise and seen only in HMBC; aromatic 1H (7.24-7.35) overlaps A and E and is not split into ortho/meta/para; para-C 127.22 is tentative and could be swapped with E ortho-C 127.15; no HMBC found from OCH2 3.884 to the carbamate C=O; HMBC peak 7.33/127.2 belongs to B and/or E and is not attributed. C (0.135) - 13C lines of C1, C4, C6, C9, C13 below the noise; COOH proton not observed; HSQC peaks of OMe, Boc and alpha-CH and HMBC peaks of OMe and Boc are overlapped by A/B; COSY 4.26/3.80 half hidden under A's cross-peak. E (0.16) - 13C lines of C2, C6, C9, C10, C12/C14, C13 below the noise or under A's lines; aromatic 1H not resolved; HSQC of CH3 overlapped by B; HMBC NCH2 to C=O not found.\",\n  \"compounds\": [\n    {\n      \"name\": \"tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (product, A)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1\",\n      \"role\": \"product\",\n      \"amount\": 1.0,\n      \"amount_basis\": \"Reference. Fitted 1H areas per H agree within 0.3 %: Boc 1.382 (9H), OMe 3.259 (3H), CH2O 3.706 (2H), NCH2 4.011 (2H); amide NH 6.59 gives 1.00.\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Complete spin system with 9:3:2:1:2 integrals; HMBC links NCH2 (4.011) and alpha-H (4.229) to the same amide C=O 170.0, alpha-H to the Boc C=O 155.2, NCH2 to ipso 138.1 and ortho 127.4; all twelve 13C lines found.\",\n      \"forms_by\": \"IBCF/NMM mixed anhydride of the Boc acid, attacked by benzylamine at the acyl carbonyl.\",\n      \"assignments\": [\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [10, 11, 12], \"nucleus\": \"1H\", \"shift\": \"1.382 (s, 9H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.259 (s, 3H)\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.706 (d, J = 7.0 Hz, 2H)\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"4.011 (s, 2H)\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.229 (t, J = 7.0 Hz, 1H)\"},\n        {\"atoms\": \"carbamate NH\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"4.74 (br, 1H)\"},\n        {\"atoms\": \"amide NH\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"6.59 (br, 1H)\"},\n        {\"atoms\": \"aromatic para-H\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"7.22 (m, 1H)\"},\n        {\"atoms\": \"aromatic ortho- and meta-H\", \"atom_numbers\": [18, 19, 21, 22], \"nucleus\": \"1H\", \"shift\": \"7.25-7.30 (m, 4H; main lines 7.279, 7.288)\"},\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [10, 11, 12], \"nucleus\": \"13C\", \"shift\": \"28.24\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"44.44\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"54.85\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"58.69\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"71.42\"},\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"79.79\"},\n        {\"atoms\": \"aromatic para-C\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"126.75\"},\n        {\"atoms\": \"aromatic ortho-C\", \"atom_numbers\": [18, 22], \"nucleus\": \"13C\", \"shift\": \"127.37\"},\n        {\"atoms\": \"aromatic meta-C\", \"atom_numbers\": [19, 21], \"nucleus\": \"13C\", \"shift\": \"128.41\"},\n        {\"atoms\": \"aromatic ipso-C\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"138.13\"},\n        {\"atoms\": \"carbamate C=O\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"155.17 (weak, about 4 sigma)\"},\n        {\"atoms\": \"amide C=O\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"170.00\"},\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [10, 10, 11, 11, 12, 12], \"nucleus\": \"HSQC\", \"shift\": \"1.38, 28.3\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.26, 58.7\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.71, 71.4\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"4.01, 44.4\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"4.23, 54.8\"},\n        {\"atoms\": \"aromatic para-CH\", \"atom_numbers\": [20, 20], \"nucleus\": \"HSQC\", \"shift\": \"7.22, 126.8\"},\n        {\"atoms\": \"aromatic ortho- and meta-CH (one merged peak)\", \"atom_numbers\": [18, 18, 22, 22, 19, 19, 21, 21], \"nucleus\": \"HSQC\", \"shift\": \"7.28, 127.8\"},\n        {\"atoms\": \"C(CH3)3 H to quaternary C\", \"atom_numbers\": [10, 9, 11, 9, 12, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.38, 79.8\"},\n        {\"atoms\": \"C(CH3)3 H to the other CH3 carbons\", \"atom_numbers\": [10, 11, 10, 12, 11, 10, 11, 12, 12, 10, 12, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.38, 28.3\"},\n        {\"atoms\": \"OCH3 H to CH2O\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.26, 71.4\"},\n        {\"atoms\": \"CH2O H to alpha-C\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.71, 54.7\"},\n        {\"atoms\": \"CH2O H to OCH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"3.71, 58.8\"},\n        {\"atoms\": \"CH2O H to amide C=O\", \"atom_numbers\": [3, 13], \"nucleus\": \"HMBC\", \"shift\": \"3.71, 170.0\"},\n        {\"atoms\": \"NCH2 H to ortho-C\", \"atom_numbers\": [16, 18, 16, 22], \"nucleus\": \"HMBC\", \"shift\": \"4.01, 127.4\"},\n        {\"atoms\": \"NCH2 H to ipso-C\", \"atom_numbers\": [16, 17], \"nucleus\": \"HMBC\", \"shift\": \"4.01, 138.1\"},\n        {\"atoms\": \"NCH2 H to amide C=O\", \"atom_numbers\": [16, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.01, 170.0\"},\n        {\"atoms\": \"alpha-H to CH2O\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"4.23, 71.4\"},\n        {\"atoms\": \"alpha-H to carbamate C=O\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"4.23, 155.2\"},\n        {\"atoms\": \"alpha-H to amide C=O\", \"atom_numbers\": [4, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.23, 170.0\"},\n        {\"atoms\": \"para-H to meta/ortho-C (one merged peak)\", \"atom_numbers\": [20, 19, 20, 21, 20, 18, 20, 22], \"nucleus\": \"HMBC\", \"shift\": \"7.22, 128.2\"},\n        {\"atoms\": \"ortho-H to NCH2\", \"atom_numbers\": [18, 16, 22, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.28, 44.5\"},\n        {\"atoms\": \"ortho/meta-H to para-C\", \"atom_numbers\": [18, 20, 22, 20, 19, 20, 21, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.28, 126.8\"},\n        {\"atoms\": \"ortho/meta-H to ipso-C\", \"atom_numbers\": [18, 17, 22, 17, 19, 17, 21, 17], \"nucleus\": \"HMBC\", \"shift\": \"7.28, 138.1\"},\n        {\"atoms\": \"alpha-H / CH2O\", \"atom_numbers\": [4, 3], \"nucleus\": \"COSY\", \"shift\": \"4.23, 3.71\"},\n        {\"atoms\": \"CH2O / alpha-H\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"3.71, 4.23\"}\n      ]\n    },\n    {\n      \"name\": \"isobutyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (B, isobutoxycarbonyl analogue of the product)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OCC(C)C)C(=O)NCc1ccccc1\",\n      \"role\": \"by-product (not in the scheme)\",\n      \"amount\": 0.36,\n      \"amount_basis\": \"Mean fitted 1H area per H of OMe 3.227, NCH2 4.635, alpha-H 4.350 and isobutyl CH3 / CH / OCH2 (0.311-0.321 against 0.890 for the product); amide NH 6.10 gives the same value.\",\n      \"confidence\": \"probable\",\n      \"reason\": \"Ser(OMe) spin system (COSY 4.35/3.74) with no Boc; NCH2Ph 4.635 and alpha-H 4.350 both correlate to an amide C=O at 168.9, alpha-H also to a carbamate C=O at 156.0; one acyl-type isobutyl group (OCH2 3.884 / 72.96, CH 26.99) in the same molar amount and with the same linewidth; its own amide NH (6.10) and carbamate NH (4.71). The OCH2-to-C=O HMBC peak was not found, so the isobutyl link rests on stoichiometry and shifts.\",\n      \"forms_by\": \"Not explained by the scheme. Needs an alpha-nitrogen without Boc that is capped by isobutyl chloroformate (des-Boc amino acid in the starting material, or Boc loss) and then the same benzylamine coupling. The spectra show the structure, not the route.\",\n      \"assignments\": [\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [11, 12], \"nucleus\": \"1H\", \"shift\": \"0.908 (d, J = 7.0 Hz, 6H)\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"1.857 (nonet, J = 7.0 Hz, 1H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.227 (s, 3H)\"},\n        {\"atoms\": \"CH2OMe\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.743 (d, J = 7.0 Hz, 2H)\"},\n        {\"atoms\": \"isobutyl OCH2\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"3.884 (d, J = 7.0 Hz, 2H)\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.350 (t, J = 7.0 Hz, 1H)\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"4.635 (s, 2H)\"},\n        {\"atoms\": \"carbamate NH\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"4.71 (br, 1H; under the product NH at 4.74)\"},\n        {\"atoms\": \"amide NH\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"6.10 (br, 1H)\"},\n        {\"atoms\": \"aromatic H (not resolved by position)\", \"atom_numbers\": [18, 19, 20, 21, 22], \"nucleus\": \"1H\", \"shift\": \"7.24-7.35 (m, 5H; meta-H near 7.33)\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [11, 12], \"nucleus\": \"13C\", \"shift\": \"18.85\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"26.99\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"44.35\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"54.94\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"58.50\"},\n        {\"atoms\": \"CH2OMe\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"72.11 (weak, about 4 sigma)\"},\n        {\"atoms\": \"isobutyl OCH2\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"72.96\"},\n        {\"atoms\": \"aromatic para-C (tentative)\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"127.22\"},\n        {\"atoms\": \"aromatic ortho-C\", \"atom_numbers\": [18, 22], \"nucleus\": \"13C\", \"shift\": \"127.63\"},\n        {\"atoms\": \"aromatic meta-C\", \"atom_numbers\": [19, 21], \"nucleus\": \"13C\", \"shift\": \"128.55\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [11, 11, 12, 12], \"nucleus\": \"HSQC\", \"shift\": \"0.91, 18.9\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"1.86, 27.0\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"3.23, 58.6\"},\n        {\"atoms\": \"CH2OMe\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.74, 72.0\"},\n        {\"atoms\": \"isobutyl OCH2\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"3.88, 73.0\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"4.35, 55.0\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"4.64, 44.4\"},\n        {\"atoms\": \"aromatic meta-CH (overlaps E)\", \"atom_numbers\": [19, 19, 21, 21], \"nucleus\": \"HSQC\", \"shift\": \"7.33, 128.4\"},\n        {\"atoms\": \"CH3 H to the other CH3\", \"atom_numbers\": [11, 12, 12, 11], \"nucleus\": \"HMBC\", \"shift\": \"0.91, 18.9\"},\n        {\"atoms\": \"CH3 H to CH\", \"atom_numbers\": [11, 10, 12, 10], \"nucleus\": \"HMBC\", \"shift\": \"0.91, 27.2\"},\n        {\"atoms\": \"CH3 H to OCH2\", \"atom_numbers\": [11, 9, 12, 9], \"nucleus\": \"HMBC\", \"shift\": \"0.91, 72.9\"},\n        {\"atoms\": \"CH H to CH3\", \"atom_numbers\": [10, 11, 10, 12], \"nucleus\": \"HMBC\", \"shift\": \"1.86, 18.9\"},\n        {\"atoms\": \"CH H to OCH2\", \"atom_numbers\": [10, 9], \"nucleus\": \"HMBC\", \"shift\": \"1.86, 72.9\"},\n        {\"atoms\": \"OCH3 H to CH2OMe (plateau shared with the starting acid)\", \"atom_numbers\": [1, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.23, 71.8\"},\n        {\"atoms\": \"CH2OMe H to alpha-C\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.75, 54.9\"},\n        {\"atoms\": \"CH2OMe H to OCH3\", \"atom_numbers\": [3, 1], \"nucleus\": \"HMBC\", \"shift\": \"3.75, 58.5\"},\n        {\"atoms\": \"CH2OMe H to amide C=O\", \"atom_numbers\": [3, 13], \"nucleus\": \"HMBC\", \"shift\": \"3.74, 169.2\"},\n        {\"atoms\": \"isobutyl OCH2 H to CH3\", \"atom_numbers\": [9, 11, 9, 12], \"nucleus\": \"HMBC\", \"shift\": \"3.88, 18.9\"},\n        {\"atoms\": \"isobutyl OCH2 H to CH\", \"atom_numbers\": [9, 10], \"nucleus\": \"HMBC\", \"shift\": \"3.88, 27.0\"},\n        {\"atoms\": \"alpha-H to CH2OMe\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"4.35, 72.4\"},\n        {\"atoms\": \"alpha-H to carbamate C=O\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"4.35, 156.0\"},\n        {\"atoms\": \"alpha-H to amide C=O\", \"atom_numbers\": [4, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.34, 169.0\"},\n        {\"atoms\": \"NCH2 H to ortho-C\", \"atom_numbers\": [16, 18, 16, 22], \"nucleus\": \"HMBC\", \"shift\": \"4.64, 127.7\"},\n        {\"atoms\": \"NCH2 H to ipso-C\", \"atom_numbers\": [16, 17], \"nucleus\": \"HMBC\", \"shift\": \"4.64, 137.6\"},\n        {\"atoms\": \"NCH2 H to amide C=O\", \"atom_numbers\": [16, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.64, 168.9\"},\n        {\"atoms\": \"alpha-H / CH2OMe\", \"atom_numbers\": [4, 3], \"nucleus\": \"COSY\", \"shift\": \"4.35, 3.74\"},\n        {\"atoms\": \"CH2OMe / alpha-H\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"3.74, 4.34\"},\n        {\"atoms\": \"isobutyl OCH2 / CH\", \"atom_numbers\": [9, 10], \"nucleus\": \"COSY\", \"shift\": \"3.89, 1.86\"},\n        {\"atoms\": \"CH / isobutyl OCH2\", \"atom_numbers\": [10, 9], \"nucleus\": \"COSY\", \"shift\": \"1.86, 3.89\"},\n        {\"atoms\": \"CH / CH3\", \"atom_numbers\": [10, 11, 10, 12], \"nucleus\": \"COSY\", \"shift\": \"1.86, 0.91\"},\n        {\"atoms\": \"CH3 / CH\", \"atom_numbers\": [11, 10, 12, 10], \"nucleus\": \"COSY\", \"shift\": \"0.91, 1.85\"}\n      ]\n    },\n    {\n      \"name\": \"isobutyl N-benzylcarbamate (E)\",\n      \"smiles\": \"CC(C)COC(=O)NCc1ccccc1\",\n      \"role\": \"by-product (urethane from the mixed anhydride or excess chloroformate)\",\n      \"amount\": 0.16,\n      \"amount_basis\": \"Fitted 1H area per H of CH3 0.911 (6H), CH 1.971, OCH2 3.844 (2H) and NCH2 4.410 (2H): 0.141-0.143 against 0.890 for the product.\",\n      \"confidence\": \"probable\",\n      \"reason\": \"Second isobutyl group whose OCH2 (3.844) correlates to a carbamate C=O at 156.3, plus a benzyl NCH2 (4.410 / 45.6, HMBC to ortho 127.1 and ipso 138.3) in the same molar amount and with the same uniquely narrow linewidth (0.87 Hz). The NCH2-to-C=O HMBC peak was not found, so the link rests on stoichiometry.\",\n      \"forms_by\": \"Benzylamine attacks the carbonate carbonyl of the mixed anhydride (wrong-side opening, regenerating the acid) or reacts with residual isobutyl chloroformate.\",\n      \"assignments\": [\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [1, 3], \"nucleus\": \"1H\", \"shift\": \"0.911 (d, J = 7.0 Hz, 6H)\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"1.971 (nonet, J = 7.0 Hz, 1H)\"},\n        {\"atoms\": \"OCH2\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"3.844 (d, J = 7.0 Hz, 2H)\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"4.410 (s, 2H)\"},\n        {\"atoms\": \"carbamate NH (tentative)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.16 (br, 1H)\"},\n        {\"atoms\": \"aromatic H (not resolved by position)\", \"atom_numbers\": [11, 12, 13, 14, 15], \"nucleus\": \"1H\", \"shift\": \"7.24-7.37 (m, 5H)\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [1, 3], \"nucleus\": \"13C\", \"shift\": \"19.11\"},\n        {\"atoms\": \"OCH2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"72.32 (weak, about 3.5 sigma)\"},\n        {\"atoms\": \"aromatic ortho-C\", \"atom_numbers\": [11, 15], \"nucleus\": \"13C\", \"shift\": \"127.15\"},\n        {\"atoms\": \"CH(CH3)2\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"1.97, 27.4\"},\n        {\"atoms\": \"OCH2\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"3.84, 72.4\"},\n        {\"atoms\": \"NCH2Ph\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"4.41, 45.6\"},\n        {\"atoms\": \"CH H to CH3\", \"atom_numbers\": [2, 1, 2, 3], \"nucleus\": \"HMBC\", \"shift\": \"1.97, 19.1\"},\n        {\"atoms\": \"OCH2 H to CH3\", \"atom_numbers\": [4, 1, 4, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.84, 19.1\"},\n        {\"atoms\": \"OCH2 H to CH\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"3.84, 27.5\"},\n        {\"atoms\": \"OCH2 H to carbamate C=O\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"3.84, 156.3\"},\n        {\"atoms\": \"NCH2 H to ortho-C\", \"atom_numbers\": [9, 11, 9, 15], \"nucleus\": \"HMBC\", \"shift\": \"4.41, 127.1\"},\n        {\"atoms\": \"NCH2 H to ipso-C\", \"atom_numbers\": [9, 10], \"nucleus\": \"HMBC\", \"shift\": \"4.41, 138.3\"},\n        {\"atoms\": \"OCH2 / CH\", \"atom_numbers\": [4, 2], \"nucleus\": \"COSY\", \"shift\": \"3.85, 1.96\"},\n        {\"atoms\": \"CH / OCH2\", \"atom_numbers\": [2, 4], \"nucleus\": \"COSY\", \"shift\": \"1.97, 3.85\"},\n        {\"atoms\": \"CH / CH3\", \"atom_numbers\": [2, 1, 2, 3], \"nucleus\": \"COSY\", \"shift\": \"1.97, 0.91\"},\n        {\"atoms\": \"CH3 / CH (F1 maximum pulled by B's neighbouring peak)\", \"atom_numbers\": [1, 2, 3, 2], \"nucleus\": \"COSY\", \"shift\": \"0.91, 2.02\"}\n      ]\n    },\n    {\n      \"name\": \"(2R)-2-[(tert-butoxycarbonyl)amino]-3-methoxypropanoic acid (starting material, C)\",\n      \"smiles\": \"COC[C@@H](NC(=O)OC(C)(C)C)C(=O)O\",\n      \"role\": \"starting material (unreacted or regenerated)\",\n      \"amount\": 0.135,\n      \"amount_basis\": \"Fitted 1H area per H of Boc 1.394 (9H), OMe 3.213 (3H) and CH2O 3.803 (2H): 0.118-0.121 against 0.890 for the product.\",\n      \"confidence\": \"certain\",\n      \"reason\": \"Second Boc / OMe / CH2 / CH set in 9:3:2:1 ratio with no benzyl or isobutyl partner; COSY 3.80/4.26; HMBC from alpha-H to a C=O near 172.9 (acid, not amide) and to the Boc C=O 155.6; alpha-C 53.7. The COOH proton itself is not observed.\",\n      \"forms_by\": \"Unreacted acid, and/or acid released when benzylamine opens the mixed anhydride at the carbonate carbonyl (the route that gives E).\",\n      \"assignments\": [\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [10, 11, 12], \"nucleus\": \"1H\", \"shift\": \"1.394 (s, 9H)\"},\n        {\"atoms\": \"OCH3\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.213 (s, 3H)\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.803 (d, J = 7.0 Hz, 2H)\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.257 (t, J = 7.0 Hz, 1H; low-field line under the product triplet)\"},\n        {\"atoms\": \"carbamate NH (tentative)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"4.89 (br, 1H)\"},\n        {\"atoms\": \"C(CH3)3\", \"atom_numbers\": [10, 11, 12], \"nucleus\": \"13C\", \"shift\": \"28.33\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"71.26 (weak, about 3.5 sigma)\"},\n        {\"atoms\": \"CH2O\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.80, 71.3\"},\n        {\"atoms\": \"CH2O H to alpha-C\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.80, 53.7\"},\n        {\"atoms\": \"alpha-H to carbamate C=O (weak, beside the product peak)\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"4.26, 155.6\"},\n        {\"atoms\": \"alpha-H to acid C=O (weak)\", \"atom_numbers\": [4, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.25, 172.9\"},\n        {\"atoms\": \"CH2O / alpha-H\", \"atom_numbers\": [3, 4], \"nucleus\": \"COSY\", \"shift\": \"3.80, 4.26\"}\n      ]\n    }\n  ],\n  \"sets\": [],\n  \"unknowns\": [\n    {\n      \"name\": \"F: minor Ser(OMe)-type species with two extra CH2 singlets, no Boc, no isobutyl\",\n      \"amount\": \"about 0.04 (if one Ser(OMe) unit per molecule)\",\n      \"amount_basis\": \"OMe shoulder 3.230 (fitted 0.0325 per H), two singlets 4.363 and 4.391 (0.034-0.035 per H if 2H each), triplet 4.424 (about 0.031), against 0.890 for the product.\",\n      \"tried\": \"Boc and isobutyl ruled out by integral bookkeeping (no excess in any Boc or isobutyl line). Too weak for HSQC/HMBC/13C; the neighbouring 4.41 peak of E masks any HMBC from the singlets. Shifts of the singlets resemble the carbamate-type NCH2 of E, suggesting two benzyl-N groups. The aromatic integral (about 7.0 against 6.74 for A + B + E) leaves room for one or two phenyls.\",\n      \"candidates\": [\n        {\"smiles\": \"COCC(NC(=O)NCc1ccccc1)C(=O)NCc1ccccc1\", \"settles\": \"LC-MS (m/z 342 [M+H]+); HMBC on an enriched fraction: one NCH2 to a urea C=O near 158, the other to an amide C=O near 170.\"},\n        {\"smiles\": \"COCC(N)C(=O)N(Cc1ccccc1)Cc1ccccc1\", \"settles\": \"LC-MS (m/z 299 [M+H]+); both NCH2 would correlate to the same amide C=O and each would be an AB pair at higher resolution.\"},\n        {\"smiles\": \"NCc1ccccc1\", \"settles\": \"Spiking with benzylamine: would account for only one of the two singlets, as free amine or its salt with the residual acid, leaving the Ser(OMe) fragment and the other singlet unexplained.\"}\n      ],\n      \"assignments\": [\n        {\"atoms\": \"OCH3 (numbers refer to candidate 1)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"3.230 (s, shoulder on B's OMe)\"},\n        {\"atoms\": \"CH2O (inferred, under B's doublet)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"about 3.744 (d)\"},\n        {\"atoms\": \"CH2 singlet (NCH2Ph?)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"4.363 (s)\"},\n        {\"atoms\": \"CH2 singlet (NCH2Ph?)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"4.391 (s)\"},\n        {\"atoms\": \"alpha-CH\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.424 (t, J = 7 Hz; high-field line under E's NCH2)\"}\n      ]\n    }\n  ],\n  \"absent\": [\n    {\"name\": \"N-methylmorpholine\", \"smiles\": \"CN1CCOCC1\", \"at_most\": 0.005, \"amount_basis\": \"No line above 3 sigma between 2.05 and 3.10 ppm (NCH3 singlet and NCH2 expected there); limit from a 3H singlet against the product OMe height.\"},\n    {\"name\": \"isobutyl chloroformate\", \"smiles\": \"CC(C)COC(=O)Cl\", \"at_most\": 0.005, \"amount_basis\": \"No third isobutyl CH3 doublet between 0.94 and 1.20 ppm and no OCH2 doublet between 4.05 and 4.19 ppm above 3 sigma.\"},\n    {\"name\": \"dichloromethane\", \"smiles\": \"ClCCl\", \"at_most\": 0.005, \"amount_basis\": \"No sharp singlet at 5.2-5.45 ppm above 3 sigma (2H); no 13C line near 53.5.\"},\n    {\"name\": \"isobutanol\", \"smiles\": \"CC(C)CO\", \"at_most\": 0.01, \"amount_basis\": \"No OCH2 doublet between 3.30 and 3.65 ppm above 3 sigma; both observed isobutyl groups have acyl-type OCH2 (72-73 ppm) and CH (27 ppm) carbons, not alcohol-type.\"},\n    {\"name\": \"benzylamine (free)\", \"smiles\": \"NCc1ccccc1\", \"at_most\": 0.04, \"amount_basis\": \"Every benzylic CH2 is accounted for except the two small singlets of unknown F (4.363, 4.391); if one of them were benzylamine it would be 0.04.\"}\n  ]\n}\n```",
+ "report": {
+  "unit": "mol per mol of product COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1 (= 1.0)",
+  "mass_balance": "Product 1.00; des-Boc isobutyl-carbamate analogue B 0.36; isobutyl N-benzylcarbamate E 0.16; unreacted Boc-Ser(OMe)-OH 0.135; unknown F about 0.04. Ser(OMe) skeleton total 1.53, of which 65 % product, 23 % B, 9 % starting acid, 2-3 % F. Benzyl groups: 1.00 + 0.36 + 0.16 (+ F). Isobutyl groups: 0.36 (B) + 0.16 (E). Boc total = 9 x (A + C) exactly, so B and F carry no Boc. NMM, isobutyl chloroformate, DCM and isobutanol not detected. Also present: CHCl3 7.260 / 77.16, TMS 0.000, water 1.56 (about 0.17 mol). Enantiomeric purity cannot be read from these achiral spectra. Amounts from Lorentzian fits of the 1H spectrum (D1 10 s); 13C not used for amounts. Atom numbers checked with a hand-written SMILES atom-order parser because RDKit was not available.\nNot assigned: A - aromatic COSY (para/meta) not resolved from the diagonal; NH protons give no 2D peaks. B - 1D 13C lines of C6 (156.0), C13 (168.9) and C17 (137.6) are below the noise and seen only in HMBC; aromatic 1H (7.24-7.35) overlaps A and E and is not split into ortho/meta/para; para-C 127.22 is tentative and could be swapped with E ortho-C 127.15; no HMBC found from OCH2 3.884 to the carbamate C=O; HMBC peak 7.33/127.2 belongs to B and/or E and is not attributed. C (0.135) - 13C lines of C1, C4, C6, C9, C13 below the noise; COOH proton not observed; HSQC peaks of OMe, Boc and alpha-CH and HMBC peaks of OMe and Boc are overlapped by A/B; COSY 4.26/3.80 half hidden under A's cross-peak. E (0.16) - 13C lines of C2, C6, C9, C10, C12/C14, C13 below the noise or under A's lines; aromatic 1H not resolved; HSQC of CH3 overlapped by B; HMBC NCH2 to C=O not found.",
+  "compounds": [
+   {
+    "name": "tert-butyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (product, A)",
+    "smiles": "COC[C@@H](NC(=O)OC(C)(C)C)C(=O)NCc1ccccc1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "Reference. Fitted 1H areas per H agree within 0.3 %: Boc 1.382 (9H), OMe 3.259 (3H), CH2O 3.706 (2H), NCH2 4.011 (2H); amide NH 6.59 gives 1.00.",
+    "confidence": "certain",
+    "reason": "Complete spin system with 9:3:2:1:2 integrals; HMBC links NCH2 (4.011) and alpha-H (4.229) to the same amide C=O 170.0, alpha-H to the Boc C=O 155.2, NCH2 to ipso 138.1 and ortho 127.4; all twelve 13C lines found.",
+    "forms_by": "IBCF/NMM mixed anhydride of the Boc acid, attacked by benzylamine at the acyl carbonyl.",
+    "assignments": [
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       10,
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.382 (s, 9H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.259 (s, 3H)"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.706 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "4.011 (s, 2H)"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.229 (t, J = 7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "carbamate NH",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "4.74 (br, 1H)"
+     },
+     {
+      "atoms": "amide NH",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "6.59 (br, 1H)"
+     },
+     {
+      "atoms": "aromatic para-H",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.22 (m, 1H)"
+     },
+     {
+      "atoms": "aromatic ortho- and meta-H",
+      "atom_numbers": [
+       18,
+       19,
+       21,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.25-7.30 (m, 4H; main lines 7.279, 7.288)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       10,
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "28.24"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "44.44"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "54.85"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "58.69"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "71.42"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "79.79"
+     },
+     {
+      "atoms": "aromatic para-C",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "126.75"
+     },
+     {
+      "atoms": "aromatic ortho-C",
+      "atom_numbers": [
+       18,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "127.37"
+     },
+     {
+      "atoms": "aromatic meta-C",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "128.41"
+     },
+     {
+      "atoms": "aromatic ipso-C",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "138.13"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "155.17 (weak, about 4 sigma)"
+     },
+     {
+      "atoms": "amide C=O",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "170.00"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       10,
+       10,
+       11,
+       11,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.38, 28.3"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.26, 58.7"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.71, 71.4"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.01, 44.4"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.23, 54.8"
+     },
+     {
+      "atoms": "aromatic para-CH",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.22, 126.8"
+     },
+     {
+      "atoms": "aromatic ortho- and meta-CH (one merged peak)",
+      "atom_numbers": [
+       18,
+       18,
+       22,
+       22,
+       19,
+       19,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.28, 127.8"
+     },
+     {
+      "atoms": "C(CH3)3 H to quaternary C",
+      "atom_numbers": [
+       10,
+       9,
+       11,
+       9,
+       12,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.38, 79.8"
+     },
+     {
+      "atoms": "C(CH3)3 H to the other CH3 carbons",
+      "atom_numbers": [
+       10,
+       11,
+       10,
+       12,
+       11,
+       10,
+       11,
+       12,
+       12,
+       10,
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.38, 28.3"
+     },
+     {
+      "atoms": "OCH3 H to CH2O",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.26, 71.4"
+     },
+     {
+      "atoms": "CH2O H to alpha-C",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.71, 54.7"
+     },
+     {
+      "atoms": "CH2O H to OCH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.71, 58.8"
+     },
+     {
+      "atoms": "CH2O H to amide C=O",
+      "atom_numbers": [
+       3,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.71, 170.0"
+     },
+     {
+      "atoms": "NCH2 H to ortho-C",
+      "atom_numbers": [
+       16,
+       18,
+       16,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.01, 127.4"
+     },
+     {
+      "atoms": "NCH2 H to ipso-C",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.01, 138.1"
+     },
+     {
+      "atoms": "NCH2 H to amide C=O",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.01, 170.0"
+     },
+     {
+      "atoms": "alpha-H to CH2O",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.23, 71.4"
+     },
+     {
+      "atoms": "alpha-H to carbamate C=O",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.23, 155.2"
+     },
+     {
+      "atoms": "alpha-H to amide C=O",
+      "atom_numbers": [
+       4,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.23, 170.0"
+     },
+     {
+      "atoms": "para-H to meta/ortho-C (one merged peak)",
+      "atom_numbers": [
+       20,
+       19,
+       20,
+       21,
+       20,
+       18,
+       20,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.22, 128.2"
+     },
+     {
+      "atoms": "ortho-H to NCH2",
+      "atom_numbers": [
+       18,
+       16,
+       22,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.28, 44.5"
+     },
+     {
+      "atoms": "ortho/meta-H to para-C",
+      "atom_numbers": [
+       18,
+       20,
+       22,
+       20,
+       19,
+       20,
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.28, 126.8"
+     },
+     {
+      "atoms": "ortho/meta-H to ipso-C",
+      "atom_numbers": [
+       18,
+       17,
+       22,
+       17,
+       19,
+       17,
+       21,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.28, 138.1"
+     },
+     {
+      "atoms": "alpha-H / CH2O",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "4.23, 3.71"
+     },
+     {
+      "atoms": "CH2O / alpha-H",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.71, 4.23"
+     }
+    ]
+   },
+   {
+    "name": "isobutyl N-[(2R)-1-(benzylamino)-3-methoxy-1-oxopropan-2-yl]carbamate (B, isobutoxycarbonyl analogue of the product)",
+    "smiles": "COC[C@@H](NC(=O)OCC(C)C)C(=O)NCc1ccccc1",
+    "role": "by-product (not in the scheme)",
+    "amount": 0.36,
+    "amount_basis": "Mean fitted 1H area per H of OMe 3.227, NCH2 4.635, alpha-H 4.350 and isobutyl CH3 / CH / OCH2 (0.311-0.321 against 0.890 for the product); amide NH 6.10 gives the same value.",
+    "confidence": "probable",
+    "reason": "Ser(OMe) spin system (COSY 4.35/3.74) with no Boc; NCH2Ph 4.635 and alpha-H 4.350 both correlate to an amide C=O at 168.9, alpha-H also to a carbamate C=O at 156.0; one acyl-type isobutyl group (OCH2 3.884 / 72.96, CH 26.99) in the same molar amount and with the same linewidth; its own amide NH (6.10) and carbamate NH (4.71). The OCH2-to-C=O HMBC peak was not found, so the isobutyl link rests on stoichiometry and shifts.",
+    "forms_by": "Not explained by the scheme. Needs an alpha-nitrogen without Boc that is capped by isobutyl chloroformate (des-Boc amino acid in the starting material, or Boc loss) and then the same benzylamine coupling. The spectra show the structure, not the route.",
+    "assignments": [
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "0.908 (d, J = 7.0 Hz, 6H)"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "1.857 (nonet, J = 7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.227 (s, 3H)"
+     },
+     {
+      "atoms": "CH2OMe",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.743 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "isobutyl OCH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.884 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.350 (t, J = 7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "4.635 (s, 2H)"
+     },
+     {
+      "atoms": "carbamate NH",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "4.71 (br, 1H; under the product NH at 4.74)"
+     },
+     {
+      "atoms": "amide NH",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "6.10 (br, 1H)"
+     },
+     {
+      "atoms": "aromatic H (not resolved by position)",
+      "atom_numbers": [
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.24-7.35 (m, 5H; meta-H near 7.33)"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "18.85"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "26.99"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "44.35"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "54.94"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "58.50"
+     },
+     {
+      "atoms": "CH2OMe",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "72.11 (weak, about 4 sigma)"
+     },
+     {
+      "atoms": "isobutyl OCH2",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "72.96"
+     },
+     {
+      "atoms": "aromatic para-C (tentative)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "127.22"
+     },
+     {
+      "atoms": "aromatic ortho-C",
+      "atom_numbers": [
+       18,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "127.63"
+     },
+     {
+      "atoms": "aromatic meta-C",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "128.55"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       11,
+       11,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "0.91, 18.9"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.86, 27.0"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.23, 58.6"
+     },
+     {
+      "atoms": "CH2OMe",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.74, 72.0"
+     },
+     {
+      "atoms": "isobutyl OCH2",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.88, 73.0"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.35, 55.0"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.64, 44.4"
+     },
+     {
+      "atoms": "aromatic meta-CH (overlaps E)",
+      "atom_numbers": [
+       19,
+       19,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.33, 128.4"
+     },
+     {
+      "atoms": "CH3 H to the other CH3",
+      "atom_numbers": [
+       11,
+       12,
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.91, 18.9"
+     },
+     {
+      "atoms": "CH3 H to CH",
+      "atom_numbers": [
+       11,
+       10,
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.91, 27.2"
+     },
+     {
+      "atoms": "CH3 H to OCH2",
+      "atom_numbers": [
+       11,
+       9,
+       12,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "0.91, 72.9"
+     },
+     {
+      "atoms": "CH H to CH3",
+      "atom_numbers": [
+       10,
+       11,
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.86, 18.9"
+     },
+     {
+      "atoms": "CH H to OCH2",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.86, 72.9"
+     },
+     {
+      "atoms": "OCH3 H to CH2OMe (plateau shared with the starting acid)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.23, 71.8"
+     },
+     {
+      "atoms": "CH2OMe H to alpha-C",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.75, 54.9"
+     },
+     {
+      "atoms": "CH2OMe H to OCH3",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.75, 58.5"
+     },
+     {
+      "atoms": "CH2OMe H to amide C=O",
+      "atom_numbers": [
+       3,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.74, 169.2"
+     },
+     {
+      "atoms": "isobutyl OCH2 H to CH3",
+      "atom_numbers": [
+       9,
+       11,
+       9,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.88, 18.9"
+     },
+     {
+      "atoms": "isobutyl OCH2 H to CH",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.88, 27.0"
+     },
+     {
+      "atoms": "alpha-H to CH2OMe",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.35, 72.4"
+     },
+     {
+      "atoms": "alpha-H to carbamate C=O",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.35, 156.0"
+     },
+     {
+      "atoms": "alpha-H to amide C=O",
+      "atom_numbers": [
+       4,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.34, 169.0"
+     },
+     {
+      "atoms": "NCH2 H to ortho-C",
+      "atom_numbers": [
+       16,
+       18,
+       16,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.64, 127.7"
+     },
+     {
+      "atoms": "NCH2 H to ipso-C",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.64, 137.6"
+     },
+     {
+      "atoms": "NCH2 H to amide C=O",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.64, 168.9"
+     },
+     {
+      "atoms": "alpha-H / CH2OMe",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "4.35, 3.74"
+     },
+     {
+      "atoms": "CH2OMe / alpha-H",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.74, 4.34"
+     },
+     {
+      "atoms": "isobutyl OCH2 / CH",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "3.89, 1.86"
+     },
+     {
+      "atoms": "CH / isobutyl OCH2",
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "1.86, 3.89"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       10,
+       11,
+       10,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "1.86, 0.91"
+     },
+     {
+      "atoms": "CH3 / CH",
+      "atom_numbers": [
+       11,
+       10,
+       12,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "0.91, 1.85"
+     }
+    ]
+   },
+   {
+    "name": "isobutyl N-benzylcarbamate (E)",
+    "smiles": "CC(C)COC(=O)NCc1ccccc1",
+    "role": "by-product (urethane from the mixed anhydride or excess chloroformate)",
+    "amount": 0.16,
+    "amount_basis": "Fitted 1H area per H of CH3 0.911 (6H), CH 1.971, OCH2 3.844 (2H) and NCH2 4.410 (2H): 0.141-0.143 against 0.890 for the product.",
+    "confidence": "probable",
+    "reason": "Second isobutyl group whose OCH2 (3.844) correlates to a carbamate C=O at 156.3, plus a benzyl NCH2 (4.410 / 45.6, HMBC to ortho 127.1 and ipso 138.3) in the same molar amount and with the same uniquely narrow linewidth (0.87 Hz). The NCH2-to-C=O HMBC peak was not found, so the link rests on stoichiometry.",
+    "forms_by": "Benzylamine attacks the carbonate carbonyl of the mixed anhydride (wrong-side opening, regenerating the acid) or reacts with residual isobutyl chloroformate.",
+    "assignments": [
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "0.911 (d, J = 7.0 Hz, 6H)"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "1.971 (nonet, J = 7.0 Hz, 1H)"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "3.844 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.410 (s, 2H)"
+     },
+     {
+      "atoms": "carbamate NH (tentative)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.16 (br, 1H)"
+     },
+     {
+      "atoms": "aromatic H (not resolved by position)",
+      "atom_numbers": [
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.24-7.37 (m, 5H)"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "19.11"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "72.32 (weak, about 3.5 sigma)"
+     },
+     {
+      "atoms": "aromatic ortho-C",
+      "atom_numbers": [
+       11,
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "127.15"
+     },
+     {
+      "atoms": "CH(CH3)2",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.97, 27.4"
+     },
+     {
+      "atoms": "OCH2",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.84, 72.4"
+     },
+     {
+      "atoms": "NCH2Ph",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.41, 45.6"
+     },
+     {
+      "atoms": "CH H to CH3",
+      "atom_numbers": [
+       2,
+       1,
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.97, 19.1"
+     },
+     {
+      "atoms": "OCH2 H to CH3",
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.84, 19.1"
+     },
+     {
+      "atoms": "OCH2 H to CH",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.84, 27.5"
+     },
+     {
+      "atoms": "OCH2 H to carbamate C=O",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.84, 156.3"
+     },
+     {
+      "atoms": "NCH2 H to ortho-C",
+      "atom_numbers": [
+       9,
+       11,
+       9,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.41, 127.1"
+     },
+     {
+      "atoms": "NCH2 H to ipso-C",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.41, 138.3"
+     },
+     {
+      "atoms": "OCH2 / CH",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.85, 1.96"
+     },
+     {
+      "atoms": "CH / OCH2",
+      "atom_numbers": [
+       2,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.97, 3.85"
+     },
+     {
+      "atoms": "CH / CH3",
+      "atom_numbers": [
+       2,
+       1,
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "1.97, 0.91"
+     },
+     {
+      "atoms": "CH3 / CH (F1 maximum pulled by B's neighbouring peak)",
+      "atom_numbers": [
+       1,
+       2,
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "0.91, 2.02"
+     }
+    ]
+   },
+   {
+    "name": "(2R)-2-[(tert-butoxycarbonyl)amino]-3-methoxypropanoic acid (starting material, C)",
+    "smiles": "COC[C@@H](NC(=O)OC(C)(C)C)C(=O)O",
+    "role": "starting material (unreacted or regenerated)",
+    "amount": 0.135,
+    "amount_basis": "Fitted 1H area per H of Boc 1.394 (9H), OMe 3.213 (3H) and CH2O 3.803 (2H): 0.118-0.121 against 0.890 for the product.",
+    "confidence": "certain",
+    "reason": "Second Boc / OMe / CH2 / CH set in 9:3:2:1 ratio with no benzyl or isobutyl partner; COSY 3.80/4.26; HMBC from alpha-H to a C=O near 172.9 (acid, not amide) and to the Boc C=O 155.6; alpha-C 53.7. The COOH proton itself is not observed.",
+    "forms_by": "Unreacted acid, and/or acid released when benzylamine opens the mixed anhydride at the carbonate carbonyl (the route that gives E).",
+    "assignments": [
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       10,
+       11,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "1.394 (s, 9H)"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.213 (s, 3H)"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.803 (d, J = 7.0 Hz, 2H)"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.257 (t, J = 7.0 Hz, 1H; low-field line under the product triplet)"
+     },
+     {
+      "atoms": "carbamate NH (tentative)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "4.89 (br, 1H)"
+     },
+     {
+      "atoms": "C(CH3)3",
+      "atom_numbers": [
+       10,
+       11,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "28.33"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "71.26 (weak, about 3.5 sigma)"
+     },
+     {
+      "atoms": "CH2O",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.80, 71.3"
+     },
+     {
+      "atoms": "CH2O H to alpha-C",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.80, 53.7"
+     },
+     {
+      "atoms": "alpha-H to carbamate C=O (weak, beside the product peak)",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.26, 155.6"
+     },
+     {
+      "atoms": "alpha-H to acid C=O (weak)",
+      "atom_numbers": [
+       4,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.25, 172.9"
+     },
+     {
+      "atoms": "CH2O / alpha-H",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.80, 4.26"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "F: minor Ser(OMe)-type species with two extra CH2 singlets, no Boc, no isobutyl",
+    "amount": "about 0.04 (if one Ser(OMe) unit per molecule)",
+    "amount_basis": "OMe shoulder 3.230 (fitted 0.0325 per H), two singlets 4.363 and 4.391 (0.034-0.035 per H if 2H each), triplet 4.424 (about 0.031), against 0.890 for the product.",
+    "tried": "Boc and isobutyl ruled out by integral bookkeeping (no excess in any Boc or isobutyl line). Too weak for HSQC/HMBC/13C; the neighbouring 4.41 peak of E masks any HMBC from the singlets. Shifts of the singlets resemble the carbamate-type NCH2 of E, suggesting two benzyl-N groups. The aromatic integral (about 7.0 against 6.74 for A + B + E) leaves room for one or two phenyls.",
+    "candidates": [
+     {
+      "smiles": "COCC(NC(=O)NCc1ccccc1)C(=O)NCc1ccccc1",
+      "settles": "LC-MS (m/z 342 [M+H]+); HMBC on an enriched fraction: one NCH2 to a urea C=O near 158, the other to an amide C=O near 170."
+     },
+     {
+      "smiles": "COCC(N)C(=O)N(Cc1ccccc1)Cc1ccccc1",
+      "settles": "LC-MS (m/z 299 [M+H]+); both NCH2 would correlate to the same amide C=O and each would be an AB pair at higher resolution."
+     },
+     {
+      "smiles": "NCc1ccccc1",
+      "settles": "Spiking with benzylamine: would account for only one of the two singlets, as free amine or its salt with the residual acid, leaving the Ser(OMe) fragment and the other singlet unexplained."
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "OCH3 (numbers refer to candidate 1)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.230 (s, shoulder on B's OMe)"
+     },
+     {
+      "atoms": "CH2O (inferred, under B's doublet)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "about 3.744 (d)"
+     },
+     {
+      "atoms": "CH2 singlet (NCH2Ph?)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "4.363 (s)"
+     },
+     {
+      "atoms": "CH2 singlet (NCH2Ph?)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "4.391 (s)"
+     },
+     {
+      "atoms": "alpha-CH",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.424 (t, J = 7 Hz; high-field line under E's NCH2)"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "N-methylmorpholine",
+    "smiles": "CN1CCOCC1",
+    "at_most": 0.005,
+    "amount_basis": "No line above 3 sigma between 2.05 and 3.10 ppm (NCH3 singlet and NCH2 expected there); limit from a 3H singlet against the product OMe height."
+   },
+   {
+    "name": "isobutyl chloroformate",
+    "smiles": "CC(C)COC(=O)Cl",
+    "at_most": 0.005,
+    "amount_basis": "No third isobutyl CH3 doublet between 0.94 and 1.20 ppm and no OCH2 doublet between 4.05 and 4.19 ppm above 3 sigma."
+   },
+   {
+    "name": "dichloromethane",
+    "smiles": "ClCCl",
+    "at_most": 0.005,
+    "amount_basis": "No sharp singlet at 5.2-5.45 ppm above 3 sigma (2H); no 13C line near 53.5."
+   },
+   {
+    "name": "isobutanol",
+    "smiles": "CC(C)CO",
+    "at_most": 0.01,
+    "amount_basis": "No OCH2 doublet between 3.30 and 3.65 ppm above 3 sigma; both observed isobutyl groups have acyl-type OCH2 (72-73 ppm) and CH (27 ppm) carbons, not alcohol-type."
+   },
+   {
+    "name": "benzylamine (free)",
+    "smiles": "NCc1ccccc1",
+    "at_most": 0.04,
+    "amount_basis": "Every benzylic CH2 is accounted for except the two small singlets of unknown F (4.363, 4.391); if one of them were benzylamine it would be 0.04."
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+name: O19
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1
+product: CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1
+reagent: Cc1cc(C)n2nc(C=O)nc2n1
+reagent: CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1
+reagent: C1CCOC1
+reagent: CO
+reagent: CC(=O)O
+timepoint: crude (reaction): crude

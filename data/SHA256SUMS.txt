@@ -1,0 +1,2 @@
+# SHA-256 of the files data/fetch.py fetches from the paper's data deposit, as the deposit's SHA256SUMS.txt lists them.
+f6b80acdcc9f57c9a033c55fcd9cedeac1d8824a398971fad4eed462efeef365 *simulated_mixtures_spectra.zip

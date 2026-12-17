@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CCOC(=O)c1cc2cc(N3CCNCC3)ccc2o1\nReagents: [NH4+].[OH-] . O\nIntended product: NC(=O)c1cc2cc(N3CCNCC3)ccc2o1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"O=C(O)c1cc2cc(N3CCNCC3)ccc2o1\",\"CCO\",\"CCOC(=O)c1cc2cc(N3CCN(C(=O)c4cc5cc(N6CCNCC6)ccc5o4)CC3)ccc2o1\",\"NC(=O)c1cc2cc(N3CCN(C(=O)c4cc5cc(N6CCNCC6)ccc5o4)CC3)ccc2o1\",\"O=C(O)c1cc2cc(N3CCN(C(=O)c4cc5cc(N6CCNCC6)ccc5o4)CC3)ccc2o1\"]",
+ "input_tokens": 178,
+ "output_tokens": 220
+}

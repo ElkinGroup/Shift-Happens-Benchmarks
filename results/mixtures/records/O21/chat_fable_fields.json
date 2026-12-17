@@ -1,0 +1,1125 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O21",
+ "seconds": 849.7,
+ "dollars": 5.9867,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 38,
+ "tokens_detail": {
+  "input": 80,
+  "output": 72474,
+  "cache_write": 210177,
+  "cache_read": 4926433
+ },
+ "calls": [
+  {
+   "seconds": 766.9,
+   "stop": "end_turn",
+   "tokens": [
+    80,
+    72474,
+    210177,
+    4926433
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains three substrate-derived species: the wanted alcohol (1.00), unreacted acid (0.48) and a cyclic carbamate side product (0.17), so the reduction is about 71 % complete. I processed the raw FID/SER files myself (1H, 13C, edited HSQC, HMBC, COSY).\n\n| Compound | Amount (product = 1.0) | Share of substrate-derived material | Confidence |\n|---|---|---|---|\n| Product, benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate | 1.00 | 60 % | certain |\n| Starting acid | 0.48 | 29 % | certain |\n| (4S)-4-Phenyl-1,3-oxazinan-2-one (cyclic carbamate) | 0.17 | 10 % | probable |\n\n- **Product:** the chain HOCH2 (3.557 / 59.8) \u2013 CH2 (1.969 / 40.5) \u2013 NCH (4.864 / 54.0) is linked by COSY and HMBC, and both NCH and the OCH2Ph singlet (5.143) correlate to the carbamate C=O at 156.0.\n- **Starting acid:** CO2H at 12.34, a CH2 doublet at 2.803 coupled to NCH at 5.105, and its own OCH2Ph singlet at 5.074; every integral gives 0.48\u20130.50.\n- **Cyclic carbamate:** a third chain OCH2 (4.368 / 65.3) \u2013 CH2 (1.987 / 30.7) \u2013 NCH (4.433 / 54.5) with one NH, and HMBC from the OCH2 to a C=O at 153.5. There is no third OCH2Ph singlet and room for only about five extra aromatic H, so the benzyl group is gone.\n- **Why only \"probable\":** the benzyl alcohol that this cyclisation should release is not there (< 0.01), and the compound's quaternary 13C lines are below the noise.\n- **Not present:** THF (< 0.005), the aldehyde intermediate and an N-methyl over-reduction product.\n- **Also in the spectra:** water (0.17), TMS and residual CHCl3.\n\nTwo caveats on the report:\n- **Atom numbers:** RDKit is not installed in the sandbox, so I counted atom numbers by hand in SMILES atom order and could not run the RDKit check you asked for.\n- **Configuration:** the spectra cannot show absolute configuration; structures carry the configuration from your scheme.\n\nThe same JSON is saved as `O21_nmr_report.json`.\n\n```json\n{\"unit\": \"benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product) = 1.0\", \"mass_balance\": \"Normalised to product = 1.00: product alcohol 1.00, unreacted acid 0.48, cyclic carbamate 4-phenyl-1,3-oxazinan-2-one 0.17. Of the substrate-derived material (1.66 total) that is 60 % product, 29 % starting material, 10 % cyclic carbamate, i.e. about 71 % conversion with about 85 % of the converted material being the wanted alcohol. No other substrate-derived species is visible: every 1H signal above the noise is accounted for; THF is gone (<0.005), no aldehyde, no N-methyl over-reduction product, and no benzyl alcohol (<0.01) even though 0.17 would be expected from the cyclisation, so it was either lost on work-up/evaporation or the cyclic compound arises otherwise. Also present: water 0.17 (1.56 ppm), TMS 0.014 (0.00 ppm), residual CHCl3 roughly 0.05-0.1 (7.26 ppm, under the aromatics; HSQC 7.258/77.24). Absolute configuration cannot be read from these spectra; structures are drawn with the configuration of the scheme. Not assigned: starting material - 13C of CO2H (C-2) and carbamate C=O (C-7) are below the noise in the 1D 13C and give no HMBC peak; its aromatic HSQC cross-peaks and most aromatic HMBC cross-peaks coincide with the product's and are not separately resolved. Cyclic carbamate - 1D 13C lines of C-5 (30.7, seen only in HSQC/HMBC), C=O (153.5, HMBC only), ipso and para C are below the noise; its five aromatic 1H and their HSQC/HMBC cross-peaks are buried under the product; no HMBC from H-4 or H-5 above the noise. Product - para-H shifts are read from the overlapped multiplet, not resolved; aromatic H->aromatic C HMBC blobs (7.32/128.1, 7.26/127.0) are composites and left unassigned; NH and OH give no COSY cross-peak. TMS 13C is below the noise. Atom numbers were counted by hand in SMILES atom order (RDKit is not installed in the sandbox, so the RDKit check could not be run).\", \"compounds\": [{\"name\": \"benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product)\", \"smiles\": \"O=C(N[C@@H](CCO)c1ccccc1)OCc1ccccc1\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference; 1H line fits: CH2OH 3.557 (2H) = 2.02, NCH 4.864 = 1.01, CH2 1.969 = 2.01, OCH2Ph 5.143 = 2.02, NH 1.01, OH 1.01 (all on the same scale)\", \"confidence\": \"certain\", \"reason\": \"Full spin system HOCH2(3.557/59.8)-CH2(1.969/40.5)-CH(4.864/54.0) by COSY and edited HSQC; HMBC ties CH to Ph (126.3, 142.7) and to the carbamate C=O (156.0), which also sees the OCH2Ph singlet (5.145); all 13 13C lines found.\", \"forms_by\": \"borane reduction of the carboxylic acid of the starting material (via acyloxyborane/borate ester, hydrolysed on work-up)\", \"assignments\": [{\"atoms\": \"CH2 (C-5), q, J = 7.0 Hz, 2H\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"1.969\"}, {\"atoms\": \"CH2OH (C-6), t, J = 7.0 Hz, 2H\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"3.557\"}, {\"atoms\": \"NCH(Ph) (C-4), t, J = 7.0 Hz, 1H\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.864\"}, {\"atoms\": \"OCH2Ph (C-15), s, 2H\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"5.143\"}, {\"atoms\": \"NH, br s (28 Hz wide), 1H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"4.594\"}, {\"atoms\": \"OH, br s (36 Hz wide), 1H\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"1.781\"}, {\"atoms\": \"Cbz ortho-H, m, 2H (F2 position from HMBC to C-15)\", \"atom_numbers\": [17, 21], \"nucleus\": \"1H\", \"shift\": \"7.334\"}, {\"atoms\": \"Cbz meta-H, m, 2H (F2 position from HMBC to C-16)\", \"atom_numbers\": [18, 20], \"nucleus\": \"1H\", \"shift\": \"7.315\"}, {\"atoms\": \"Cbz para-H, m, 1H (inside the 7.30-7.35 multiplet)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"7.32\"}, {\"atoms\": \"Ph ortho-H, m, 2H (F2 position from HSQC/HMBC to C-4)\", \"atom_numbers\": [9, 13], \"nucleus\": \"1H\", \"shift\": \"7.284\"}, {\"atoms\": \"Ph meta-H, m, 2H (F2 position from HSQC/HMBC to C-8)\", \"atom_numbers\": [10, 12], \"nucleus\": \"1H\", \"shift\": \"7.258\"}, {\"atoms\": \"Ph para-H, m, 1H (inside the 7.26-7.30 multiplet)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"7.28\"}, {\"atoms\": \"CH2 (C-5)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"40.50\"}, {\"atoms\": \"NCH (C-4)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"54.00\"}, {\"atoms\": \"CH2OH (C-6)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"59.79\"}, {\"atoms\": \"OCH2Ph (C-15)\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"66.95\"}, {\"atoms\": \"Ph ortho CH\", \"atom_numbers\": [9, 13], \"nucleus\": \"13C\", \"shift\": \"126.43\"}, {\"atoms\": \"Ph para CH\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"126.95\"}, {\"atoms\": \"Cbz para CH\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"127.89\"}, {\"atoms\": \"Cbz ortho CH\", \"atom_numbers\": [17, 21], \"nucleus\": \"13C\", \"shift\": \"128.10\"}, {\"atoms\": \"Cbz meta CH (interchangeable with 128.48)\", \"atom_numbers\": [18, 20], \"nucleus\": \"13C\", \"shift\": \"128.46\"}, {\"atoms\": \"Ph meta CH (interchangeable with 128.46)\", \"atom_numbers\": [10, 12], \"nucleus\": \"13C\", \"shift\": \"128.48\"}, {\"atoms\": \"Cbz ipso C\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"136.77\"}, {\"atoms\": \"Ph ipso C\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"142.63\"}, {\"atoms\": \"carbamate C=O\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"155.98\"}, {\"atoms\": \"H-5/C-5 (CH2, negative phase)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"1.971, 40.53\"}, {\"atoms\": \"H-6/C-6 (CH2, negative phase)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"3.558, 59.80\"}, {\"atoms\": \"H-4/C-4 (CH, positive phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"4.865, 54.06\"}, {\"atoms\": \"H-15/C-15 (CH2, negative phase)\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"5.145, 66.98\"}, {\"atoms\": \"Cbz aromatic CH (ortho/meta/para unresolved in F1)\", \"atom_numbers\": [17, 17, 21, 21, 18, 18, 20, 20, 19, 19], \"nucleus\": \"HSQC\", \"shift\": \"7.322, 128.30\"}, {\"atoms\": \"Ph meta CH\", \"atom_numbers\": [10, 10, 12, 12], \"nucleus\": \"HSQC\", \"shift\": \"7.258, 128.51\"}, {\"atoms\": \"Ph ortho + para CH (unresolved in F1)\", \"atom_numbers\": [9, 9, 13, 13, 11, 11], \"nucleus\": \"HSQC\", \"shift\": \"7.284, 126.66\"}, {\"atoms\": \"H-15 -> Cbz ipso C-16\", \"atom_numbers\": [15, 16], \"nucleus\": \"HMBC\", \"shift\": \"5.145, 136.7\"}, {\"atoms\": \"H-15 -> Cbz ortho C-17/21\", \"atom_numbers\": [15, 17, 15, 21], \"nucleus\": \"HMBC\", \"shift\": \"5.145, 128.1\"}, {\"atoms\": \"H-15 -> C=O C-2\", \"atom_numbers\": [15, 2], \"nucleus\": \"HMBC\", \"shift\": \"5.145, 156.0\"}, {\"atoms\": \"H-4 -> C-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"4.859, 40.5\"}, {\"atoms\": \"H-4 -> C-6\", \"atom_numbers\": [4, 6], \"nucleus\": \"HMBC\", \"shift\": \"4.865, 59.9\"}, {\"atoms\": \"H-4 -> Ph ortho C-9/13\", \"atom_numbers\": [4, 9, 4, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.865, 126.3\"}, {\"atoms\": \"H-4 -> Ph ipso C-8\", \"atom_numbers\": [4, 8], \"nucleus\": \"HMBC\", \"shift\": \"4.865, 142.7\"}, {\"atoms\": \"H-4 -> C=O C-2\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.865, 156.0\"}, {\"atoms\": \"H-6 -> C-5\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"3.558, 40.5\"}, {\"atoms\": \"H-6 -> C-4\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.558, 54.0\"}, {\"atoms\": \"H-5 -> C-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 54.0\"}, {\"atoms\": \"H-5 -> C-6\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 59.9\"}, {\"atoms\": \"H-5 -> Ph ipso C-8\", \"atom_numbers\": [5, 8], \"nucleus\": \"HMBC\", \"shift\": \"1.971, 142.7\"}, {\"atoms\": \"Cbz ortho-H -> OCH2 C-15\", \"atom_numbers\": [17, 15, 21, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.334, 67.0\"}, {\"atoms\": \"Cbz meta-H -> Cbz ipso C-16\", \"atom_numbers\": [18, 16, 20, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.315, 136.7\"}, {\"atoms\": \"Ph ortho-H -> C-4\", \"atom_numbers\": [9, 4, 13, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.284, 54.2\"}, {\"atoms\": \"Ph meta-H -> Ph ipso C-8\", \"atom_numbers\": [10, 8, 12, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.258, 142.5\"}, {\"atoms\": \"H-6 / H-5\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"3.558, 1.971\"}, {\"atoms\": \"H-5 / H-6\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"1.971, 3.558\"}, {\"atoms\": \"H-4 / H-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"4.865, 1.971\"}, {\"atoms\": \"H-5 / H-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"1.971, 4.865\"}]}, {\"name\": \"(3S)-3-{[(benzyloxy)carbonyl]amino}-3-phenylpropanoic acid (starting material)\", \"smiles\": \"O=C(O)C[C@H](NC(=O)OCc1ccccc1)c1ccccc1\", \"role\": \"starting material (unreacted)\", \"amount\": 0.48, \"amount_basis\": \"1H line fits relative to product per-H area: CH2 2.803 d (2H) 0.98/2, NCH 5.105 t 0.49, OCH2Ph 5.074 s 0.98/2, CO2H 12.34 0.49, NH 0.50; mean 0.484\", \"confidence\": \"certain\", \"reason\": \"CO2H at 12.34; CH2 doublet 2.803/42.2 COSY-coupled to NCH 5.105/52.6; HMBC from both to Ph ipso 142.1; own OCH2Ph singlet 5.074/67.0 with HMBC to 136.7/128.1; all integrals agree at 0.48-0.50.\", \"forms_by\": \"unreacted starting material (incomplete reduction)\", \"assignments\": [{\"atoms\": \"CH2CO2H (C-4), d, J = 7.0 Hz, 2H\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"2.803\"}, {\"atoms\": \"NCH(Ph) (C-5), t, J = 7.0 Hz, 1H\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"5.105\"}, {\"atoms\": \"OCH2Ph (C-10), s, 2H\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"5.074\"}, {\"atoms\": \"NH, br (18 Hz wide) under the 5.07-5.14 signals, 1H (from line fit)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"5.123\"}, {\"atoms\": \"CO2H, br s (47 Hz wide), 1H\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"12.336\"}, {\"atoms\": \"Cbz ortho-H, m, 2H (overlapped with product)\", \"atom_numbers\": [12, 16], \"nucleus\": \"1H\", \"shift\": \"7.33\"}, {\"atoms\": \"Cbz meta-H, m, 2H (overlapped with product)\", \"atom_numbers\": [13, 15], \"nucleus\": \"1H\", \"shift\": \"7.32\"}, {\"atoms\": \"Cbz para-H, m, 1H (overlapped with product)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.32\"}, {\"atoms\": \"Ph ortho-H, m, 2H (F2 position from HMBC to C-5)\", \"atom_numbers\": [18, 22], \"nucleus\": \"1H\", \"shift\": \"7.296\"}, {\"atoms\": \"Ph meta-H, m, 2H (overlapped with product)\", \"atom_numbers\": [19, 21], \"nucleus\": \"1H\", \"shift\": \"7.26\"}, {\"atoms\": \"Ph para-H, m, 1H (overlapped with product)\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"7.28\"}, {\"atoms\": \"CH2CO2H (C-4)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"42.26\"}, {\"atoms\": \"NCH (C-5)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"52.56\"}, {\"atoms\": \"OCH2Ph (C-10)\", \"atom_numbers\": [10], \"nucleus\": \"13C\", \"shift\": \"67.05\"}, {\"atoms\": \"Ph ortho CH\", \"atom_numbers\": [18, 22], \"nucleus\": \"13C\", \"shift\": \"126.58\"}, {\"atoms\": \"Ph para CH\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"127.33\"}, {\"atoms\": \"Cbz para CH\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"127.97\"}, {\"atoms\": \"Cbz ortho CH\", \"atom_numbers\": [12, 16], \"nucleus\": \"13C\", \"shift\": \"128.27\"}, {\"atoms\": \"Cbz meta CH (coincident with the product line; inferred from its excess height; interchangeable with 128.59)\", \"atom_numbers\": [13, 15], \"nucleus\": \"13C\", \"shift\": \"128.46\"}, {\"atoms\": \"Ph meta CH (interchangeable with 128.46)\", \"atom_numbers\": [19, 21], \"nucleus\": \"13C\", \"shift\": \"128.59\"}, {\"atoms\": \"Cbz ipso C (coincident with the product line; placed by HMBC from H-10)\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"136.77\"}, {\"atoms\": \"Ph ipso C (1D line only ~3 sigma; placed by HMBC from H-4 and H-5 at 142.1)\", \"atom_numbers\": [17], \"nucleus\": \"13C\", \"shift\": \"142.30\"}, {\"atoms\": \"H-4/C-4 (CH2, negative phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"2.802, 42.17\"}, {\"atoms\": \"H-5/C-5 (CH, positive phase)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"5.106, 52.63\"}, {\"atoms\": \"H-10/C-10 (CH2, negative phase)\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"5.075, 66.98\"}, {\"atoms\": \"H-4 -> C-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"HMBC\", \"shift\": \"2.802, 52.4\"}, {\"atoms\": \"H-4 -> Ph ipso C-17\", \"atom_numbers\": [4, 17], \"nucleus\": \"HMBC\", \"shift\": \"2.802, 142.1\"}, {\"atoms\": \"H-5 -> Ph ipso C-17\", \"atom_numbers\": [5, 17], \"nucleus\": \"HMBC\", \"shift\": \"5.106, 142.1\"}, {\"atoms\": \"H-5 -> Ph ortho C-18/22\", \"atom_numbers\": [5, 18, 5, 22], \"nucleus\": \"HMBC\", \"shift\": \"5.106, 127.2\"}, {\"atoms\": \"H-10 -> Cbz ipso C-11\", \"atom_numbers\": [10, 11], \"nucleus\": \"HMBC\", \"shift\": \"5.075, 136.7\"}, {\"atoms\": \"H-10 -> Cbz ortho C-12/16\", \"atom_numbers\": [10, 12, 10, 16], \"nucleus\": \"HMBC\", \"shift\": \"5.075, 128.1\"}, {\"atoms\": \"Ph ortho-H -> C-5 (weak)\", \"atom_numbers\": [18, 5, 22, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.296, 51.8\"}, {\"atoms\": \"H-4 / H-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"2.802, 5.106\"}, {\"atoms\": \"H-5 / H-4\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"5.106, 2.809\"}]}, {\"name\": \"(4S)-4-phenyl-1,3-oxazinan-2-one (cyclic carbamate)\", \"smiles\": \"O=C1N[C@@H](CCO1)c1ccccc1\", \"role\": \"side product\", \"amount\": 0.17, \"amount_basis\": \"1H line fits relative to product per-H area: OCH2 4.368 t (2H) 0.342/2, NCH 4.433 t 0.170, CH2 1.987 q 0.354/2, NH 0.16; mean 0.17\", \"confidence\": \"probable\", \"reason\": \"Third spin system OCH2(4.368/65.3, CH2)-CH2(1.987/30.7)-CH(4.433/54.5, CH) by COSY/HSQC, one broad NH (4.525), HMBC from OCH2 to a C=O at 153.5 (not the 156.0 of the acyclic carbamates); no third OCH2Ph singlet and the aromatic integral only allows about 5 extra ArH per molecule, so the benzyl group is gone and the carbamate is closed onto the new CH2O. Not 'certain' because ipso/para/C=O 13C are not seen in 1D and the co-product benzyl alcohol is absent.\", \"forms_by\": \"intramolecular attack of the product alkoxide (O-B species during reduction/work-up) on the Cbz carbonyl with loss of benzyl alcohol (6-membered cyclic carbamate)\", \"assignments\": [{\"atoms\": \"CH2 (C-5), q, J = 7.0 Hz, 2H\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"1.987\"}, {\"atoms\": \"OCH2 (C-6), t, J = 7.0 Hz, 2H\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"4.368\"}, {\"atoms\": \"NCH(Ph) (C-4), t, J = 7.0 Hz, 1H\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"4.433\"}, {\"atoms\": \"NH, br (22 Hz wide), 1H (from line fit)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"4.525\"}, {\"atoms\": \"Ph H, 5H, buried under the product/starting-material aromatic multiplet 7.24-7.35 (not individually resolved)\", \"atom_numbers\": [9, 10, 11, 12, 13], \"nucleus\": \"1H\", \"shift\": \"7.29\"}, {\"atoms\": \"NCH (C-4), ~4 sigma, position confirmed by HSQC\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"54.36\"}, {\"atoms\": \"OCH2 (C-6), ~3.5 sigma, position confirmed by HSQC\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"65.33\"}, {\"atoms\": \"Ph ortho CH\", \"atom_numbers\": [9, 13], \"nucleus\": \"13C\", \"shift\": \"126.17\"}, {\"atoms\": \"Ph meta CH\", \"atom_numbers\": [10, 12], \"nucleus\": \"13C\", \"shift\": \"128.77\"}, {\"atoms\": \"H-6/C-6 (CH2, negative phase)\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"4.370, 65.34\"}, {\"atoms\": \"H-5/C-5 (CH2, negative phase)\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"1.990, 30.68\"}, {\"atoms\": \"H-4/C-4 (CH, positive phase)\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"4.434, 54.47\"}, {\"atoms\": \"H-6 -> C-5\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"4.364, 30.7\"}, {\"atoms\": \"H-6 -> ring C=O C-2\", \"atom_numbers\": [6, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.364, 153.5\"}, {\"atoms\": \"H-6 -> C-4 (weak)\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"4.370, 54.5\"}, {\"atoms\": \"H-6 / H-5\", \"atom_numbers\": [6, 5], \"nucleus\": \"COSY\", \"shift\": \"4.370, 1.983\"}, {\"atoms\": \"H-5 / H-6\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"1.990, 4.383\"}, {\"atoms\": \"H-4 / H-5\", \"atom_numbers\": [4, 5], \"nucleus\": \"COSY\", \"shift\": \"4.434, 1.983\"}]}, {\"name\": \"water\", \"smiles\": \"O\", \"role\": \"adventitious water in CDCl3\", \"amount\": 0.17, \"amount_basis\": \"1.560 singlet = 0.334 H / 2\", \"confidence\": \"certain\", \"reason\": \"singlet at 1.56 in CDCl3, no HSQC/COSY partner\", \"forms_by\": \"moisture in sample/solvent\", \"assignments\": [{\"atoms\": \"H2O, s\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560\"}]}, {\"name\": \"chloroform (CDCl3 solvent, residual CHCl3)\", \"smiles\": \"ClC(Cl)Cl\", \"role\": \"NMR solvent\", \"amount\": 0.07, \"amount_basis\": \"residual CHCl3 by difference of the 7.0-7.6 integral (15.74 H) minus the aromatic H of the three compounds (15.69 H); rough, +/-0.05\", \"confidence\": \"certain\", \"reason\": \"13C 1:1:1 triplet at 77.16 (CDCl3); HSQC CH peak at 7.258/77.24 (CHCl3)\", \"forms_by\": \"NMR solvent\", \"assignments\": [{\"atoms\": \"CHCl3 residual, s (under aromatic multiplet)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"7.26\"}, {\"atoms\": \"CDCl3, 1:1:1 t (76.91/77.16/77.41)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"77.16\"}, {\"atoms\": \"CHCl3 one-bond\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"7.258, 77.24\"}]}, {\"name\": \"tetramethylsilane\", \"smiles\": \"C[Si](C)(C)C\", \"role\": \"chemical-shift reference\", \"amount\": 0.014, \"amount_basis\": \"0.000 singlet = 0.167 H / 12\", \"confidence\": \"certain\", \"reason\": \"sharp singlet at 0.000\", \"forms_by\": \"added reference in CDCl3\", \"assignments\": [{\"atoms\": \"Si(CH3)4, s, 12H\", \"atom_numbers\": [1, 3, 4, 5], \"nucleus\": \"1H\", \"shift\": \"0.000\"}]}], \"sets\": [], \"unknowns\": [], \"absent\": [{\"name\": \"tetrahydrofuran (reaction solvent)\", \"smiles\": \"C1CCOC1\", \"at_most\": 0.005, \"amount_basis\": \"no multiplet at 3.74 (3.68-3.80 integrates to 0.004 H for 4 H) and no HSQC peak near 3.74/68 or 1.85/25.6\"}, {\"name\": \"benzyl alcohol (expected co-product of cyclisation)\", \"smiles\": \"OCc1ccccc1\", \"at_most\": 0.01, \"amount_basis\": \"no sharp CH2 singlet at 4.6-4.75 on top of the broad NH (fit residual < 2 sigma) and no HSQC peak near 4.68/65\"}, {\"name\": \"aldehyde intermediate benzyl N-[(1S)-3-oxo-1-phenylpropyl]carbamate\", \"smiles\": \"O=CC[C@H](NC(=O)OCc1ccccc1)c1ccccc1\", \"at_most\": 0.005, \"amount_basis\": \"nothing at 9.5-10.0 ppm (integral 0.00 +/- 0.005 H)\"}, {\"name\": \"N-methyl amino alcohol (carbamate over-reduction)\", \"smiles\": \"CN[C@@H](CCO)c1ccccc1\", \"at_most\": 0.005, \"amount_basis\": \"no N-CH3 singlet at 2.1-2.7 ppm (no peak > 5 sigma; 3H singlet of 0.005 would be > 40 sigma)\"}]}\n```",
+ "report": {
+  "unit": "benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product) = 1.0",
+  "mass_balance": "Normalised to product = 1.00: product alcohol 1.00, unreacted acid 0.48, cyclic carbamate 4-phenyl-1,3-oxazinan-2-one 0.17. Of the substrate-derived material (1.66 total) that is 60 % product, 29 % starting material, 10 % cyclic carbamate, i.e. about 71 % conversion with about 85 % of the converted material being the wanted alcohol. No other substrate-derived species is visible: every 1H signal above the noise is accounted for; THF is gone (<0.005), no aldehyde, no N-methyl over-reduction product, and no benzyl alcohol (<0.01) even though 0.17 would be expected from the cyclisation, so it was either lost on work-up/evaporation or the cyclic compound arises otherwise. Also present: water 0.17 (1.56 ppm), TMS 0.014 (0.00 ppm), residual CHCl3 roughly 0.05-0.1 (7.26 ppm, under the aromatics; HSQC 7.258/77.24). Absolute configuration cannot be read from these spectra; structures are drawn with the configuration of the scheme. Not assigned: starting material - 13C of CO2H (C-2) and carbamate C=O (C-7) are below the noise in the 1D 13C and give no HMBC peak; its aromatic HSQC cross-peaks and most aromatic HMBC cross-peaks coincide with the product's and are not separately resolved. Cyclic carbamate - 1D 13C lines of C-5 (30.7, seen only in HSQC/HMBC), C=O (153.5, HMBC only), ipso and para C are below the noise; its five aromatic 1H and their HSQC/HMBC cross-peaks are buried under the product; no HMBC from H-4 or H-5 above the noise. Product - para-H shifts are read from the overlapped multiplet, not resolved; aromatic H->aromatic C HMBC blobs (7.32/128.1, 7.26/127.0) are composites and left unassigned; NH and OH give no COSY cross-peak. TMS 13C is below the noise. Atom numbers were counted by hand in SMILES atom order (RDKit is not installed in the sandbox, so the RDKit check could not be run).",
+  "compounds": [
+   {
+    "name": "benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product)",
+    "smiles": "O=C(N[C@@H](CCO)c1ccccc1)OCc1ccccc1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; 1H line fits: CH2OH 3.557 (2H) = 2.02, NCH 4.864 = 1.01, CH2 1.969 = 2.01, OCH2Ph 5.143 = 2.02, NH 1.01, OH 1.01 (all on the same scale)",
+    "confidence": "certain",
+    "reason": "Full spin system HOCH2(3.557/59.8)-CH2(1.969/40.5)-CH(4.864/54.0) by COSY and edited HSQC; HMBC ties CH to Ph (126.3, 142.7) and to the carbamate C=O (156.0), which also sees the OCH2Ph singlet (5.145); all 13 13C lines found.",
+    "forms_by": "borane reduction of the carboxylic acid of the starting material (via acyloxyborane/borate ester, hydrolysed on work-up)",
+    "assignments": [
+     {
+      "atoms": "CH2 (C-5), q, J = 7.0 Hz, 2H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.969"
+     },
+     {
+      "atoms": "CH2OH (C-6), t, J = 7.0 Hz, 2H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.557"
+     },
+     {
+      "atoms": "NCH(Ph) (C-4), t, J = 7.0 Hz, 1H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.864"
+     },
+     {
+      "atoms": "OCH2Ph (C-15), s, 2H",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "5.143"
+     },
+     {
+      "atoms": "NH, br s (28 Hz wide), 1H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "4.594"
+     },
+     {
+      "atoms": "OH, br s (36 Hz wide), 1H",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "1.781"
+     },
+     {
+      "atoms": "Cbz ortho-H, m, 2H (F2 position from HMBC to C-15)",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.334"
+     },
+     {
+      "atoms": "Cbz meta-H, m, 2H (F2 position from HMBC to C-16)",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.315"
+     },
+     {
+      "atoms": "Cbz para-H, m, 1H (inside the 7.30-7.35 multiplet)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.32"
+     },
+     {
+      "atoms": "Ph ortho-H, m, 2H (F2 position from HSQC/HMBC to C-4)",
+      "atom_numbers": [
+       9,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.284"
+     },
+     {
+      "atoms": "Ph meta-H, m, 2H (F2 position from HSQC/HMBC to C-8)",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.258"
+     },
+     {
+      "atoms": "Ph para-H, m, 1H (inside the 7.26-7.30 multiplet)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.28"
+     },
+     {
+      "atoms": "CH2 (C-5)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "40.50"
+     },
+     {
+      "atoms": "NCH (C-4)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "54.00"
+     },
+     {
+      "atoms": "CH2OH (C-6)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "59.79"
+     },
+     {
+      "atoms": "OCH2Ph (C-15)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "66.95"
+     },
+     {
+      "atoms": "Ph ortho CH",
+      "atom_numbers": [
+       9,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "126.43"
+     },
+     {
+      "atoms": "Ph para CH",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "126.95"
+     },
+     {
+      "atoms": "Cbz para CH",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "127.89"
+     },
+     {
+      "atoms": "Cbz ortho CH",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "128.10"
+     },
+     {
+      "atoms": "Cbz meta CH (interchangeable with 128.48)",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "128.46"
+     },
+     {
+      "atoms": "Ph meta CH (interchangeable with 128.46)",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "128.48"
+     },
+     {
+      "atoms": "Cbz ipso C",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "136.77"
+     },
+     {
+      "atoms": "Ph ipso C",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "142.63"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "155.98"
+     },
+     {
+      "atoms": "H-5/C-5 (CH2, negative phase)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.971, 40.53"
+     },
+     {
+      "atoms": "H-6/C-6 (CH2, negative phase)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.558, 59.80"
+     },
+     {
+      "atoms": "H-4/C-4 (CH, positive phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.865, 54.06"
+     },
+     {
+      "atoms": "H-15/C-15 (CH2, negative phase)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.145, 66.98"
+     },
+     {
+      "atoms": "Cbz aromatic CH (ortho/meta/para unresolved in F1)",
+      "atom_numbers": [
+       17,
+       17,
+       21,
+       21,
+       18,
+       18,
+       20,
+       20,
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.322, 128.30"
+     },
+     {
+      "atoms": "Ph meta CH",
+      "atom_numbers": [
+       10,
+       10,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.258, 128.51"
+     },
+     {
+      "atoms": "Ph ortho + para CH (unresolved in F1)",
+      "atom_numbers": [
+       9,
+       9,
+       13,
+       13,
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.284, 126.66"
+     },
+     {
+      "atoms": "H-15 -> Cbz ipso C-16",
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.145, 136.7"
+     },
+     {
+      "atoms": "H-15 -> Cbz ortho C-17/21",
+      "atom_numbers": [
+       15,
+       17,
+       15,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.145, 128.1"
+     },
+     {
+      "atoms": "H-15 -> C=O C-2",
+      "atom_numbers": [
+       15,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.145, 156.0"
+     },
+     {
+      "atoms": "H-4 -> C-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.859, 40.5"
+     },
+     {
+      "atoms": "H-4 -> C-6",
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.865, 59.9"
+     },
+     {
+      "atoms": "H-4 -> Ph ortho C-9/13",
+      "atom_numbers": [
+       4,
+       9,
+       4,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.865, 126.3"
+     },
+     {
+      "atoms": "H-4 -> Ph ipso C-8",
+      "atom_numbers": [
+       4,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.865, 142.7"
+     },
+     {
+      "atoms": "H-4 -> C=O C-2",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.865, 156.0"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.558, 40.5"
+     },
+     {
+      "atoms": "H-6 -> C-4",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.558, 54.0"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 54.0"
+     },
+     {
+      "atoms": "H-5 -> C-6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 59.9"
+     },
+     {
+      "atoms": "H-5 -> Ph ipso C-8",
+      "atom_numbers": [
+       5,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.971, 142.7"
+     },
+     {
+      "atoms": "Cbz ortho-H -> OCH2 C-15",
+      "atom_numbers": [
+       17,
+       15,
+       21,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.334, 67.0"
+     },
+     {
+      "atoms": "Cbz meta-H -> Cbz ipso C-16",
+      "atom_numbers": [
+       18,
+       16,
+       20,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.315, 136.7"
+     },
+     {
+      "atoms": "Ph ortho-H -> C-4",
+      "atom_numbers": [
+       9,
+       4,
+       13,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.284, 54.2"
+     },
+     {
+      "atoms": "Ph meta-H -> Ph ipso C-8",
+      "atom_numbers": [
+       10,
+       8,
+       12,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.258, 142.5"
+     },
+     {
+      "atoms": "H-6 / H-5",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "3.558, 1.971"
+     },
+     {
+      "atoms": "H-5 / H-6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.971, 3.558"
+     },
+     {
+      "atoms": "H-4 / H-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.865, 1.971"
+     },
+     {
+      "atoms": "H-5 / H-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "1.971, 4.865"
+     }
+    ]
+   },
+   {
+    "name": "(3S)-3-{[(benzyloxy)carbonyl]amino}-3-phenylpropanoic acid (starting material)",
+    "smiles": "O=C(O)C[C@H](NC(=O)OCc1ccccc1)c1ccccc1",
+    "role": "starting material (unreacted)",
+    "amount": 0.48,
+    "amount_basis": "1H line fits relative to product per-H area: CH2 2.803 d (2H) 0.98/2, NCH 5.105 t 0.49, OCH2Ph 5.074 s 0.98/2, CO2H 12.34 0.49, NH 0.50; mean 0.484",
+    "confidence": "certain",
+    "reason": "CO2H at 12.34; CH2 doublet 2.803/42.2 COSY-coupled to NCH 5.105/52.6; HMBC from both to Ph ipso 142.1; own OCH2Ph singlet 5.074/67.0 with HMBC to 136.7/128.1; all integrals agree at 0.48-0.50.",
+    "forms_by": "unreacted starting material (incomplete reduction)",
+    "assignments": [
+     {
+      "atoms": "CH2CO2H (C-4), d, J = 7.0 Hz, 2H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.803"
+     },
+     {
+      "atoms": "NCH(Ph) (C-5), t, J = 7.0 Hz, 1H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "5.105"
+     },
+     {
+      "atoms": "OCH2Ph (C-10), s, 2H",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "5.074"
+     },
+     {
+      "atoms": "NH, br (18 Hz wide) under the 5.07-5.14 signals, 1H (from line fit)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "5.123"
+     },
+     {
+      "atoms": "CO2H, br s (47 Hz wide), 1H",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "12.336"
+     },
+     {
+      "atoms": "Cbz ortho-H, m, 2H (overlapped with product)",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.33"
+     },
+     {
+      "atoms": "Cbz meta-H, m, 2H (overlapped with product)",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.32"
+     },
+     {
+      "atoms": "Cbz para-H, m, 1H (overlapped with product)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.32"
+     },
+     {
+      "atoms": "Ph ortho-H, m, 2H (F2 position from HMBC to C-5)",
+      "atom_numbers": [
+       18,
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.296"
+     },
+     {
+      "atoms": "Ph meta-H, m, 2H (overlapped with product)",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.26"
+     },
+     {
+      "atoms": "Ph para-H, m, 1H (overlapped with product)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.28"
+     },
+     {
+      "atoms": "CH2CO2H (C-4)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "42.26"
+     },
+     {
+      "atoms": "NCH (C-5)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "52.56"
+     },
+     {
+      "atoms": "OCH2Ph (C-10)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "67.05"
+     },
+     {
+      "atoms": "Ph ortho CH",
+      "atom_numbers": [
+       18,
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "126.58"
+     },
+     {
+      "atoms": "Ph para CH",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "127.33"
+     },
+     {
+      "atoms": "Cbz para CH",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "127.97"
+     },
+     {
+      "atoms": "Cbz ortho CH",
+      "atom_numbers": [
+       12,
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "128.27"
+     },
+     {
+      "atoms": "Cbz meta CH (coincident with the product line; inferred from its excess height; interchangeable with 128.59)",
+      "atom_numbers": [
+       13,
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "128.46"
+     },
+     {
+      "atoms": "Ph meta CH (interchangeable with 128.46)",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "128.59"
+     },
+     {
+      "atoms": "Cbz ipso C (coincident with the product line; placed by HMBC from H-10)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "136.77"
+     },
+     {
+      "atoms": "Ph ipso C (1D line only ~3 sigma; placed by HMBC from H-4 and H-5 at 142.1)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "142.30"
+     },
+     {
+      "atoms": "H-4/C-4 (CH2, negative phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.802, 42.17"
+     },
+     {
+      "atoms": "H-5/C-5 (CH, positive phase)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.106, 52.63"
+     },
+     {
+      "atoms": "H-10/C-10 (CH2, negative phase)",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.075, 66.98"
+     },
+     {
+      "atoms": "H-4 -> C-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.802, 52.4"
+     },
+     {
+      "atoms": "H-4 -> Ph ipso C-17",
+      "atom_numbers": [
+       4,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.802, 142.1"
+     },
+     {
+      "atoms": "H-5 -> Ph ipso C-17",
+      "atom_numbers": [
+       5,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.106, 142.1"
+     },
+     {
+      "atoms": "H-5 -> Ph ortho C-18/22",
+      "atom_numbers": [
+       5,
+       18,
+       5,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.106, 127.2"
+     },
+     {
+      "atoms": "H-10 -> Cbz ipso C-11",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.075, 136.7"
+     },
+     {
+      "atoms": "H-10 -> Cbz ortho C-12/16",
+      "atom_numbers": [
+       10,
+       12,
+       10,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.075, 128.1"
+     },
+     {
+      "atoms": "Ph ortho-H -> C-5 (weak)",
+      "atom_numbers": [
+       18,
+       5,
+       22,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.296, 51.8"
+     },
+     {
+      "atoms": "H-4 / H-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "2.802, 5.106"
+     },
+     {
+      "atoms": "H-5 / H-4",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "5.106, 2.809"
+     }
+    ]
+   },
+   {
+    "name": "(4S)-4-phenyl-1,3-oxazinan-2-one (cyclic carbamate)",
+    "smiles": "O=C1N[C@@H](CCO1)c1ccccc1",
+    "role": "side product",
+    "amount": 0.17,
+    "amount_basis": "1H line fits relative to product per-H area: OCH2 4.368 t (2H) 0.342/2, NCH 4.433 t 0.170, CH2 1.987 q 0.354/2, NH 0.16; mean 0.17",
+    "confidence": "probable",
+    "reason": "Third spin system OCH2(4.368/65.3, CH2)-CH2(1.987/30.7)-CH(4.433/54.5, CH) by COSY/HSQC, one broad NH (4.525), HMBC from OCH2 to a C=O at 153.5 (not the 156.0 of the acyclic carbamates); no third OCH2Ph singlet and the aromatic integral only allows about 5 extra ArH per molecule, so the benzyl group is gone and the carbamate is closed onto the new CH2O. Not 'certain' because ipso/para/C=O 13C are not seen in 1D and the co-product benzyl alcohol is absent.",
+    "forms_by": "intramolecular attack of the product alkoxide (O-B species during reduction/work-up) on the Cbz carbonyl with loss of benzyl alcohol (6-membered cyclic carbamate)",
+    "assignments": [
+     {
+      "atoms": "CH2 (C-5), q, J = 7.0 Hz, 2H",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "1.987"
+     },
+     {
+      "atoms": "OCH2 (C-6), t, J = 7.0 Hz, 2H",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "4.368"
+     },
+     {
+      "atoms": "NCH(Ph) (C-4), t, J = 7.0 Hz, 1H",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.433"
+     },
+     {
+      "atoms": "NH, br (22 Hz wide), 1H (from line fit)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "4.525"
+     },
+     {
+      "atoms": "Ph H, 5H, buried under the product/starting-material aromatic multiplet 7.24-7.35 (not individually resolved)",
+      "atom_numbers": [
+       9,
+       10,
+       11,
+       12,
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.29"
+     },
+     {
+      "atoms": "NCH (C-4), ~4 sigma, position confirmed by HSQC",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "54.36"
+     },
+     {
+      "atoms": "OCH2 (C-6), ~3.5 sigma, position confirmed by HSQC",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "65.33"
+     },
+     {
+      "atoms": "Ph ortho CH",
+      "atom_numbers": [
+       9,
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "126.17"
+     },
+     {
+      "atoms": "Ph meta CH",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "128.77"
+     },
+     {
+      "atoms": "H-6/C-6 (CH2, negative phase)",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.370, 65.34"
+     },
+     {
+      "atoms": "H-5/C-5 (CH2, negative phase)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.990, 30.68"
+     },
+     {
+      "atoms": "H-4/C-4 (CH, positive phase)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.434, 54.47"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.364, 30.7"
+     },
+     {
+      "atoms": "H-6 -> ring C=O C-2",
+      "atom_numbers": [
+       6,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.364, 153.5"
+     },
+     {
+      "atoms": "H-6 -> C-4 (weak)",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.370, 54.5"
+     },
+     {
+      "atoms": "H-6 / H-5",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.370, 1.983"
+     },
+     {
+      "atoms": "H-5 / H-6",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "1.990, 4.383"
+     },
+     {
+      "atoms": "H-4 / H-5",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "4.434, 1.983"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "adventitious water in CDCl3",
+    "amount": 0.17,
+    "amount_basis": "1.560 singlet = 0.334 H / 2",
+    "confidence": "certain",
+    "reason": "singlet at 1.56 in CDCl3, no HSQC/COSY partner",
+    "forms_by": "moisture in sample/solvent",
+    "assignments": [
+     {
+      "atoms": "H2O, s",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   },
+   {
+    "name": "chloroform (CDCl3 solvent, residual CHCl3)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent",
+    "amount": 0.07,
+    "amount_basis": "residual CHCl3 by difference of the 7.0-7.6 integral (15.74 H) minus the aromatic H of the three compounds (15.69 H); rough, +/-0.05",
+    "confidence": "certain",
+    "reason": "13C 1:1:1 triplet at 77.16 (CDCl3); HSQC CH peak at 7.258/77.24 (CHCl3)",
+    "forms_by": "NMR solvent",
+    "assignments": [
+     {
+      "atoms": "CHCl3 residual, s (under aromatic multiplet)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.26"
+     },
+     {
+      "atoms": "CDCl3, 1:1:1 t (76.91/77.16/77.41)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16"
+     },
+     {
+      "atoms": "CHCl3 one-bond",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.258, 77.24"
+     }
+    ]
+   },
+   {
+    "name": "tetramethylsilane",
+    "smiles": "C[Si](C)(C)C",
+    "role": "chemical-shift reference",
+    "amount": 0.014,
+    "amount_basis": "0.000 singlet = 0.167 H / 12",
+    "confidence": "certain",
+    "reason": "sharp singlet at 0.000",
+    "forms_by": "added reference in CDCl3",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4, s, 12H",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "tetrahydrofuran (reaction solvent)",
+    "smiles": "C1CCOC1",
+    "at_most": 0.005,
+    "amount_basis": "no multiplet at 3.74 (3.68-3.80 integrates to 0.004 H for 4 H) and no HSQC peak near 3.74/68 or 1.85/25.6"
+   },
+   {
+    "name": "benzyl alcohol (expected co-product of cyclisation)",
+    "smiles": "OCc1ccccc1",
+    "at_most": 0.01,
+    "amount_basis": "no sharp CH2 singlet at 4.6-4.75 on top of the broad NH (fit residual < 2 sigma) and no HSQC peak near 4.68/65"
+   },
+   {
+    "name": "aldehyde intermediate benzyl N-[(1S)-3-oxo-1-phenylpropyl]carbamate",
+    "smiles": "O=CC[C@H](NC(=O)OCc1ccccc1)c1ccccc1",
+    "at_most": 0.005,
+    "amount_basis": "nothing at 9.5-10.0 ppm (integral 0.00 +/- 0.005 H)"
+   },
+   {
+    "name": "N-methyl amino alcohol (carbamate over-reduction)",
+    "smiles": "CN[C@@H](CCO)c1ccccc1",
+    "at_most": 0.005,
+    "amount_basis": "no N-CH3 singlet at 2.1-2.7 ppm (no peak > 5 sigma; 3H singlet of 0.005 would be > 40 sigma)"
+   }
+  ]
+ }
+}

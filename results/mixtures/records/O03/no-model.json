@@ -1,0 +1,143 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O03-tb",
+ "when": "2026-12-15 10:35:28",
+ "analysis_seconds": 1180.0,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: Na+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Na; nmrshiftdb2: No matching local reference environments for this structure).",
+  "11 of 13 compounds predicted; 11 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5954 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.002 ppm 13C); phase fine; tallest point 205 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.031 ppm 13C); signs usable; tallest point 827 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 428 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 5465 times the noise.",
+  "2 structures are suggested for what the list leaves unexplained.",
+  "74 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C9H11N3)",
+   "smiles": "Cc1c2ccc(N)cc2nn1C",
+   "word": "Found",
+   "amount": 0.20381857069488485,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C13H12ClN5)",
+   "smiles": "Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Methanol",
+   "smiles": "CO",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "2,4-Dichloropyrimidine",
+   "smiles": "Clc1ccnc(Cl)n1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Bicarbonate ion",
+   "smiles": "O=C([O-])O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Na+",
+   "smiles": "[Na+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base (C4H3Cl2N2+), isomer 1",
+   "smiles": "Clc1cc[nH+]c(Cl)n1",
+   "word": "Found",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C4H3Cl2N2+), isomer 2",
+   "smiles": "Clc1ccnc(Cl)[nH+]1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C9H12N3+)",
+   "smiles": "Cc1c2ccc(N)cc2[nH+]n1C",
+   "word": "Possibly",
+   "amount": null,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C13H13ClN5+), isomer 1",
+   "smiles": "Cc1c2ccc(Nc3cc[nH+]c(Cl)n3)cc2nn1C",
+   "word": "Possibly",
+   "amount": 0.04180402966542736,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C13H13ClN5+), isomer 2",
+   "smiles": "Cc1c2ccc(Nc3ccnc(Cl)[nH+]3)cc2nn1C",
+   "word": "Possibly",
+   "amount": 1.177652207360976,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C13H13ClN5+), isomer 3",
+   "smiles": "Cc1c2ccc(Nc3ccnc(Cl)n3)cc2[nH+]n1C",
+   "word": "Possibly",
+   "amount": 0.6885103992578697,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": 0.04615033553859798,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

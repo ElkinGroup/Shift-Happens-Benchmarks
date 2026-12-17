@@ -1,0 +1,170 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O07-tb",
+ "when": "2026-12-15 10:35:27",
+ "analysis_seconds": 1160.1,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "O-Alkylation again (C29H35N3O4), isomer 2 is drawn without its 1 stereocentres: its 2 diastereomers are listed ((R*,R*), (R*,S*)), each with its stereocentres marked.",
+  "O-Alkylation again (C29H35N3O4), isomer 3 is drawn without its 1 stereocentres: its 2 diastereomers are listed ((R*,R*), (R*,S*)), each with its stereocentres marked.",
+  "O-Alkylation again (C33H44N4O4), isomer 2 is drawn without its 1 stereocentres: its 2 diastereomers are listed ((R*,R*), (R*,S*)), each with its stereocentres marked.",
+  "Not checked: K+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: K; nmrshiftdb2: No matching local reference environments for this structure).",
+  "17 of 19 compounds predicted; 14 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6069 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.000 ppm 13C); phase fine; tallest point 113 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on TMS, residual chloroform (+0.000 ppm 1H, +0.000 ppm 13C); signs usable; tallest point 760 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 315 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4589 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "35 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C25H26N2O4)",
+   "smiles": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+   "word": "Found",
+   "amount": 0.029403190334296524,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C29H35N3O4)",
+   "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+   "word": "Found",
+   "amount": 0.9999999999999999,
+   "source": "scheme; diastereomer",
+   "role": "product"
+  },
+  {
+   "name": "1,4-dioxane",
+   "smiles": "C1COCCO1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "2-Chloro-N,N-dimethylethan-1-amine",
+   "smiles": "CN(C)CCCl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydrogen chloride",
+   "smiles": "Cl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Carbonate ion",
+   "smiles": "O=C([O-])[O-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "K+",
+   "smiles": "[K+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Alcohol from the alkyl halide",
+   "smiles": "CN(C)CCO",
+   "word": "Possibly",
+   "amount": 1.016240728647712,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C4H11ClN+)",
+   "smiles": "C[NH+](C)CCCl",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Conjugate acid of the base (C29H36N3O4+)",
+   "smiles": "C[NH+](C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+   "word": "Possibly",
+   "amount": 5.486633696736145,
+   "source": "drawn",
+   "role": ""
+  },
+  {
+   "name": "O-Alkylation again (C29H35N3O4), isomer 1",
+   "smiles": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app; diastereomer",
+   "role": ""
+  },
+  {
+   "name": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "smiles": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "suggested by the app; diastereomer",
+   "role": ""
+  },
+  {
+   "name": "O-Alkylation again (C29H35N3O4), isomer 2, (R*,S*)",
+   "smiles": "CN(C)CCOc1ccc(C[C@@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "O-Alkylation again (C29H35N3O4), isomer 3, (R*,S*)",
+   "smiles": "CN(C)CCOC[C@@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "O-Alkylation again (C33H44N4O4), isomer 2, (R*,S*)",
+   "smiles": "CN(C)CCOC[C@@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+   "word": "Possibly",
+   "amount": null,
+   "source": "diastereomer",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

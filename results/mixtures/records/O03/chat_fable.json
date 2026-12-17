@@ -1,0 +1,557 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O03",
+ "seconds": 692.7,
+ "dollars": 3.6841,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 25,
+ "tokens_detail": {
+  "input": 54,
+  "output": 66505,
+  "cache_write": 84696,
+  "cache_read": 882761
+ },
+ "calls": [
+  {
+   "seconds": 691.1,
+   "stop": "end_turn",
+   "tokens": [
+    54,
+    66505,
+    84696,
+    882761
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.78,
+ "reply": "**Result:** the crude contains five indazole-containing species: the product (57 mol %), unreacted amine (15 %), the C2-regioisomer (15 %), the bis-adduct (11 %) and a methoxy-substituted adduct (3 %). No 2,4-dichloropyrimidine or methanol is detectable (below about 1 %).\n\nI processed the raw FIDs myself (1H, 13C, HSQC, HMBC, COSY). The 1H spectrum was acquired with a 10 s relaxation delay, so its integrals are quantitative.\n\n## Composition (product = 1.00)\n\n| # | Compound | Molar amount | mol % | Confidence |\n|---|---|---|---|---|\n| P | Product, N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine | 1.00 | 57 | certain |\n| SM | 2,3-Dimethyl-2H-indazol-6-amine | 0.26 | 15 | certain |\n| Q | Regioisomer, N-(4-chloropyrimidin-2-yl)-2,3-dimethyl-2H-indazol-6-amine | 0.26 | 15 | probable |\n| R | Bis-adduct, N2,N4-bis(2,3-dimethyl-2H-indazol-6-yl)pyrimidine-2,4-diamine | 0.19 | 11 | probable |\n| S | Methanolysis product, N-(2-methoxypyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine | 0.055 | 3 | possible |\n\nEach amount is the average of several resolved signals (Lorentzian fits), which agree within about \u00b10.02 (\u00b10.005 for S). Also present but not reaction components: CHCl3 (7.260), water (1.560, about 0.18 equiv) and TMS (0.000).\n\n## How the species were identified\n\n- **Pyrimidine C5 shift separates the substitution patterns.** Four pairs of J = 5.0 Hz doublets are linked by COSY. Their C5 shifts are 104.0 (P, 4-amino-2-chloro), 110.6 (Q, 2-amino-4-chloro), 97.7 (R, 2,4-diamino) and 99.4 (S, with an OCH3).\n- **R carries two indazoles.** It shows two H-7 doublets, two C-CH3 and two N-CH3 signals, each 1:1 with its single pyrimidine.\n- **S is one compound.** Its OCH3 (3.846 / 54.6, HMBC to 163.0) integrates 1:1:1 with its own pyrimidine and indazole signals.\n- **SM** is the upfield indazole set with a broad 2H NH2 at 4.22 and no pyrimidine.\n\n## Assignments (CDCl3; 1H / 13C in ppm)\n\nIndazole coupling constants are J(4,5) = 7.8 Hz and J(5,7) = 1.55 Hz throughout. Quaternary carbons of the minor species come from HMBC and are good to about \u00b10.5 ppm.\n\n**P \u2013 product**\n\n| Position | 1H | 13C |\n|---|---|---|\n| Pyrimidine H-6\u2032 / C-6\u2032 | 8.378 (d, 5.0) | 154.79 |\n| Pyrimidine H-5\u2032 / C-5\u2032 | 6.914 (d, 5.0) | 104.00 |\n| Pyrimidine C-4\u2032 / C-2\u2032 | \u2013 | 161.14 / 157.98 |\n| H-7 / C-7 | 8.118 (br s) | 105.81 |\n| H-5 / C-5 | 7.711 | 117.32 |\n| H-4 / C-4 | 7.702 | 120.42 |\n| C-7a, C-6, C-3, C-3a | \u2013 | 147.34, 139.73, 137.68, 119.03 |\n| NH | 6.08 (br) | \u2013 |\n| N-CH3 | 3.933 (s) | 34.85 |\n| C3-CH3 | 2.557 (s) | 9.98 |\n\nH-4 and H-5 form a tightly coupled AB pair; their shifts come from a spin-system fit.\n\n**SM \u2013 2,3-dimethyl-2H-indazol-6-amine**\n\n| Position | 1H | 13C |\n|---|---|---|\n| H-4 / C-4 | 7.557 (d, 7.8) | 121.23 |\n| H-7 / C-7 | 6.993 (d, 1.55) | 97.04 |\n| H-5 / C-5 | 6.857 (dd) | 112.01 |\n| NH2 | 4.22 (br, 2H) | \u2013 |\n| N-CH3 | 3.986 (s) | 36.82 |\n| C3-CH3 | 2.590 (s) | 9.59 |\n| C-7a, C-6, C-3, C-3a | \u2013 | 148.5, ~147.0, 135.6, 114.4 |\n\n**Q \u2013 C2-regioisomer**\n\n| Position | 1H | 13C |\n|---|---|---|\n| Pyrimidine H-6\u2032 / C-6\u2032 | 8.386 (d, 5.0) | 156.59 |\n| Pyrimidine H-5\u2032 / C-5\u2032 | 6.796 (d, 5.0) | 110.61 |\n| Pyrimidine C-4\u2032 | \u2013 | ~159.5 |\n| H-7 / C-7 | 8.132 (d, 1.55) | 103.30 |\n| H-4 / C-4 | 7.720 (d, 7.8) | ~120.5 |\n| H-5 / C-5 | 7.461 (dd) | 116.73 |\n| NH | 6.74 (br) | \u2013 |\n| N-CH3 | 3.896 (s) | 34.73 |\n| C3-CH3 | ~2.555 (s, under P) | 9.80 |\n| C-7a, C-6, C-3 | \u2013 | ~147.3, 141.1, 136.0 |\n\n**R \u2013 bis-adduct**\n\n| Position | 1H | 13C |\n|---|---|---|\n| Pyrimidine H-6\u2032 / C-6\u2032 | 8.170 (d, 5.0) | 153.03 |\n| Pyrimidine H-5\u2032 / C-5\u2032 | 6.431 (d, 5.0) | 97.70 |\n| Pyrimidine C-2\u2032 / C-4\u2032 | \u2013 | ~160.0 / ~159.8 |\n| Ring A: H-7, H-4, H-5 | 8.013 (d), 7.778 (d), 7.640 (dd) | 103.60, 120.04, 118.2 |\n| Ring B: H-7, H-4, H-5 | 7.873 (d), 7.743, 7.728 (AB) | 102.88, ~119.5, 118.2 |\n| NH (two) | 6.53, 5.81 (br) | \u2013 |\n| N-CH3 (two) | 4.025, 4.024 | 35.57, 35.02 |\n| C3-CH3 (two) | 2.672, 2.651 | 9.36, 9.12 |\n| C-7a, C-6, C-3, C-3a | \u2013 | ~147, ~141\u2013142, ~137.1, ~117 |\n\nRing A is tentatively on N2 and ring B on N4, by analogy with Q and P. The two methyl pairs could not be tied to a specific ring.\n\n**S \u2013 methoxy adduct**\n\n| Position | 1H | 13C |\n|---|---|---|\n| Pyrimidine H-6\u2032 / C-6\u2032 | 8.067 (d, 5.0) | 155.5 |\n| Pyrimidine H-5\u2032 / C-5\u2032 | 6.680 (d, 5.0) | 99.4 |\n| OCH3 / C-2\u2032 | 3.846 (s) | 54.6 / 163.0 |\n| H-7 / C-7 | 7.890 (d, 1.55) | ~102.8 |\n| H-4 / C-4 | 7.517 (d, 7.8) | ~120.7 |\n| H-5 | ~7.45 (dd, under Q) | \u2013 |\n| N-CH3 | 3.928 (shoulder on P) | ~34.8 |\n| C3-CH3 | 2.576 (s) | ~9.8 |\n| C-3, C-3a | \u2013 | ~135.4, ~119 |\n\nThe 2-OMe position rests on the OCH3 carbon (54.6) and its HMBC partner (163.0) fitting a 2-methoxypyrimidine better than a 4-methoxy one. The 4-methoxy-2-amino isomer cannot be strictly excluded.\n\n```json\n{\"unit\": \"product N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine = 1.0\",\n \"compounds\": [\n  {\"name\": \"N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (product)\",\n   \"smiles\": \"Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C\",\n   \"amount\": 1.0,\n   \"confidence\": \"certain\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6'\", \"nucleus\": \"1H\", \"shift\": \"8.378 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"pyrimidine H-5'\", \"nucleus\": \"1H\", \"shift\": \"6.914 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"indazole H-7\", \"nucleus\": \"1H\", \"shift\": \"8.118 (br s)\"},\n    {\"atoms\": \"indazole H-5\", \"nucleus\": \"1H\", \"shift\": \"7.711 (AB with H-4, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole H-4\", \"nucleus\": \"1H\", \"shift\": \"7.702 (AB with H-5, J=7.8 Hz)\"},\n    {\"atoms\": \"NH\", \"nucleus\": \"1H\", \"shift\": \"6.08 (br s)\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.933 (s)\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.557 (s)\"},\n    {\"atoms\": \"pyrimidine C-4'\", \"nucleus\": \"13C\", \"shift\": \"161.14\"},\n    {\"atoms\": \"pyrimidine C-2'\", \"nucleus\": \"13C\", \"shift\": \"157.98\"},\n    {\"atoms\": \"pyrimidine C-6'\", \"nucleus\": \"13C\", \"shift\": \"154.79\"},\n    {\"atoms\": \"pyrimidine C-5'\", \"nucleus\": \"13C\", \"shift\": \"104.00\"},\n    {\"atoms\": \"indazole C-7a\", \"nucleus\": \"13C\", \"shift\": \"147.34\"},\n    {\"atoms\": \"indazole C-6\", \"nucleus\": \"13C\", \"shift\": \"139.73\"},\n    {\"atoms\": \"indazole C-3\", \"nucleus\": \"13C\", \"shift\": \"137.68\"},\n    {\"atoms\": \"indazole C-4\", \"nucleus\": \"13C\", \"shift\": \"120.42\"},\n    {\"atoms\": \"indazole C-3a\", \"nucleus\": \"13C\", \"shift\": \"119.03\"},\n    {\"atoms\": \"indazole C-5\", \"nucleus\": \"13C\", \"shift\": \"117.32\"},\n    {\"atoms\": \"indazole C-7\", \"nucleus\": \"13C\", \"shift\": \"105.81\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"13C\", \"shift\": \"34.85\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"13C\", \"shift\": \"9.98\"}\n   ]},\n  {\"name\": \"2,3-dimethyl-2H-indazol-6-amine (unreacted starting material)\",\n   \"smiles\": \"Cc1c2ccc(N)cc2nn1C\",\n   \"amount\": 0.26,\n   \"confidence\": \"certain\",\n   \"assignments\": [\n    {\"atoms\": \"indazole H-4\", \"nucleus\": \"1H\", \"shift\": \"7.557 (d, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole H-7\", \"nucleus\": \"1H\", \"shift\": \"6.993 (d, J=1.55 Hz)\"},\n    {\"atoms\": \"indazole H-5\", \"nucleus\": \"1H\", \"shift\": \"6.857 (dd, J=7.8, 1.55 Hz)\"},\n    {\"atoms\": \"NH2\", \"nucleus\": \"1H\", \"shift\": \"4.22 (br s, 2H)\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.986 (s)\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.590 (s)\"},\n    {\"atoms\": \"indazole C-7a\", \"nucleus\": \"13C\", \"shift\": \"148.5\"},\n    {\"atoms\": \"indazole C-6\", \"nucleus\": \"13C\", \"shift\": \"~147.0 (tentative)\"},\n    {\"atoms\": \"indazole C-3\", \"nucleus\": \"13C\", \"shift\": \"135.6\"},\n    {\"atoms\": \"indazole C-4\", \"nucleus\": \"13C\", \"shift\": \"121.23\"},\n    {\"atoms\": \"indazole C-3a\", \"nucleus\": \"13C\", \"shift\": \"114.4\"},\n    {\"atoms\": \"indazole C-5\", \"nucleus\": \"13C\", \"shift\": \"112.01\"},\n    {\"atoms\": \"indazole C-7\", \"nucleus\": \"13C\", \"shift\": \"97.04\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"13C\", \"shift\": \"36.82\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"13C\", \"shift\": \"9.59\"}\n   ]},\n  {\"name\": \"N-(4-chloropyrimidin-2-yl)-2,3-dimethyl-2H-indazol-6-amine (C2-regioisomer)\",\n   \"smiles\": \"Cc1c2ccc(Nc3nccc(Cl)n3)cc2nn1C\",\n   \"amount\": 0.26,\n   \"confidence\": \"probable\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6'\", \"nucleus\": \"1H\", \"shift\": \"8.386 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"pyrimidine H-5'\", \"nucleus\": \"1H\", \"shift\": \"6.796 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"indazole H-7\", \"nucleus\": \"1H\", \"shift\": \"8.132 (d, J=1.55 Hz)\"},\n    {\"atoms\": \"indazole H-4\", \"nucleus\": \"1H\", \"shift\": \"7.720 (d, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole H-5\", \"nucleus\": \"1H\", \"shift\": \"7.461 (dd, J=7.8, 1.55 Hz)\"},\n    {\"atoms\": \"NH\", \"nucleus\": \"1H\", \"shift\": \"6.74 (br s)\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.896 (s)\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"1H\", \"shift\": \"~2.555 (s, overlapped with product)\"},\n    {\"atoms\": \"pyrimidine C-4'\", \"nucleus\": \"13C\", \"shift\": \"~159.5 (HMBC)\"},\n    {\"atoms\": \"pyrimidine C-6'\", \"nucleus\": \"13C\", \"shift\": \"156.59\"},\n    {\"atoms\": \"pyrimidine C-5'\", \"nucleus\": \"13C\", \"shift\": \"110.61\"},\n    {\"atoms\": \"indazole C-7a\", \"nucleus\": \"13C\", \"shift\": \"~147.3 (HMBC)\"},\n    {\"atoms\": \"indazole C-6\", \"nucleus\": \"13C\", \"shift\": \"141.1\"},\n    {\"atoms\": \"indazole C-3\", \"nucleus\": \"13C\", \"shift\": \"136.0\"},\n    {\"atoms\": \"indazole C-4\", \"nucleus\": \"13C\", \"shift\": \"~120.5\"},\n    {\"atoms\": \"indazole C-5\", \"nucleus\": \"13C\", \"shift\": \"116.73\"},\n    {\"atoms\": \"indazole C-7\", \"nucleus\": \"13C\", \"shift\": \"103.30\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"13C\", \"shift\": \"34.73\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"13C\", \"shift\": \"9.80\"}\n   ]},\n  {\"name\": \"N2,N4-bis(2,3-dimethyl-2H-indazol-6-yl)pyrimidine-2,4-diamine (bis-adduct)\",\n   \"smiles\": \"Cc1c2ccc(Nc3ccnc(Nc4ccc5c(C)n(C)nc5c4)n3)cc2nn1C\",\n   \"amount\": 0.19,\n   \"confidence\": \"probable\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6'\", \"nucleus\": \"1H\", \"shift\": \"8.170 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"pyrimidine H-5'\", \"nucleus\": \"1H\", \"shift\": \"6.431 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"indazole ring A H-7 (tentatively N2-linked)\", \"nucleus\": \"1H\", \"shift\": \"8.013 (d, J=1.55 Hz)\"},\n    {\"atoms\": \"indazole ring A H-4\", \"nucleus\": \"1H\", \"shift\": \"7.778 (d, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole ring A H-5\", \"nucleus\": \"1H\", \"shift\": \"7.640 (dd, J=7.8, 1.55 Hz)\"},\n    {\"atoms\": \"indazole ring B H-7 (tentatively N4-linked)\", \"nucleus\": \"1H\", \"shift\": \"7.873 (d, J=1.55 Hz)\"},\n    {\"atoms\": \"indazole ring B H-4\", \"nucleus\": \"1H\", \"shift\": \"7.743 (AB, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole ring B H-5\", \"nucleus\": \"1H\", \"shift\": \"7.728 (AB, J=7.8, 1.55 Hz)\"},\n    {\"atoms\": \"two NH\", \"nucleus\": \"1H\", \"shift\": \"6.53 and 5.81 (br s)\"},\n    {\"atoms\": \"two N2-CH3\", \"nucleus\": \"1H\", \"shift\": \"4.025 and 4.024 (s)\"},\n    {\"atoms\": \"two C3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.672 and 2.651 (s)\"},\n    {\"atoms\": \"pyrimidine C-2'/C-4'\", \"nucleus\": \"13C\", \"shift\": \"~160.0 / ~159.8\"},\n    {\"atoms\": \"pyrimidine C-6'\", \"nucleus\": \"13C\", \"shift\": \"153.03\"},\n    {\"atoms\": \"pyrimidine C-5'\", \"nucleus\": \"13C\", \"shift\": \"97.70\"},\n    {\"atoms\": \"indazole C-7a (both rings)\", \"nucleus\": \"13C\", \"shift\": \"~147 (HMBC)\"},\n    {\"atoms\": \"indazole C-6 (both rings)\", \"nucleus\": \"13C\", \"shift\": \"~141-142 (HMBC)\"},\n    {\"atoms\": \"indazole C-3 (both rings)\", \"nucleus\": \"13C\", \"shift\": \"~137.1 (HMBC)\"},\n    {\"atoms\": \"indazole C-3a (both rings)\", \"nucleus\": \"13C\", \"shift\": \"~117 (HMBC)\"},\n    {\"atoms\": \"indazole C-4 (ring A / ring B)\", \"nucleus\": \"13C\", \"shift\": \"120.04 / ~119.5\"},\n    {\"atoms\": \"indazole C-5 (ring A / ring B)\", \"nucleus\": \"13C\", \"shift\": \"118.30 / 118.16 (interchangeable)\"},\n    {\"atoms\": \"indazole C-7 (ring A / ring B)\", \"nucleus\": \"13C\", \"shift\": \"103.60 / 102.88\"},\n    {\"atoms\": \"two N2-CH3\", \"nucleus\": \"13C\", \"shift\": \"35.57 and 35.02\"},\n    {\"atoms\": \"two C3-CH3\", \"nucleus\": \"13C\", \"shift\": \"9.36 and 9.12\"}\n   ]},\n  {\"name\": \"N-(2-methoxypyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (methanolysis product; OMe position tentative)\",\n   \"smiles\": \"COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1\",\n   \"amount\": 0.055,\n   \"confidence\": \"possible\",\n   \"assignments\": [\n    {\"atoms\": \"pyrimidine H-6'\", \"nucleus\": \"1H\", \"shift\": \"8.067 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"pyrimidine H-5'\", \"nucleus\": \"1H\", \"shift\": \"6.680 (d, J=5.0 Hz)\"},\n    {\"atoms\": \"indazole H-7\", \"nucleus\": \"1H\", \"shift\": \"7.890 (d, J=1.55 Hz)\"},\n    {\"atoms\": \"indazole H-4\", \"nucleus\": \"1H\", \"shift\": \"7.517 (d, J=7.8 Hz)\"},\n    {\"atoms\": \"indazole H-5\", \"nucleus\": \"1H\", \"shift\": \"~7.45 (dd, overlapped with regioisomer H-5)\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"1H\", \"shift\": \"3.928 (s, shoulder on product N-CH3)\"},\n    {\"atoms\": \"OCH3\", \"nucleus\": \"1H\", \"shift\": \"3.846 (s)\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"1H\", \"shift\": \"2.576 (s)\"},\n    {\"atoms\": \"pyrimidine C-2' (C-OMe)\", \"nucleus\": \"13C\", \"shift\": \"163.0 (HMBC)\"},\n    {\"atoms\": \"pyrimidine C-6'\", \"nucleus\": \"13C\", \"shift\": \"155.5 (HSQC)\"},\n    {\"atoms\": \"pyrimidine C-5'\", \"nucleus\": \"13C\", \"shift\": \"99.4 (HSQC)\"},\n    {\"atoms\": \"indazole C-3\", \"nucleus\": \"13C\", \"shift\": \"~135.4 (HMBC)\"},\n    {\"atoms\": \"indazole C-4\", \"nucleus\": \"13C\", \"shift\": \"~120.7 (HSQC)\"},\n    {\"atoms\": \"indazole C-3a\", \"nucleus\": \"13C\", \"shift\": \"~119 (HMBC)\"},\n    {\"atoms\": \"indazole C-7\", \"nucleus\": \"13C\", \"shift\": \"~102.8 (HSQC)\"},\n    {\"atoms\": \"OCH3\", \"nucleus\": \"13C\", \"shift\": \"54.6\"},\n    {\"atoms\": \"N2-CH3\", \"nucleus\": \"13C\", \"shift\": \"~34.8\"},\n    {\"atoms\": \"C3-CH3\", \"nucleus\": \"13C\", \"shift\": \"~9.8\"}\n   ]}\n ]}\n```",
+ "report": {
+  "unit": "product N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine = 1.0",
+  "compounds": [
+   {
+    "name": "N-(2-chloropyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (product)",
+    "smiles": "Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6'",
+      "nucleus": "1H",
+      "shift": "8.378 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "pyrimidine H-5'",
+      "nucleus": "1H",
+      "shift": "6.914 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "indazole H-7",
+      "nucleus": "1H",
+      "shift": "8.118 (br s)"
+     },
+     {
+      "atoms": "indazole H-5",
+      "nucleus": "1H",
+      "shift": "7.711 (AB with H-4, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole H-4",
+      "nucleus": "1H",
+      "shift": "7.702 (AB with H-5, J=7.8 Hz)"
+     },
+     {
+      "atoms": "NH",
+      "nucleus": "1H",
+      "shift": "6.08 (br s)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "1H",
+      "shift": "3.933 (s)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "1H",
+      "shift": "2.557 (s)"
+     },
+     {
+      "atoms": "pyrimidine C-4'",
+      "nucleus": "13C",
+      "shift": "161.14"
+     },
+     {
+      "atoms": "pyrimidine C-2'",
+      "nucleus": "13C",
+      "shift": "157.98"
+     },
+     {
+      "atoms": "pyrimidine C-6'",
+      "nucleus": "13C",
+      "shift": "154.79"
+     },
+     {
+      "atoms": "pyrimidine C-5'",
+      "nucleus": "13C",
+      "shift": "104.00"
+     },
+     {
+      "atoms": "indazole C-7a",
+      "nucleus": "13C",
+      "shift": "147.34"
+     },
+     {
+      "atoms": "indazole C-6",
+      "nucleus": "13C",
+      "shift": "139.73"
+     },
+     {
+      "atoms": "indazole C-3",
+      "nucleus": "13C",
+      "shift": "137.68"
+     },
+     {
+      "atoms": "indazole C-4",
+      "nucleus": "13C",
+      "shift": "120.42"
+     },
+     {
+      "atoms": "indazole C-3a",
+      "nucleus": "13C",
+      "shift": "119.03"
+     },
+     {
+      "atoms": "indazole C-5",
+      "nucleus": "13C",
+      "shift": "117.32"
+     },
+     {
+      "atoms": "indazole C-7",
+      "nucleus": "13C",
+      "shift": "105.81"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "13C",
+      "shift": "34.85"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "13C",
+      "shift": "9.98"
+     }
+    ]
+   },
+   {
+    "name": "2,3-dimethyl-2H-indazol-6-amine (unreacted starting material)",
+    "smiles": "Cc1c2ccc(N)cc2nn1C",
+    "amount": 0.26,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "indazole H-4",
+      "nucleus": "1H",
+      "shift": "7.557 (d, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole H-7",
+      "nucleus": "1H",
+      "shift": "6.993 (d, J=1.55 Hz)"
+     },
+     {
+      "atoms": "indazole H-5",
+      "nucleus": "1H",
+      "shift": "6.857 (dd, J=7.8, 1.55 Hz)"
+     },
+     {
+      "atoms": "NH2",
+      "nucleus": "1H",
+      "shift": "4.22 (br s, 2H)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "1H",
+      "shift": "3.986 (s)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "1H",
+      "shift": "2.590 (s)"
+     },
+     {
+      "atoms": "indazole C-7a",
+      "nucleus": "13C",
+      "shift": "148.5"
+     },
+     {
+      "atoms": "indazole C-6",
+      "nucleus": "13C",
+      "shift": "~147.0 (tentative)"
+     },
+     {
+      "atoms": "indazole C-3",
+      "nucleus": "13C",
+      "shift": "135.6"
+     },
+     {
+      "atoms": "indazole C-4",
+      "nucleus": "13C",
+      "shift": "121.23"
+     },
+     {
+      "atoms": "indazole C-3a",
+      "nucleus": "13C",
+      "shift": "114.4"
+     },
+     {
+      "atoms": "indazole C-5",
+      "nucleus": "13C",
+      "shift": "112.01"
+     },
+     {
+      "atoms": "indazole C-7",
+      "nucleus": "13C",
+      "shift": "97.04"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "13C",
+      "shift": "36.82"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "13C",
+      "shift": "9.59"
+     }
+    ]
+   },
+   {
+    "name": "N-(4-chloropyrimidin-2-yl)-2,3-dimethyl-2H-indazol-6-amine (C2-regioisomer)",
+    "smiles": "Cc1c2ccc(Nc3nccc(Cl)n3)cc2nn1C",
+    "amount": 0.26,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6'",
+      "nucleus": "1H",
+      "shift": "8.386 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "pyrimidine H-5'",
+      "nucleus": "1H",
+      "shift": "6.796 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "indazole H-7",
+      "nucleus": "1H",
+      "shift": "8.132 (d, J=1.55 Hz)"
+     },
+     {
+      "atoms": "indazole H-4",
+      "nucleus": "1H",
+      "shift": "7.720 (d, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole H-5",
+      "nucleus": "1H",
+      "shift": "7.461 (dd, J=7.8, 1.55 Hz)"
+     },
+     {
+      "atoms": "NH",
+      "nucleus": "1H",
+      "shift": "6.74 (br s)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "1H",
+      "shift": "3.896 (s)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "1H",
+      "shift": "~2.555 (s, overlapped with product)"
+     },
+     {
+      "atoms": "pyrimidine C-4'",
+      "nucleus": "13C",
+      "shift": "~159.5 (HMBC)"
+     },
+     {
+      "atoms": "pyrimidine C-6'",
+      "nucleus": "13C",
+      "shift": "156.59"
+     },
+     {
+      "atoms": "pyrimidine C-5'",
+      "nucleus": "13C",
+      "shift": "110.61"
+     },
+     {
+      "atoms": "indazole C-7a",
+      "nucleus": "13C",
+      "shift": "~147.3 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-6",
+      "nucleus": "13C",
+      "shift": "141.1"
+     },
+     {
+      "atoms": "indazole C-3",
+      "nucleus": "13C",
+      "shift": "136.0"
+     },
+     {
+      "atoms": "indazole C-4",
+      "nucleus": "13C",
+      "shift": "~120.5"
+     },
+     {
+      "atoms": "indazole C-5",
+      "nucleus": "13C",
+      "shift": "116.73"
+     },
+     {
+      "atoms": "indazole C-7",
+      "nucleus": "13C",
+      "shift": "103.30"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "13C",
+      "shift": "34.73"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "13C",
+      "shift": "9.80"
+     }
+    ]
+   },
+   {
+    "name": "N2,N4-bis(2,3-dimethyl-2H-indazol-6-yl)pyrimidine-2,4-diamine (bis-adduct)",
+    "smiles": "Cc1c2ccc(Nc3ccnc(Nc4ccc5c(C)n(C)nc5c4)n3)cc2nn1C",
+    "amount": 0.19,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6'",
+      "nucleus": "1H",
+      "shift": "8.170 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "pyrimidine H-5'",
+      "nucleus": "1H",
+      "shift": "6.431 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "indazole ring A H-7 (tentatively N2-linked)",
+      "nucleus": "1H",
+      "shift": "8.013 (d, J=1.55 Hz)"
+     },
+     {
+      "atoms": "indazole ring A H-4",
+      "nucleus": "1H",
+      "shift": "7.778 (d, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole ring A H-5",
+      "nucleus": "1H",
+      "shift": "7.640 (dd, J=7.8, 1.55 Hz)"
+     },
+     {
+      "atoms": "indazole ring B H-7 (tentatively N4-linked)",
+      "nucleus": "1H",
+      "shift": "7.873 (d, J=1.55 Hz)"
+     },
+     {
+      "atoms": "indazole ring B H-4",
+      "nucleus": "1H",
+      "shift": "7.743 (AB, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole ring B H-5",
+      "nucleus": "1H",
+      "shift": "7.728 (AB, J=7.8, 1.55 Hz)"
+     },
+     {
+      "atoms": "two NH",
+      "nucleus": "1H",
+      "shift": "6.53 and 5.81 (br s)"
+     },
+     {
+      "atoms": "two N2-CH3",
+      "nucleus": "1H",
+      "shift": "4.025 and 4.024 (s)"
+     },
+     {
+      "atoms": "two C3-CH3",
+      "nucleus": "1H",
+      "shift": "2.672 and 2.651 (s)"
+     },
+     {
+      "atoms": "pyrimidine C-2'/C-4'",
+      "nucleus": "13C",
+      "shift": "~160.0 / ~159.8"
+     },
+     {
+      "atoms": "pyrimidine C-6'",
+      "nucleus": "13C",
+      "shift": "153.03"
+     },
+     {
+      "atoms": "pyrimidine C-5'",
+      "nucleus": "13C",
+      "shift": "97.70"
+     },
+     {
+      "atoms": "indazole C-7a (both rings)",
+      "nucleus": "13C",
+      "shift": "~147 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-6 (both rings)",
+      "nucleus": "13C",
+      "shift": "~141-142 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-3 (both rings)",
+      "nucleus": "13C",
+      "shift": "~137.1 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-3a (both rings)",
+      "nucleus": "13C",
+      "shift": "~117 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-4 (ring A / ring B)",
+      "nucleus": "13C",
+      "shift": "120.04 / ~119.5"
+     },
+     {
+      "atoms": "indazole C-5 (ring A / ring B)",
+      "nucleus": "13C",
+      "shift": "118.30 / 118.16 (interchangeable)"
+     },
+     {
+      "atoms": "indazole C-7 (ring A / ring B)",
+      "nucleus": "13C",
+      "shift": "103.60 / 102.88"
+     },
+     {
+      "atoms": "two N2-CH3",
+      "nucleus": "13C",
+      "shift": "35.57 and 35.02"
+     },
+     {
+      "atoms": "two C3-CH3",
+      "nucleus": "13C",
+      "shift": "9.36 and 9.12"
+     }
+    ]
+   },
+   {
+    "name": "N-(2-methoxypyrimidin-4-yl)-2,3-dimethyl-2H-indazol-6-amine (methanolysis product; OMe position tentative)",
+    "smiles": "COc1nccc(Nc2ccc3c(C)n(C)nc3c2)n1",
+    "amount": 0.055,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "pyrimidine H-6'",
+      "nucleus": "1H",
+      "shift": "8.067 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "pyrimidine H-5'",
+      "nucleus": "1H",
+      "shift": "6.680 (d, J=5.0 Hz)"
+     },
+     {
+      "atoms": "indazole H-7",
+      "nucleus": "1H",
+      "shift": "7.890 (d, J=1.55 Hz)"
+     },
+     {
+      "atoms": "indazole H-4",
+      "nucleus": "1H",
+      "shift": "7.517 (d, J=7.8 Hz)"
+     },
+     {
+      "atoms": "indazole H-5",
+      "nucleus": "1H",
+      "shift": "~7.45 (dd, overlapped with regioisomer H-5)"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "1H",
+      "shift": "3.928 (s, shoulder on product N-CH3)"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "1H",
+      "shift": "3.846 (s)"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "1H",
+      "shift": "2.576 (s)"
+     },
+     {
+      "atoms": "pyrimidine C-2' (C-OMe)",
+      "nucleus": "13C",
+      "shift": "163.0 (HMBC)"
+     },
+     {
+      "atoms": "pyrimidine C-6'",
+      "nucleus": "13C",
+      "shift": "155.5 (HSQC)"
+     },
+     {
+      "atoms": "pyrimidine C-5'",
+      "nucleus": "13C",
+      "shift": "99.4 (HSQC)"
+     },
+     {
+      "atoms": "indazole C-3",
+      "nucleus": "13C",
+      "shift": "~135.4 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-4",
+      "nucleus": "13C",
+      "shift": "~120.7 (HSQC)"
+     },
+     {
+      "atoms": "indazole C-3a",
+      "nucleus": "13C",
+      "shift": "~119 (HMBC)"
+     },
+     {
+      "atoms": "indazole C-7",
+      "nucleus": "13C",
+      "shift": "~102.8 (HSQC)"
+     },
+     {
+      "atoms": "OCH3",
+      "nucleus": "13C",
+      "shift": "54.6"
+     },
+     {
+      "atoms": "N2-CH3",
+      "nucleus": "13C",
+      "shift": "~34.8"
+     },
+     {
+      "atoms": "C3-CH3",
+      "nucleus": "13C",
+      "shift": "~9.8"
+     }
+    ]
+   }
+  ]
+ }
+}

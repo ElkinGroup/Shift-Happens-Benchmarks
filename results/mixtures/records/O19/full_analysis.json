@@ -1,0 +1,3897 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O19",
+ "seconds": 1144.4,
+ "dollars": 7.4818,
+ "turns": 30,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 40,
+  "output": 62195,
+  "cache_write": 153374,
+  "cache_read": 1921157
+ },
+ "dollars_second_pass": 4.4061,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 19 turns, ran its own code 20 times and made 2 other data requests in a second pass on what the first pass of 11 turns left open; both took 19 min, about $7.48. Its report is kept.",
+  "error": null,
+  "dollars": 7.4818152,
+  "turns": 30,
+  "seconds": 1143.3956468000251,
+  "record_id": "7dfa6e9c-0c81-4e0f-b46b-23dd1db5d8ac",
+  "compounds": 8,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No CHO line between 9.5 and 10.5 ppm above five times the noise (a 1 H singlet there at 5x noise is under 0.005 mol per mol product).",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "5,7-Dimethyl[1,2,4]triazolo[1,5-a]pyrimidine-2-carbaldehyde",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "Cc1cc(C)n2nc(C=O)nc2n1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No OCH2 quartet near 4.17, no ring CH2 singlet near 3.27 with a 13C near 25, no CH3 singlet near 2.19.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Ethidine (Hantzsch ester)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCOC(=O)C1=C(C)NC(C)=C(C(=O)OCC)C1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The two OCH2 quartets at 4.41 and 4.37 are equal within 5 % and match the CH=CH pair; a symmetric diester would add to one quartet only. Its 8.67 singlet would coincide with the vinyl-pyridine one.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Aromatization by loss of H2 (C13H17NO4) (Hantzsch pyridine)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(C)nc1C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No multiplet at 3.74 with a 13C at 68.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetrahydrofuran",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1CCOC1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No singlet at 3.49 with a 13C near 50.9; the small 3.507 singlet has a CH2 carbon at 22.3.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Methanol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH3 singlet at 2.10 with a 13C near 20.8.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Acetic acid",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No unassigned vinyl singlet between 7.3 and 8.0 ppm.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Condensation at the active methylene (Knoevenagel alkylidene)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(=Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Its H-3 would be a triplet or dd near 3.8 to 4.1 and its CH2 a doublet: no line above 6 times the noise between 3.68 and 4.33, and the only free doublet (3.42) is coupled to a triplet at 5.02, too far downfield for H-3. The 3.51 line is a singlet. A 1 H triplet at 0.01 mol per mol product would stand 7 times above the noise.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Keto tautomer of the product (3-H dione form)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(=O)C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS (0.000), 13C on CDCl3 (77.16); HSQC carbon axis reads 0.1-0.5 ppm above the 1D 13C lines; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. Fitted singlets: pyridine H-3/H-5 at 7.10 (2 H), bridge CH2 at 3.66 (2 H), 7-CH3 at 2.62 (3 H) agree at 0.88-0.99e6 area per hydrogen (mean 0.90e6).",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "One stereocentre, carried from the starting material; achiral NMR does not show which enantiomer.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.30 t, J 7.0 Hz, 6 H",
+      "shows": "CH3 of both ethyls",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.71 q, J 7.0 Hz, 4 H",
+      "shows": "CH2 of both ethyls",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.10 s, 2 H",
+      "shows": "pyridine H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.65 t, J 7.0 Hz, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.01 t, J 7.0 Hz, 2 H",
+      "shows": "ArCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.14 quint-like m, 1 H",
+      "shows": "cyclopentyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.54 m, 4 H",
+      "shows": "cyclopentyl CH2 next to CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.50 m, 4 H",
+      "shows": "cyclopentyl CH2 far from CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.81 s, 2 H",
+      "shows": "lactone ring CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "3.66 s, 2 H",
+      "shows": "CH2 bridge to the triazolopyrimidine",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.48 s, 3 H",
+      "shows": "5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "6.82 s, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.62 s, 3 H",
+      "shows": "7-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "12.99 br, exchangeable",
+      "shows": "enol OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       36
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "13.66",
+      "shows": "ethyl CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       35
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "30.79",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3,
+       34
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "162.01",
+      "shows": "pyridine C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "118.71",
+      "shows": "pyridine C-3/C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "155.04",
+      "shows": "pyridine C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "31.18",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "34.89",
+      "shows": "ArCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "85.78",
+      "shows": "C-6 of the lactone (quaternary C-O)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "45.01",
+      "shows": "cyclopentyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "26.08",
+      "shows": "cyclopentyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "25.71",
+      "shows": "cyclopentyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "36.56",
+      "shows": "lactone ring CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "167.03",
+      "shows": "C-4 enol C-OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "101.24",
+      "shows": "C-3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "21.78",
+      "shows": "bridge CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "166.82",
+      "shows": "triazole C-2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "157.06",
+      "shows": "C-3a",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "160.45",
+      "shows": "pyrimidine C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "23.23",
+      "shows": "5-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "110.05",
+      "shows": "pyrimidine C-6 (CH)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "147.16",
+      "shows": "C-7",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "17.65",
+      "shows": "7-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "165.93",
+      "shows": "lactone C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       36,
+       36
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.298, 13.7",
+      "shows": "ethyl CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2,
+       35,
+       35
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.707, 31.0",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       33,
+       33
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.100, 119.2",
+      "shows": "pyridine CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 31.4",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 35.1",
+      "shows": "ArCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.149, 45.3",
+      "shows": "cyclopentyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10,
+       13,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.539, 26.4",
+      "shows": "cyclopentyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11,
+       12,
+       12
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.501, 26.0",
+      "shows": "cyclopentyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 36.7",
+      "shows": "ring CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "3.659, 21.9",
+      "shows": "bridge CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.479, 23.6",
+      "shows": "5-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "6.820, 110.1",
+      "shows": "H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.618, 17.8",
+      "shows": "7-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2,
+       33,
+       35
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.100, 30.9",
+      "shows": "pyridine H to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       33,
+       33,
+       4
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.100, 118.5",
+      "shows": "pyridine H to the other CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       33,
+       5
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.100, 154.9",
+      "shows": "pyridine H to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3,
+       33,
+       34
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "7.100, 162.1",
+      "shows": "pyridine H to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3,
+       35,
+       34
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.707, 162.1",
+      "shows": "ethyl CH2 to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       35,
+       36
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.707, 13.8",
+      "shows": "ethyl CH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4,
+       35,
+       33
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.707, 118.9",
+      "shows": "ethyl CH2 to pyridine CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2,
+       36,
+       35
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.298, 30.9",
+      "shows": "ethyl CH3 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4,
+       6,
+       33
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 118.5",
+      "shows": "ArCH2 to pyridine CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 154.9",
+      "shows": "ArCH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 85.7",
+      "shows": "ArCH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 34.9",
+      "shows": "ArCH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 31.3",
+      "shows": "CH2 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 85.7",
+      "shows": "CH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 155.3",
+      "shows": "CH2 to pyridine C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 44.8",
+      "shows": "CH2 to cyclopentyl CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.009, 36.7",
+      "shows": "CH2 to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 167.0",
+      "shows": "ring CH2 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 34.9",
+      "shows": "ring CH2 to chain CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 85.7",
+      "shows": "ring CH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 44.8",
+      "shows": "ring CH2 to cyclopentyl CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       14,
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.809, 101.4",
+      "shows": "ring CH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       19
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "3.659, 166.6",
+      "shows": "bridge CH2 to triazole C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "3.659, 101.4",
+      "shows": "bridge CH2 to C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.618, 147.2",
+      "shows": "7-CH3 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.618, 109.9",
+      "shows": "7-CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.479, 109.9",
+      "shows": "5-CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.479, 161.2",
+      "shows": "5-CH3 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "6.820, 23.2",
+      "shows": "H-6 to 5-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11,
+       9,
+       12
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.149, 25.9",
+      "shows": "cyclopentyl CH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.149, 85.7",
+      "shows": "cyclopentyl CH to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9,
+       13,
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.539, 44.8",
+      "shows": "cyclopentyl CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8,
+       13,
+       8
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.539, 85.7",
+      "shows": "cyclopentyl CH2 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10,
+       12,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "1.501, 25.9",
+      "shows": "cyclopentyl CH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       35,
+       36
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.707, 1.311",
+      "shows": "ethyl CH2 / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.656, 1.996",
+      "shows": "ArCH2 / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+      "observed": "2.149, 1.539",
+      "shows": "cyclopentyl CH / CH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (C29H37N5O3)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M54",
+     "M42",
+     "M28",
+     "M29",
+     "M17",
+     "M19",
+     "M30",
+     "M33",
+     "M24",
+     "M5",
+     "M4",
+     "M9",
+     "M8",
+     "M51",
+     "M61"
+    ],
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.36 to 0.42",
+    "amount_basis": "Fitted singlets per mole of product: vinyl CH at 5.79 (1 H) 0.41, pyridine H at 7.01 (2 H) 0.40, 7-CH3 at 2.57 (3 H) 0.36.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "One C=C isomer is seen; no NOE data, so E or Z is not assigned (the cyclopentyl CH at 3.65 hints that it lies on the carbonyl side).",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       33
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.34 t, J 7.0 Hz, 6 H",
+      "shows": "CH3 of both ethyls",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.78 q, J 7.0 Hz, 4 H",
+      "shows": "CH2 of both ethyls",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.01 s, 2 H",
+      "shows": "pyridine H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.89 t, J 7.0 Hz, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.79 s, 1 H",
+      "shows": "vinyl CH of the enone",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.82 t (overlapped), 2 H",
+      "shows": "CH2 next to C=O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.01 t, J 7.0 Hz, 2 H",
+      "shows": "CH2 on the triazole",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.48 s, 3 H (under the product 5-CH3)",
+      "shows": "5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "6.795 s, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.57 s, 3 H",
+      "shows": "7-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.65 m, 1 H (under the 3.65-3.66 singlets)",
+      "shows": "cyclopentyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.85 m, 4 H",
+      "shows": "cyclopentyl CH2 next to CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.73 m, 4 H",
+      "shows": "cyclopentyl CH2 far from CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       33
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "13.98",
+      "shows": "ethyl CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "31.73",
+      "shows": "ethyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3,
+       31
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "161.55",
+      "shows": "pyridine C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       30
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "119.17",
+      "shows": "pyridine CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "36.97",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "125.24",
+      "shows": "vinyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "38.42",
+      "shows": "CH2 next to C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "21.32",
+      "shows": "CH2 on the triazole",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "109.93",
+      "shows": "pyrimidine CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "18.18",
+      "shows": "7-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "46.81",
+      "shows": "cyclopentyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "32.01",
+      "shows": "cyclopentyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "26.71",
+      "shows": "cyclopentyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2,
+       32,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.783, 31.8",
+      "shows": "ethyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       30,
+       30
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.011, 119.6",
+      "shows": "pyridine CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.885, 37.1",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.792, 125.7",
+      "shows": "vinyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.821, 38.8",
+      "shows": "CH2C=O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.012, 21.5",
+      "shows": "triazole CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.568, 18.2",
+      "shows": "7-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 47.0",
+      "shows": "cyclopentyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26,
+       29,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.844, 32.2",
+      "shows": "cyclopentyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27,
+       28,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.730, 26.9",
+      "shows": "cyclopentyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       30,
+       5
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.011, 150.8",
+      "shows": "pyridine H to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6,
+       30,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.011, 36.7",
+      "shows": "pyridine H to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2,
+       30,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.011, 31.3",
+      "shows": "pyridine H to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       30,
+       30,
+       4
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "7.011, 119.4",
+      "shows": "pyridine H to the other CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       3,
+       32,
+       31
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.783, 161.6",
+      "shows": "ethyl CH2 to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       32,
+       33
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.783, 13.8",
+      "shows": "ethyl CH2 to CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       4,
+       32,
+       30
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.783, 118.9",
+      "shows": "ethyl CH2 to pyridine CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       33,
+       31
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.336, 161.6",
+      "shows": "ethyl CH3 to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2,
+       33,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.349, 31.8",
+      "shows": "ethyl CH3 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.885, 151.3",
+      "shows": "ArCH2 to pyridine C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       4,
+       6,
+       30
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.885, 119.4",
+      "shows": "ArCH2 to pyridine CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.885, 160.3",
+      "shows": "ArCH2 to the enone beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.885, 36.7",
+      "shows": "ArCH2 to allylic CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.792, 197.5",
+      "shows": "vinyl H to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.792, 160.3",
+      "shows": "vinyl H to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.779, 39.0",
+      "shows": "vinyl H to CH2C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "5.779, 35.8",
+      "shows": "vinyl H to allylic CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.821, 197.5",
+      "shows": "CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.821, 21.4",
+      "shows": "CH2 to triazole CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.821, 125.2",
+      "shows": "CH2 to vinyl CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       10
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.012, 198.0",
+      "shows": "triazole CH2 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.012, 38.5",
+      "shows": "triazole CH2 to CH2C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.568, 148.6",
+      "shows": "7-CH3 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       20
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.568, 109.9",
+      "shows": "7-CH3 to C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "6.795, 17.8",
+      "shows": "H-6 to 7-CH3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "6.795, 148.6",
+      "shows": "H-6 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       27,
+       29,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.844, 26.8",
+      "shows": "cyclopentyl CH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25,
+       29,
+       25
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.844, 47.0",
+      "shows": "cyclopentyl CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       8,
+       29,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.844, 160.3",
+      "shows": "cyclopentyl CH2 to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26,
+       25,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 32.2",
+      "shows": "cyclopentyl CH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 125.2",
+      "shows": "cyclopentyl CH to vinyl CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       26,
+       28,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "1.742, 32.2",
+      "shows": "cyclopentyl CH2 to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1,
+       32,
+       33
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "2.783, 1.336",
+      "shows": "ethyl CH2 / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.012, 2.783",
+      "shows": "triazole CH2 / CH2C=O (broad cross-peak)",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26,
+       25,
+       29
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 1.844",
+      "shows": "cyclopentyl CH / CH2",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M52",
+     "M47",
+     "M37",
+     "M34",
+     "M32",
+     "M6",
+     "M15",
+     "M33",
+     "M24",
+     "M51",
+     "M27",
+     "M41",
+     "M14"
+    ],
+    "smiles": "CCc1cc(CCC(=CC(=O)CCc2nc3nc(C)cc(C)n3n2)C2CCCC2)cc(CC)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.18 to 0.27",
+    "amount_basis": "Fitted lines per mole of product: vinyl CH at 6.03 (1 H) 0.26, pyridine H at 7.12 (2 H) 0.25, CH2 singlet at 3.65 (2 H) 0.25, methyl singlets at 2.46 and 2.45 (3 H each) 0.18-0.19.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOE data; the geometry of neither double bond is shown.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4,
+       33
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "7.12 s, 2 H",
+      "shows": "pyridine H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.75 m, 2 H (overlapped)",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.52 t, J 7.0 Hz, 2 H",
+      "shows": "allylic CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "6.03 s, 1 H",
+      "shows": "vinyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "3.65 s, 2 H",
+      "shows": "CH2 bridge to the triazolopyrimidine",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.45 s, 3 H",
+      "shows": "5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.46 s, 3 H",
+      "shows": "7-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "6.83 s, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.93 m, 1 H",
+      "shows": "cyclopentyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.65 m, 4 H",
+      "shows": "cyclopentyl CH2 next to CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "119.77",
+      "shows": "vinyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "48.08",
+      "shows": "cyclopentyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "32.05",
+      "shows": "cyclopentyl CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "35.37",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "38.93",
+      "shows": "allylic CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "25.36",
+      "shows": "bridge CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "17.37",
+      "shows": "7-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "6.021, 120.0",
+      "shows": "vinyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.923, 48.6",
+      "shows": "cyclopentyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29,
+       32,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.653, 32.2",
+      "shows": "cyclopentyl CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.517, 39.2",
+      "shows": "allylic CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.745, 35.9",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 25.6",
+      "shows": "bridge CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.466, 17.8",
+      "shows": "7-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "6.021, 155.3",
+      "shows": "vinyl H to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "6.021, 48.4",
+      "shows": "vinyl H to cyclopentyl CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6,
+       33,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "7.125, 35.8",
+      "shows": "pyridine H to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5,
+       33,
+       5
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "7.125, 151.3",
+      "shows": "pyridine H to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.517, 35.4",
+      "shows": "allylic CH2 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.517, 151.3",
+      "shows": "allylic CH2 to pyridine C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.745, 151.3",
+      "shows": "ArCH2 to pyridine C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.745, 39.0",
+      "shows": "ArCH2 to allylic CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.745, 155.3",
+      "shows": "ArCH2 to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.923, 155.3",
+      "shows": "cyclopentyl CH to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       29,
+       28,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.923, 32.2",
+      "shows": "cyclopentyl CH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       8,
+       32,
+       8
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.653, 155.3",
+      "shows": "cyclopentyl CH2 to beta carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       28,
+       32,
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.653, 47.9",
+      "shows": "cyclopentyl CH2 to CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       25
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "3.647, 172.8",
+      "shows": "bridge CH2 to the carboxyl/enol carbon",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       21
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.466, 147.2",
+      "shows": "7-CH3 to C-7",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       18
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.453, 160.7",
+      "shows": "5-CH3 to C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       29,
+       28,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.923, 1.666",
+      "shows": "cyclopentyl CH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.517, 2.758",
+      "shows": "allylic CH2 / ArCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       29,
+       32
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.68 m",
+      "shows": "cyclopentyl CH2 next to CH (second half)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30,
+       31
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "1.72 m, 4 H (under the enone CH2)",
+      "shows": "cyclopentyl CH2 far from CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.912 m",
+      "shows": "cyclopentyl CH, outer line",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "2.940 m",
+      "shows": "cyclopentyl CH, outer line",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+      "observed": "109.28",
+      "shows": "pyrimidine C-6 (CH), tentative: weak line, with a low-field-carbon shoulder of the HSQC peak at 6.83",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M49",
+     "M23",
+     "M26",
+     "M35",
+     "M36",
+     "M11",
+     "M12",
+     "M13",
+     "M54",
+     "M31",
+     "M41",
+     "M51"
+    ],
+    "smiles": "CCc1cc(CCC(=CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.16 to 0.18",
+    "amount_basis": "Fitted singlets per mole of product: pyridine H at 7.20 (2 H) 0.17, enol CH at 5.53 (1 H) 0.17.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Stereocentre as charged; not shown by these data.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "7.20 s, 2 H",
+      "shows": "pyridine H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "5.53 s, 1 H",
+      "shows": "enol vinyl CH (H-3)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.12 t, J 7.0 Hz, 2 H",
+      "shows": "ArCH2CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.25 m, 1 H",
+      "shows": "cyclopentyl CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "91.89",
+      "shows": "enol vinyl CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "34.35",
+      "shows": "ArCH2CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4,
+       21,
+       21
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "7.201, 120.0",
+      "shows": "pyridine CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "5.526, 92.1",
+      "shows": "enol CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.123, 34.7",
+      "shows": "ArCH2CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.250, 43.3",
+      "shows": "cyclopentyl CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2,
+       21,
+       23
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "7.201, 30.9",
+      "shows": "pyridine H to ethyl CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "5.526, 35.4",
+      "shows": "enol H to ring CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.250, 26.4",
+      "shows": "cyclopentyl CH to CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.123, 2.758",
+      "shows": "CH2 / ArCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10,
+       9,
+       13
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.250, 1.539",
+      "shows": "cyclopentyl CH / CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       21
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "119.77",
+      "shows": "pyridine CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "43.3",
+      "shows": "cyclopentyl CH (HSQC carbon)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.50 m (AB lines at 2.508 and 2.496), 2 H",
+      "shows": "lactone ring CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "35.1",
+      "shows": "lactone ring CH2 (HSQC carbon)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "atoms_in": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+      "observed": "2.517, 35.1",
+      "shows": "ring CH2",
+      "technique": "HSQC"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (C21H29NO3)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M55",
+     "M45",
+     "M18",
+     "M20",
+     "M25"
+    ],
+    "smiles": "CCc1cc(CC[C@]2(C3CCCC3)CC(O)=CC(=O)O2)cc(CC)n1",
+    "source": "report"
+   },
+   {
+    "amount": "0.14 to 0.16",
+    "amount_basis": "Per mole of product: pyridine H-4 singlet at 8.675 (1 H) 0.15, the CH=CH AB pair at 8.14/8.08 (2 H) 0.16, pyrimidine H at 7.03 (1 H) 0.14, the two OCH2 quartets at 4.41/4.37 (4 H) 0.14.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "assigned",
+    "configuration_basis": "3J(HH) = 16.0 Hz across the CH=CH pair at 8.14/8.08 shows the E alkene.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.675 s, 1 H",
+      "shows": "pyridine H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.14 d and 8.08 d, J 16.0 Hz, 2 H",
+      "shows": "CH=CH (AB, J 16 Hz, trans)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       2,
+       12
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "4.41 q and 4.37 q, J 7.0 Hz, 2 H each",
+      "shows": "two OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       13
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "1.40 t and 1.39 t, J 7.0 Hz, 3 H each",
+      "shows": "two ester CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "7.03 s, 1 H",
+      "shows": "pyrimidine H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "2.595 s, 3 H",
+      "shows": "5-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       13
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "14.68",
+      "shows": "ester CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "61.96",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "110.95",
+      "shows": "pyrimidine CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "23.58",
+      "shows": "5-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "126.42",
+      "shows": "alkene CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.674, 139.7",
+      "shows": "pyridine H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.141, 127.4",
+      "shows": "alkene CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.077, 133.1",
+      "shows": "alkene CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "4.408, 62.1",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "4.370, 61.3",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       13,
+       13
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "1.400, 14.6",
+      "shows": "ester CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "7.036, 111.0",
+      "shows": "pyrimidine CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "2.593, 23.6",
+      "shows": "5-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       2,
+       1
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "4.408, 1.387",
+      "shows": "OCH2 / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "4.370, 1.412",
+      "shows": "OCH2 / CH3",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       15,
+       16
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "8.141, 8.115",
+      "shows": "CH=CH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "139.7",
+      "shows": "pyridine C-4 (HSQC carbon; no resolved 1D line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "133.1",
+      "shows": "alkene CH (HSQC carbon)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+      "observed": "61.3",
+      "shows": "second OCH2 (HSQC carbon)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "reagent or its by-product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M59",
+     "M57",
+     "M58",
+     "M43",
+     "M7",
+     "M53",
+     "M27"
+    ],
+    "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(/C=C/c2nc3nc(C)cc(C)n3n2)nc1C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at -0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M61",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 12.9875,
+    "size": "4.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M60",
+    "note": "the report gave it no owner",
+    "pattern": "d",
+    "ppm": 8.6822,
+    "size": "1.8 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M59",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.675,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M58",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 8.1284,
+    "size": "0.22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M57",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 8.1097,
+    "size": "4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M56",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.2606,
+    "size": "1.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C21H29NO3)",
+    "id": "M55",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.2027,
+    "size": "3.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M54",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.1102,
+    "size": "28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M53",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.0351,
+    "size": "1.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M52",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 7.0079,
+    "size": "8.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M51",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 6.8182,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M50",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.0303,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M49",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 6.0263,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M48",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 5.7931,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M47",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.7855,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M46",
+    "note": "the report gave it no owner",
+    "pattern": "s",
+    "ppm": 5.5349,
+    "size": "1.6 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Starting material 1 (C21H29NO3)",
+    "id": "M45",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 5.5302,
+    "size": "1.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M44",
+    "note": "Unknown: A 1 H triplet at 5.017 (J 6.9 Hz) coupled in COSY to a 2 H doublet at 3.415 (J 6.9 Hz): an X2CH-CH2 or C=CH-CH2 unit with no other coupled neighbour. No HSQC or HMBC peak above the noise, so the carbon types are not known.",
+    "pattern": "t",
+    "ppm": 5.0172,
+    "size": "0.44 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "dq",
+    "ppm": 4.3906,
+    "size": "5.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.6586,
+    "size": "29 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M41",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 3.6439,
+    "size": "30 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M40",
+    "note": "Unknown: An isolated CH2 singlet at 3.507 (1.4 Hz wide, the tube line width) with an edited-HSQC CH2 carbon at 22.4: a CH2 between the triazole and an sp2 carbon, like the product bridge CH2 (3.66 / 21.9). No COSY partner and no HMBC peak above the noise.",
+    "pattern": "s",
+    "ppm": 3.5067,
+    "size": "0.32 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M39",
+    "note": "Unknown: A 1 H triplet at 5.017 (J 6.9 Hz) coupled in COSY to a 2 H doublet at 3.415 (J 6.9 Hz): an X2CH-CH2 or C=CH-CH2 unit with no other coupled neighbour. No HSQC or HMBC peak above the noise, so the carbon types are not known.",
+    "pattern": "d",
+    "ppm": 3.4149,
+    "size": "0.01 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M38",
+    "note": "the report gave it no owner",
+    "pattern": "s",
+    "ppm": 3.0136,
+    "size": "0.09 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.0105,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.9397,
+    "size": "0.02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.9258,
+    "size": "0.33 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.8859,
+    "size": "6.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.8072,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.7864,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.7446,
+    "size": "31 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.7074,
+    "size": "40 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.6513,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.615,
+    "size": "33 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.5819,
+    "size": "17 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.5165,
+    "size": "1.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C21H29NO3)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.5068,
+    "size": "0.28 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.482,
+    "size": "46 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.456,
+    "size": "16 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M22",
+    "note": "Unknown: A broad line at 2.29 (about 20 Hz wide) with no HSQC cross-peak: an exchangeable hydrogen (water or OH/NH in exchange)",
+    "pattern": "br",
+    "ppm": 2.2941,
+    "size": "3.8 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "",
+    "id": "M21",
+    "note": "the report gave it no owner",
+    "pattern": "br",
+    "ppm": 2.2652,
+    "size": "1.1 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Starting material 1 (C21H29NO3)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.26,
+    "size": "4.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 2.1398,
+    "size": "8.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C21H29NO3)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.126,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.0058,
+    "size": "20 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M16",
+    "note": "the report gave it no owner",
+    "pattern": "s",
+    "ppm": 2.0029,
+    "size": "0.26 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.8469,
+    "size": "13 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.7316,
+    "size": "19 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.7251,
+    "size": "6.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.6788,
+    "size": "4.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.6478,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M10",
+    "note": "the report gave it no owner",
+    "pattern": "s",
+    "ppm": 1.6343,
+    "size": "0.01 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.5305,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.5056,
+    "size": "24 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.4015,
+    "size": "0.99 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.349,
+    "size": "14 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 1.3088,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H37N5O3)",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 1.2966,
+    "size": "22 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M3",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0002,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M2",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0043,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": -0.9742,
+    "size": "7.5 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended product, but about four in ten of the converted lactone has ring-opened: a decarboxylated enone and an open-chain dienol acid are the main side products. Starting material remains, and the aldehyde has also condensed with a Hantzsch-ester methyl.\nMain compound: Product 1, set to 1 (no internal standard; every amount is mol per mol of product).\nMinor: ring-opened decarboxylated enone (C28H36N4O) 0.36-0.42; ring-opened dienol acid 0.18-0.27; starting material 0.16-0.18; styryl pyridine diester (aldehyde plus Hantzsch methyl, aromatised) 0.14-0.16; two unnamed minor groups at 0.02-0.03 each (a CH2 singlet at 3.51; a CH-CH2 pair at 5.02 / 3.42).\nWhere the material went: of the pyridine-lactone input, about 55 % is product, 22 % the enone, 14 % the dienol acid and 9 % unreacted starting material. No aldehyde is left (no CHO line; under 0.01); part of it is in the styryl pyridine diester (0.15). No Hantzsch ester is left, and its symmetric pyridine is not seen (under 0.03), so the work-up removed it or it was never formed in the amount the reduction needs. THF, methanol and acetic acid are gone. The condensation and the hydride transfer are both shown by the product CH2 bridge (3.66 / 21.9).\nDo the integrals add up? Yes within about 10 %. The pyrimidine H region 6.78-6.84 holds 1.63 H against 1.6-1.7 H for product, enone and dienol acid. The ethyl CH3 region 1.25-1.32 holds 8.7-9.8 H against 8.5 H (product, dienol acid, starting material), and the enone ethyl triplet at 1.34 holds about 2 H against 2.4 H. The dienol acid methyl singlets read 0.18 while its other lines read 0.25, which is why its amount is a range.\nStill unexplained: a CH2 singlet at 3.51 (carbon 22.4; 0.03) and a CH triplet at 5.02 coupled to a CH2 doublet at 3.42 (0.02-0.03), with two small aromatic singlets at 7.054 and 7.040. The second pass tested the keto tautomer of the product for the 3.51 singlet and rejected it: the line is a singlet and no H-3 multiplet exists (under 0.01). The three aliphatic signals are in a 2 : 2 : 1 ratio and may be one compound; a ring-opened acid with the double bond toward the pyridine is one reading, the aldol precursor of the styryl pyridine diester is another for the pair. The maps are too weak at this level to decide; LC-MS and an HSQC/HMBC with more scans would. The enone geometry (E or Z) and the exact tautomer of the dienol acid are not shown; a NOESY and LC-MS (enone 460 Da, acid 503 Da like the product) would settle them. Broad lines at 12.99 and 2.29 are exchangeable hydrogens (enol OH, CO2H, water) and are not counted. The broad dip at -0.97 and the broad low humps under 0.4-1.6, 7.1-8.0 and 12.2-12.5 are baseline or exchange-broadened lines and are not counted.\nNot assigned: product C-3a (157.1) and lactone C=O (165.9) are placed by shift only, with no HMBC. Enone: the allylic CH2 (near 2.8 / 36.7), C=O, the beta carbon and the triazolopyrimidine quaternary carbons have no resolved 13C line (HMBC only), and its 5-CH3 lies under the product line at 2.48. Dienol acid, starting material and the styryl pyridine diester: only the resolved positions are assigned; their ethyl, cyclopentyl and quaternary positions lie under the product or below the 13C noise.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended product, but about four in ten of the converted lactone has ring-opened: a decarboxylated enone and an open-chain dienol acid are the main side products. Starting material remains, and the aldehyde has also condensed with a Hantzsch-ester methyl.\nMain compound: Product 1, set to 1 (no internal standard; every amount is mol per mol of product).\nMinor: ring-opened decarboxylated enone (C28H36N4O) 0.36-0.42; ring-opened dienol acid 0.18-0.27; starting material 0.16-0.18; styryl pyridine diester (aldehyde plus Hantzsch methyl, aromatised) 0.14-0.16; two unnamed minor groups at 0.02-0.03 each (a CH2 singlet at 3.51; a CH-CH2 pair at 5.02 / 3.42).\nWhere the material went: of the pyridine-lactone input, about 55 % is product, 22 % the enone, 14 % the dienol acid and 9 % unreacted starting material. No aldehyde is left (no CHO line; under 0.01); part of it is in the styryl pyridine diester (0.15). No Hantzsch ester is left, and its symmetric pyridine is not seen (under 0.03), so the work-up removed it or it was never formed in the amount the reduction needs. THF, methanol and acetic acid are gone. The condensation and the hydride transfer are both shown by the product CH2 bridge (3.66 / 21.9).\nDo the integrals add up? Yes within about 10 %. The pyrimidine H region 6.78-6.84 holds 1.63 H against 1.6-1.7 H for product, enone and dienol acid. The ethyl CH3 region 1.25-1.32 holds 8.7-9.8 H against 8.5 H (product, dienol acid, starting material), and the enone ethyl triplet at 1.34 holds about 2 H against 2.4 H. The dienol acid methyl singlets read 0.18 while its other lines read 0.25, which is why its amount is a range.\nStill unexplained: a CH2 singlet at 3.51 (carbon 22.4; 0.03) and a CH triplet at 5.02 coupled to a CH2 doublet at 3.42 (0.02-0.03), with two small aromatic singlets at 7.054 and 7.040. The second pass tested the keto tautomer of the product for the 3.51 singlet and rejected it: the line is a singlet and no H-3 multiplet exists (under 0.01). The three aliphatic signals are in a 2 : 2 : 1 ratio and may be one compound; a ring-opened acid with the double bond toward the pyridine is one reading, the aldol precursor of the styryl pyridine diester is another for the pair. The maps are too weak at this level to decide; LC-MS and an HSQC/HMBC with more scans would. The enone geometry (E or Z) and the exact tautomer of the dienol acid are not shown; a NOESY and LC-MS (enone 460 Da, acid 503 Da like the product) would settle them. Broad lines at 12.99 and 2.29 are exchangeable hydrogens (enol OH, CO2H, water) and are not counted. The broad dip at -0.97 and the broad low humps under 0.4-1.6, 7.1-8.0 and 12.2-12.5 are baseline or exchange-broadened lines and are not counted.\nNot assigned: product C-3a (157.1) and lactone C=O (165.9) are placed by shift only, with no HMBC. Enone: the allylic CH2 (near 2.8 / 36.7), C=O, the beta carbon and the triazolopyrimidine quaternary carbons have no resolved 13C line (HMBC only), and its 5-CH3 lies under the product line at 2.48. Dienol acid, starting material and the styryl pyridine diester: only the resolved positions are assigned; their ethyl, cyclopentyl and quaternary positions lie under the product or below the 13C noise."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude (ESI+): Confirms the enone (M+H 461) apart from the product and the dienol acid (both M+H 504, different retention) and the styryl pyridine diester (M+H 424). For the two small unknowns: a third M+H 504 peak would support the ring-opened acid with the double bond toward the pyridine; M+H 442 would show the aldol adduct of the aldehyde with the Hantzsch pyridine."
+    },
+    {
+     "settle_by": "",
+     "text": "NOESY or ROESY of the crude (or of the isolated enone): E or Z geometry of the enone and of the dienol acid: vinyl H to cyclopentyl CH or to the allylic CH2."
+    },
+    {
+     "settle_by": "",
+     "text": "13C, edited HSQC and HMBC with more scans (or on an enriched fraction): The carbons under the 5.02 triplet (alkene CH near 125 or CH-OH near 68) and the 3.42 doublet, the HMBC partners of the 3.51 singlet, and the quaternary carbons of the dienol acid (acid, enol and C-2 carbons)."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the reductive alkylation of the pyranone with the triazolopyrimidine aldehyde and Hantzsch ester (THF/MeOH/AcOH); 500 MHz 1H, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS (0.000), 13C on CDCl3 (77.16); HSQC carbon axis reads 0.1-0.5 ppm above the 1D 13C lines; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (C29H37N5O3)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "artifact",
+   "M11": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M12": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M13": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M14": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M15": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M17": "Product 1 (C29H37N5O3)",
+   "M18": "Starting material 1 (C21H29NO3)",
+   "M19": "Product 1 (C29H37N5O3)",
+   "M2": "artifact",
+   "M20": "Starting material 1 (C21H29NO3)",
+   "M23": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M24": "Product 1 (C29H37N5O3)",
+   "M25": "Starting material 1 (C21H29NO3)",
+   "M26": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M27": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M28": "Product 1 (C29H37N5O3)",
+   "M29": "Product 1 (C29H37N5O3)",
+   "M3": "residue",
+   "M30": "Product 1 (C29H37N5O3)",
+   "M31": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M32": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M33": "Product 1 (C29H37N5O3)",
+   "M34": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M35": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M36": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M37": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M4": "Product 1 (C29H37N5O3)",
+   "M41": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M42": "Product 1 (C29H37N5O3)",
+   "M43": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M45": "Starting material 1 (C21H29NO3)",
+   "M47": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M49": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+   "M5": "Product 1 (C29H37N5O3)",
+   "M51": "Product 1 (C29H37N5O3)",
+   "M52": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M53": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M54": "Product 1 (C29H37N5O3)",
+   "M55": "Starting material 1 (C21H29NO3)",
+   "M56": "solvent",
+   "M57": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M58": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M59": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M6": "Ring-opened decarboxylated enone (C28H36N4O)",
+   "M61": "Product 1 (C29H37N5O3)",
+   "M7": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+   "M8": "Product 1 (C29H37N5O3)",
+   "M9": "Product 1 (C29H37N5O3)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the reductive alkylation of the pyranone with the triazolopyrimidine aldehyde and Hantzsch ester (THF/MeOH/AcOH); 500 MHz 1H, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended product, but about four in ten of the converted lactone has ring-opened: a decarboxylated enone and an open-chain dienol acid are the main side products. Starting material remains, and the aldehyde has also condensed with a Hantzsch-ester methyl.\nMain compound: Product 1, set to 1 (no internal standard; every amount is mol per mol of product).\nMinor: ring-opened decarboxylated enone (C28H36N4O) 0.36-0.42; ring-opened dienol acid 0.18-0.27; starting material 0.16-0.18; styryl pyridine diester (aldehyde plus Hantzsch methyl, aromatised) 0.14-0.16; two unnamed minor groups at 0.02-0.03 each (a CH2 singlet at 3.51; a CH-CH2 pair at 5.02 / 3.42).\nWhere the material went: of the pyridine-lactone input, about 55 % is product, 22 % the enone, 14 % the dienol acid and 9 % unreacted starting material. No aldehyde is left (no CHO line; under 0.01); part of it is in the styryl pyridine diester (0.15). No Hantzsch ester is left, and its symmetric pyridine is not seen (under 0.03), so the work-up removed it or it was never formed in the amount the reduction needs. THF, methanol and acetic acid are gone. The condensation and the hydride transfer are both shown by the product CH2 bridge (3.66 / 21.9).\nDo the integrals add up? Yes within about 10 %. The pyrimidine H region 6.78-6.84 holds 1.63 H against 1.6-1.7 H for product, enone and dienol acid. The ethyl CH3 region 1.25-1.32 holds 8.7-9.8 H against 8.5 H (product, dienol acid, starting material), and the enone ethyl triplet at 1.34 holds about 2 H against 2.4 H. The dienol acid methyl singlets read 0.18 while its other lines read 0.25, which is why its amount is a range.\nStill unexplained: a CH2 singlet at 3.51 (carbon 22.4; 0.03) and a CH triplet at 5.02 coupled to a CH2 doublet at 3.42 (0.02-0.03), with two small aromatic singlets at 7.054 and 7.040. The second pass tested the keto tautomer of the product for the 3.51 singlet and rejected it: the line is a singlet and no H-3 multiplet exists (under 0.01). The three aliphatic signals are in a 2 : 2 : 1 ratio and may be one compound; a ring-opened acid with the double bond toward the pyridine is one reading, the aldol precursor of the styryl pyridine diester is another for the pair. The maps are too weak at this level to decide; LC-MS and an HSQC/HMBC with more scans would. The enone geometry (E or Z) and the exact tautomer of the dienol acid are not shown; a NOESY and LC-MS (enone 460 Da, acid 503 Da like the product) would settle them. Broad lines at 12.99 and 2.29 are exchangeable hydrogens (enol OH, CO2H, water) and are not counted. The broad dip at -0.97 and the broad low humps under 0.4-1.6, 7.1-8.0 and 12.2-12.5 are baseline or exchange-broadened lines and are not counted.\nNot assigned: product C-3a (157.1) and lactone C=O (165.9) are placed by shift only, with no HMBC. Enone: the allylic CH2 (near 2.8 / 36.7), C=O, the beta carbon and the triazolopyrimidine quaternary carbons have no resolved 13C line (HMBC only), and its 5-CH3 lies under the product line at 2.48. Dienol acid, starting material and the styryl pyridine diester: only the resolved positions are assigned; their ethyl, cyclopentyl and quaternary positions lie under the product or below the 13C noise.",
+  "unexplained": [],
+  "unit": "Product 1 (C29H37N5O3)",
+  "unknowns": [
+   {
+    "amount": "0.03",
+    "amount_basis": "Fitted singlet at 3.507 (area 5.6e4) counted as 2 H against the product 7-CH3 singlet at 2.615 (area 2.62e6, 3 H); per mole of product.",
+    "assignments": [
+     {
+      "atoms": "CH2",
+      "nucleus": "1H",
+      "shift": "3.507 s",
+      "signal": "M40"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "This ring-opened acid with the double bond moved toward the pyridine (ArCH2-CH=C) would own the 3.51 singlet, the 3.42 doublet and the 5.02 triplet together, but needs a second CH2 singlet (not seen between 3.03 and 3.40) and a vinyl H near 5.4. An HMBC with more scans decides: 3.51 to an acid or enol carbon near 173 and 3.42 to the pyridine carbons near 150 and 119. LC-MS would show a third peak of the product mass (M+H 504).",
+      "smiles": "CCc1cc(CC=C(CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1"
+     }
+    ],
+    "fragment": "An isolated CH2 singlet at 3.507 (1.4 Hz wide, the tube line width) with an edited-HSQC CH2 carbon at 22.4: a CH2 between the triazole and an sp2 carbon, like the product bridge CH2 (3.66 / 21.9). No COSY partner and no HMBC peak above the noise.",
+    "name": "Unknown CH2 singlet at 3.51",
+    "named_by": "LC-MS of the crude (ESI+): Confirms the enone (M+H 461) apart from the product and the dienol acid (both M+H 504, different retention) and the styryl pyridine diester (M+H 424). For the two small unknowns: a third M+H 504 peak would support the ring-opened acid with the double bond toward the pyridine; M+H 442 would show the aldol adduct of the aldehyde with the Hantzsch pyridine.",
+    "signals": [
+     "M40"
+    ],
+    "tried": "The keto tautomer of the product, proposed in the first pass, does not fit: its CH2 would be a doublet next to H-3, and no H-3 multiplet stands between 3.68 and 4.33 (nothing above 6 times the noise); it is now listed as not found. Methanol (carbon would be 50), a methyl ester or methyl ether (no CH3 cross-peak at 3.51 or 3.67) and the Hantzsch ester ring CH2 (no ester quartet between 4.0 and 4.3) are excluded. No vinyl singlet of matching size lies between 5.55 and 6.78, so it is not a second geometric isomer of the dienol acid. The singlet, the 3.42 doublet and the 5.02 triplet are in a 2 : 2 : 1 ratio (0.03, 0.03, 0.02 per mole of product), so they may be one compound, but no cross-peak links the singlet to the pair."
+   },
+   {
+    "amount": "0.02 to 0.03",
+    "amount_basis": "Fitted lines: the 5.017 triplet (area 2.1e4) counted as 1 H gives 0.024; the 3.415 doublet (area 4.8e4) counted as 2 H gives 0.028; against the product 7-CH3 singlet at 2.615 (3 H); per mole of product.",
+    "assignments": [
+     {
+      "atoms": "CH",
+      "nucleus": "1H",
+      "shift": "5.017 t, J 6.9 Hz",
+      "signal": "M44"
+     },
+     {
+      "atoms": "CH2",
+      "nucleus": "1H",
+      "shift": "3.415 d, J 7.0 Hz",
+      "signal": "M39"
+     }
+    ],
+    "candidates": [
+     {
+      "settles": "Reads the pair as ArCH2-CH=C of a ring-opened acid with the double bond toward the pyridine, together with the 3.51 singlet. An HSQC with more scans decides: the 5.02 hydrogen would sit on an alkene carbon near 125 and the 3.42 hydrogens on a carbon near 34.",
+      "smiles": "CCc1cc(CC=C(CC(O)=C(Cc2nc3nc(C)cc(C)n3n2)C(=O)O)C2CCCC2)cc(CC)n1"
+     },
+     {
+      "settles": "Reads the pair as CH(OH)-CH2 of the aldol adduct that precedes the styryl pyridine diester. An HSQC with more scans decides: the 5.02 hydrogen would sit on a carbon near 68 and the 3.42 hydrogens on a carbon near 43. LC-MS: M+H 442.",
+      "smiles": "CCOC(=O)c1cc(C(=O)OCC)c(CC(O)c2nc3nc(C)cc(C)n3n2)nc1C"
+     }
+    ],
+    "fragment": "A 1 H triplet at 5.017 (J 6.9 Hz) coupled in COSY to a 2 H doublet at 3.415 (J 6.9 Hz): an X2CH-CH2 or C=CH-CH2 unit with no other coupled neighbour. No HSQC or HMBC peak above the noise, so the carbon types are not known.",
+    "name": "Unknown CH-CH2 pair at 5.02 / 3.42",
+    "named_by": "LC-MS of the crude (ESI+): Confirms the enone (M+H 461) apart from the product and the dienol acid (both M+H 504, different retention) and the styryl pyridine diester (M+H 424). For the two small unknowns: a third M+H 504 peak would support the ring-opened acid with the double bond toward the pyridine; M+H 442 would show the aldol adduct of the aldehyde with the Hantzsch pyridine.",
+    "signals": [
+     "M44",
+     "M39"
+    ],
+    "tried": "The COSY cross-peak 5.02 / 3.42 is seen on both sides of the diagonal (10 times the noise). The keto tautomer of the product does not fit (its H-3 would be near 3.8 to 4.1, not 5.02). The reduced aldehyde does not fit (its CH2OH would be the 2 H signal near 4.9, the reverse of what is seen). A Hantzsch-type dihydropyridine is excluded (no ester quartet between 4.0 and 4.3). A deconjugated decarboxylated ketone (ArCH2-CH=C-CH2-C=O) would need a CH2 singlet with a carbon near 47; the only free singlet (3.51) has its carbon at 22.4."
+   },
+   {
+    "amount": "",
+    "amount_basis": "Area 3.4e5, about 0.4 H per mole of product.",
+    "assignments": [
+     {
+      "atoms": "exchangeable H",
+      "nucleus": "1H",
+      "shift": "2.29 br",
+      "signal": "M22"
+     }
+    ],
+    "candidates": [],
+    "fragment": "A broad line at 2.29 (about 20 Hz wide) with no HSQC cross-peak: an exchangeable hydrogen (water or OH/NH in exchange)",
+    "name": "Broad hump at 2.29",
+    "named_by": "",
+    "signals": [
+     "M22"
+    ],
+    "tried": "No carbon partner in the HSQC, no HMBC."
+   },
+   {
+    "amount": "0.01 to 0.03",
+    "amount_basis": "Fitted areas against the product 7-CH3 singlet (3 H): 7.054 holds 0.03 to 0.05 H and 7.040 holds 0.015 H per mole of product; as a 2 H pyridine singlet the 7.054 line is 0.013 to 0.026.",
+    "assignments": [
+     {
+      "atoms": "aromatic CH",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "7.054 s",
+      "signal": "M53"
+     },
+     {
+      "atoms": "aromatic CH",
+      "nucleus": "1H",
+      "shared": true,
+      "shift": "7.040 s",
+      "signal": "M53"
+     }
+    ],
+    "candidates": [],
+    "fragment": "Two sharp singlets at 7.054 and 7.040, beside the pyrimidine H of the styryl pyridine diester at 7.031. The HSQC does not resolve their carbons from the pyridine CH peaks at 7.10 and 7.01 (near 119).",
+    "name": "Small aromatic singlets at 7.054 and 7.040",
+    "named_by": "LC-MS of the crude (ESI+): Confirms the enone (M+H 461) apart from the product and the dienol acid (both M+H 504, different retention) and the styryl pyridine diester (M+H 424). For the two small unknowns: a third M+H 504 peak would support the ring-opened acid with the double bond toward the pyridine; M+H 442 would show the aldol adduct of the aldehyde with the Hantzsch pyridine.",
+    "signals": [
+     "M53"
+    ],
+    "tried": "Their shifts fall between the pyridine H-3/H-5 singlets of the enone (7.01) and the product (7.10), so they are probably the pyridine hydrogens of the minor compounds that own the 3.51 singlet and the 5.02 / 3.42 pair; the 7.054 line matches those in size. No cross-peak proves the link."
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.16 to 0.18",
+    "candidate_id": "cb5847c9-1e15-4cab-a82a-b92015ec9bf2",
+    "name": "Starting material 1 (C21H29NO3)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "c0255e0c-d3d9-4f52-9f6b-543b954b30c4",
+    "name": "Conjugate acid of the base (C8H9N4O+), isomer 3",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "9a57c8da-e3f9-420d-9987-0c1885178b14",
+    "name": "Conjugate acid of the base (C21H30NO3+)",
+    "verdict": "not examined"
+   },
+   "C12": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "adc0b2ac-edea-4455-aa3c-2eacd900ee2a",
+    "name": "Conjugate acid of the base (C29H38N5O3+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C13": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "6f716cda-33ff-4264-88af-06c01c06f097",
+    "name": "Conjugate acid of the base (C29H38N5O3+), isomer 2",
+    "verdict": "not examined"
+   },
+   "C14": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "e15e538d-4917-4f7f-b8c7-d36ac7182c16",
+    "name": "Conjugate acid of the base (C29H38N5O3+), isomer 3",
+    "verdict": "not examined"
+   },
+   "C15": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "1c317b22-b124-40bc-bf1a-5d478d775a00",
+    "name": "Conjugate acid of the base (C29H38N5O3+), isomer 4",
+    "verdict": "not examined"
+   },
+   "C16": {
+    "basis": "No unassigned vinyl singlet between 7.3 and 8.0 ppm.",
+    "candidate_id": "ebb79d2c-379e-445a-b231-3b753d5dfb2f",
+    "name": "Condensation at the active methylene",
+    "verdict": "absent"
+   },
+   "C17": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "edee65d0-446e-4ccd-949e-7c2188f49e07",
+    "name": "Condensation at the methyl of an azine (C37H43N9O3), isomer 1",
+    "verdict": "not examined"
+   },
+   "C18": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "28ffe5b0-fac8-4f35-93a8-a70dfd383b9b",
+    "name": "Condensation at the methyl of an azine (C37H43N9O3), isomer 2",
+    "verdict": "not examined"
+   },
+   "C19": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "eae67277-3c6b-4661-9b10-7ad0aca0c46c",
+    "name": "Condensation at the vinylogous methyl (C21H25N5O4)",
+    "verdict": "not examined"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "257a9cb8-ee89-4125-85f9-00720e059de4",
+    "name": "Product 1 (C29H37N5O3)",
+    "verdict": "present"
+   },
+   "C20": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a83a167c-3168-4480-92e2-46b68eea5952",
+    "name": "Condensation at the methyl of an azine (C16H14N8O), isomer 1",
+    "verdict": "not examined"
+   },
+   "C21": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "2b723dee-a128-4837-96b3-dd094c771f13",
+    "name": "Condensation at the methyl of an azine (C16H14N8O), isomer 2",
+    "verdict": "not examined"
+   },
+   "C22": {
+    "basis": "The two OCH2 quartets at 4.41 and 4.37 are equal within 5 % and match the CH=CH pair; a symmetric diester would add to one quartet only. Its 8.67 singlet would coincide with the vinyl-pyridine one.",
+    "candidate_id": "0b8ba2ed-60cc-4ca3-8bb5-71cfc5d342b7",
+    "name": "Aromatization by loss of H2 (C13H17NO4)",
+    "verdict": "absent"
+   },
+   "C23": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "93cb271d-6ff9-491f-9b65-dea16cbec048",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C24": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "e175249d-d7f2-428e-bf4f-b4fedcde4c6d",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C25": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at -0.000 ppm.",
+    "candidate_id": "13d5f5dc-7cac-4a87-9d23-ca3068f3c52b",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "No multiplet at 3.74 with a 13C at 68.",
+    "candidate_id": "02597672-58c8-4220-a0e2-1fab5211059e",
+    "name": "Tetrahydrofuran",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No singlet at 3.49 with a 13C near 50.9; the small 3.507 singlet has a CH2 carbon at 22.3.",
+    "candidate_id": "b7819880-157b-4db4-ae48-7d7726996407",
+    "name": "Methanol",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "No CHO line between 9.5 and 10.5 ppm above five times the noise (a 1 H singlet there at 5x noise is under 0.005 mol per mol product).",
+    "candidate_id": "54a7851f-4810-4a4d-ba2e-96f0a0500415",
+    "name": "5,7-Dimethyl[1,2,4]triazolo[1,5-a]pyrimidine-2-carbaldehyde",
+    "verdict": "absent"
+   },
+   "C6": {
+    "basis": "No OCH2 quartet near 4.17, no ring CH2 singlet near 3.27 with a 13C near 25, no CH3 singlet near 2.19.",
+    "candidate_id": "dd9d7edf-2370-4f32-ade4-d223ad3505a5",
+    "name": "Ethidine",
+    "verdict": "absent"
+   },
+   "C7": {
+    "basis": "No CH3 singlet at 2.10 with a 13C near 20.8.",
+    "candidate_id": "915ba1bf-f858-4dde-9d19-6a53f082696f",
+    "name": "Acetic acid",
+    "verdict": "absent"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "b8993884-559e-4d75-aeb7-2bc22425240a",
+    "name": "Conjugate acid of the base (C8H9N4O+), isomer 1",
+    "verdict": "not examined"
+   },
+   "C84": {
+    "basis": "recorded by the report: certain, 0.36 to 0.42",
+    "candidate_id": "3fab2c61-2c71-4310-b77e-45a197fdfb87",
+    "name": "Ring-opened decarboxylated enone (C28H36N4O)",
+    "verdict": "present"
+   },
+   "C85": {
+    "basis": "recorded by the report: certain, 0.18 to 0.27",
+    "candidate_id": "8de254d1-79d3-48af-bf28-36367881846c",
+    "name": "Ring-opened dienol acid (elimination product of the lactone, C29H37N5O3)",
+    "verdict": "present"
+   },
+   "C86": {
+    "basis": "recorded by the report: certain, 0.14 to 0.16",
+    "candidate_id": "7aa57100-7599-4a0e-843e-eb43d4994944",
+    "name": "Diethyl 2-methyl-6-[(E)-2-(5,7-dimethyltriazolopyrimidin-2-yl)vinyl]pyridine-3,5-dicarboxylate",
+    "verdict": "present"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "7a22b687-28f3-4339-9b10-4ade5c9f2d96",
+    "name": "Conjugate acid of the base (C8H9N4O+), isomer 2",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 4.406091399999999,
+  "turns": 19,
+  "input_tokens": 40,
+  "output_tokens": 62195,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

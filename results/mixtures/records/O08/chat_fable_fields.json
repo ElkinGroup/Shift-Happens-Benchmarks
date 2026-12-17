@@ -1,0 +1,1064 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O08",
+ "seconds": 925.0,
+ "dollars": 5.5087,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 43,
+ "tokens_detail": {
+  "input": 90,
+  "output": 87847,
+  "cache_write": 144695,
+  "cache_read": 2735718
+ },
+ "calls": [
+  {
+   "seconds": 864.2,
+   "stop": "end_turn",
+   "tokens": [
+    90,
+    87847,
+    144695,
+    2735718
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains three benzothiazine species and nothing else organic: meloxicam (1.00), a thiazole-ring N\u2011methylated by-product (0.27) and unreacted methyl ester (0.11). I processed the raw FIDs myself (1H, 13C, HSQC, HMBC, COSY), since no processed spectra were supplied.\n\n**Atom numbers were not checked with RDKit**, because it is not installed in the sandbox. I verified them by counting heavy atoms in SMILES order, which is the order RDKit keeps; please re-run the check if that matters.\n\n| Compound | Mol (product = 1.0) | Mol % | Key evidence |\n|---|---|---|---|\n| Meloxicam (product) | 1.00 | 72 | CH3 2.470 / NCH3 3.673 / thiazole H 7.431 in 3:3:1; H\u20115 \u2192 enol C\u20114 150.2; NH 8.36, OH 2.83 |\n| Ring\u2011N\u2011methyl by-product (thiazol\u20112(3H)\u2011ylidene amide) | 0.27 | 20 | extra N\u2011CH3 3.876/33.65 with HMBC to C\u20112 152.8 and to the ring CH carbon 124.8 |\n| Starting methyl ester | 0.11 | 8 | OCH3 3.845/53.3 \u2192 C=O 165.4; NCH3 3.365 \u2192 C\u20113 113.7 |\n\n- **Conversion and selectivity:** about 92 % of the ester has reacted, and about 79 % of that went to meloxicam.\n- **Mass balance check:** the aromatic integral is 5.53 H against 5.53 H expected from the methyl-based amounts, so no aromatic species is hidden.\n- **Not detected:** 2\u2011amino\u20115\u2011methylthiazole, m\u2011xylene and methanol.\n- **Also present:** water (0.13), TMS (0.011) and residual CHCl3 (about 0.07).\n\nThree points to weigh before relying on this:\n\n- **By-product is \"probable\", not certain.** HMBC proves the N\u2011methyl thiazoline half; the amide link to the benzothiazine is inferred, because its C=O is not seen. E/Z geometry is not determined.\n- **Exchangeable protons sit at unusual shifts.** The product OH (2.83) and NH (8.36) are told apart only by elimination. The by-product OH is seen only as a fitted broad component of about 0.25 H under the 2.47 methyls.\n- **Weak 13C lines.** Several quaternary carbons of the two minor compounds are at or below the 13C noise; these are listed on the \"Not assigned:\" line.\n\nThe JSON is also saved as `nmr_answer.json`.\n\n```json\n{\"unit\":\"meloxicam (product) = 1.0 (mol per mol)\",\"mass_balance\":\"Reference: meloxicam (product) = 1.00. Three benzothiazine species account for every organic signal: product 1.00, a ring-N-methylated by-product (N-(3,5-dimethylthiazol-2(3H)-ylidene) amide, the known meloxicam 'impurity C' type) 0.27, unreacted methyl ester 0.11. Benzothiazine balance 1.38 = 72 % product / 20 % by-product / 8 % starting ester (mol); ester conversion ~92 %, selectivity to meloxicam ~79 %. Aromatic integral 5.53 H vs 5.53 H expected from the three methyl-based amounts (4 x 1.38), so no hidden aromatic species. Free 2-amino-5-methylthiazole, m-xylene and methanol are not detected (work-up/evaporation removed them). Also present: water 0.13, TMS 0.011, residual CHCl3 ~0.07. Quantified from the 1H spectrum (d1 = 10 s, zg30) by line fitting of the methyl and thiazole-H singlets; agreement between signals of one compound is within ~1 %, I put ~3-5 % relative on the ratios. Caveats: shifts of the exchangeable protons are unusual (product OH read at 2.83, NH at 8.36 - the two are distinguished only by elimination); the by-product's amide linkage is inferred (its thiazoline half is proven by HMBC, the C=O is not seen), hence 'probable'. RDKit is not installed in the sandbox, so atom numbers were checked by counting heavy atoms in SMILES order (the order RDKit keeps), not by RDKit itself.\\nNot assigned: no chromatogram, 19F or 31P was recorded, so none is assigned. Product: no HMBC peak from N-CH3 (3.67) is present; C=O 163.15, C-3 117.00 and thiazole C-5 128.26 have no 2D correlation and are placed by elimination; the H-6/H-7 COSY cross-peak lies on the diagonal (not resolved); 4J CH3/H-4 COSY not above t1 noise. By-product: H-8 (~8.08) and its HSQC/HMBC peaks are buried under the product's H-8; the 5-CH3 HSQC peak (2.45/11.8) is only a shoulder on the product's methyl peak; HMBC rows of H-6/H-7 are swamped by the product; quaternary C=O, C-4a, C-8a are at the 13C noise level (candidate lines 164.44, 127.87, 134.77 at 4-6 sigma, not assigned), C-4 is seen only through HMBC (151.8; a 1D line at 152.16 is 4.6 sigma); the H-5 HMBC peak at 7.96/134.1 is an unresolved C-8a/C-7 envelope and is left out; OH only as a fitted broad component under 2.47. Starting ester: N-CH3, C=O, C-3, C-4, C-4a, C-8a are below the 13C noise (N-CH3 ~37.8, C=O ~165.4, C-3 ~113.7, C-8a ~135.9 known only from HSQC/HMBC); C-5 (~125.7) and its HSQC peak coincide with the product's C-5 at 125.80; H-5/H-8 are named by analogy with the product.\",\"compounds\":[{\"name\":\"Meloxicam (product)\",\"smiles\":\"Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"1H singlets 2.470 (CH3, 3H), 3.673 (NCH3, 3H), 7.431 (thiazole H-4, 1H); the three agree within 1 %; reference = 1.0\",\"confidence\":\"certain\",\"reason\":\"2-amido-5-methylthiazole unit (CH3 2.47/12.5 -> CH 137.6; H-4 7.43 -> C-2 155.4 and CH3), 4 contiguous ArH with H-5 -> enol C-4 150.2, sultam NCH3 3.67/37.4, one NH (8.36) and one OH (2.83) each 1.0 H; 14 carbons all found; matches the scheme product.\",\"forms_by\":\"aminolysis of the methyl ester by 2-amino-5-methylthiazole (loss of methanol)\",\"assignments\":[{\"atoms\":\"thiazole 5-CH3 (3H, s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.470\"},{\"atoms\":\"N2-CH3 (3H, s)\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"3.673\"},{\"atoms\":\"thiazole H-4 (1H, s)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"7.431\"},{\"atoms\":\"H-6 and H-7 (2H, strongly coupled m; H-6 ~7.67, H-7 ~7.69)\",\"atom_numbers\":[14,15],\"nucleus\":\"1H\",\"shift\":\"7.65-7.71\"},{\"atoms\":\"H-5 (1H, dd-like m, J ~7 and ~2 Hz)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"7.882\"},{\"atoms\":\"H-8 (1H, dd-like m, J ~7 and ~2 Hz)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"8.077\"},{\"atoms\":\"amide NH (1H, br s, ~28 Hz wide)\",\"atom_numbers\":[6],\"nucleus\":\"1H\",\"shift\":\"8.36\"},{\"atoms\":\"enol OH (1H, br s, ~33 Hz wide; NH/OH placed by elimination)\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"2.83\"},{\"atoms\":\"thiazole 5-CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"12.46\"},{\"atoms\":\"N2-CH3\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"37.37\"},{\"atoms\":\"C-3 (by elimination and analogy with by-product/ester; no 2D correlation)\",\"atom_numbers\":[9],\"nucleus\":\"13C\",\"shift\":\"117.00\"},{\"atoms\":\"C-8\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"124.24\"},{\"atoms\":\"C-5\",\"atom_numbers\":[13],\"nucleus\":\"13C\",\"shift\":\"125.80\"},{\"atoms\":\"C-4a\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"126.87\"},{\"atoms\":\"thiazole C-5 (by elimination)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"128.26\"},{\"atoms\":\"C-7\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"131.92\"},{\"atoms\":\"C-6\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"133.16\"},{\"atoms\":\"C-8a\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"135.73\"},{\"atoms\":\"thiazole C-4\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"137.63\"},{\"atoms\":\"C-4 (enol C-OH)\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"150.24\"},{\"atoms\":\"thiazole C-2\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"155.45\"},{\"atoms\":\"amide C=O (by elimination)\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"163.15\"},{\"atoms\":\"thiazole 5-CH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"2.47, 12.5\"},{\"atoms\":\"N2-CH3\",\"atom_numbers\":[22,22],\"nucleus\":\"HSQC\",\"shift\":\"3.68, 37.5\"},{\"atoms\":\"thiazole C4-H\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"7.43, 137.7\"},{\"atoms\":\"C6-H\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"7.67, 133.1\"},{\"atoms\":\"C7-H\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.68, 132.1\"},{\"atoms\":\"C5-H\",\"atom_numbers\":[13,13],\"nucleus\":\"HSQC\",\"shift\":\"7.88, 125.9\"},{\"atoms\":\"C8-H\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"8.08, 124.3\"},{\"atoms\":\"5-CH3 -> thiazole C-4 (3J)\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"2.47, 137.6\"},{\"atoms\":\"thiazole H-4 -> thiazole C-2 (3J)\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"7.43, 155.4\"},{\"atoms\":\"thiazole H-4 -> 5-CH3 (3J)\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"7.43, 12.4\"},{\"atoms\":\"H-5 -> C-4 (3J)\",\"atom_numbers\":[13,10],\"nucleus\":\"HMBC\",\"shift\":\"7.88, 150.3\"},{\"atoms\":\"H-5 -> C-8a (3J)\",\"atom_numbers\":[13,17],\"nucleus\":\"HMBC\",\"shift\":\"7.88, 136.0\"},{\"atoms\":\"H-5 -> C-6 (2J); unresolved from H-5 -> C-7 (3J, 131.9) in F1\",\"atom_numbers\":[13,14],\"nucleus\":\"HMBC\",\"shift\":\"7.88, 133.3\"},{\"atoms\":\"H-8 -> C-8a (2J)\",\"atom_numbers\":[16,17],\"nucleus\":\"HMBC\",\"shift\":\"8.08, 136.1\"},{\"atoms\":\"H-8 -> C-6 (3J); unresolved from H-8 -> C-7 (2J)\",\"atom_numbers\":[16,14],\"nucleus\":\"HMBC\",\"shift\":\"8.08, 133.1\"},{\"atoms\":\"H-8 -> C-4a (3J)\",\"atom_numbers\":[16,12],\"nucleus\":\"HMBC\",\"shift\":\"8.08, 126.8\"},{\"atoms\":\"H-7 -> C-8a (3J)\",\"atom_numbers\":[15,17],\"nucleus\":\"HMBC\",\"shift\":\"7.68, 135.7\"},{\"atoms\":\"H-6 -> C-7 (2J)\",\"atom_numbers\":[14,15],\"nucleus\":\"HMBC\",\"shift\":\"7.67, 132.0\"},{\"atoms\":\"H-6 -> C-5 (2J); envelope also holding H-7 -> C-5 and H-6 -> C-4a\",\"atom_numbers\":[14,13],\"nucleus\":\"HMBC\",\"shift\":\"7.67, 126.1\"},{\"atoms\":\"H-6 -> C-8 (3J); F1 maximum pushed low by the neighbouring 126 envelope\",\"atom_numbers\":[14,16],\"nucleus\":\"HMBC\",\"shift\":\"7.67, 123.2\"},{\"atoms\":\"H-8 / H-7\",\"atom_numbers\":[16,15],\"nucleus\":\"COSY\",\"shift\":\"8.08, 7.68\"},{\"atoms\":\"H-5 / H-6\",\"atom_numbers\":[13,14],\"nucleus\":\"COSY\",\"shift\":\"7.89, 7.65\"}]},{\"name\":\"N-(3,5-Dimethylthiazol-2(3H)-ylidene)-4-hydroxy-2-methyl-2H-1,2-benzothiazine-3-carboxamide 1,1-dioxide (thiazole-ring N-methyl meloxicam)\",\"smiles\":\"CC1=CN(C)C(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1\",\"role\":\"byproduct\",\"amount\":0.27,\"amount_basis\":\"1H singlets 2.453, 3.609, 3.876 (3H each) and 7.295 (1H) give 0.273-0.274 relative to the product signals\",\"confidence\":\"probable\",\"reason\":\"Three methyl singlets in 3:3:3 with one olefinic singlet and 4 ArH. The extra methyl is N-CH3 (3.88/33.7, not OCH3) and sits on the thiazole ring nitrogen: it shows HMBC to both C-2 (152.8) and the ring CH carbon (124.8), and that CH proton (7.30) correlates back to N-CH3, C-2, C-5 (120.9) and the 5-CH3. Ring CH moves from 137.6 (aromatic thiazole) to 124.8 (thiazoline). The benzothiazine half mirrors the product (NCH3 3.61 -> C-3 115.9; H-5 -> C-4 151.8) and has no OCH3. Only ~1 exchangeable H (fitted ~0.25 H under 2.47), which fits the covalent ylidene amide and not the amide-N-methyl isomer (excluded by HMBC) or a thiazoliminium carboxylate salt (3 exchangeable H). Amide link itself not observed; E/Z not determined.\",\"forms_by\":\"N-methylation of the thiazole ring nitrogen (of the aminothiazole or of meloxicam) by the methyl ester / liberated methanol at xylene reflux\",\"assignments\":[{\"atoms\":\"thiazoline 5-CH3 (3H, s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"2.453\"},{\"atoms\":\"N2-CH3 of benzothiazine (3H, s)\",\"atom_numbers\":[23],\"nucleus\":\"1H\",\"shift\":\"3.609\"},{\"atoms\":\"thiazoline N3-CH3 (3H, s)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.876\"},{\"atoms\":\"thiazoline H-4 (1H, s)\",\"atom_numbers\":[3],\"nucleus\":\"1H\",\"shift\":\"7.295\"},{\"atoms\":\"H-5 (1H, dd, J ~7.2, 2.3 Hz)\",\"atom_numbers\":[14],\"nucleus\":\"1H\",\"shift\":\"7.957\"},{\"atoms\":\"H-6 (1H, m, overlapped by product)\",\"atom_numbers\":[15],\"nucleus\":\"1H\",\"shift\":\"7.70\"},{\"atoms\":\"H-7 (1H, td-like, J ~7.7 Hz)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"7.725\"},{\"atoms\":\"H-8 (1H, buried under product H-8; seen by integral 8.02-8.15 = 1.27 H and COSY)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"~8.08\"},{\"atoms\":\"enol OH (broad, ~15-20 Hz, ~0.25 H; hidden under the 2.47 methyls, found by line fitting - tentative)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"~2.48\"},{\"atoms\":\"thiazoline 5-CH3\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"11.80\"},{\"atoms\":\"thiazoline N3-CH3\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"33.65\"},{\"atoms\":\"N2-CH3\",\"atom_numbers\":[23],\"nucleus\":\"13C\",\"shift\":\"37.63\"},{\"atoms\":\"C-3 (4 sigma in 1D; confirmed by HMBC)\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"115.84\"},{\"atoms\":\"thiazoline C-5 (5 sigma in 1D; confirmed by HMBC)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"120.94\"},{\"atoms\":\"C-8 (by analogy with product; its HSQC peak is buried)\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"124.04\"},{\"atoms\":\"thiazoline C-4\",\"atom_numbers\":[3],\"nucleus\":\"13C\",\"shift\":\"124.76\"},{\"atoms\":\"C-5\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"125.56\"},{\"atoms\":\"C-7\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"132.98\"},{\"atoms\":\"C-6\",\"atom_numbers\":[15],\"nucleus\":\"13C\",\"shift\":\"133.60\"},{\"atoms\":\"thiazoline C-2 (4 sigma in 1D; confirmed by HMBC)\",\"atom_numbers\":[6],\"nucleus\":\"13C\",\"shift\":\"152.83\"},{\"atoms\":\"thiazoline N3-CH3\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"3.88, 33.8\"},{\"atoms\":\"N2-CH3\",\"atom_numbers\":[23,23],\"nucleus\":\"HSQC\",\"shift\":\"3.61, 37.7\"},{\"atoms\":\"thiazoline C4-H\",\"atom_numbers\":[3,3],\"nucleus\":\"HSQC\",\"shift\":\"7.30, 124.9\"},{\"atoms\":\"C5-H\",\"atom_numbers\":[14,14],\"nucleus\":\"HSQC\",\"shift\":\"7.96, 125.6\"},{\"atoms\":\"C6-H (partly overlapped by product C6-H)\",\"atom_numbers\":[15,15],\"nucleus\":\"HSQC\",\"shift\":\"7.70, 133.4\"},{\"atoms\":\"C7-H\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"7.72, 133.1\"},{\"atoms\":\"N3-CH3 -> thiazoline C-2 (3J)\",\"atom_numbers\":[5,6],\"nucleus\":\"HMBC\",\"shift\":\"3.88, 152.8\"},{\"atoms\":\"N3-CH3 -> thiazoline C-4 (3J)\",\"atom_numbers\":[5,3],\"nucleus\":\"HMBC\",\"shift\":\"3.88, 124.8\"},{\"atoms\":\"thiazoline H-4 -> C-2 (3J)\",\"atom_numbers\":[3,6],\"nucleus\":\"HMBC\",\"shift\":\"7.30, 152.7\"},{\"atoms\":\"thiazoline H-4 -> N3-CH3 (3J)\",\"atom_numbers\":[3,5],\"nucleus\":\"HMBC\",\"shift\":\"7.30, 33.7\"},{\"atoms\":\"thiazoline H-4 -> 5-CH3 (3J)\",\"atom_numbers\":[3,1],\"nucleus\":\"HMBC\",\"shift\":\"7.30, 11.8\"},{\"atoms\":\"thiazoline H-4 -> C-5 (2J)\",\"atom_numbers\":[3,2],\"nucleus\":\"HMBC\",\"shift\":\"7.30, 120.9\"},{\"atoms\":\"5-CH3 -> thiazoline C-4 (3J)\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"2.46, 124.7\"},{\"atoms\":\"N2-CH3 -> C-3 (3J)\",\"atom_numbers\":[23,10],\"nucleus\":\"HMBC\",\"shift\":\"3.61, 115.9\"},{\"atoms\":\"H-5 -> C-4 (3J)\",\"atom_numbers\":[14,11],\"nucleus\":\"HMBC\",\"shift\":\"7.96, 151.8\"},{\"atoms\":\"H-5 / H-6\",\"atom_numbers\":[14,15],\"nucleus\":\"COSY\",\"shift\":\"7.96, 7.70\"},{\"atoms\":\"H-7 / H-8\",\"atom_numbers\":[16,17],\"nucleus\":\"COSY\",\"shift\":\"7.73, 8.09\"}]},{\"name\":\"Methyl 4-hydroxy-2-methyl-2H-1,2-benzothiazine-3-carboxylate 1,1-dioxide (starting ester)\",\"smiles\":\"COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C\",\"role\":\"starting material (unreacted)\",\"amount\":0.11,\"amount_basis\":\"1H singlets 3.845 (OCH3) and 3.365 (NCH3), 3H each, both 0.110 relative to the product; OH 1.76 integrates 0.11\",\"confidence\":\"certain\",\"reason\":\"OCH3 3.85/53.3 with HMBC to an ester C=O at 165.4, NCH3 3.37/37.8 with HMBC to C-3 113.7, 4 ArH (7.94, 7.85, 7.61 x2) and one OH, all at 0.11; no thiazole signals at this level.\",\"forms_by\":\"unreacted starting material\",\"assignments\":[{\"atoms\":\"N2-CH3 (3H, s)\",\"atom_numbers\":[18],\"nucleus\":\"1H\",\"shift\":\"3.365\"},{\"atoms\":\"OCH3 (3H, s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"3.845\"},{\"atoms\":\"H-6 and H-7 (2H, m)\",\"atom_numbers\":[10,11],\"nucleus\":\"1H\",\"shift\":\"7.58-7.64\"},{\"atoms\":\"H-5 (1H, dd, J ~7.2, 2.3 Hz)\",\"atom_numbers\":[9],\"nucleus\":\"1H\",\"shift\":\"7.847\"},{\"atoms\":\"H-8 (1H, dd, J ~7.2, 2.2 Hz)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"7.939\"},{\"atoms\":\"enol OH (br s, ~26 Hz wide, 0.11 H)\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"1.76\"},{\"atoms\":\"OCH3 (5 sigma)\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"53.32\"},{\"atoms\":\"C-8 (6 sigma)\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"123.59\"},{\"atoms\":\"C-7 (4-5 sigma)\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"132.30\"},{\"atoms\":\"C-6 (6 sigma)\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"132.77\"},{\"atoms\":\"OCH3\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"3.85, 53.4\"},{\"atoms\":\"N2-CH3\",\"atom_numbers\":[18,18],\"nucleus\":\"HSQC\",\"shift\":\"3.37, 37.8\"},{\"atoms\":\"C8-H\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.94, 123.8\"},{\"atoms\":\"C6-H\",\"atom_numbers\":[10,10],\"nucleus\":\"HSQC\",\"shift\":\"7.63, 132.9\"},{\"atoms\":\"C7-H\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"7.60, 132.5\"},{\"atoms\":\"OCH3 -> ester C=O (3J)\",\"atom_numbers\":[1,3],\"nucleus\":\"HMBC\",\"shift\":\"3.85, 165.4\"},{\"atoms\":\"N2-CH3 -> C-3 (3J)\",\"atom_numbers\":[18,5],\"nucleus\":\"HMBC\",\"shift\":\"3.37, 113.7\"},{\"atoms\":\"H-6 -> C-8 (3J)\",\"atom_numbers\":[10,12],\"nucleus\":\"HMBC\",\"shift\":\"7.62, 123.5\"},{\"atoms\":\"H-7 -> C-8a (3J)\",\"atom_numbers\":[11,13],\"nucleus\":\"HMBC\",\"shift\":\"7.60, 135.9\"},{\"atoms\":\"H-5 / H-6\",\"atom_numbers\":[9,10],\"nucleus\":\"COSY\",\"shift\":\"7.85, 7.63\"},{\"atoms\":\"H-8 / H-7\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"7.94, 7.62\"}]},{\"name\":\"Water\",\"smiles\":\"O\",\"role\":\"impurity (moisture in sample/CDCl3)\",\"amount\":0.13,\"amount_basis\":\"1H singlet 1.560 (4 Hz wide), area 0.26 H / 2\",\"confidence\":\"probable\",\"reason\":\"sharp-ish singlet at the usual position of water in CDCl3; no HSQC peak\",\"forms_by\":\"adventitious\",\"assignments\":[{\"atoms\":\"H2O\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.560\"}]},{\"name\":\"Tetramethylsilane\",\"smiles\":\"C[Si](C)(C)C\",\"role\":\"chemical-shift reference in the solvent\",\"amount\":0.011,\"amount_basis\":\"1H singlet 0.000, area 0.134 H / 12\",\"confidence\":\"certain\",\"reason\":\"singlet at 0.000 ppm; 13C line not above noise\",\"forms_by\":\"added with CDCl3\",\"assignments\":[{\"atoms\":\"Si(CH3)4\",\"atom_numbers\":[1,3,4,5],\"nucleus\":\"1H\",\"shift\":\"0.000\"}]},{\"name\":\"Chloroform (residual CHCl3 of CDCl3)\",\"smiles\":\"ClC(Cl)Cl\",\"role\":\"NMR solvent residual\",\"amount\":0.07,\"amount_basis\":\"1H singlet 7.260, area ~0.065 H (narrow window)\",\"confidence\":\"certain\",\"reason\":\"7.260 singlet with HSQC to 77.2; CDCl3 triplet 77.16 in 13C\",\"forms_by\":\"solvent\",\"assignments\":[{\"atoms\":\"CHCl3\",\"atom_numbers\":[2],\"nucleus\":\"1H\",\"shift\":\"7.260\"},{\"atoms\":\"CDCl3 (1:1:1 t)\",\"atom_numbers\":[2],\"nucleus\":\"13C\",\"shift\":\"77.16\"},{\"atoms\":\"CHCl3\",\"atom_numbers\":[2,2],\"nucleus\":\"HSQC\",\"shift\":\"7.27, 77.2\"}]}],\"sets\":[{\"name\":\"E/Z geometry of the exocyclic C=N of the N-methyl by-product (no NOESY; data cannot tell them apart)\",\"members\":[{\"smiles\":\"CC1=CN(C)/C(=N/C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1\"},{\"smiles\":\"CC1=CN(C)/C(=N\\\\C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1\"}],\"confidence\":\"probable\",\"amount\":0.27}],\"unknowns\":[],\"absent\":[{\"name\":\"2-Amino-5-methylthiazole (reagent)\",\"smiles\":\"Cc1cnc(N)s1\",\"at_most\":0.003,\"amount_basis\":\"no thiazole CH signal between 6.0 and 7.2 ppm above 4 sigma (product H-4 singlet = 2450 sigma) and no third thiazole CH3 between 2.0 and 2.4 ppm\"},{\"name\":\"m-Xylene (reaction solvent)\",\"smiles\":\"Cc1cccc(C)c1\",\"at_most\":0.001,\"amount_basis\":\"no ArCH3 singlet at 2.2-2.4 ppm above 4 sigma (6H; product CH3 = 7400 sigma for 3H) and nothing at 6.9-7.2 ppm\"},{\"name\":\"Methanol (co-product)\",\"smiles\":\"CO\",\"at_most\":0.001,\"amount_basis\":\"no singlet at 3.42-3.55 ppm above 3 sigma; no 13C/HSQC peak near 50 ppm other than the ester OCH3\"},{\"name\":\"Amide-N-methyl isomer of the by-product (N-methyl-N-thiazolyl amide)\",\"smiles\":\"Cc1cnc(N(C)C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1\",\"at_most\":0.003,\"amount_basis\":\"no further N-CH3/thiazole-H singlet set above 4 sigma; the observed N-CH3 (3.88) shows HMBC to the ring CH carbon, which this isomer cannot give\"}]}\n```",
+ "report": {
+  "unit": "meloxicam (product) = 1.0 (mol per mol)",
+  "mass_balance": "Reference: meloxicam (product) = 1.00. Three benzothiazine species account for every organic signal: product 1.00, a ring-N-methylated by-product (N-(3,5-dimethylthiazol-2(3H)-ylidene) amide, the known meloxicam 'impurity C' type) 0.27, unreacted methyl ester 0.11. Benzothiazine balance 1.38 = 72 % product / 20 % by-product / 8 % starting ester (mol); ester conversion ~92 %, selectivity to meloxicam ~79 %. Aromatic integral 5.53 H vs 5.53 H expected from the three methyl-based amounts (4 x 1.38), so no hidden aromatic species. Free 2-amino-5-methylthiazole, m-xylene and methanol are not detected (work-up/evaporation removed them). Also present: water 0.13, TMS 0.011, residual CHCl3 ~0.07. Quantified from the 1H spectrum (d1 = 10 s, zg30) by line fitting of the methyl and thiazole-H singlets; agreement between signals of one compound is within ~1 %, I put ~3-5 % relative on the ratios. Caveats: shifts of the exchangeable protons are unusual (product OH read at 2.83, NH at 8.36 - the two are distinguished only by elimination); the by-product's amide linkage is inferred (its thiazoline half is proven by HMBC, the C=O is not seen), hence 'probable'. RDKit is not installed in the sandbox, so atom numbers were checked by counting heavy atoms in SMILES order (the order RDKit keeps), not by RDKit itself.\nNot assigned: no chromatogram, 19F or 31P was recorded, so none is assigned. Product: no HMBC peak from N-CH3 (3.67) is present; C=O 163.15, C-3 117.00 and thiazole C-5 128.26 have no 2D correlation and are placed by elimination; the H-6/H-7 COSY cross-peak lies on the diagonal (not resolved); 4J CH3/H-4 COSY not above t1 noise. By-product: H-8 (~8.08) and its HSQC/HMBC peaks are buried under the product's H-8; the 5-CH3 HSQC peak (2.45/11.8) is only a shoulder on the product's methyl peak; HMBC rows of H-6/H-7 are swamped by the product; quaternary C=O, C-4a, C-8a are at the 13C noise level (candidate lines 164.44, 127.87, 134.77 at 4-6 sigma, not assigned), C-4 is seen only through HMBC (151.8; a 1D line at 152.16 is 4.6 sigma); the H-5 HMBC peak at 7.96/134.1 is an unresolved C-8a/C-7 envelope and is left out; OH only as a fitted broad component under 2.47. Starting ester: N-CH3, C=O, C-3, C-4, C-4a, C-8a are below the 13C noise (N-CH3 ~37.8, C=O ~165.4, C-3 ~113.7, C-8a ~135.9 known only from HSQC/HMBC); C-5 (~125.7) and its HSQC peak coincide with the product's C-5 at 125.80; H-5/H-8 are named by analogy with the product.",
+  "compounds": [
+   {
+    "name": "Meloxicam (product)",
+    "smiles": "Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "1H singlets 2.470 (CH3, 3H), 3.673 (NCH3, 3H), 7.431 (thiazole H-4, 1H); the three agree within 1 %; reference = 1.0",
+    "confidence": "certain",
+    "reason": "2-amido-5-methylthiazole unit (CH3 2.47/12.5 -> CH 137.6; H-4 7.43 -> C-2 155.4 and CH3), 4 contiguous ArH with H-5 -> enol C-4 150.2, sultam NCH3 3.67/37.4, one NH (8.36) and one OH (2.83) each 1.0 H; 14 carbons all found; matches the scheme product.",
+    "forms_by": "aminolysis of the methyl ester by 2-amino-5-methylthiazole (loss of methanol)",
+    "assignments": [
+     {
+      "atoms": "thiazole 5-CH3 (3H, s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.470"
+     },
+     {
+      "atoms": "N2-CH3 (3H, s)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "3.673"
+     },
+     {
+      "atoms": "thiazole H-4 (1H, s)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.431"
+     },
+     {
+      "atoms": "H-6 and H-7 (2H, strongly coupled m; H-6 ~7.67, H-7 ~7.69)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.65-7.71"
+     },
+     {
+      "atoms": "H-5 (1H, dd-like m, J ~7 and ~2 Hz)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "7.882"
+     },
+     {
+      "atoms": "H-8 (1H, dd-like m, J ~7 and ~2 Hz)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "8.077"
+     },
+     {
+      "atoms": "amide NH (1H, br s, ~28 Hz wide)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "8.36"
+     },
+     {
+      "atoms": "enol OH (1H, br s, ~33 Hz wide; NH/OH placed by elimination)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "2.83"
+     },
+     {
+      "atoms": "thiazole 5-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "12.46"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "37.37"
+     },
+     {
+      "atoms": "C-3 (by elimination and analogy with by-product/ester; no 2D correlation)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "117.00"
+     },
+     {
+      "atoms": "C-8",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "124.24"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "125.80"
+     },
+     {
+      "atoms": "C-4a",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "126.87"
+     },
+     {
+      "atoms": "thiazole C-5 (by elimination)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "128.26"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "131.92"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "133.16"
+     },
+     {
+      "atoms": "C-8a",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "135.73"
+     },
+     {
+      "atoms": "thiazole C-4",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "137.63"
+     },
+     {
+      "atoms": "C-4 (enol C-OH)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "150.24"
+     },
+     {
+      "atoms": "thiazole C-2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "155.45"
+     },
+     {
+      "atoms": "amide C=O (by elimination)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "163.15"
+     },
+     {
+      "atoms": "thiazole 5-CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.47, 12.5"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.68, 37.5"
+     },
+     {
+      "atoms": "thiazole C4-H",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.43, 137.7"
+     },
+     {
+      "atoms": "C6-H",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.67, 133.1"
+     },
+     {
+      "atoms": "C7-H",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.68, 132.1"
+     },
+     {
+      "atoms": "C5-H",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.88, 125.9"
+     },
+     {
+      "atoms": "C8-H",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "8.08, 124.3"
+     },
+     {
+      "atoms": "5-CH3 -> thiazole C-4 (3J)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.47, 137.6"
+     },
+     {
+      "atoms": "thiazole H-4 -> thiazole C-2 (3J)",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.43, 155.4"
+     },
+     {
+      "atoms": "thiazole H-4 -> 5-CH3 (3J)",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.43, 12.4"
+     },
+     {
+      "atoms": "H-5 -> C-4 (3J)",
+      "atom_numbers": [
+       13,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.88, 150.3"
+     },
+     {
+      "atoms": "H-5 -> C-8a (3J)",
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.88, 136.0"
+     },
+     {
+      "atoms": "H-5 -> C-6 (2J); unresolved from H-5 -> C-7 (3J, 131.9) in F1",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.88, 133.3"
+     },
+     {
+      "atoms": "H-8 -> C-8a (2J)",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.08, 136.1"
+     },
+     {
+      "atoms": "H-8 -> C-6 (3J); unresolved from H-8 -> C-7 (2J)",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.08, 133.1"
+     },
+     {
+      "atoms": "H-8 -> C-4a (3J)",
+      "atom_numbers": [
+       16,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "8.08, 126.8"
+     },
+     {
+      "atoms": "H-7 -> C-8a (3J)",
+      "atom_numbers": [
+       15,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.68, 135.7"
+     },
+     {
+      "atoms": "H-6 -> C-7 (2J)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.67, 132.0"
+     },
+     {
+      "atoms": "H-6 -> C-5 (2J); envelope also holding H-7 -> C-5 and H-6 -> C-4a",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.67, 126.1"
+     },
+     {
+      "atoms": "H-6 -> C-8 (3J); F1 maximum pushed low by the neighbouring 126 envelope",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.67, 123.2"
+     },
+     {
+      "atoms": "H-8 / H-7",
+      "atom_numbers": [
+       16,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "8.08, 7.68"
+     },
+     {
+      "atoms": "H-5 / H-6",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "7.89, 7.65"
+     }
+    ]
+   },
+   {
+    "name": "N-(3,5-Dimethylthiazol-2(3H)-ylidene)-4-hydroxy-2-methyl-2H-1,2-benzothiazine-3-carboxamide 1,1-dioxide (thiazole-ring N-methyl meloxicam)",
+    "smiles": "CC1=CN(C)C(=NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1",
+    "role": "byproduct",
+    "amount": 0.27,
+    "amount_basis": "1H singlets 2.453, 3.609, 3.876 (3H each) and 7.295 (1H) give 0.273-0.274 relative to the product signals",
+    "confidence": "probable",
+    "reason": "Three methyl singlets in 3:3:3 with one olefinic singlet and 4 ArH. The extra methyl is N-CH3 (3.88/33.7, not OCH3) and sits on the thiazole ring nitrogen: it shows HMBC to both C-2 (152.8) and the ring CH carbon (124.8), and that CH proton (7.30) correlates back to N-CH3, C-2, C-5 (120.9) and the 5-CH3. Ring CH moves from 137.6 (aromatic thiazole) to 124.8 (thiazoline). The benzothiazine half mirrors the product (NCH3 3.61 -> C-3 115.9; H-5 -> C-4 151.8) and has no OCH3. Only ~1 exchangeable H (fitted ~0.25 H under 2.47), which fits the covalent ylidene amide and not the amide-N-methyl isomer (excluded by HMBC) or a thiazoliminium carboxylate salt (3 exchangeable H). Amide link itself not observed; E/Z not determined.",
+    "forms_by": "N-methylation of the thiazole ring nitrogen (of the aminothiazole or of meloxicam) by the methyl ester / liberated methanol at xylene reflux",
+    "assignments": [
+     {
+      "atoms": "thiazoline 5-CH3 (3H, s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "2.453"
+     },
+     {
+      "atoms": "N2-CH3 of benzothiazine (3H, s)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "3.609"
+     },
+     {
+      "atoms": "thiazoline N3-CH3 (3H, s)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.876"
+     },
+     {
+      "atoms": "thiazoline H-4 (1H, s)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "7.295"
+     },
+     {
+      "atoms": "H-5 (1H, dd, J ~7.2, 2.3 Hz)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.957"
+     },
+     {
+      "atoms": "H-6 (1H, m, overlapped by product)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.70"
+     },
+     {
+      "atoms": "H-7 (1H, td-like, J ~7.7 Hz)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.725"
+     },
+     {
+      "atoms": "H-8 (1H, buried under product H-8; seen by integral 8.02-8.15 = 1.27 H and COSY)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "~8.08"
+     },
+     {
+      "atoms": "enol OH (broad, ~15-20 Hz, ~0.25 H; hidden under the 2.47 methyls, found by line fitting - tentative)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "~2.48"
+     },
+     {
+      "atoms": "thiazoline 5-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "11.80"
+     },
+     {
+      "atoms": "thiazoline N3-CH3",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "33.65"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "37.63"
+     },
+     {
+      "atoms": "C-3 (4 sigma in 1D; confirmed by HMBC)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "115.84"
+     },
+     {
+      "atoms": "thiazoline C-5 (5 sigma in 1D; confirmed by HMBC)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "120.94"
+     },
+     {
+      "atoms": "C-8 (by analogy with product; its HSQC peak is buried)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "124.04"
+     },
+     {
+      "atoms": "thiazoline C-4",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "124.76"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "125.56"
+     },
+     {
+      "atoms": "C-7",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "132.98"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "133.60"
+     },
+     {
+      "atoms": "thiazoline C-2 (4 sigma in 1D; confirmed by HMBC)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "152.83"
+     },
+     {
+      "atoms": "thiazoline N3-CH3",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.88, 33.8"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.61, 37.7"
+     },
+     {
+      "atoms": "thiazoline C4-H",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.30, 124.9"
+     },
+     {
+      "atoms": "C5-H",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.96, 125.6"
+     },
+     {
+      "atoms": "C6-H (partly overlapped by product C6-H)",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.70, 133.4"
+     },
+     {
+      "atoms": "C7-H",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.72, 133.1"
+     },
+     {
+      "atoms": "N3-CH3 -> thiazoline C-2 (3J)",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.88, 152.8"
+     },
+     {
+      "atoms": "N3-CH3 -> thiazoline C-4 (3J)",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.88, 124.8"
+     },
+     {
+      "atoms": "thiazoline H-4 -> C-2 (3J)",
+      "atom_numbers": [
+       3,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.30, 152.7"
+     },
+     {
+      "atoms": "thiazoline H-4 -> N3-CH3 (3J)",
+      "atom_numbers": [
+       3,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.30, 33.7"
+     },
+     {
+      "atoms": "thiazoline H-4 -> 5-CH3 (3J)",
+      "atom_numbers": [
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.30, 11.8"
+     },
+     {
+      "atoms": "thiazoline H-4 -> C-5 (2J)",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.30, 120.9"
+     },
+     {
+      "atoms": "5-CH3 -> thiazoline C-4 (3J)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.46, 124.7"
+     },
+     {
+      "atoms": "N2-CH3 -> C-3 (3J)",
+      "atom_numbers": [
+       23,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.61, 115.9"
+     },
+     {
+      "atoms": "H-5 -> C-4 (3J)",
+      "atom_numbers": [
+       14,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.96, 151.8"
+     },
+     {
+      "atoms": "H-5 / H-6",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.96, 7.70"
+     },
+     {
+      "atoms": "H-7 / H-8",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "7.73, 8.09"
+     }
+    ]
+   },
+   {
+    "name": "Methyl 4-hydroxy-2-methyl-2H-1,2-benzothiazine-3-carboxylate 1,1-dioxide (starting ester)",
+    "smiles": "COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C",
+    "role": "starting material (unreacted)",
+    "amount": 0.11,
+    "amount_basis": "1H singlets 3.845 (OCH3) and 3.365 (NCH3), 3H each, both 0.110 relative to the product; OH 1.76 integrates 0.11",
+    "confidence": "certain",
+    "reason": "OCH3 3.85/53.3 with HMBC to an ester C=O at 165.4, NCH3 3.37/37.8 with HMBC to C-3 113.7, 4 ArH (7.94, 7.85, 7.61 x2) and one OH, all at 0.11; no thiazole signals at this level.",
+    "forms_by": "unreacted starting material",
+    "assignments": [
+     {
+      "atoms": "N2-CH3 (3H, s)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "3.365"
+     },
+     {
+      "atoms": "OCH3 (3H, s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.845"
+     },
+     {
+      "atoms": "H-6 and H-7 (2H, m)",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "7.58-7.64"
+     },
+     {
+      "atoms": "H-5 (1H, dd, J ~7.2, 2.3 Hz)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.847"
+     },
+     {
+      "atoms": "H-8 (1H, dd, J ~7.2, 2.2 Hz)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.939"
+     },
+     {
+      "atoms": "enol OH (br s, ~26 Hz wide, 0.11 H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "1.76"
+     },
+     {
+      "atoms": "OCH3 (5 sigma)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "53.32"
+     },
+     {
+      "atoms": "C-8 (6 sigma)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "123.59"
+     },
+     {
+      "atoms": "C-7 (4-5 sigma)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "132.30"
+     },
+     {
+      "atoms": "C-6 (6 sigma)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "132.77"
+     },
+     {
+      "atoms": "OCH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.85, 53.4"
+     },
+     {
+      "atoms": "N2-CH3",
+      "atom_numbers": [
+       18,
+       18
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.37, 37.8"
+     },
+     {
+      "atoms": "C8-H",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.94, 123.8"
+     },
+     {
+      "atoms": "C6-H",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.63, 132.9"
+     },
+     {
+      "atoms": "C7-H",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.60, 132.5"
+     },
+     {
+      "atoms": "OCH3 -> ester C=O (3J)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.85, 165.4"
+     },
+     {
+      "atoms": "N2-CH3 -> C-3 (3J)",
+      "atom_numbers": [
+       18,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.37, 113.7"
+     },
+     {
+      "atoms": "H-6 -> C-8 (3J)",
+      "atom_numbers": [
+       10,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.62, 123.5"
+     },
+     {
+      "atoms": "H-7 -> C-8a (3J)",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.60, 135.9"
+     },
+     {
+      "atoms": "H-5 / H-6",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "7.85, 7.63"
+     },
+     {
+      "atoms": "H-8 / H-7",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.94, 7.62"
+     }
+    ]
+   },
+   {
+    "name": "Water",
+    "smiles": "O",
+    "role": "impurity (moisture in sample/CDCl3)",
+    "amount": 0.13,
+    "amount_basis": "1H singlet 1.560 (4 Hz wide), area 0.26 H / 2",
+    "confidence": "probable",
+    "reason": "sharp-ish singlet at the usual position of water in CDCl3; no HSQC peak",
+    "forms_by": "adventitious",
+    "assignments": [
+     {
+      "atoms": "H2O",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   },
+   {
+    "name": "Tetramethylsilane",
+    "smiles": "C[Si](C)(C)C",
+    "role": "chemical-shift reference in the solvent",
+    "amount": 0.011,
+    "amount_basis": "1H singlet 0.000, area 0.134 H / 12",
+    "confidence": "certain",
+    "reason": "singlet at 0.000 ppm; 13C line not above noise",
+    "forms_by": "added with CDCl3",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000"
+     }
+    ]
+   },
+   {
+    "name": "Chloroform (residual CHCl3 of CDCl3)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent residual",
+    "amount": 0.07,
+    "amount_basis": "1H singlet 7.260, area ~0.065 H (narrow window)",
+    "confidence": "certain",
+    "reason": "7.260 singlet with HSQC to 77.2; CDCl3 triplet 77.16 in 13C",
+    "forms_by": "solvent",
+    "assignments": [
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.260"
+     },
+     {
+      "atoms": "CDCl3 (1:1:1 t)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16"
+     },
+     {
+      "atoms": "CHCl3",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.27, 77.2"
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "name": "E/Z geometry of the exocyclic C=N of the N-methyl by-product (no NOESY; data cannot tell them apart)",
+    "members": [
+     {
+      "smiles": "CC1=CN(C)/C(=N/C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1"
+     },
+     {
+      "smiles": "CC1=CN(C)/C(=N\\C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)S1"
+     }
+    ],
+    "confidence": "probable",
+    "amount": 0.27
+   }
+  ],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "2-Amino-5-methylthiazole (reagent)",
+    "smiles": "Cc1cnc(N)s1",
+    "at_most": 0.003,
+    "amount_basis": "no thiazole CH signal between 6.0 and 7.2 ppm above 4 sigma (product H-4 singlet = 2450 sigma) and no third thiazole CH3 between 2.0 and 2.4 ppm"
+   },
+   {
+    "name": "m-Xylene (reaction solvent)",
+    "smiles": "Cc1cccc(C)c1",
+    "at_most": 0.001,
+    "amount_basis": "no ArCH3 singlet at 2.2-2.4 ppm above 4 sigma (6H; product CH3 = 7400 sigma for 3H) and nothing at 6.9-7.2 ppm"
+   },
+   {
+    "name": "Methanol (co-product)",
+    "smiles": "CO",
+    "at_most": 0.001,
+    "amount_basis": "no singlet at 3.42-3.55 ppm above 3 sigma; no 13C/HSQC peak near 50 ppm other than the ester OCH3"
+   },
+   {
+    "name": "Amide-N-methyl isomer of the by-product (N-methyl-N-thiazolyl amide)",
+    "smiles": "Cc1cnc(N(C)C(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1",
+    "at_most": 0.003,
+    "amount_basis": "no further N-CH3/thiazole-H singlet set above 4 sigma; the observed N-CH3 (3.88) shows HMBC to the ring CH carbon, which this isomer cannot give"
+   }
+  ]
+ }
+}

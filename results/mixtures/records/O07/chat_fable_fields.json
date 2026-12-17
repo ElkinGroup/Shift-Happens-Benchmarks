@@ -1,0 +1,3107 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O07",
+ "seconds": 1740.1,
+ "dollars": 9.6372,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 55,
+ "tokens_detail": {
+  "input": 114,
+  "output": 163127,
+  "cache_write": 227263,
+  "cache_read": 4192900
+ },
+ "calls": [
+  {
+   "seconds": 1175.9,
+   "stop": "pause_turn",
+   "tokens": [
+    102,
+    106663,
+    151769,
+    3144110
+   ],
+   "model": "claude-fable-5-2"
+  },
+  {
+   "seconds": 480.7,
+   "stop": "end_turn",
+   "tokens": [
+    12,
+    56464,
+    75494,
+    1048790
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains five tyrosyl-phenylalaninol species: the desired product is the main one (about 56 mol %), with 8 % starting material left and three by-products. One by-product, a benzoate ester of the product at about 19 %, carries a benzoyl group the scheme cannot supply.\n\nAmounts are relative to product = 1.00, from line-fitted 1H areas (d1 = 10 s):\n\n| Compound | Amount | mol % | Key evidence |\n|---|---|---|---|\n| Desired product (phenol O-CH2CH2NMe2 ether) | 1.00 | 55.6 | NMe2 2.393 (6H), OCH2 3.959 t, NCH2 2.861 t; aryl-ether ring 6.78/115.6, 7.10/131.0; CH2OH still free (3.486 d / 64.0) |\n| Product O-benzoate ester (CH2-O-C(=O)Ph) | 0.35 | 19.3 | CH2O moved to 4.21 d / 65.5 with HMBC to an ester C=O at 167.0; extra benzoate ortho-H 7.94 / 130.3 reaching the same C=O; benzamide kept (7.87) |\n| Phenol O-methyl ether | 0.19 | 10.3 | 3H singlet 3.682 on a CH3 carbon at 55.2; aryl-ether ring; no NMe2 |\n| Unreacted starting material | 0.15 | 8.1 | free-phenol ring 7.00 / 6.68 (116.5; C-4 156.5); no NMe2 |\n| O,O'-bis-alkylated (phenol and primary alcohol) | 0.12 | 6.7 | second chain as an alkyl ether: CH-CH2-O 3.574 / 72.2 and OCH2 3.580 / 66.7 with mutual HMBC across O; two NMe2 singlets (2.368, 2.312) in 1:1 |\n\nThings to know before relying on this:\n\n- **Benzoate ester:** the structure is well supported, but its origin is not. My best guess is an N,O-dibenzoyl impurity in the starting material lot that was then alkylated at the phenol; that is worth checking.\n- **Product:** the ArO-CH2 (3.959) to C-4 HMBC cross-peak is not seen. The phenol-ether attachment rests on the ring shifts, the exact 6:2:2:1 integrals and the free CH2OH.\n- **O-methyl ether:** the OCH3 to C-4 HMBC peak is also missing, so this one is \"probable\". It most plausibly forms by methyl transfer from a quaternised reagent species.\n- **Atom numbers:** RDKit was not installed in the sandbox. I checked the numbering with my own SMILES-order parser (which also validated bond distances for every HSQC, HMBC and COSY pair), on the basis that RDKit keeps SMILES atom order; the numbers have not been run through RDKit itself.\n- **Minor species:** most 13C lines of the three smallest components are at or below the noise, and all aromatic multiplets between 7.1 and 7.5 overlap. The gaps are listed on the \"Not assigned:\" line.\n- **Absent:** no dioxane, free reagent or 2-(dimethylamino)ethanol is detectable. Water is about 0.18.\n- **Not recorded:** no chromatogram, 19F or 31P data were supplied.\n\n```json\n{\"unit\":\"desired product (O-[2-(dimethylamino)ethyl] ether) = 1.0\",\"mass_balance\":\"Unit: product = 1.00 (3.63 fitted area units per H; 1H zg30, d1 10 s; TMS 0.000, CDCl3 77.16). Five tyrosyl-phenylalaninol species account for all alpha-H (4.6-4.95) and N-CH signals: product 1.00 (55.6 mol %), product O-benzoate ester 0.35 (19.3 %), phenol O-methyl ether 0.19 (10.3 %), unreacted SM 0.15 (8.1 %), O,O'-bis-alkylated 0.12 (6.7 %); total 1.80, i.e. about 92 % of the phenol consumed. Checks: 3.90-4.07 region 14.35 found vs 14.28 calculated; benzoyl ortho-H region 7.74-7.98 16.2 found vs 15.6 calculated with two benzoyls on the ester; ArH 7.05-7.50 68.0 found vs 68.0 calculated; all four NMe2 singlets (2.405, 2.393, 2.368, 2.312) are accounted for, so no free reagent, 2-(dimethylamino)ethanol or 1,4-dioxane is left. Flags: (1) the benzoate ester carries a benzoyl group the scheme cannot supply - check the SM lot for N,O-dibenzoyl impurity; (2) O-methyl ether and bis-ether come from the reagent (methyl transfer; excess alkylation). Water about 0.18; CHCl3 residual under the aromatic envelope (HSQC 7.26/77.2). No chromatogram, 19F or 31P data were supplied. Atom numbers were checked with an in-house SMILES-order parser because RDKit was not available. Not assigned: Product - HMBC of ArO-CH2 3.959 (no cross-peak to C-4 or CH2N found; the weak 3.945 lobe belongs to the bis-ether), para-H 7.32 and Bz meta-H HMBC to 127-131 ppm carbons (unresolved blobs), N-CH to PhCH2 and to C=O (not found), COSY within the 7.14-7.32 Ph/Bz multiplets (on the diagonal), NH/OH (broad, no 2D peaks; NH pair interchangeable). Benzoate ester - quaternary carbons are below the 13C noise (seen only by HMBC: 170.7 amide C=O, 168.2 benzamide C=O, 167.0 ester C=O, 158.4 C-4, 137.9 Ph ipso, 134.5 Bz ipso, 128.8 Tyr C-1; benzoate ipso not located), benzyl Ph 1H (about 7.2-7.3) with its meta/para 13C lines and their 2D peaks (buried under product), Tyr CH-2/6 and CH-3/5 HSQC/COSY (not resolved from product), benzamide para 1H/13C tentative. O-methyl ether, SM, bis-ether (each 0.12-0.19) - most 13C lines are at or below noise (1D 13C S/N about 4-8 for 2C lines; unassigned weak lines 130.69, 129.12, 129.07, 128.85, 128.60, 128.56, 127.72, 127.59, 126.98 belong to their overlapped Ph/Bz CH; 127.59 and 128.60 are probably their coincident benzamide ortho/meta carbons), all Ph and benzamide meta/para 1H (overlap), NH/OH (broad signals at 5.96, 6.2-6.7, 2.83, 2.90 not attributed individually), OCH3 to C-4 HMBC of the methyl ether (not found), bis-ether Tyr ring H/C and ArO-CH2 carbon (under product), signals hidden under product multiplets where stated.\",\"compounds\":[{\"name\":\"N-benzoyl-O-[2-(dimethylamino)ethyl]-L-tyrosyl-L-phenylalaninol (desired product)\",\"smiles\":\"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\",\"role\":\"product\",\"amount\":1.0,\"amount_basis\":\"reference. 1H area per H = 3.63 (alpha-H t 4.682 = 3.633; NMe2 s 2.393 = 21.73/6 = 3.622; d1 = 10 s, line-fitted areas)\",\"confidence\":\"certain\",\"reason\":\"Complete spin systems (alpha-CH/beta-CH2; N-CH/CH2OH/PhCH2; OCH2CH2NMe2) in 6:2:2 ratio to the alpha-H within 0.3 %; aryl-ether ring (6.78/115.6, 7.10/131.0, C-4 157.3) instead of the phenol ring of the SM (6.68/116.5, C-4 156.5); CH2OH still free (3.49/64.0, cf. 72.3 in the ether and 65.5/4.21 in the ester); both amide C=O seen from the alpha-H (171.7, 167.4). Caveat: the ArO-CH2 (3.959) -> C-4 HMBC peak itself is not seen, so O-aryl attachment rests on shifts, integrals and exclusion of the CH2-O site.\",\"forms_by\":\"O-alkylation of the tyrosine phenoxide (K2CO3) by 2-(dimethylamino)ethyl chloride (via the aziridinium ion)\",\"assignments\":[{\"atoms\":\"benzamide ortho H (2H, dd, J 7.6/1.6)\",\"atom_numbers\":[17,21],\"nucleus\":\"1H\",\"shift\":\"7.897\"},{\"atoms\":\"benzamide para H (1H, m, overlapped)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"7.32\"},{\"atoms\":\"benzamide meta H (2H, m, overlapped)\",\"atom_numbers\":[18,20],\"nucleus\":\"1H\",\"shift\":\"7.29\"},{\"atoms\":\"benzyl Ph meta H (2H, m)\",\"atom_numbers\":[31,33],\"nucleus\":\"1H\",\"shift\":\"7.205\"},{\"atoms\":\"benzyl Ph para H (1H, m)\",\"atom_numbers\":[32],\"nucleus\":\"1H\",\"shift\":\"7.198\"},{\"atoms\":\"benzyl Ph ortho H (2H, m)\",\"atom_numbers\":[30,34],\"nucleus\":\"1H\",\"shift\":\"7.143\"},{\"atoms\":\"Tyr H-2/6 (2H, d, J 7.5)\",\"atom_numbers\":[9,35],\"nucleus\":\"1H\",\"shift\":\"7.102\"},{\"atoms\":\"Tyr H-3/5, ortho to O (2H, d, J 7.7)\",\"atom_numbers\":[8,36],\"nucleus\":\"1H\",\"shift\":\"6.783\"},{\"atoms\":\"benzamide NH (1H, br; interchangeable with 6.03)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"6.37\"},{\"atoms\":\"phenylalaninol NH (1H, br; interchangeable with 6.37)\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"6.03\"},{\"atoms\":\"Tyr alpha-CH (1H, t, J 7.0)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"4.682\"},{\"atoms\":\"phenylalaninol N-CH (1H, quintet, J 7.0)\",\"atom_numbers\":[25],\"nucleus\":\"1H\",\"shift\":\"4.006\"},{\"atoms\":\"ArO-CH2 (2H, t, J 7.0)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.959\"},{\"atoms\":\"CH2OH (2H, d, J 7.0)\",\"atom_numbers\":[26],\"nucleus\":\"1H\",\"shift\":\"3.486\"},{\"atoms\":\"Tyr beta-CH2 (2H, d, J 7.0)\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"3.125\"},{\"atoms\":\"CH2-NMe2 (2H, t, J 7.0)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"2.861\"},{\"atoms\":\"PhCH2 (2H, d, J 7.0)\",\"atom_numbers\":[28],\"nucleus\":\"1H\",\"shift\":\"2.711\"},{\"atoms\":\"OH (1H, br s; tentative)\",\"atom_numbers\":[27],\"nucleus\":\"1H\",\"shift\":\"2.53\"},{\"atoms\":\"N(CH3)2 (6H, s)\",\"atom_numbers\":[1,3],\"nucleus\":\"1H\",\"shift\":\"2.393\"},{\"atoms\":\"Tyr-C(=O)NH amide C=O\",\"atom_numbers\":[22],\"nucleus\":\"13C\",\"shift\":\"171.68\"},{\"atoms\":\"benzamide C=O\",\"atom_numbers\":[14],\"nucleus\":\"13C\",\"shift\":\"167.44\"},{\"atoms\":\"Tyr C-4 (C-O)\",\"atom_numbers\":[7],\"nucleus\":\"13C\",\"shift\":\"157.33\"},{\"atoms\":\"benzyl Ph ipso\",\"atom_numbers\":[29],\"nucleus\":\"13C\",\"shift\":\"137.91\"},{\"atoms\":\"benzamide ipso\",\"atom_numbers\":[16],\"nucleus\":\"13C\",\"shift\":\"134.57\"},{\"atoms\":\"benzamide para CH\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"131.48\"},{\"atoms\":\"Tyr C-2/6\",\"atom_numbers\":[9,35],\"nucleus\":\"13C\",\"shift\":\"130.95\"},{\"atoms\":\"Tyr C-1\",\"atom_numbers\":[10],\"nucleus\":\"13C\",\"shift\":\"129.39\"},{\"atoms\":\"benzyl Ph meta CH\",\"atom_numbers\":[31,33],\"nucleus\":\"13C\",\"shift\":\"129.33\"},{\"atoms\":\"benzyl Ph ortho CH\",\"atom_numbers\":[30,34],\"nucleus\":\"13C\",\"shift\":\"128.80\"},{\"atoms\":\"benzamide meta CH\",\"atom_numbers\":[18,20],\"nucleus\":\"13C\",\"shift\":\"128.63\"},{\"atoms\":\"benzamide ortho CH\",\"atom_numbers\":[17,21],\"nucleus\":\"13C\",\"shift\":\"127.38\"},{\"atoms\":\"benzyl Ph para CH\",\"atom_numbers\":[32],\"nucleus\":\"13C\",\"shift\":\"127.03\"},{\"atoms\":\"Tyr C-3/5\",\"atom_numbers\":[8,36],\"nucleus\":\"13C\",\"shift\":\"115.55\"},{\"atoms\":\"CH2OH\",\"atom_numbers\":[26],\"nucleus\":\"13C\",\"shift\":\"63.97\"},{\"atoms\":\"ArO-CH2\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"62.93\"},{\"atoms\":\"CH2-NMe2\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"58.59\"},{\"atoms\":\"Tyr alpha-CH\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"56.22\"},{\"atoms\":\"phenylalaninol N-CH\",\"atom_numbers\":[25],\"nucleus\":\"13C\",\"shift\":\"55.64\"},{\"atoms\":\"N(CH3)2\",\"atom_numbers\":[1,3],\"nucleus\":\"13C\",\"shift\":\"45.40\"},{\"atoms\":\"Tyr beta-CH2\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"37.11\"},{\"atoms\":\"PhCH2\",\"atom_numbers\":[28],\"nucleus\":\"13C\",\"shift\":\"36.13\"},{\"atoms\":\"benzamide ortho CH\",\"atom_numbers\":[17,17,21,21],\"nucleus\":\"HSQC\",\"shift\":\"7.898, 127.37\"},{\"atoms\":\"benzamide meta CH (overlapped column)\",\"atom_numbers\":[18,18,20,20],\"nucleus\":\"HSQC\",\"shift\":\"7.289, 128.74\"},{\"atoms\":\"benzamide para CH\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"7.315, 131.57\"},{\"atoms\":\"Ph meta CH\",\"atom_numbers\":[31,31,33,33],\"nucleus\":\"HSQC\",\"shift\":\"7.207, 129.43\"},{\"atoms\":\"Ph para CH\",\"atom_numbers\":[32,32],\"nucleus\":\"HSQC\",\"shift\":\"7.198, 126.90\"},{\"atoms\":\"Ph ortho CH\",\"atom_numbers\":[30,30,34,34],\"nucleus\":\"HSQC\",\"shift\":\"7.142, 128.79\"},{\"atoms\":\"Tyr CH-2/6\",\"atom_numbers\":[9,9,35,35],\"nucleus\":\"HSQC\",\"shift\":\"7.104, 130.93\"},{\"atoms\":\"Tyr CH-3/5\",\"atom_numbers\":[8,8,36,36],\"nucleus\":\"HSQC\",\"shift\":\"6.785, 115.51\"},{\"atoms\":\"Tyr alpha-CH\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"4.683, 56.23\"},{\"atoms\":\"N-CH (positive)\",\"atom_numbers\":[25,25],\"nucleus\":\"HSQC\",\"shift\":\"4.007, 55.62\"},{\"atoms\":\"ArO-CH2 (negative, CH2)\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"3.961, 62.89\"},{\"atoms\":\"CH2OH (negative)\",\"atom_numbers\":[26,26],\"nucleus\":\"HSQC\",\"shift\":\"3.486, 63.96\"},{\"atoms\":\"Tyr beta-CH2 (negative)\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"3.128, 37.09\"},{\"atoms\":\"CH2-N (negative)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"2.863, 58.58\"},{\"atoms\":\"PhCH2 (negative)\",\"atom_numbers\":[28,28],\"nucleus\":\"HSQC\",\"shift\":\"2.712, 36.23\"},{\"atoms\":\"N(CH3)2\",\"atom_numbers\":[1,1,3,3],\"nucleus\":\"HSQC\",\"shift\":\"2.394, 45.33\"},{\"atoms\":\"Bz ortho H -> benzamide C=O\",\"atom_numbers\":[17,14,21,14],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 167.44\"},{\"atoms\":\"Bz ortho H -> Bz ipso\",\"atom_numbers\":[17,16,21,16],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 134.59\"},{\"atoms\":\"Bz ortho H -> Bz para\",\"atom_numbers\":[17,19,21,19],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 131.49\"},{\"atoms\":\"Bz ortho H -> Bz meta (2J)\",\"atom_numbers\":[17,18,21,20],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 128.55\"},{\"atoms\":\"Bz ortho H -> other Bz ortho\",\"atom_numbers\":[17,21,21,17],\"nucleus\":\"HMBC\",\"shift\":\"7.896, 127.38\"},{\"atoms\":\"Bz meta H -> Bz ipso\",\"atom_numbers\":[18,16,20,16],\"nucleus\":\"HMBC\",\"shift\":\"7.293, 134.36\"},{\"atoms\":\"Ph meta H -> Ph ipso\",\"atom_numbers\":[31,29,33,29],\"nucleus\":\"HMBC\",\"shift\":\"7.204, 137.94\"},{\"atoms\":\"Ph meta H -> other Ph meta\",\"atom_numbers\":[31,33,33,31],\"nucleus\":\"HMBC\",\"shift\":\"7.204, 129.47\"},{\"atoms\":\"Ph ortho H -> PhCH2\",\"atom_numbers\":[30,28,34,28],\"nucleus\":\"HMBC\",\"shift\":\"7.144, 36.20\"},{\"atoms\":\"Ph ortho H -> Ph ipso (2J)\",\"atom_numbers\":[30,29,34,29],\"nucleus\":\"HMBC\",\"shift\":\"7.138, 138.19\"},{\"atoms\":\"Ph ortho H -> Ph meta (2J)\",\"atom_numbers\":[30,31,34,33],\"nucleus\":\"HMBC\",\"shift\":\"7.144, 129.17\"},{\"atoms\":\"Tyr H-2/6 -> C-4\",\"atom_numbers\":[9,7,35,7],\"nucleus\":\"HMBC\",\"shift\":\"7.100, 157.37\"},{\"atoms\":\"Tyr H-2/6 -> C-3/5 (2J)\",\"atom_numbers\":[9,8,35,36],\"nucleus\":\"HMBC\",\"shift\":\"7.100, 115.54\"},{\"atoms\":\"Tyr H-2/6 -> beta-CH2\",\"atom_numbers\":[9,11,35,11],\"nucleus\":\"HMBC\",\"shift\":\"7.103, 37.01\"},{\"atoms\":\"Tyr H-3/5 -> C-4 (2J)\",\"atom_numbers\":[8,7,36,7],\"nucleus\":\"HMBC\",\"shift\":\"6.782, 157.49\"},{\"atoms\":\"Tyr H-3/5 -> C-1\",\"atom_numbers\":[8,10,36,10],\"nucleus\":\"HMBC\",\"shift\":\"6.785, 129.8\"},{\"atoms\":\"Tyr H-3/5 -> C-5/3\",\"atom_numbers\":[8,36,36,8],\"nucleus\":\"HMBC\",\"shift\":\"6.782, 115.62\"},{\"atoms\":\"alpha-H -> amide C=O\",\"atom_numbers\":[12,22],\"nucleus\":\"HMBC\",\"shift\":\"4.681, 171.73\"},{\"atoms\":\"alpha-H -> benzamide C=O\",\"atom_numbers\":[12,14],\"nucleus\":\"HMBC\",\"shift\":\"4.681, 167.43\"},{\"atoms\":\"alpha-H -> Tyr C-1\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"4.684, 129.41\"},{\"atoms\":\"alpha-H -> beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"4.681, 37.13\"},{\"atoms\":\"N-CH -> Ph ipso\",\"atom_numbers\":[25,29],\"nucleus\":\"HMBC\",\"shift\":\"4.005, 137.89\"},{\"atoms\":\"N-CH -> CH2OH\",\"atom_numbers\":[25,26],\"nucleus\":\"HMBC\",\"shift\":\"4.005, 63.98\"},{\"atoms\":\"CH2OH -> N-CH\",\"atom_numbers\":[26,25],\"nucleus\":\"HMBC\",\"shift\":\"3.488, 55.60\"},{\"atoms\":\"beta-CH2 -> amide C=O\",\"atom_numbers\":[11,22],\"nucleus\":\"HMBC\",\"shift\":\"3.126, 171.73\"},{\"atoms\":\"beta-CH2 -> Tyr C-2/6\",\"atom_numbers\":[11,9,11,35],\"nucleus\":\"HMBC\",\"shift\":\"3.123, 130.94\"},{\"atoms\":\"beta-CH2 -> alpha-C\",\"atom_numbers\":[11,12],\"nucleus\":\"HMBC\",\"shift\":\"3.126, 56.23\"},{\"atoms\":\"NCH2 -> OCH2\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"2.859, 62.87\"},{\"atoms\":\"NCH2 -> N(CH3)2\",\"atom_numbers\":[4,1,4,3],\"nucleus\":\"HMBC\",\"shift\":\"2.859, 45.37\"},{\"atoms\":\"PhCH2 -> Ph ipso\",\"atom_numbers\":[28,29],\"nucleus\":\"HMBC\",\"shift\":\"2.710, 137.87\"},{\"atoms\":\"PhCH2 -> Ph ortho\",\"atom_numbers\":[28,30,28,34],\"nucleus\":\"HMBC\",\"shift\":\"2.710, 128.91\"},{\"atoms\":\"PhCH2 -> CH2OH\",\"atom_numbers\":[28,26],\"nucleus\":\"HMBC\",\"shift\":\"2.713, 63.99\"},{\"atoms\":\"PhCH2 -> N-CH\",\"atom_numbers\":[28,25],\"nucleus\":\"HMBC\",\"shift\":\"2.710, 55.65\"},{\"atoms\":\"NCH3 -> NCH2\",\"atom_numbers\":[1,4,3,4],\"nucleus\":\"HMBC\",\"shift\":\"2.396, 58.61\"},{\"atoms\":\"NCH3 -> other NCH3\",\"atom_numbers\":[1,3,3,1],\"nucleus\":\"HMBC\",\"shift\":\"2.393, 45.45\"},{\"atoms\":\"Bz ortho H / meta H\",\"atom_numbers\":[17,18,21,20],\"nucleus\":\"COSY\",\"shift\":\"7.896, 7.29\"},{\"atoms\":\"Bz meta H / ortho H\",\"atom_numbers\":[18,17,20,21],\"nucleus\":\"COSY\",\"shift\":\"7.290, 7.90\"},{\"atoms\":\"Tyr H-2/6 / H-3/5\",\"atom_numbers\":[9,8,35,36],\"nucleus\":\"COSY\",\"shift\":\"7.103, 6.79\"},{\"atoms\":\"Tyr H-3/5 / H-2/6\",\"atom_numbers\":[8,9,36,35],\"nucleus\":\"COSY\",\"shift\":\"6.782, 7.10\"},{\"atoms\":\"alpha-H / beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"4.681, 3.13\"},{\"atoms\":\"beta-CH2 / alpha-H\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"3.123, 4.69\"},{\"atoms\":\"N-CH / CH2OH\",\"atom_numbers\":[25,26],\"nucleus\":\"COSY\",\"shift\":\"4.005, 3.48\"},{\"atoms\":\"CH2OH / N-CH\",\"atom_numbers\":[26,25],\"nucleus\":\"COSY\",\"shift\":\"3.485, 4.01\"},{\"atoms\":\"N-CH / PhCH2\",\"atom_numbers\":[25,28],\"nucleus\":\"COSY\",\"shift\":\"4.008, 2.69\"},{\"atoms\":\"PhCH2 / N-CH\",\"atom_numbers\":[28,25],\"nucleus\":\"COSY\",\"shift\":\"2.710, 4.00\"},{\"atoms\":\"OCH2 / NCH2\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"3.961, 2.86\"},{\"atoms\":\"NCH2 / OCH2\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"2.859, 3.96\"}]},{\"name\":\"O-benzoate ester of the product: N-benzoyl-O-[2-(dimethylamino)ethyl]-L-tyrosyl-L-phenylalaninol benzoate (not in the scheme)\",\"smiles\":\"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1\",\"role\":\"by-product (not on the scheme)\",\"amount\":0.348,\"amount_basis\":\"mean of seven resolved 1H signals / product per-H area 3.63: alpha-H 4.816 (0.338), N-CH 4.361 (0.354), CH2O d 4.212 (0.348), NMe2 2.405 (0.351), beta-CH2 3.078 (0.340), PhCH2 2.972 (0.345), NCH2 2.782 (0.360); extra benzoate ortho-H 7.941 gives 0.348\",\"confidence\":\"probable\",\"reason\":\"Second full set of product-like spin systems, but the CH2O is acylated (2H d 4.21 / 65.5 vs 3.49 / 64.0; N-CH 4.36 / 52.9) and shows HMBC to an ester C=O at 167.0, the same carbonyl reached from an additional 2H benzoate ortho signal (7.94 / 130.3; para C 132.3). A benzamide ortho 2H (7.87 / 127.5 -> 134.5, 168.2) is retained, the aromatic integral needs 17 ArH for this species, and the ArO-CH2 (3.996) -> C-4 (158.4) HMBC proves the aminoethyl chain is on the phenol oxygen.\",\"forms_by\":\"Needs a benzoyl donor that the scheme does not contain: most likely an N,O-dibenzoylated impurity carried in with the starting material (over-benzoylation at the primary OH) that is O-alkylated at the phenol exactly like the SM; intermolecular benzoyl transfer is the less likely alternative\",\"assignments\":[{\"atoms\":\"benzoate (ester) ortho H (2H, dd, J 7.8/1.5)\",\"atom_numbers\":[31,35],\"nucleus\":\"1H\",\"shift\":\"7.941\"},{\"atoms\":\"benzamide ortho H (2H, dd, J 7.8/1.5)\",\"atom_numbers\":[17,21],\"nucleus\":\"1H\",\"shift\":\"7.866\"},{\"atoms\":\"benzoate para H (1H, t, J 7.6; overlapped with para H of minor benzamides)\",\"atom_numbers\":[33],\"nucleus\":\"1H\",\"shift\":\"7.465\"},{\"atoms\":\"benzamide para H (1H, m; tentative)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"7.44\"},{\"atoms\":\"benzoate meta H (2H, m)\",\"atom_numbers\":[32,34],\"nucleus\":\"1H\",\"shift\":\"7.364\"},{\"atoms\":\"benzamide meta H (2H, m, overlapped with benzoate meta)\",\"atom_numbers\":[18,20],\"nucleus\":\"1H\",\"shift\":\"7.36\"},{\"atoms\":\"Tyr H-2/6 (2H, d, overlapped with product)\",\"atom_numbers\":[9,43],\"nucleus\":\"1H\",\"shift\":\"7.115\"},{\"atoms\":\"Tyr H-3/5 (2H, d, J 7.7)\",\"atom_numbers\":[8,44],\"nucleus\":\"1H\",\"shift\":\"6.793\"},{\"atoms\":\"NH (1H, br; which NH not determined)\",\"atom_numbers\":[13],\"nucleus\":\"1H\",\"shift\":\"6.42\"},{\"atoms\":\"NH (1H, br; which NH not determined)\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"5.80\"},{\"atoms\":\"Tyr alpha-CH (1H, t, J 7.0)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"4.816\"},{\"atoms\":\"N-CH (1H, quintet, J 7.0)\",\"atom_numbers\":[25],\"nucleus\":\"1H\",\"shift\":\"4.361\"},{\"atoms\":\"CH2-OC(=O)Ph (2H, d, J 7.0)\",\"atom_numbers\":[26],\"nucleus\":\"1H\",\"shift\":\"4.212\"},{\"atoms\":\"ArO-CH2 (2H, t, J 7.0)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.996\"},{\"atoms\":\"Tyr beta-CH2 (2H, d, J 7.0)\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"3.078\"},{\"atoms\":\"PhCH2 (2H, d, J 7.0)\",\"atom_numbers\":[36],\"nucleus\":\"1H\",\"shift\":\"2.972\"},{\"atoms\":\"CH2-NMe2 (2H, t, J 7.0)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"2.782\"},{\"atoms\":\"N(CH3)2 (6H, s)\",\"atom_numbers\":[1,3],\"nucleus\":\"1H\",\"shift\":\"2.405\"},{\"atoms\":\"benzoate para CH\",\"atom_numbers\":[33],\"nucleus\":\"13C\",\"shift\":\"132.32\"},{\"atoms\":\"benzamide para CH (may coincide with minor benzamides)\",\"atom_numbers\":[19],\"nucleus\":\"13C\",\"shift\":\"131.64\"},{\"atoms\":\"Tyr C-2/6\",\"atom_numbers\":[9,43],\"nucleus\":\"13C\",\"shift\":\"130.77\"},{\"atoms\":\"benzoate ortho CH\",\"atom_numbers\":[31,35],\"nucleus\":\"13C\",\"shift\":\"130.30\"},{\"atoms\":\"benzyl Ph ortho CH (from PhCH2 HMBC; tentative)\",\"atom_numbers\":[38,42],\"nucleus\":\"13C\",\"shift\":\"129.00\"},{\"atoms\":\"benzamide meta CH\",\"atom_numbers\":[18,20],\"nucleus\":\"13C\",\"shift\":\"128.88\"},{\"atoms\":\"benzoate meta CH\",\"atom_numbers\":[32,34],\"nucleus\":\"13C\",\"shift\":\"128.39\"},{\"atoms\":\"benzamide ortho CH\",\"atom_numbers\":[17,21],\"nucleus\":\"13C\",\"shift\":\"127.49\"},{\"atoms\":\"Tyr C-3/5\",\"atom_numbers\":[8,44],\"nucleus\":\"13C\",\"shift\":\"115.19\"},{\"atoms\":\"CH2-O-benzoate\",\"atom_numbers\":[26],\"nucleus\":\"13C\",\"shift\":\"65.54\"},{\"atoms\":\"ArO-CH2 (shoulder of product 63.97)\",\"atom_numbers\":[5],\"nucleus\":\"13C\",\"shift\":\"63.84\"},{\"atoms\":\"CH2-NMe2 (coincident with product)\",\"atom_numbers\":[4],\"nucleus\":\"13C\",\"shift\":\"58.59\"},{\"atoms\":\"Tyr alpha-CH\",\"atom_numbers\":[12],\"nucleus\":\"13C\",\"shift\":\"55.89\"},{\"atoms\":\"N-CH\",\"atom_numbers\":[25],\"nucleus\":\"13C\",\"shift\":\"52.94\"},{\"atoms\":\"N(CH3)2\",\"atom_numbers\":[1,3],\"nucleus\":\"13C\",\"shift\":\"44.24\"},{\"atoms\":\"PhCH2\",\"atom_numbers\":[36],\"nucleus\":\"13C\",\"shift\":\"37.01\"},{\"atoms\":\"Tyr beta-CH2\",\"atom_numbers\":[11],\"nucleus\":\"13C\",\"shift\":\"36.69\"},{\"atoms\":\"benzoate ortho CH\",\"atom_numbers\":[31,31,35,35],\"nucleus\":\"HSQC\",\"shift\":\"7.941, 130.32\"},{\"atoms\":\"benzamide ortho CH\",\"atom_numbers\":[17,17,21,21],\"nucleus\":\"HSQC\",\"shift\":\"7.869, 127.48\"},{\"atoms\":\"benzoate para CH\",\"atom_numbers\":[33,33],\"nucleus\":\"HSQC\",\"shift\":\"7.463, 132.06\"},{\"atoms\":\"benzoate meta CH (one unresolved peak with benzamide meta)\",\"atom_numbers\":[32,32,34,34],\"nucleus\":\"HSQC\",\"shift\":\"7.363, 128.56\"},{\"atoms\":\"benzamide meta CH (same unresolved peak)\",\"atom_numbers\":[18,18,20,20],\"nucleus\":\"HSQC\",\"shift\":\"7.363, 128.56\"},{\"atoms\":\"Tyr alpha-CH\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"4.818, 55.95\"},{\"atoms\":\"N-CH\",\"atom_numbers\":[25,25],\"nucleus\":\"HSQC\",\"shift\":\"4.362, 52.96\"},{\"atoms\":\"CH2-O-benzoate (negative)\",\"atom_numbers\":[26,26],\"nucleus\":\"HSQC\",\"shift\":\"4.213, 65.55\"},{\"atoms\":\"ArO-CH2 (negative)\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"3.996, 63.81\"},{\"atoms\":\"Tyr beta-CH2 (negative)\",\"atom_numbers\":[11,11],\"nucleus\":\"HSQC\",\"shift\":\"3.080, 36.73\"},{\"atoms\":\"PhCH2 (negative)\",\"atom_numbers\":[36,36],\"nucleus\":\"HSQC\",\"shift\":\"2.972, 37.00\"},{\"atoms\":\"CH2-N (negative)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"2.783, 58.58\"},{\"atoms\":\"N(CH3)2 (F1 shoulder of the product NMe2 peak)\",\"atom_numbers\":[1,1,3,3],\"nucleus\":\"HSQC\",\"shift\":\"2.40, 44.3\"},{\"atoms\":\"benzoate ortho H -> ester C=O\",\"atom_numbers\":[31,28,35,28],\"nucleus\":\"HMBC\",\"shift\":\"7.941, 166.94\"},{\"atoms\":\"benzoate ortho H -> para C\",\"atom_numbers\":[31,33,35,33],\"nucleus\":\"HMBC\",\"shift\":\"7.941, 132.56\"},{\"atoms\":\"benzoate ortho H -> other ortho C (unresolved from ipso)\",\"atom_numbers\":[31,35,35,31],\"nucleus\":\"HMBC\",\"shift\":\"7.944, 129.9\"},{\"atoms\":\"benzoate ortho H -> meta C (2J)\",\"atom_numbers\":[31,32,35,34],\"nucleus\":\"HMBC\",\"shift\":\"7.944, 128.5\"},{\"atoms\":\"benzamide ortho H -> benzamide C=O\",\"atom_numbers\":[17,14,21,14],\"nucleus\":\"HMBC\",\"shift\":\"7.868, 168.2\"},{\"atoms\":\"benzamide ortho H -> ipso C\",\"atom_numbers\":[17,16,21,16],\"nucleus\":\"HMBC\",\"shift\":\"7.861, 134.5\"},{\"atoms\":\"benzamide ortho H -> para C\",\"atom_numbers\":[17,19,21,19],\"nucleus\":\"HMBC\",\"shift\":\"7.861, 131.75\"},{\"atoms\":\"benzamide ortho H -> other ortho C\",\"atom_numbers\":[17,21,21,17],\"nucleus\":\"HMBC\",\"shift\":\"7.861, 127.46\"},{\"atoms\":\"benzoate para H -> ortho C\",\"atom_numbers\":[33,31,33,35],\"nucleus\":\"HMBC\",\"shift\":\"7.468, 130.0\"},{\"atoms\":\"benzoate meta H -> para C (2J)\",\"atom_numbers\":[32,33,34,33],\"nucleus\":\"HMBC\",\"shift\":\"7.363, 132.36\"},{\"atoms\":\"benzamide meta H -> ipso C\",\"atom_numbers\":[18,16,20,16],\"nucleus\":\"HMBC\",\"shift\":\"7.360, 134.49\"},{\"atoms\":\"Tyr H-2/6 -> C-4\",\"atom_numbers\":[9,7,43,7],\"nucleus\":\"HMBC\",\"shift\":\"7.119, 158.2\"},{\"atoms\":\"Tyr H-3/5 -> C-4 (2J)\",\"atom_numbers\":[8,7,44,7],\"nucleus\":\"HMBC\",\"shift\":\"6.798, 158.34\"},{\"atoms\":\"alpha-H -> amide C=O\",\"atom_numbers\":[12,22],\"nucleus\":\"HMBC\",\"shift\":\"4.814, 170.66\"},{\"atoms\":\"alpha-H -> Tyr C-1\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"4.814, 128.79\"},{\"atoms\":\"alpha-H -> beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"4.814, 36.64\"},{\"atoms\":\"N-CH -> Ph ipso\",\"atom_numbers\":[25,37],\"nucleus\":\"HMBC\",\"shift\":\"4.361, 137.94\"},{\"atoms\":\"N-CH -> CH2O\",\"atom_numbers\":[25,26],\"nucleus\":\"HMBC\",\"shift\":\"4.361, 65.42\"},{\"atoms\":\"N-CH -> PhCH2\",\"atom_numbers\":[25,36],\"nucleus\":\"HMBC\",\"shift\":\"4.361, 36.91\"},{\"atoms\":\"CH2O -> benzoate C=O\",\"atom_numbers\":[26,28],\"nucleus\":\"HMBC\",\"shift\":\"4.211, 167.07\"},{\"atoms\":\"CH2O -> N-CH\",\"atom_numbers\":[26,25],\"nucleus\":\"HMBC\",\"shift\":\"4.215, 52.92\"},{\"atoms\":\"CH2O -> PhCH2\",\"atom_numbers\":[26,36],\"nucleus\":\"HMBC\",\"shift\":\"4.211, 37.03\"},{\"atoms\":\"ArO-CH2 -> Tyr C-4\",\"atom_numbers\":[5,7],\"nucleus\":\"HMBC\",\"shift\":\"3.996, 158.38\"},{\"atoms\":\"ArO-CH2 -> CH2N\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"3.996, 58.53\"},{\"atoms\":\"beta-CH2 -> Tyr C-2/6\",\"atom_numbers\":[11,9,11,43],\"nucleus\":\"HMBC\",\"shift\":\"3.075, 130.80\"},{\"atoms\":\"beta-CH2 -> Tyr C-1\",\"atom_numbers\":[11,10],\"nucleus\":\"HMBC\",\"shift\":\"3.078, 128.70\"},{\"atoms\":\"beta-CH2 -> alpha-C\",\"atom_numbers\":[11,12],\"nucleus\":\"HMBC\",\"shift\":\"3.078, 55.86\"},{\"atoms\":\"PhCH2 -> Ph ortho\",\"atom_numbers\":[36,38,36,42],\"nucleus\":\"HMBC\",\"shift\":\"2.970, 128.93\"},{\"atoms\":\"PhCH2 -> CH2O\",\"atom_numbers\":[36,26],\"nucleus\":\"HMBC\",\"shift\":\"2.974, 65.52\"},{\"atoms\":\"PhCH2 -> N-CH\",\"atom_numbers\":[36,25],\"nucleus\":\"HMBC\",\"shift\":\"2.970, 52.96\"},{\"atoms\":\"NCH2 -> OCH2\",\"atom_numbers\":[4,5],\"nucleus\":\"HMBC\",\"shift\":\"2.783, 63.84\"},{\"atoms\":\"NCH2 -> N(CH3)2\",\"atom_numbers\":[4,1,4,3],\"nucleus\":\"HMBC\",\"shift\":\"2.783, 44.24\"},{\"atoms\":\"NCH3 -> NCH2\",\"atom_numbers\":[1,4,3,4],\"nucleus\":\"HMBC\",\"shift\":\"2.402, 58.60\"},{\"atoms\":\"NCH3 -> other NCH3\",\"atom_numbers\":[1,3,3,1],\"nucleus\":\"HMBC\",\"shift\":\"2.405, 44.11\"},{\"atoms\":\"benzoate ortho H / meta H\",\"atom_numbers\":[31,32,35,34],\"nucleus\":\"COSY\",\"shift\":\"7.941, 7.34\"},{\"atoms\":\"benzoate meta H / ortho H\",\"atom_numbers\":[32,31,34,35],\"nucleus\":\"COSY\",\"shift\":\"7.363, 7.92\"},{\"atoms\":\"benzamide ortho H / meta H (shoulder)\",\"atom_numbers\":[17,18,21,20],\"nucleus\":\"COSY\",\"shift\":\"7.864, 7.36\"},{\"atoms\":\"alpha-H / beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"4.814, 3.08\"},{\"atoms\":\"beta-CH2 / alpha-H\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"3.078, 4.81\"},{\"atoms\":\"N-CH / PhCH2\",\"atom_numbers\":[25,36],\"nucleus\":\"COSY\",\"shift\":\"4.361, 2.97\"},{\"atoms\":\"PhCH2 / N-CH\",\"atom_numbers\":[36,25],\"nucleus\":\"COSY\",\"shift\":\"2.970, 4.36\"},{\"atoms\":\"N-CH / CH2O (close to diagonal)\",\"atom_numbers\":[25,26],\"nucleus\":\"COSY\",\"shift\":\"4.361, 4.20\"},{\"atoms\":\"CH2O / N-CH (close to diagonal)\",\"atom_numbers\":[26,25],\"nucleus\":\"COSY\",\"shift\":\"4.211, 4.37\"},{\"atoms\":\"NCH2 / OCH2\",\"atom_numbers\":[4,5],\"nucleus\":\"COSY\",\"shift\":\"2.783, 3.99\"},{\"atoms\":\"OCH2 / NCH2\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"3.999, 2.79\"}]},{\"name\":\"N-benzoyl-O-methyl-L-tyrosyl-L-phenylalaninol (phenol O-methyl ether)\",\"smiles\":\"COc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1\",\"role\":\"by-product\",\"amount\":0.186,\"amount_basis\":\"mean of OCH3 s 3.682 (2.047/3 -> 0.188), alpha-H t 4.608 (0.185), N-CH quintet 4.172 (0.186), CH2OH d 3.482 (0.176), beta-CH2 d 3.137 (0.19), each / 3.63\",\"confidence\":\"probable\",\"reason\":\"Product-like skeleton with free CH2OH (3.48 d) but no NMe2 or OCH2CH2N signals; instead a 3H singlet at 3.682 on a CH3 carbon at 55.2 (HSQC, positive) in exactly the molar amount of the alpha-H / N-CH; aryl-ether ring (6.77/114.8, 7.08/131.0, C-4 158.8 by HMBC), not the phenol ring. The OCH3 -> C-4 HMBC peak is not seen, hence probable.\",\"forms_by\":\"O-methylation of the phenoxide by methyl transfer from a quaternised reagent species (N,N-dimethylaziridinium / its piperazinediium dimer) instead of ring-opening\",\"assignments\":[{\"atoms\":\"benzamide ortho H (2H, m; overlapped with SM and bis-ether)\",\"atom_numbers\":[13,17],\"nucleus\":\"1H\",\"shift\":\"7.77\"},{\"atoms\":\"Tyr H-2/6 (2H, d, J 7.7)\",\"atom_numbers\":[5,31],\"nucleus\":\"1H\",\"shift\":\"7.084\"},{\"atoms\":\"Tyr H-3/5 (2H, d, J 7.8; overlapped with product)\",\"atom_numbers\":[4,32],\"nucleus\":\"1H\",\"shift\":\"6.774\"},{\"atoms\":\"Tyr alpha-CH (1H, t, J 7.0)\",\"atom_numbers\":[8],\"nucleus\":\"1H\",\"shift\":\"4.608\"},{\"atoms\":\"N-CH (1H, quintet, J 7.0)\",\"atom_numbers\":[21],\"nucleus\":\"1H\",\"shift\":\"4.172\"},{\"atoms\":\"ArOCH3 (3H, s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"3.682\"},{\"atoms\":\"CH2OH (2H, d, J 7.0; beside product doublet)\",\"atom_numbers\":[22],\"nucleus\":\"1H\",\"shift\":\"3.482\"},{\"atoms\":\"Tyr beta-CH2 (2H, d, J 7.0; low-field line 3.143, other under product)\",\"atom_numbers\":[7],\"nucleus\":\"1H\",\"shift\":\"3.137\"},{\"atoms\":\"PhCH2 (2H, d; under product 2.711 d, from line fit)\",\"atom_numbers\":[24],\"nucleus\":\"1H\",\"shift\":\"2.715\"},{\"atoms\":\"Tyr C-2/6\",\"atom_numbers\":[5,31],\"nucleus\":\"13C\",\"shift\":\"131.02\"},{\"atoms\":\"Tyr C-3/5\",\"atom_numbers\":[4,32],\"nucleus\":\"13C\",\"shift\":\"114.76\"},{\"atoms\":\"ArOCH3 (weak, S/N ~5)\",\"atom_numbers\":[1],\"nucleus\":\"13C\",\"shift\":\"55.24\"},{\"atoms\":\"N-CH (weak, S/N ~5)\",\"atom_numbers\":[21],\"nucleus\":\"13C\",\"shift\":\"54.90\"},{\"atoms\":\"ArOCH3 (positive)\",\"atom_numbers\":[1,1],\"nucleus\":\"HSQC\",\"shift\":\"3.683, 55.25\"},{\"atoms\":\"N-CH\",\"atom_numbers\":[21,21],\"nucleus\":\"HSQC\",\"shift\":\"4.172, 54.95\"},{\"atoms\":\"Tyr alpha-CH (unresolved from SM alpha-CH)\",\"atom_numbers\":[8,8],\"nucleus\":\"HSQC\",\"shift\":\"4.611, 55.93\"},{\"atoms\":\"Tyr CH-2/6\",\"atom_numbers\":[5,5,31,31],\"nucleus\":\"HSQC\",\"shift\":\"7.087, 130.81\"},{\"atoms\":\"Tyr CH-3/5 (F1 shoulder of product peak)\",\"atom_numbers\":[4,4,32,32],\"nucleus\":\"HSQC\",\"shift\":\"6.777, 114.65\"},{\"atoms\":\"alpha-H -> amide C=O (column shared with SM alpha-H)\",\"atom_numbers\":[8,18],\"nucleus\":\"HMBC\",\"shift\":\"4.608, 172.28\"},{\"atoms\":\"alpha-H -> benzamide C=O (column shared with SM alpha-H)\",\"atom_numbers\":[8,10],\"nucleus\":\"HMBC\",\"shift\":\"4.608, 167.72\"},{\"atoms\":\"alpha-H -> beta-CH2\",\"atom_numbers\":[8,7],\"nucleus\":\"HMBC\",\"shift\":\"4.608, 37.20\"},{\"atoms\":\"N-CH -> amide C=O\",\"atom_numbers\":[21,18],\"nucleus\":\"HMBC\",\"shift\":\"4.170, 172.28\"},{\"atoms\":\"Tyr H-2/6 -> C-4 (C-OMe)\",\"atom_numbers\":[5,3,31,3],\"nucleus\":\"HMBC\",\"shift\":\"7.081, 158.83\"},{\"atoms\":\"Tyr H-3/5 -> C-4 (2J)\",\"atom_numbers\":[4,3,32,3],\"nucleus\":\"HMBC\",\"shift\":\"6.766, 158.84\"},{\"atoms\":\"PhCH2 -> Ph ipso\",\"atom_numbers\":[24,25],\"nucleus\":\"HMBC\",\"shift\":\"2.717, 138.54\"},{\"atoms\":\"PhCH2 -> N-CH\",\"atom_numbers\":[24,21],\"nucleus\":\"HMBC\",\"shift\":\"2.717, 55.03\"},{\"atoms\":\"alpha-H / beta-CH2\",\"atom_numbers\":[8,7],\"nucleus\":\"COSY\",\"shift\":\"4.608, 3.14\"},{\"atoms\":\"N-CH / CH2OH\",\"atom_numbers\":[21,22],\"nucleus\":\"COSY\",\"shift\":\"4.173, 3.46\"},{\"atoms\":\"N-CH / PhCH2\",\"atom_numbers\":[21,24],\"nucleus\":\"COSY\",\"shift\":\"4.173, 2.69\"}]},{\"name\":\"N-benzoyl-L-tyrosyl-L-phenylalaninol (unreacted starting material)\",\"smiles\":\"O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1\",\"role\":\"starting material\",\"amount\":0.146,\"amount_basis\":\"mean of alpha-H t 4.613 (0.143), N-CH quintet 4.288 (0.151), CH2OH d 3.635 (0.145), beta-CH2 d 3.008 (0.143), PhCH2 d 2.794 (0.150), ArH d 7.003 (0.142), each / 3.63\",\"confidence\":\"certain\",\"reason\":\"Only species with the free-phenol AA'BB' ring (7.00/130.4 and 6.68/116.5, C-4 156.5 by HMBC) and no NMe2/OCH2CH2N or OCH3 signals; complete alpha-CH/beta-CH2 and N-CH/CH2OH/PhCH2 spin systems at the same molar level.\",\"forms_by\":\"unreacted\",\"assignments\":[{\"atoms\":\"benzamide ortho H (2H, m; overlapped with O-methyl and bis-ether compounds)\",\"atom_numbers\":[27,31],\"nucleus\":\"1H\",\"shift\":\"7.77\"},{\"atoms\":\"Tyr H-2/6 (2H, d, J 7.7)\",\"atom_numbers\":[7,12],\"nucleus\":\"1H\",\"shift\":\"7.003\"},{\"atoms\":\"Tyr H-3/5, ortho to OH (2H, d, J 7.7)\",\"atom_numbers\":[8,11],\"nucleus\":\"1H\",\"shift\":\"6.677\"},{\"atoms\":\"Tyr alpha-CH (1H, t, J 7.0)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"4.613\"},{\"atoms\":\"N-CH (1H, quintet, J 7.0)\",\"atom_numbers\":[16],\"nucleus\":\"1H\",\"shift\":\"4.288\"},{\"atoms\":\"CH2OH (2H, d, J 7.0)\",\"atom_numbers\":[17],\"nucleus\":\"1H\",\"shift\":\"3.635\"},{\"atoms\":\"Tyr beta-CH2 (2H, d, J 7.0)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.008\"},{\"atoms\":\"PhCH2 (2H, d, J 7.0)\",\"atom_numbers\":[19],\"nucleus\":\"1H\",\"shift\":\"2.794\"},{\"atoms\":\"Tyr C-2/6\",\"atom_numbers\":[7,12],\"nucleus\":\"13C\",\"shift\":\"130.38\"},{\"atoms\":\"Tyr C-3/5\",\"atom_numbers\":[8,11],\"nucleus\":\"13C\",\"shift\":\"116.50\"},{\"atoms\":\"CH2OH (weak, S/N ~5)\",\"atom_numbers\":[17],\"nucleus\":\"13C\",\"shift\":\"63.77\"},{\"atoms\":\"Tyr CH-2/6\",\"atom_numbers\":[7,7,12,12],\"nucleus\":\"HSQC\",\"shift\":\"7.003, 130.25\"},{\"atoms\":\"Tyr CH-3/5\",\"atom_numbers\":[8,8,11,11],\"nucleus\":\"HSQC\",\"shift\":\"6.677, 116.45\"},{\"atoms\":\"Tyr alpha-CH (unresolved from O-methyl compound)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"4.611, 55.89\"},{\"atoms\":\"N-CH\",\"atom_numbers\":[16,16],\"nucleus\":\"HSQC\",\"shift\":\"4.289, 56.09\"},{\"atoms\":\"CH2OH (negative)\",\"atom_numbers\":[17,17],\"nucleus\":\"HSQC\",\"shift\":\"3.635, 63.88\"},{\"atoms\":\"Tyr beta-CH2 (negative)\",\"atom_numbers\":[5,5],\"nucleus\":\"HSQC\",\"shift\":\"3.007, 37.01\"},{\"atoms\":\"PhCH2 (negative)\",\"atom_numbers\":[19,19],\"nucleus\":\"HSQC\",\"shift\":\"2.797, 37.3\"},{\"atoms\":\"Tyr H-2/6 -> C-4 (C-OH)\",\"atom_numbers\":[7,9,12,9],\"nucleus\":\"HMBC\",\"shift\":\"7.001, 156.48\"},{\"atoms\":\"Tyr H-2/6 -> C-6/2\",\"atom_numbers\":[7,12,12,7],\"nucleus\":\"HMBC\",\"shift\":\"7.001, 130.41\"},{\"atoms\":\"Tyr H-2/6 -> C-3/5 (2J)\",\"atom_numbers\":[7,8,12,11],\"nucleus\":\"HMBC\",\"shift\":\"7.001, 116.50\"},{\"atoms\":\"Tyr H-2/6 -> beta-CH2\",\"atom_numbers\":[7,5,12,5],\"nucleus\":\"HMBC\",\"shift\":\"7.001, 37.15\"},{\"atoms\":\"Tyr H-3/5 -> C-4 (2J)\",\"atom_numbers\":[8,9,11,9],\"nucleus\":\"HMBC\",\"shift\":\"6.674, 156.56\"},{\"atoms\":\"Tyr H-3/5 -> C-5/3\",\"atom_numbers\":[8,11,11,8],\"nucleus\":\"HMBC\",\"shift\":\"6.677, 116.47\"},{\"atoms\":\"beta-CH2 -> amide C=O\",\"atom_numbers\":[5,13],\"nucleus\":\"HMBC\",\"shift\":\"3.009, 171.48\"},{\"atoms\":\"beta-CH2 -> Tyr C-2/6\",\"atom_numbers\":[5,7,5,12],\"nucleus\":\"HMBC\",\"shift\":\"3.009, 130.19\"},{\"atoms\":\"beta-CH2 -> alpha-C\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"3.009, 55.85\"},{\"atoms\":\"N-CH -> amide C=O\",\"atom_numbers\":[16,13],\"nucleus\":\"HMBC\",\"shift\":\"4.288, 171.45\"},{\"atoms\":\"CH2OH -> N-CH\",\"atom_numbers\":[17,16],\"nucleus\":\"HMBC\",\"shift\":\"3.637, 55.88\"},{\"atoms\":\"CH2OH -> PhCH2\",\"atom_numbers\":[17,19],\"nucleus\":\"HMBC\",\"shift\":\"3.634, 37.07\"},{\"atoms\":\"PhCH2 -> Ph ipso\",\"atom_numbers\":[19,20],\"nucleus\":\"HMBC\",\"shift\":\"2.793, 138.56\"},{\"atoms\":\"PhCH2 -> Ph ortho\",\"atom_numbers\":[19,21,19,25],\"nucleus\":\"HMBC\",\"shift\":\"2.793, 129.09\"},{\"atoms\":\"PhCH2 -> CH2OH\",\"atom_numbers\":[19,17],\"nucleus\":\"HMBC\",\"shift\":\"2.790, 63.83\"},{\"atoms\":\"PhCH2 -> N-CH\",\"atom_numbers\":[19,16],\"nucleus\":\"HMBC\",\"shift\":\"2.796, 55.89\"},{\"atoms\":\"Tyr H-2/6 / H-3/5\",\"atom_numbers\":[7,8,12,11],\"nucleus\":\"COSY\",\"shift\":\"7.001, 6.68\"},{\"atoms\":\"Tyr H-3/5 / H-2/6\",\"atom_numbers\":[8,7,11,12],\"nucleus\":\"COSY\",\"shift\":\"6.677, 7.00\"},{\"atoms\":\"beta-CH2 / alpha-H\",\"atom_numbers\":[5,4],\"nucleus\":\"COSY\",\"shift\":\"3.009, 4.62\"},{\"atoms\":\"N-CH / CH2OH\",\"atom_numbers\":[16,17],\"nucleus\":\"COSY\",\"shift\":\"4.288, 3.63\"},{\"atoms\":\"CH2OH / N-CH\",\"atom_numbers\":[17,16],\"nucleus\":\"COSY\",\"shift\":\"3.634, 4.28\"},{\"atoms\":\"N-CH / PhCH2\",\"atom_numbers\":[16,19],\"nucleus\":\"COSY\",\"shift\":\"4.288, 2.78\"},{\"atoms\":\"PhCH2 / N-CH\",\"atom_numbers\":[19,16],\"nucleus\":\"COSY\",\"shift\":\"2.796, 4.28\"}]},{\"name\":\"O,O'-bis[2-(dimethylamino)ethyl] compound (phenol ether + primary-alcohol ether)\",\"smiles\":\"CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COCCN(C)C)Cc2ccccc2)cc1\",\"role\":\"by-product (over-alkylation)\",\"amount\":0.12,\"amount_basis\":\"mean of alpha-H t 4.922 (0.119), beta-CH2 d 3.170 (0.117), NMe2 s 2.368 (0.116), NMe2 s 2.312 (0.120), NCH2 t 2.587 (0.127), 3.57-3.58 d+t (0.122), PhCH2 d 2.813 (0.125), each / 3.63\",\"confidence\":\"probable\",\"reason\":\"Two different OCH2CH2NMe2 chains in 1:1 ratio with one alpha-H: an aryl-ether chain (OCH2 3.945 -> Tyr C-4 157.1; NCH2 2.725; NMe2 2.312/45.0) and an alkyl-ether chain (OCH2 3.580/66.7, NCH2 2.587/59.3, NMe2 2.368/44.5) whose OCH2 shows mutual HMBC across oxygen with a CH-CH2-O at 3.574/72.2 (ether-shifted from 64); no phenol ring or CH2OH left for this species.\",\"forms_by\":\"second O-alkylation of the product at the primary alcohol by excess 2-(dimethylamino)ethyl chloride / aziridinium\",\"assignments\":[{\"atoms\":\"benzamide ortho H (2H, m; overlapped with SM and O-methyl compound)\",\"atom_numbers\":[17,21],\"nucleus\":\"1H\",\"shift\":\"7.78\"},{\"atoms\":\"Tyr alpha-CH (1H, t, J 7.0)\",\"atom_numbers\":[12],\"nucleus\":\"1H\",\"shift\":\"4.922\"},{\"atoms\":\"N-CH (1H, quintet, J 7.0; overlaps O-methyl compound quintet)\",\"atom_numbers\":[25],\"nucleus\":\"1H\",\"shift\":\"4.166\"},{\"atoms\":\"ArO-CH2 (2H, t, J 7.0; under product 3.959 t, outer line 3.931)\",\"atom_numbers\":[5],\"nucleus\":\"1H\",\"shift\":\"3.945\"},{\"atoms\":\"CH2-O-CH2CH2N (2H, t, J 7.0)\",\"atom_numbers\":[28],\"nucleus\":\"1H\",\"shift\":\"3.580\"},{\"atoms\":\"CH-CH2-O (2H, d, J 7.0)\",\"atom_numbers\":[26],\"nucleus\":\"1H\",\"shift\":\"3.574\"},{\"atoms\":\"Tyr beta-CH2 (2H, d, J 7.0)\",\"atom_numbers\":[11],\"nucleus\":\"1H\",\"shift\":\"3.170\"},{\"atoms\":\"PhCH2 (2H, d, J 7.0)\",\"atom_numbers\":[33],\"nucleus\":\"1H\",\"shift\":\"2.813\"},{\"atoms\":\"ArOCH2-CH2-N (2H, t, J 7.0; partly under product 2.711 d)\",\"atom_numbers\":[4],\"nucleus\":\"1H\",\"shift\":\"2.725\"},{\"atoms\":\"alkyl-OCH2-CH2-N (2H, t, J 7.0)\",\"atom_numbers\":[29],\"nucleus\":\"1H\",\"shift\":\"2.587\"},{\"atoms\":\"N(CH3)2 of the alkyl ether chain (6H, s)\",\"atom_numbers\":[31,32],\"nucleus\":\"1H\",\"shift\":\"2.368\"},{\"atoms\":\"N(CH3)2 of the aryl ether chain (6H, s)\",\"atom_numbers\":[1,3],\"nucleus\":\"1H\",\"shift\":\"2.312\"},{\"atoms\":\"N(CH3)2, aryl ether chain (weak)\",\"atom_numbers\":[1,3],\"nucleus\":\"13C\",\"shift\":\"45.04\"},{\"atoms\":\"N(CH3)2, alkyl ether chain (weak)\",\"atom_numbers\":[31,32],\"nucleus\":\"13C\",\"shift\":\"44.46\"},{\"atoms\":\"Tyr alpha-CH\",\"atom_numbers\":[12,12],\"nucleus\":\"HSQC\",\"shift\":\"4.922, 56.97\"},{\"atoms\":\"N-CH (overlaps O-methyl compound in F2)\",\"atom_numbers\":[25,25],\"nucleus\":\"HSQC\",\"shift\":\"4.166, 52.9\"},{\"atoms\":\"CH-CH2-O (negative)\",\"atom_numbers\":[26,26],\"nucleus\":\"HSQC\",\"shift\":\"3.575, 72.23\"},{\"atoms\":\"O-CH2 of alkyl ether chain (negative)\",\"atom_numbers\":[28,28],\"nucleus\":\"HSQC\",\"shift\":\"3.581, 66.66\"},{\"atoms\":\"PhCH2 (negative)\",\"atom_numbers\":[33,33],\"nucleus\":\"HSQC\",\"shift\":\"2.813, 38.30\"},{\"atoms\":\"ArOCH2-CH2-N (negative)\",\"atom_numbers\":[4,4],\"nucleus\":\"HSQC\",\"shift\":\"2.726, 58.53\"},{\"atoms\":\"alkyl-OCH2-CH2-N (negative)\",\"atom_numbers\":[29,29],\"nucleus\":\"HSQC\",\"shift\":\"2.588, 59.26\"},{\"atoms\":\"N(CH3)2 aryl ether chain\",\"atom_numbers\":[1,1,3,3],\"nucleus\":\"HSQC\",\"shift\":\"2.313, 45.02\"},{\"atoms\":\"N(CH3)2 alkyl ether chain (shoulder of product NMe2 peak)\",\"atom_numbers\":[31,31,32,32],\"nucleus\":\"HSQC\",\"shift\":\"2.37, 44.5\"},{\"atoms\":\"alpha-H -> amide C=O\",\"atom_numbers\":[12,22],\"nucleus\":\"HMBC\",\"shift\":\"4.922, 170.8\"},{\"atoms\":\"alpha-H -> Tyr C-1\",\"atom_numbers\":[12,10],\"nucleus\":\"HMBC\",\"shift\":\"4.922, 129.95\"},{\"atoms\":\"alpha-H -> beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"HMBC\",\"shift\":\"4.922, 36.85\"},{\"atoms\":\"ArO-CH2 -> Tyr C-4\",\"atom_numbers\":[5,7],\"nucleus\":\"HMBC\",\"shift\":\"3.945, 157.11\"},{\"atoms\":\"ArO-CH2 -> CH2N\",\"atom_numbers\":[5,4],\"nucleus\":\"HMBC\",\"shift\":\"3.945, 58.59\"},{\"atoms\":\"CH-CH2-O -> O-CH2 across the ether O\",\"atom_numbers\":[26,28],\"nucleus\":\"HMBC\",\"shift\":\"3.573, 66.71\"},{\"atoms\":\"CH-CH2-O -> N-CH\",\"atom_numbers\":[26,25],\"nucleus\":\"HMBC\",\"shift\":\"3.573, 53.06\"},{\"atoms\":\"CH-CH2-O -> PhCH2\",\"atom_numbers\":[26,33],\"nucleus\":\"HMBC\",\"shift\":\"3.573, 38.34\"},{\"atoms\":\"O-CH2 -> CH-CH2-O across the ether O\",\"atom_numbers\":[28,26],\"nucleus\":\"HMBC\",\"shift\":\"3.580, 72.22\"},{\"atoms\":\"O-CH2 -> CH2N\",\"atom_numbers\":[28,29],\"nucleus\":\"HMBC\",\"shift\":\"3.580, 59.27\"},{\"atoms\":\"beta-CH2 -> Tyr C-2/6\",\"atom_numbers\":[11,9,11,40],\"nucleus\":\"HMBC\",\"shift\":\"3.174, 131.14\"},{\"atoms\":\"beta-CH2 -> alpha-C\",\"atom_numbers\":[11,12],\"nucleus\":\"HMBC\",\"shift\":\"3.174, 56.80\"},{\"atoms\":\"PhCH2 -> Ph ipso\",\"atom_numbers\":[33,34],\"nucleus\":\"HMBC\",\"shift\":\"2.818, 138.40\"},{\"atoms\":\"PhCH2 -> CH-CH2-O\",\"atom_numbers\":[33,26],\"nucleus\":\"HMBC\",\"shift\":\"2.809, 72.33\"},{\"atoms\":\"PhCH2 -> N-CH\",\"atom_numbers\":[33,25],\"nucleus\":\"HMBC\",\"shift\":\"2.815, 53.01\"},{\"atoms\":\"alkyl-chain NCH2 -> OCH2\",\"atom_numbers\":[29,28],\"nucleus\":\"HMBC\",\"shift\":\"2.586, 66.64\"},{\"atoms\":\"alkyl-chain NCH2 -> N(CH3)2\",\"atom_numbers\":[29,31,29,32],\"nucleus\":\"HMBC\",\"shift\":\"2.586, 44.43\"},{\"atoms\":\"aryl-chain NCH3 -> other NCH3\",\"atom_numbers\":[1,3,3,1],\"nucleus\":\"HMBC\",\"shift\":\"2.310, 45.07\"},{\"atoms\":\"aryl-chain NCH3 -> NCH2\",\"atom_numbers\":[1,4,3,4],\"nucleus\":\"HMBC\",\"shift\":\"2.307, 58.89\"},{\"atoms\":\"aryl-chain NCH2 -> N(CH3)2\",\"atom_numbers\":[4,1,4,3],\"nucleus\":\"HMBC\",\"shift\":\"2.736, 44.86\"},{\"atoms\":\"alpha-H / beta-CH2\",\"atom_numbers\":[12,11],\"nucleus\":\"COSY\",\"shift\":\"4.922, 3.16\"},{\"atoms\":\"beta-CH2 / alpha-H\",\"atom_numbers\":[11,12],\"nucleus\":\"COSY\",\"shift\":\"3.170, 4.92\"},{\"atoms\":\"CH-CH2-O / N-CH\",\"atom_numbers\":[26,25],\"nucleus\":\"COSY\",\"shift\":\"3.573, 4.17\"},{\"atoms\":\"O-CH2 / CH2N (alkyl chain)\",\"atom_numbers\":[28,29],\"nucleus\":\"COSY\",\"shift\":\"3.580, 2.59\"},{\"atoms\":\"CH2N / O-CH2 (alkyl chain)\",\"atom_numbers\":[29,28],\"nucleus\":\"COSY\",\"shift\":\"2.586, 3.58\"}]},{\"name\":\"water (in CDCl3)\",\"smiles\":\"O\",\"role\":\"adventitious water\",\"amount\":0.18,\"amount_basis\":\"1.56 ppm singlet, fitted area 1.29 / 2 H / 3.63\",\"confidence\":\"probable\",\"reason\":\"slightly broadened singlet at the usual H2O-in-CDCl3 position; no HSQC/COSY/HMBC response\",\"forms_by\":\"work-up / solvent moisture\",\"assignments\":[{\"atoms\":\"H2O (s)\",\"atom_numbers\":[1],\"nucleus\":\"1H\",\"shift\":\"1.56\"}]}],\"sets\":[],\"unknowns\":[{\"name\":\"weak broad 1H signal at 1.71 ppm\",\"amount\":\"about 0.14 H relative to one product H\",\"amount_basis\":\"fitted area about 0.5 / 3.63; broad (10-15 Hz)\",\"tried\":\"no HSQC, HMBC or COSY response; too broad for a CH signal, fits an exchangeable OH/NH (e.g. phenol or alcohol OH of a minor species) rather than a new compound\",\"candidates\":[{\"smiles\":\"O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1\",\"settles\":\"D2O shake (signal disappears if it is an OH of SM / O-methyl compound)\"}],\"assignments\":[{\"atoms\":\"broad exchangeable H, unassigned\",\"atom_numbers\":[],\"nucleus\":\"1H\",\"shift\":\"1.71\"}]}],\"absent\":[{\"name\":\"1,4-dioxane (reaction solvent)\",\"smiles\":\"C1COCCO1\",\"at_most\":0.002,\"amount_basis\":\"no singlet at 3.70 ppm above 5x noise (the 3.682 singlet is a CH3 on 55.2 ppm, not CH2 on 67 ppm) and no HSQC CH2 at 3.70/67.1\"},{\"name\":\"2-(dimethylamino)ethyl chloride (free base or HCl salt)\",\"smiles\":\"CN(C)CCCl\",\"at_most\":0.02,\"amount_basis\":\"no additional NMe2 singlet or ClCH2/NCH2 triplets; the 3.58/2.59 triplets integrate 1:1 with the bis-ether alpha-H and show ether HMBC (72.2/66.7), no CH2Cl carbon near 42 ppm in HSQC\"},{\"name\":\"2-(dimethylamino)ethanol (reagent hydrolysis)\",\"smiles\":\"CN(C)CCO\",\"at_most\":0.02,\"amount_basis\":\"no unassigned NMe2 singlet 2.2-2.5 ppm and no unassigned OCH2 triplet; product NMe2:alpha-H ratio is 5.98:1\"},{\"name\":\"mono-alkylation at the primary alcohol only (free phenol regioisomer)\",\"smiles\":\"CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1\",\"at_most\":0.02,\"amount_basis\":\"phenol ring doublets 7.00/6.68 (0.14-0.16) are fully accounted for by the SM (0.146) and the alkyl-ether chain signals (0.116-0.127) by the bis-ether alpha-H (0.119)\"}]}\n```",
+ "report": {
+  "unit": "desired product (O-[2-(dimethylamino)ethyl] ether) = 1.0",
+  "mass_balance": "Unit: product = 1.00 (3.63 fitted area units per H; 1H zg30, d1 10 s; TMS 0.000, CDCl3 77.16). Five tyrosyl-phenylalaninol species account for all alpha-H (4.6-4.95) and N-CH signals: product 1.00 (55.6 mol %), product O-benzoate ester 0.35 (19.3 %), phenol O-methyl ether 0.19 (10.3 %), unreacted SM 0.15 (8.1 %), O,O'-bis-alkylated 0.12 (6.7 %); total 1.80, i.e. about 92 % of the phenol consumed. Checks: 3.90-4.07 region 14.35 found vs 14.28 calculated; benzoyl ortho-H region 7.74-7.98 16.2 found vs 15.6 calculated with two benzoyls on the ester; ArH 7.05-7.50 68.0 found vs 68.0 calculated; all four NMe2 singlets (2.405, 2.393, 2.368, 2.312) are accounted for, so no free reagent, 2-(dimethylamino)ethanol or 1,4-dioxane is left. Flags: (1) the benzoate ester carries a benzoyl group the scheme cannot supply - check the SM lot for N,O-dibenzoyl impurity; (2) O-methyl ether and bis-ether come from the reagent (methyl transfer; excess alkylation). Water about 0.18; CHCl3 residual under the aromatic envelope (HSQC 7.26/77.2). No chromatogram, 19F or 31P data were supplied. Atom numbers were checked with an in-house SMILES-order parser because RDKit was not available. Not assigned: Product - HMBC of ArO-CH2 3.959 (no cross-peak to C-4 or CH2N found; the weak 3.945 lobe belongs to the bis-ether), para-H 7.32 and Bz meta-H HMBC to 127-131 ppm carbons (unresolved blobs), N-CH to PhCH2 and to C=O (not found), COSY within the 7.14-7.32 Ph/Bz multiplets (on the diagonal), NH/OH (broad, no 2D peaks; NH pair interchangeable). Benzoate ester - quaternary carbons are below the 13C noise (seen only by HMBC: 170.7 amide C=O, 168.2 benzamide C=O, 167.0 ester C=O, 158.4 C-4, 137.9 Ph ipso, 134.5 Bz ipso, 128.8 Tyr C-1; benzoate ipso not located), benzyl Ph 1H (about 7.2-7.3) with its meta/para 13C lines and their 2D peaks (buried under product), Tyr CH-2/6 and CH-3/5 HSQC/COSY (not resolved from product), benzamide para 1H/13C tentative. O-methyl ether, SM, bis-ether (each 0.12-0.19) - most 13C lines are at or below noise (1D 13C S/N about 4-8 for 2C lines; unassigned weak lines 130.69, 129.12, 129.07, 128.85, 128.60, 128.56, 127.72, 127.59, 126.98 belong to their overlapped Ph/Bz CH; 127.59 and 128.60 are probably their coincident benzamide ortho/meta carbons), all Ph and benzamide meta/para 1H (overlap), NH/OH (broad signals at 5.96, 6.2-6.7, 2.83, 2.90 not attributed individually), OCH3 to C-4 HMBC of the methyl ether (not found), bis-ether Tyr ring H/C and ArO-CH2 carbon (under product), signals hidden under product multiplets where stated.",
+  "compounds": [
+   {
+    "name": "N-benzoyl-O-[2-(dimethylamino)ethyl]-L-tyrosyl-L-phenylalaninol (desired product)",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference. 1H area per H = 3.63 (alpha-H t 4.682 = 3.633; NMe2 s 2.393 = 21.73/6 = 3.622; d1 = 10 s, line-fitted areas)",
+    "confidence": "certain",
+    "reason": "Complete spin systems (alpha-CH/beta-CH2; N-CH/CH2OH/PhCH2; OCH2CH2NMe2) in 6:2:2 ratio to the alpha-H within 0.3 %; aryl-ether ring (6.78/115.6, 7.10/131.0, C-4 157.3) instead of the phenol ring of the SM (6.68/116.5, C-4 156.5); CH2OH still free (3.49/64.0, cf. 72.3 in the ether and 65.5/4.21 in the ester); both amide C=O seen from the alpha-H (171.7, 167.4). Caveat: the ArO-CH2 (3.959) -> C-4 HMBC peak itself is not seen, so O-aryl attachment rests on shifts, integrals and exclusion of the CH2-O site.",
+    "forms_by": "O-alkylation of the tyrosine phenoxide (K2CO3) by 2-(dimethylamino)ethyl chloride (via the aziridinium ion)",
+    "assignments": [
+     {
+      "atoms": "benzamide ortho H (2H, dd, J 7.6/1.6)",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.897"
+     },
+     {
+      "atoms": "benzamide para H (1H, m, overlapped)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.32"
+     },
+     {
+      "atoms": "benzamide meta H (2H, m, overlapped)",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.29"
+     },
+     {
+      "atoms": "benzyl Ph meta H (2H, m)",
+      "atom_numbers": [
+       31,
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.205"
+     },
+     {
+      "atoms": "benzyl Ph para H (1H, m)",
+      "atom_numbers": [
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "7.198"
+     },
+     {
+      "atoms": "benzyl Ph ortho H (2H, m)",
+      "atom_numbers": [
+       30,
+       34
+      ],
+      "nucleus": "1H",
+      "shift": "7.143"
+     },
+     {
+      "atoms": "Tyr H-2/6 (2H, d, J 7.5)",
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "7.102"
+     },
+     {
+      "atoms": "Tyr H-3/5, ortho to O (2H, d, J 7.7)",
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "nucleus": "1H",
+      "shift": "6.783"
+     },
+     {
+      "atoms": "benzamide NH (1H, br; interchangeable with 6.03)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.37"
+     },
+     {
+      "atoms": "phenylalaninol NH (1H, br; interchangeable with 6.37)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "6.03"
+     },
+     {
+      "atoms": "Tyr alpha-CH (1H, t, J 7.0)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "4.682"
+     },
+     {
+      "atoms": "phenylalaninol N-CH (1H, quintet, J 7.0)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "4.006"
+     },
+     {
+      "atoms": "ArO-CH2 (2H, t, J 7.0)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.959"
+     },
+     {
+      "atoms": "CH2OH (2H, d, J 7.0)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "3.486"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.125"
+     },
+     {
+      "atoms": "CH2-NMe2 (2H, t, J 7.0)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.861"
+     },
+     {
+      "atoms": "PhCH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "2.711"
+     },
+     {
+      "atoms": "OH (1H, br s; tentative)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "2.53"
+     },
+     {
+      "atoms": "N(CH3)2 (6H, s)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.393"
+     },
+     {
+      "atoms": "Tyr-C(=O)NH amide C=O",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "171.68"
+     },
+     {
+      "atoms": "benzamide C=O",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "167.44"
+     },
+     {
+      "atoms": "Tyr C-4 (C-O)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "157.33"
+     },
+     {
+      "atoms": "benzyl Ph ipso",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "13C",
+      "shift": "137.91"
+     },
+     {
+      "atoms": "benzamide ipso",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "134.57"
+     },
+     {
+      "atoms": "benzamide para CH",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "131.48"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "130.95"
+     },
+     {
+      "atoms": "Tyr C-1",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "13C",
+      "shift": "129.39"
+     },
+     {
+      "atoms": "benzyl Ph meta CH",
+      "atom_numbers": [
+       31,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "129.33"
+     },
+     {
+      "atoms": "benzyl Ph ortho CH",
+      "atom_numbers": [
+       30,
+       34
+      ],
+      "nucleus": "13C",
+      "shift": "128.80"
+     },
+     {
+      "atoms": "benzamide meta CH",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "128.63"
+     },
+     {
+      "atoms": "benzamide ortho CH",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "127.38"
+     },
+     {
+      "atoms": "benzyl Ph para CH",
+      "atom_numbers": [
+       32
+      ],
+      "nucleus": "13C",
+      "shift": "127.03"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "nucleus": "13C",
+      "shift": "115.55"
+     },
+     {
+      "atoms": "CH2OH",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "63.97"
+     },
+     {
+      "atoms": "ArO-CH2",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "62.93"
+     },
+     {
+      "atoms": "CH2-NMe2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "58.59"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "56.22"
+     },
+     {
+      "atoms": "phenylalaninol N-CH",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "55.64"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "45.40"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "37.11"
+     },
+     {
+      "atoms": "PhCH2",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "13C",
+      "shift": "36.13"
+     },
+     {
+      "atoms": "benzamide ortho CH",
+      "atom_numbers": [
+       17,
+       17,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.898, 127.37"
+     },
+     {
+      "atoms": "benzamide meta CH (overlapped column)",
+      "atom_numbers": [
+       18,
+       18,
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.289, 128.74"
+     },
+     {
+      "atoms": "benzamide para CH",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.315, 131.57"
+     },
+     {
+      "atoms": "Ph meta CH",
+      "atom_numbers": [
+       31,
+       31,
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.207, 129.43"
+     },
+     {
+      "atoms": "Ph para CH",
+      "atom_numbers": [
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.198, 126.90"
+     },
+     {
+      "atoms": "Ph ortho CH",
+      "atom_numbers": [
+       30,
+       30,
+       34,
+       34
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.142, 128.79"
+     },
+     {
+      "atoms": "Tyr CH-2/6",
+      "atom_numbers": [
+       9,
+       9,
+       35,
+       35
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.104, 130.93"
+     },
+     {
+      "atoms": "Tyr CH-3/5",
+      "atom_numbers": [
+       8,
+       8,
+       36,
+       36
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.785, 115.51"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.683, 56.23"
+     },
+     {
+      "atoms": "N-CH (positive)",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.007, 55.62"
+     },
+     {
+      "atoms": "ArO-CH2 (negative, CH2)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.961, 62.89"
+     },
+     {
+      "atoms": "CH2OH (negative)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.486, 63.96"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (negative)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.128, 37.09"
+     },
+     {
+      "atoms": "CH2-N (negative)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.863, 58.58"
+     },
+     {
+      "atoms": "PhCH2 (negative)",
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.712, 36.23"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.394, 45.33"
+     },
+     {
+      "atoms": "Bz ortho H -> benzamide C=O",
+      "atom_numbers": [
+       17,
+       14,
+       21,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 167.44"
+     },
+     {
+      "atoms": "Bz ortho H -> Bz ipso",
+      "atom_numbers": [
+       17,
+       16,
+       21,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 134.59"
+     },
+     {
+      "atoms": "Bz ortho H -> Bz para",
+      "atom_numbers": [
+       17,
+       19,
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 131.49"
+     },
+     {
+      "atoms": "Bz ortho H -> Bz meta (2J)",
+      "atom_numbers": [
+       17,
+       18,
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 128.55"
+     },
+     {
+      "atoms": "Bz ortho H -> other Bz ortho",
+      "atom_numbers": [
+       17,
+       21,
+       21,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.896, 127.38"
+     },
+     {
+      "atoms": "Bz meta H -> Bz ipso",
+      "atom_numbers": [
+       18,
+       16,
+       20,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.293, 134.36"
+     },
+     {
+      "atoms": "Ph meta H -> Ph ipso",
+      "atom_numbers": [
+       31,
+       29,
+       33,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.204, 137.94"
+     },
+     {
+      "atoms": "Ph meta H -> other Ph meta",
+      "atom_numbers": [
+       31,
+       33,
+       33,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.204, 129.47"
+     },
+     {
+      "atoms": "Ph ortho H -> PhCH2",
+      "atom_numbers": [
+       30,
+       28,
+       34,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.144, 36.20"
+     },
+     {
+      "atoms": "Ph ortho H -> Ph ipso (2J)",
+      "atom_numbers": [
+       30,
+       29,
+       34,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.138, 138.19"
+     },
+     {
+      "atoms": "Ph ortho H -> Ph meta (2J)",
+      "atom_numbers": [
+       30,
+       31,
+       34,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.144, 129.17"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-4",
+      "atom_numbers": [
+       9,
+       7,
+       35,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.100, 157.37"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-3/5 (2J)",
+      "atom_numbers": [
+       9,
+       8,
+       35,
+       36
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.100, 115.54"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> beta-CH2",
+      "atom_numbers": [
+       9,
+       11,
+       35,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.103, 37.01"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-4 (2J)",
+      "atom_numbers": [
+       8,
+       7,
+       36,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.782, 157.49"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-1",
+      "atom_numbers": [
+       8,
+       10,
+       36,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.785, 129.8"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-5/3",
+      "atom_numbers": [
+       8,
+       36,
+       36,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.782, 115.62"
+     },
+     {
+      "atoms": "alpha-H -> amide C=O",
+      "atom_numbers": [
+       12,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.681, 171.73"
+     },
+     {
+      "atoms": "alpha-H -> benzamide C=O",
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.681, 167.43"
+     },
+     {
+      "atoms": "alpha-H -> Tyr C-1",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.684, 129.41"
+     },
+     {
+      "atoms": "alpha-H -> beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.681, 37.13"
+     },
+     {
+      "atoms": "N-CH -> Ph ipso",
+      "atom_numbers": [
+       25,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.005, 137.89"
+     },
+     {
+      "atoms": "N-CH -> CH2OH",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.005, 63.98"
+     },
+     {
+      "atoms": "CH2OH -> N-CH",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.488, 55.60"
+     },
+     {
+      "atoms": "beta-CH2 -> amide C=O",
+      "atom_numbers": [
+       11,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.126, 171.73"
+     },
+     {
+      "atoms": "beta-CH2 -> Tyr C-2/6",
+      "atom_numbers": [
+       11,
+       9,
+       11,
+       35
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.123, 130.94"
+     },
+     {
+      "atoms": "beta-CH2 -> alpha-C",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.126, 56.23"
+     },
+     {
+      "atoms": "NCH2 -> OCH2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.859, 62.87"
+     },
+     {
+      "atoms": "NCH2 -> N(CH3)2",
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.859, 45.37"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ipso",
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.710, 137.87"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ortho",
+      "atom_numbers": [
+       28,
+       30,
+       28,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.710, 128.91"
+     },
+     {
+      "atoms": "PhCH2 -> CH2OH",
+      "atom_numbers": [
+       28,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.713, 63.99"
+     },
+     {
+      "atoms": "PhCH2 -> N-CH",
+      "atom_numbers": [
+       28,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.710, 55.65"
+     },
+     {
+      "atoms": "NCH3 -> NCH2",
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.396, 58.61"
+     },
+     {
+      "atoms": "NCH3 -> other NCH3",
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.393, 45.45"
+     },
+     {
+      "atoms": "Bz ortho H / meta H",
+      "atom_numbers": [
+       17,
+       18,
+       21,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "7.896, 7.29"
+     },
+     {
+      "atoms": "Bz meta H / ortho H",
+      "atom_numbers": [
+       18,
+       17,
+       20,
+       21
+      ],
+      "nucleus": "COSY",
+      "shift": "7.290, 7.90"
+     },
+     {
+      "atoms": "Tyr H-2/6 / H-3/5",
+      "atom_numbers": [
+       9,
+       8,
+       35,
+       36
+      ],
+      "nucleus": "COSY",
+      "shift": "7.103, 6.79"
+     },
+     {
+      "atoms": "Tyr H-3/5 / H-2/6",
+      "atom_numbers": [
+       8,
+       9,
+       36,
+       35
+      ],
+      "nucleus": "COSY",
+      "shift": "6.782, 7.10"
+     },
+     {
+      "atoms": "alpha-H / beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "4.681, 3.13"
+     },
+     {
+      "atoms": "beta-CH2 / alpha-H",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.123, 4.69"
+     },
+     {
+      "atoms": "N-CH / CH2OH",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "COSY",
+      "shift": "4.005, 3.48"
+     },
+     {
+      "atoms": "CH2OH / N-CH",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "3.485, 4.01"
+     },
+     {
+      "atoms": "N-CH / PhCH2",
+      "atom_numbers": [
+       25,
+       28
+      ],
+      "nucleus": "COSY",
+      "shift": "4.008, 2.69"
+     },
+     {
+      "atoms": "PhCH2 / N-CH",
+      "atom_numbers": [
+       28,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "2.710, 4.00"
+     },
+     {
+      "atoms": "OCH2 / NCH2",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.961, 2.86"
+     },
+     {
+      "atoms": "NCH2 / OCH2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "2.859, 3.96"
+     }
+    ]
+   },
+   {
+    "name": "O-benzoate ester of the product: N-benzoyl-O-[2-(dimethylamino)ethyl]-L-tyrosyl-L-phenylalaninol benzoate (not in the scheme)",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+    "role": "by-product (not on the scheme)",
+    "amount": 0.348,
+    "amount_basis": "mean of seven resolved 1H signals / product per-H area 3.63: alpha-H 4.816 (0.338), N-CH 4.361 (0.354), CH2O d 4.212 (0.348), NMe2 2.405 (0.351), beta-CH2 3.078 (0.340), PhCH2 2.972 (0.345), NCH2 2.782 (0.360); extra benzoate ortho-H 7.941 gives 0.348",
+    "confidence": "probable",
+    "reason": "Second full set of product-like spin systems, but the CH2O is acylated (2H d 4.21 / 65.5 vs 3.49 / 64.0; N-CH 4.36 / 52.9) and shows HMBC to an ester C=O at 167.0, the same carbonyl reached from an additional 2H benzoate ortho signal (7.94 / 130.3; para C 132.3). A benzamide ortho 2H (7.87 / 127.5 -> 134.5, 168.2) is retained, the aromatic integral needs 17 ArH for this species, and the ArO-CH2 (3.996) -> C-4 (158.4) HMBC proves the aminoethyl chain is on the phenol oxygen.",
+    "forms_by": "Needs a benzoyl donor that the scheme does not contain: most likely an N,O-dibenzoylated impurity carried in with the starting material (over-benzoylation at the primary OH) that is O-alkylated at the phenol exactly like the SM; intermolecular benzoyl transfer is the less likely alternative",
+    "assignments": [
+     {
+      "atoms": "benzoate (ester) ortho H (2H, dd, J 7.8/1.5)",
+      "atom_numbers": [
+       31,
+       35
+      ],
+      "nucleus": "1H",
+      "shift": "7.941"
+     },
+     {
+      "atoms": "benzamide ortho H (2H, dd, J 7.8/1.5)",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.866"
+     },
+     {
+      "atoms": "benzoate para H (1H, t, J 7.6; overlapped with para H of minor benzamides)",
+      "atom_numbers": [
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "7.465"
+     },
+     {
+      "atoms": "benzamide para H (1H, m; tentative)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "7.44"
+     },
+     {
+      "atoms": "benzoate meta H (2H, m)",
+      "atom_numbers": [
+       32,
+       34
+      ],
+      "nucleus": "1H",
+      "shift": "7.364"
+     },
+     {
+      "atoms": "benzamide meta H (2H, m, overlapped with benzoate meta)",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.36"
+     },
+     {
+      "atoms": "Tyr H-2/6 (2H, d, overlapped with product)",
+      "atom_numbers": [
+       9,
+       43
+      ],
+      "nucleus": "1H",
+      "shift": "7.115"
+     },
+     {
+      "atoms": "Tyr H-3/5 (2H, d, J 7.7)",
+      "atom_numbers": [
+       8,
+       44
+      ],
+      "nucleus": "1H",
+      "shift": "6.793"
+     },
+     {
+      "atoms": "NH (1H, br; which NH not determined)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "6.42"
+     },
+     {
+      "atoms": "NH (1H, br; which NH not determined)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "5.80"
+     },
+     {
+      "atoms": "Tyr alpha-CH (1H, t, J 7.0)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "4.816"
+     },
+     {
+      "atoms": "N-CH (1H, quintet, J 7.0)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "4.361"
+     },
+     {
+      "atoms": "CH2-OC(=O)Ph (2H, d, J 7.0)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "4.212"
+     },
+     {
+      "atoms": "ArO-CH2 (2H, t, J 7.0)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.996"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.078"
+     },
+     {
+      "atoms": "PhCH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       36
+      ],
+      "nucleus": "1H",
+      "shift": "2.972"
+     },
+     {
+      "atoms": "CH2-NMe2 (2H, t, J 7.0)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.782"
+     },
+     {
+      "atoms": "N(CH3)2 (6H, s)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.405"
+     },
+     {
+      "atoms": "benzoate para CH",
+      "atom_numbers": [
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "132.32"
+     },
+     {
+      "atoms": "benzamide para CH (may coincide with minor benzamides)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "131.64"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "atom_numbers": [
+       9,
+       43
+      ],
+      "nucleus": "13C",
+      "shift": "130.77"
+     },
+     {
+      "atoms": "benzoate ortho CH",
+      "atom_numbers": [
+       31,
+       35
+      ],
+      "nucleus": "13C",
+      "shift": "130.30"
+     },
+     {
+      "atoms": "benzyl Ph ortho CH (from PhCH2 HMBC; tentative)",
+      "atom_numbers": [
+       38,
+       42
+      ],
+      "nucleus": "13C",
+      "shift": "129.00"
+     },
+     {
+      "atoms": "benzamide meta CH",
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "128.88"
+     },
+     {
+      "atoms": "benzoate meta CH",
+      "atom_numbers": [
+       32,
+       34
+      ],
+      "nucleus": "13C",
+      "shift": "128.39"
+     },
+     {
+      "atoms": "benzamide ortho CH",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "127.49"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "atom_numbers": [
+       8,
+       44
+      ],
+      "nucleus": "13C",
+      "shift": "115.19"
+     },
+     {
+      "atoms": "CH2-O-benzoate",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "65.54"
+     },
+     {
+      "atoms": "ArO-CH2 (shoulder of product 63.97)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "63.84"
+     },
+     {
+      "atoms": "CH2-NMe2 (coincident with product)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "58.59"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "55.89"
+     },
+     {
+      "atoms": "N-CH",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "52.94"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "44.24"
+     },
+     {
+      "atoms": "PhCH2",
+      "atom_numbers": [
+       36
+      ],
+      "nucleus": "13C",
+      "shift": "37.01"
+     },
+     {
+      "atoms": "Tyr beta-CH2",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "36.69"
+     },
+     {
+      "atoms": "benzoate ortho CH",
+      "atom_numbers": [
+       31,
+       31,
+       35,
+       35
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.941, 130.32"
+     },
+     {
+      "atoms": "benzamide ortho CH",
+      "atom_numbers": [
+       17,
+       17,
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.869, 127.48"
+     },
+     {
+      "atoms": "benzoate para CH",
+      "atom_numbers": [
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.463, 132.06"
+     },
+     {
+      "atoms": "benzoate meta CH (one unresolved peak with benzamide meta)",
+      "atom_numbers": [
+       32,
+       32,
+       34,
+       34
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.363, 128.56"
+     },
+     {
+      "atoms": "benzamide meta CH (same unresolved peak)",
+      "atom_numbers": [
+       18,
+       18,
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.363, 128.56"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.818, 55.95"
+     },
+     {
+      "atoms": "N-CH",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.362, 52.96"
+     },
+     {
+      "atoms": "CH2-O-benzoate (negative)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.213, 65.55"
+     },
+     {
+      "atoms": "ArO-CH2 (negative)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.996, 63.81"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (negative)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.080, 36.73"
+     },
+     {
+      "atoms": "PhCH2 (negative)",
+      "atom_numbers": [
+       36,
+       36
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.972, 37.00"
+     },
+     {
+      "atoms": "CH2-N (negative)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.783, 58.58"
+     },
+     {
+      "atoms": "N(CH3)2 (F1 shoulder of the product NMe2 peak)",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.40, 44.3"
+     },
+     {
+      "atoms": "benzoate ortho H -> ester C=O",
+      "atom_numbers": [
+       31,
+       28,
+       35,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.941, 166.94"
+     },
+     {
+      "atoms": "benzoate ortho H -> para C",
+      "atom_numbers": [
+       31,
+       33,
+       35,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.941, 132.56"
+     },
+     {
+      "atoms": "benzoate ortho H -> other ortho C (unresolved from ipso)",
+      "atom_numbers": [
+       31,
+       35,
+       35,
+       31
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.944, 129.9"
+     },
+     {
+      "atoms": "benzoate ortho H -> meta C (2J)",
+      "atom_numbers": [
+       31,
+       32,
+       35,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.944, 128.5"
+     },
+     {
+      "atoms": "benzamide ortho H -> benzamide C=O",
+      "atom_numbers": [
+       17,
+       14,
+       21,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.868, 168.2"
+     },
+     {
+      "atoms": "benzamide ortho H -> ipso C",
+      "atom_numbers": [
+       17,
+       16,
+       21,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 134.5"
+     },
+     {
+      "atoms": "benzamide ortho H -> para C",
+      "atom_numbers": [
+       17,
+       19,
+       21,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 131.75"
+     },
+     {
+      "atoms": "benzamide ortho H -> other ortho C",
+      "atom_numbers": [
+       17,
+       21,
+       21,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 127.46"
+     },
+     {
+      "atoms": "benzoate para H -> ortho C",
+      "atom_numbers": [
+       33,
+       31,
+       33,
+       35
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.468, 130.0"
+     },
+     {
+      "atoms": "benzoate meta H -> para C (2J)",
+      "atom_numbers": [
+       32,
+       33,
+       34,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.363, 132.36"
+     },
+     {
+      "atoms": "benzamide meta H -> ipso C",
+      "atom_numbers": [
+       18,
+       16,
+       20,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.360, 134.49"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-4",
+      "atom_numbers": [
+       9,
+       7,
+       43,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.119, 158.2"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-4 (2J)",
+      "atom_numbers": [
+       8,
+       7,
+       44,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.798, 158.34"
+     },
+     {
+      "atoms": "alpha-H -> amide C=O",
+      "atom_numbers": [
+       12,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.814, 170.66"
+     },
+     {
+      "atoms": "alpha-H -> Tyr C-1",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.814, 128.79"
+     },
+     {
+      "atoms": "alpha-H -> beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.814, 36.64"
+     },
+     {
+      "atoms": "N-CH -> Ph ipso",
+      "atom_numbers": [
+       25,
+       37
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.361, 137.94"
+     },
+     {
+      "atoms": "N-CH -> CH2O",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.361, 65.42"
+     },
+     {
+      "atoms": "N-CH -> PhCH2",
+      "atom_numbers": [
+       25,
+       36
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.361, 36.91"
+     },
+     {
+      "atoms": "CH2O -> benzoate C=O",
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.211, 167.07"
+     },
+     {
+      "atoms": "CH2O -> N-CH",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.215, 52.92"
+     },
+     {
+      "atoms": "CH2O -> PhCH2",
+      "atom_numbers": [
+       26,
+       36
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.211, 37.03"
+     },
+     {
+      "atoms": "ArO-CH2 -> Tyr C-4",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.996, 158.38"
+     },
+     {
+      "atoms": "ArO-CH2 -> CH2N",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.996, 58.53"
+     },
+     {
+      "atoms": "beta-CH2 -> Tyr C-2/6",
+      "atom_numbers": [
+       11,
+       9,
+       11,
+       43
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.075, 130.80"
+     },
+     {
+      "atoms": "beta-CH2 -> Tyr C-1",
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.078, 128.70"
+     },
+     {
+      "atoms": "beta-CH2 -> alpha-C",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.078, 55.86"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ortho",
+      "atom_numbers": [
+       36,
+       38,
+       36,
+       42
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.970, 128.93"
+     },
+     {
+      "atoms": "PhCH2 -> CH2O",
+      "atom_numbers": [
+       36,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.974, 65.52"
+     },
+     {
+      "atoms": "PhCH2 -> N-CH",
+      "atom_numbers": [
+       36,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.970, 52.96"
+     },
+     {
+      "atoms": "NCH2 -> OCH2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.783, 63.84"
+     },
+     {
+      "atoms": "NCH2 -> N(CH3)2",
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.783, 44.24"
+     },
+     {
+      "atoms": "NCH3 -> NCH2",
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.402, 58.60"
+     },
+     {
+      "atoms": "NCH3 -> other NCH3",
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.405, 44.11"
+     },
+     {
+      "atoms": "benzoate ortho H / meta H",
+      "atom_numbers": [
+       31,
+       32,
+       35,
+       34
+      ],
+      "nucleus": "COSY",
+      "shift": "7.941, 7.34"
+     },
+     {
+      "atoms": "benzoate meta H / ortho H",
+      "atom_numbers": [
+       32,
+       31,
+       34,
+       35
+      ],
+      "nucleus": "COSY",
+      "shift": "7.363, 7.92"
+     },
+     {
+      "atoms": "benzamide ortho H / meta H (shoulder)",
+      "atom_numbers": [
+       17,
+       18,
+       21,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "7.864, 7.36"
+     },
+     {
+      "atoms": "alpha-H / beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "4.814, 3.08"
+     },
+     {
+      "atoms": "beta-CH2 / alpha-H",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.078, 4.81"
+     },
+     {
+      "atoms": "N-CH / PhCH2",
+      "atom_numbers": [
+       25,
+       36
+      ],
+      "nucleus": "COSY",
+      "shift": "4.361, 2.97"
+     },
+     {
+      "atoms": "PhCH2 / N-CH",
+      "atom_numbers": [
+       36,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "2.970, 4.36"
+     },
+     {
+      "atoms": "N-CH / CH2O (close to diagonal)",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "COSY",
+      "shift": "4.361, 4.20"
+     },
+     {
+      "atoms": "CH2O / N-CH (close to diagonal)",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "4.211, 4.37"
+     },
+     {
+      "atoms": "NCH2 / OCH2",
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "nucleus": "COSY",
+      "shift": "2.783, 3.99"
+     },
+     {
+      "atoms": "OCH2 / NCH2",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.999, 2.79"
+     }
+    ]
+   },
+   {
+    "name": "N-benzoyl-O-methyl-L-tyrosyl-L-phenylalaninol (phenol O-methyl ether)",
+    "smiles": "COc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "role": "by-product",
+    "amount": 0.186,
+    "amount_basis": "mean of OCH3 s 3.682 (2.047/3 -> 0.188), alpha-H t 4.608 (0.185), N-CH quintet 4.172 (0.186), CH2OH d 3.482 (0.176), beta-CH2 d 3.137 (0.19), each / 3.63",
+    "confidence": "probable",
+    "reason": "Product-like skeleton with free CH2OH (3.48 d) but no NMe2 or OCH2CH2N signals; instead a 3H singlet at 3.682 on a CH3 carbon at 55.2 (HSQC, positive) in exactly the molar amount of the alpha-H / N-CH; aryl-ether ring (6.77/114.8, 7.08/131.0, C-4 158.8 by HMBC), not the phenol ring. The OCH3 -> C-4 HMBC peak is not seen, hence probable.",
+    "forms_by": "O-methylation of the phenoxide by methyl transfer from a quaternised reagent species (N,N-dimethylaziridinium / its piperazinediium dimer) instead of ring-opening",
+    "assignments": [
+     {
+      "atoms": "benzamide ortho H (2H, m; overlapped with SM and bis-ether)",
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.77"
+     },
+     {
+      "atoms": "Tyr H-2/6 (2H, d, J 7.7)",
+      "atom_numbers": [
+       5,
+       31
+      ],
+      "nucleus": "1H",
+      "shift": "7.084"
+     },
+     {
+      "atoms": "Tyr H-3/5 (2H, d, J 7.8; overlapped with product)",
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "6.774"
+     },
+     {
+      "atoms": "Tyr alpha-CH (1H, t, J 7.0)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "4.608"
+     },
+     {
+      "atoms": "N-CH (1H, quintet, J 7.0)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "4.172"
+     },
+     {
+      "atoms": "ArOCH3 (3H, s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "3.682"
+     },
+     {
+      "atoms": "CH2OH (2H, d, J 7.0; beside product doublet)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "3.482"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (2H, d, J 7.0; low-field line 3.143, other under product)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "3.137"
+     },
+     {
+      "atoms": "PhCH2 (2H, d; under product 2.711 d, from line fit)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "2.715"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "atom_numbers": [
+       5,
+       31
+      ],
+      "nucleus": "13C",
+      "shift": "131.02"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "nucleus": "13C",
+      "shift": "114.76"
+     },
+     {
+      "atoms": "ArOCH3 (weak, S/N ~5)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "55.24"
+     },
+     {
+      "atoms": "N-CH (weak, S/N ~5)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "54.90"
+     },
+     {
+      "atoms": "ArOCH3 (positive)",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.683, 55.25"
+     },
+     {
+      "atoms": "N-CH",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.172, 54.95"
+     },
+     {
+      "atoms": "Tyr alpha-CH (unresolved from SM alpha-CH)",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.611, 55.93"
+     },
+     {
+      "atoms": "Tyr CH-2/6",
+      "atom_numbers": [
+       5,
+       5,
+       31,
+       31
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.087, 130.81"
+     },
+     {
+      "atoms": "Tyr CH-3/5 (F1 shoulder of product peak)",
+      "atom_numbers": [
+       4,
+       4,
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.777, 114.65"
+     },
+     {
+      "atoms": "alpha-H -> amide C=O (column shared with SM alpha-H)",
+      "atom_numbers": [
+       8,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.608, 172.28"
+     },
+     {
+      "atoms": "alpha-H -> benzamide C=O (column shared with SM alpha-H)",
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.608, 167.72"
+     },
+     {
+      "atoms": "alpha-H -> beta-CH2",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.608, 37.20"
+     },
+     {
+      "atoms": "N-CH -> amide C=O",
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.170, 172.28"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-4 (C-OMe)",
+      "atom_numbers": [
+       5,
+       3,
+       31,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.081, 158.83"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-4 (2J)",
+      "atom_numbers": [
+       4,
+       3,
+       32,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.766, 158.84"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ipso",
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.717, 138.54"
+     },
+     {
+      "atoms": "PhCH2 -> N-CH",
+      "atom_numbers": [
+       24,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.717, 55.03"
+     },
+     {
+      "atoms": "alpha-H / beta-CH2",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "4.608, 3.14"
+     },
+     {
+      "atoms": "N-CH / CH2OH",
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "nucleus": "COSY",
+      "shift": "4.173, 3.46"
+     },
+     {
+      "atoms": "N-CH / PhCH2",
+      "atom_numbers": [
+       21,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "4.173, 2.69"
+     }
+    ]
+   },
+   {
+    "name": "N-benzoyl-L-tyrosyl-L-phenylalaninol (unreacted starting material)",
+    "smiles": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+    "role": "starting material",
+    "amount": 0.146,
+    "amount_basis": "mean of alpha-H t 4.613 (0.143), N-CH quintet 4.288 (0.151), CH2OH d 3.635 (0.145), beta-CH2 d 3.008 (0.143), PhCH2 d 2.794 (0.150), ArH d 7.003 (0.142), each / 3.63",
+    "confidence": "certain",
+    "reason": "Only species with the free-phenol AA'BB' ring (7.00/130.4 and 6.68/116.5, C-4 156.5 by HMBC) and no NMe2/OCH2CH2N or OCH3 signals; complete alpha-CH/beta-CH2 and N-CH/CH2OH/PhCH2 spin systems at the same molar level.",
+    "forms_by": "unreacted",
+    "assignments": [
+     {
+      "atoms": "benzamide ortho H (2H, m; overlapped with O-methyl and bis-ether compounds)",
+      "atom_numbers": [
+       27,
+       31
+      ],
+      "nucleus": "1H",
+      "shift": "7.77"
+     },
+     {
+      "atoms": "Tyr H-2/6 (2H, d, J 7.7)",
+      "atom_numbers": [
+       7,
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "7.003"
+     },
+     {
+      "atoms": "Tyr H-3/5, ortho to OH (2H, d, J 7.7)",
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.677"
+     },
+     {
+      "atoms": "Tyr alpha-CH (1H, t, J 7.0)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "4.613"
+     },
+     {
+      "atoms": "N-CH (1H, quintet, J 7.0)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "4.288"
+     },
+     {
+      "atoms": "CH2OH (2H, d, J 7.0)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "3.635"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.008"
+     },
+     {
+      "atoms": "PhCH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "2.794"
+     },
+     {
+      "atoms": "Tyr C-2/6",
+      "atom_numbers": [
+       7,
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "130.38"
+     },
+     {
+      "atoms": "Tyr C-3/5",
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "116.50"
+     },
+     {
+      "atoms": "CH2OH (weak, S/N ~5)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "63.77"
+     },
+     {
+      "atoms": "Tyr CH-2/6",
+      "atom_numbers": [
+       7,
+       7,
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.003, 130.25"
+     },
+     {
+      "atoms": "Tyr CH-3/5",
+      "atom_numbers": [
+       8,
+       8,
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.677, 116.45"
+     },
+     {
+      "atoms": "Tyr alpha-CH (unresolved from O-methyl compound)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.611, 55.89"
+     },
+     {
+      "atoms": "N-CH",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.289, 56.09"
+     },
+     {
+      "atoms": "CH2OH (negative)",
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.635, 63.88"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (negative)",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.007, 37.01"
+     },
+     {
+      "atoms": "PhCH2 (negative)",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.797, 37.3"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-4 (C-OH)",
+      "atom_numbers": [
+       7,
+       9,
+       12,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 156.48"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-6/2",
+      "atom_numbers": [
+       7,
+       12,
+       12,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 130.41"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> C-3/5 (2J)",
+      "atom_numbers": [
+       7,
+       8,
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 116.50"
+     },
+     {
+      "atoms": "Tyr H-2/6 -> beta-CH2",
+      "atom_numbers": [
+       7,
+       5,
+       12,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.001, 37.15"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-4 (2J)",
+      "atom_numbers": [
+       8,
+       9,
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.674, 156.56"
+     },
+     {
+      "atoms": "Tyr H-3/5 -> C-5/3",
+      "atom_numbers": [
+       8,
+       11,
+       11,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.677, 116.47"
+     },
+     {
+      "atoms": "beta-CH2 -> amide C=O",
+      "atom_numbers": [
+       5,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.009, 171.48"
+     },
+     {
+      "atoms": "beta-CH2 -> Tyr C-2/6",
+      "atom_numbers": [
+       5,
+       7,
+       5,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.009, 130.19"
+     },
+     {
+      "atoms": "beta-CH2 -> alpha-C",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.009, 55.85"
+     },
+     {
+      "atoms": "N-CH -> amide C=O",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.288, 171.45"
+     },
+     {
+      "atoms": "CH2OH -> N-CH",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.637, 55.88"
+     },
+     {
+      "atoms": "CH2OH -> PhCH2",
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.634, 37.07"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ipso",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.793, 138.56"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ortho",
+      "atom_numbers": [
+       19,
+       21,
+       19,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.793, 129.09"
+     },
+     {
+      "atoms": "PhCH2 -> CH2OH",
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.790, 63.83"
+     },
+     {
+      "atoms": "PhCH2 -> N-CH",
+      "atom_numbers": [
+       19,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.796, 55.89"
+     },
+     {
+      "atoms": "Tyr H-2/6 / H-3/5",
+      "atom_numbers": [
+       7,
+       8,
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "7.001, 6.68"
+     },
+     {
+      "atoms": "Tyr H-3/5 / H-2/6",
+      "atom_numbers": [
+       8,
+       7,
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "6.677, 7.00"
+     },
+     {
+      "atoms": "beta-CH2 / alpha-H",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "3.009, 4.62"
+     },
+     {
+      "atoms": "N-CH / CH2OH",
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "nucleus": "COSY",
+      "shift": "4.288, 3.63"
+     },
+     {
+      "atoms": "CH2OH / N-CH",
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "3.634, 4.28"
+     },
+     {
+      "atoms": "N-CH / PhCH2",
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "nucleus": "COSY",
+      "shift": "4.288, 2.78"
+     },
+     {
+      "atoms": "PhCH2 / N-CH",
+      "atom_numbers": [
+       19,
+       16
+      ],
+      "nucleus": "COSY",
+      "shift": "2.796, 4.28"
+     }
+    ]
+   },
+   {
+    "name": "O,O'-bis[2-(dimethylamino)ethyl] compound (phenol ether + primary-alcohol ether)",
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COCCN(C)C)Cc2ccccc2)cc1",
+    "role": "by-product (over-alkylation)",
+    "amount": 0.12,
+    "amount_basis": "mean of alpha-H t 4.922 (0.119), beta-CH2 d 3.170 (0.117), NMe2 s 2.368 (0.116), NMe2 s 2.312 (0.120), NCH2 t 2.587 (0.127), 3.57-3.58 d+t (0.122), PhCH2 d 2.813 (0.125), each / 3.63",
+    "confidence": "probable",
+    "reason": "Two different OCH2CH2NMe2 chains in 1:1 ratio with one alpha-H: an aryl-ether chain (OCH2 3.945 -> Tyr C-4 157.1; NCH2 2.725; NMe2 2.312/45.0) and an alkyl-ether chain (OCH2 3.580/66.7, NCH2 2.587/59.3, NMe2 2.368/44.5) whose OCH2 shows mutual HMBC across oxygen with a CH-CH2-O at 3.574/72.2 (ether-shifted from 64); no phenol ring or CH2OH left for this species.",
+    "forms_by": "second O-alkylation of the product at the primary alcohol by excess 2-(dimethylamino)ethyl chloride / aziridinium",
+    "assignments": [
+     {
+      "atoms": "benzamide ortho H (2H, m; overlapped with SM and O-methyl compound)",
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "7.78"
+     },
+     {
+      "atoms": "Tyr alpha-CH (1H, t, J 7.0)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "4.922"
+     },
+     {
+      "atoms": "N-CH (1H, quintet, J 7.0; overlaps O-methyl compound quintet)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "4.166"
+     },
+     {
+      "atoms": "ArO-CH2 (2H, t, J 7.0; under product 3.959 t, outer line 3.931)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "3.945"
+     },
+     {
+      "atoms": "CH2-O-CH2CH2N (2H, t, J 7.0)",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "3.580"
+     },
+     {
+      "atoms": "CH-CH2-O (2H, d, J 7.0)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "3.574"
+     },
+     {
+      "atoms": "Tyr beta-CH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "3.170"
+     },
+     {
+      "atoms": "PhCH2 (2H, d, J 7.0)",
+      "atom_numbers": [
+       33
+      ],
+      "nucleus": "1H",
+      "shift": "2.813"
+     },
+     {
+      "atoms": "ArOCH2-CH2-N (2H, t, J 7.0; partly under product 2.711 d)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "2.725"
+     },
+     {
+      "atoms": "alkyl-OCH2-CH2-N (2H, t, J 7.0)",
+      "atom_numbers": [
+       29
+      ],
+      "nucleus": "1H",
+      "shift": "2.587"
+     },
+     {
+      "atoms": "N(CH3)2 of the alkyl ether chain (6H, s)",
+      "atom_numbers": [
+       31,
+       32
+      ],
+      "nucleus": "1H",
+      "shift": "2.368"
+     },
+     {
+      "atoms": "N(CH3)2 of the aryl ether chain (6H, s)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.312"
+     },
+     {
+      "atoms": "N(CH3)2, aryl ether chain (weak)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "45.04"
+     },
+     {
+      "atoms": "N(CH3)2, alkyl ether chain (weak)",
+      "atom_numbers": [
+       31,
+       32
+      ],
+      "nucleus": "13C",
+      "shift": "44.46"
+     },
+     {
+      "atoms": "Tyr alpha-CH",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.922, 56.97"
+     },
+     {
+      "atoms": "N-CH (overlaps O-methyl compound in F2)",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.166, 52.9"
+     },
+     {
+      "atoms": "CH-CH2-O (negative)",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.575, 72.23"
+     },
+     {
+      "atoms": "O-CH2 of alkyl ether chain (negative)",
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.581, 66.66"
+     },
+     {
+      "atoms": "PhCH2 (negative)",
+      "atom_numbers": [
+       33,
+       33
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.813, 38.30"
+     },
+     {
+      "atoms": "ArOCH2-CH2-N (negative)",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.726, 58.53"
+     },
+     {
+      "atoms": "alkyl-OCH2-CH2-N (negative)",
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.588, 59.26"
+     },
+     {
+      "atoms": "N(CH3)2 aryl ether chain",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.313, 45.02"
+     },
+     {
+      "atoms": "N(CH3)2 alkyl ether chain (shoulder of product NMe2 peak)",
+      "atom_numbers": [
+       31,
+       31,
+       32,
+       32
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.37, 44.5"
+     },
+     {
+      "atoms": "alpha-H -> amide C=O",
+      "atom_numbers": [
+       12,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.922, 170.8"
+     },
+     {
+      "atoms": "alpha-H -> Tyr C-1",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.922, 129.95"
+     },
+     {
+      "atoms": "alpha-H -> beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.922, 36.85"
+     },
+     {
+      "atoms": "ArO-CH2 -> Tyr C-4",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.945, 157.11"
+     },
+     {
+      "atoms": "ArO-CH2 -> CH2N",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.945, 58.59"
+     },
+     {
+      "atoms": "CH-CH2-O -> O-CH2 across the ether O",
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.573, 66.71"
+     },
+     {
+      "atoms": "CH-CH2-O -> N-CH",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.573, 53.06"
+     },
+     {
+      "atoms": "CH-CH2-O -> PhCH2",
+      "atom_numbers": [
+       26,
+       33
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.573, 38.34"
+     },
+     {
+      "atoms": "O-CH2 -> CH-CH2-O across the ether O",
+      "atom_numbers": [
+       28,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.580, 72.22"
+     },
+     {
+      "atoms": "O-CH2 -> CH2N",
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.580, 59.27"
+     },
+     {
+      "atoms": "beta-CH2 -> Tyr C-2/6",
+      "atom_numbers": [
+       11,
+       9,
+       11,
+       40
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.174, 131.14"
+     },
+     {
+      "atoms": "beta-CH2 -> alpha-C",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.174, 56.80"
+     },
+     {
+      "atoms": "PhCH2 -> Ph ipso",
+      "atom_numbers": [
+       33,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.818, 138.40"
+     },
+     {
+      "atoms": "PhCH2 -> CH-CH2-O",
+      "atom_numbers": [
+       33,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.809, 72.33"
+     },
+     {
+      "atoms": "PhCH2 -> N-CH",
+      "atom_numbers": [
+       33,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.815, 53.01"
+     },
+     {
+      "atoms": "alkyl-chain NCH2 -> OCH2",
+      "atom_numbers": [
+       29,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.586, 66.64"
+     },
+     {
+      "atoms": "alkyl-chain NCH2 -> N(CH3)2",
+      "atom_numbers": [
+       29,
+       31,
+       29,
+       32
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.586, 44.43"
+     },
+     {
+      "atoms": "aryl-chain NCH3 -> other NCH3",
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.310, 45.07"
+     },
+     {
+      "atoms": "aryl-chain NCH3 -> NCH2",
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.307, 58.89"
+     },
+     {
+      "atoms": "aryl-chain NCH2 -> N(CH3)2",
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.736, 44.86"
+     },
+     {
+      "atoms": "alpha-H / beta-CH2",
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "nucleus": "COSY",
+      "shift": "4.922, 3.16"
+     },
+     {
+      "atoms": "beta-CH2 / alpha-H",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "COSY",
+      "shift": "3.170, 4.92"
+     },
+     {
+      "atoms": "CH-CH2-O / N-CH",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "3.573, 4.17"
+     },
+     {
+      "atoms": "O-CH2 / CH2N (alkyl chain)",
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "nucleus": "COSY",
+      "shift": "3.580, 2.59"
+     },
+     {
+      "atoms": "CH2N / O-CH2 (alkyl chain)",
+      "atom_numbers": [
+       29,
+       28
+      ],
+      "nucleus": "COSY",
+      "shift": "2.586, 3.58"
+     }
+    ]
+   },
+   {
+    "name": "water (in CDCl3)",
+    "smiles": "O",
+    "role": "adventitious water",
+    "amount": 0.18,
+    "amount_basis": "1.56 ppm singlet, fitted area 1.29 / 2 H / 3.63",
+    "confidence": "probable",
+    "reason": "slightly broadened singlet at the usual H2O-in-CDCl3 position; no HSQC/COSY/HMBC response",
+    "forms_by": "work-up / solvent moisture",
+    "assignments": [
+     {
+      "atoms": "H2O (s)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.56"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "weak broad 1H signal at 1.71 ppm",
+    "amount": "about 0.14 H relative to one product H",
+    "amount_basis": "fitted area about 0.5 / 3.63; broad (10-15 Hz)",
+    "tried": "no HSQC, HMBC or COSY response; too broad for a CH signal, fits an exchangeable OH/NH (e.g. phenol or alcohol OH of a minor species) rather than a new compound",
+    "candidates": [
+     {
+      "smiles": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "settles": "D2O shake (signal disappears if it is an OH of SM / O-methyl compound)"
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "broad exchangeable H, unassigned",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "1.71"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "1,4-dioxane (reaction solvent)",
+    "smiles": "C1COCCO1",
+    "at_most": 0.002,
+    "amount_basis": "no singlet at 3.70 ppm above 5x noise (the 3.682 singlet is a CH3 on 55.2 ppm, not CH2 on 67 ppm) and no HSQC CH2 at 3.70/67.1"
+   },
+   {
+    "name": "2-(dimethylamino)ethyl chloride (free base or HCl salt)",
+    "smiles": "CN(C)CCCl",
+    "at_most": 0.02,
+    "amount_basis": "no additional NMe2 singlet or ClCH2/NCH2 triplets; the 3.58/2.59 triplets integrate 1:1 with the bis-ether alpha-H and show ether HMBC (72.2/66.7), no CH2Cl carbon near 42 ppm in HSQC"
+   },
+   {
+    "name": "2-(dimethylamino)ethanol (reagent hydrolysis)",
+    "smiles": "CN(C)CCO",
+    "at_most": 0.02,
+    "amount_basis": "no unassigned NMe2 singlet 2.2-2.5 ppm and no unassigned OCH2 triplet; product NMe2:alpha-H ratio is 5.98:1"
+   },
+   {
+    "name": "mono-alkylation at the primary alcohol only (free phenol regioisomer)",
+    "smiles": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1",
+    "at_most": 0.02,
+    "amount_basis": "phenol ring doublets 7.00/6.68 (0.14-0.16) are fully accounted for by the SM (0.146) and the alkyl-ether chain signals (0.116-0.127) by the bis-ether alpha-H (0.119)"
+   }
+  ]
+ }
+}

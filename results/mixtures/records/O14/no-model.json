@@ -1,0 +1,128 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O14-tb",
+ "when": "2026-12-15 10:54:41",
+ "analysis_seconds": 529.5,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: C4H9. Its prediction could not be completed (CSP5: Resolve query atoms, radicals and isotope labels before CSP5 prediction.; nmrshiftdb2: Resolve query atoms, abbreviations and radicals before reference lookup).",
+  "Not checked: Lithium. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Li; nmrshiftdb2: Resolve query atoms, abbreviations and radicals before reference lookup).",
+  "8 of 11 compounds predicted; 8 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 5848 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (-0.003 ppm 13C); phase fine; tallest point 206 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on TMS, residual chloroform (+0.000 ppm 1H, -0.003 ppm 13C); signs usable; tallest point 878 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 415 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4391 times the noise.",
+  "1 structure is suggested for what the list leaves unexplained.",
+  "3 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C18H21BrO)",
+   "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(Br)ccc3c2)CC1",
+   "word": "Found",
+   "amount": 0.028344140089764245,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Product 1 (C19H22O2)",
+   "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(C=O)ccc3c2)CC1",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Dimethylformamide",
+   "smiles": "CN(C)C=O",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "N-hexane",
+   "smiles": "CCCCCC",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Toluene",
+   "smiles": "Cc1ccccc1",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "N,N,N',N'-tetramethylethylenediamine",
+   "smiles": "CN(C)CCN(C)C",
+   "word": "Not found",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "C4H9",
+   "smiles": "[CH2]CCC",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Lithium",
+   "smiles": "[Li]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Conjugate acid of the base",
+   "smiles": "CN(C)CC[NH+](C)C",
+   "word": "Not found",
+   "amount": null,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Aldehyde oxidation product",
+   "smiles": "CC[C@H]1CC[C@@H](Oc2ccc3cc(C(=O)O)ccc3c2)CC1",
+   "word": "Found",
+   "amount": 0.2514460495845745,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Found",
+   "amount": 0.5492340078865586,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

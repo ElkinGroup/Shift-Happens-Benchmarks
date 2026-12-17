@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: O=c1ccc2ccc(O)cc2[nH]1\nReagents: O=C([O-])[O-].[K+].[K+] . ClCCCCBr\nIntended product: O=c1ccc2ccc(OCCCCCl)cc2[nH]1\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"O=c1ccc2ccc(OCCCCOc3ccc4ccc(=O)[nH]c4c3)cc2[nH]1\",\"O=c1ccc2ccc(OCCCCBr)cc2[nH]1\",\"O=c1ccc2ccc(O)cc2n1CCCCCl\",\"ClCCCCOc1ccc2ccc(OCCCCCl)cc2n1\",\"O=c1ccc2ccc(OCCCCCl)cc2n1CCCCCl\",\"Oc1ccc2ccc(OCCCCCl)nc2c1\",\"O=c1ccc2ccc(OCCCCO)cc2[nH]1\",\"O=c1ccc2ccc(OCCC=C)cc2[nH]1\",\"ClCCCCCl\",\"BrCCCCBr\",\"OCCCCCl\",\"C1CCOC1\"]",
+ "input_tokens": 183,
+ "output_tokens": 287
+}

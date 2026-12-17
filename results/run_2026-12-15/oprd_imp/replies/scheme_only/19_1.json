@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: Nc1nc(Cl)c2nc[nH]c2n1\nReagents: COc1c(C)cnc(CCl)c1C . Cl . O=C([O-])[O-].[K+].[K+]\nIntended product: COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc32)c1C\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"COc1c(C)cnc(Cn2cnc3nc(N)nc(Cl)c32)c1C\", \"COc1c(C)cnc(CO)c1C\", \"COc1c(C)cnc(CNc2nc(Cl)c3ncn(Cc4ncc(C)c(OC)c4C)c3n2)c1C\", \"COc1c(C)cnc(Cn2c(N)nc(Cl)c3ncnc32)c1C\", \"COc1c(C)cnc(Cn2cnc3c(=O)[nH]c(N)nc32)c1C\", \"COc1c(C)cnc(CNc2nc(Cl)c3nc[nH]c3n2)c1C\", \"Nc1nc2[nH]cnc2c(=O)[nH]1\", \"COc1c(C)c[n+](Cc2ncc(C)c(OC)c2C)c(CCl)c1C.[Cl-]\", \"COc1c(C)cnc(COCc2ncc(C)c(OC)c2C)c1C\", \"COc1c(C)cnc(Cn2cnc3c(N(C)C)nc(N)nc32)c1C\"]",
+ "input_tokens": 207,
+ "output_tokens": 1139
+}

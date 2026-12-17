@@ -1,0 +1,1961 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O20",
+ "seconds": 952.7,
+ "dollars": 5.3084,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 39,
+ "tokens_detail": {
+  "input": 82,
+  "output": 92601,
+  "cache_write": 123028,
+  "cache_read": 1867353
+ },
+ "calls": [
+  {
+   "seconds": 871.1,
+   "stop": "end_turn",
+   "tokens": [
+    82,
+    92601,
+    123028,
+    1867353
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "The crude contains three nucleosides and no free DBU: the 2,2'-anhydro product (1.00), a product\u2013DBU carbamate adduct (0.42) and unreacted starting material (0.13). About 0.05 of hydrolysed DBU is also present. Amounts are mol per mol of product from 1H integrals.\n\n**Atom numbers were not checked with RDKit.** RDKit is not installed in the sandbox (nor nmrglue), so I checked the numbering with a small SMILES-order parser I wrote. It counts heavy atoms in the order written, which should match RDKit's order, but that is unverified.\n\n| Compound | Amount | Share of nucleoside | Confidence | Key evidence |\n|---|---|---|---|---|\n| 2,2'-Anhydro product | 1.00 | 65 % | certain | No NH; C2 160.7, C4 170.2; H1' singlet 6.142 with HMBC to C2; free CH2OH at 3.50/61.8 |\n| Product 5'-O-carbamate with ring-opened DBU | 0.42 | 27 % | probable | 5'-CH2 shifted to 4.31/64.5; H5' and an NH-CH2 triplet (3.10) both correlate to one C=O at 155.9; chain runs into an N-alkyl caprolactam (C=O 173.4) |\n| Starting material (2',3'-cyclic carbonate) | 0.13 | 8 % | certain | NH 11.08; H3' 4.95 with HMBC to carbonate C=O 156.2; C4 162.3, C2 151.9 |\n| 1-(3-Aminopropyl)azepan-2-one (hydrolysed DBU) | 0.05 | \u2013 | probable | CH2 chain 2.785 / 1.908 / 3.271 with HMBC to lactam C=O 174.1 |\n| TMS, residual CHCl3 | 0.013, 0.08 | \u2013 | certain | 0.000 and 7.260 singlets |\n\n- **Carbamate adduct:** this structure is not in your scheme and there is no MS, so I rate it probable. The 5'-O attachment itself is well supported by the HMBC; the route by which it forms is my inference.\n- **DBU:** what looked like DBU at first is the caprolactam carbamate. Free DBU is at most 0.02 and acetonitrile at most 0.003.\n- **Unexplained intensity:** about 0.3\u20130.6 H of broad signal sits under the 1.5\u20131.75 ppm envelope, probably water and/or unlocated OH/NH2.\n- **Product OH signals:** the two broad singlets at 2.94 and 2.04 cannot be told apart as 3'-OH versus 5'-OH.\n- **COSY near the diagonal:** cross-peaks within about 0.2 ppm of the diagonal are distorted in F1 (128 increments). For those I give the F2 position of the mirror peak as the second coordinate.\n\n```json\n{\"unit\": \"2,2'-anhydro product (C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O) = 1.0 mol; all amounts are mol per mol of product from 1H integrals\", \"mass_balance\": \"Scale: 2,2'-anhydro product = 1.00 (1H integrals). Nucleoside balance: product 1.00 (65 %), product 5'-O-carbamate carrying ring-opened DBU 0.42 (27 %), unreacted cyclic-carbonate starting material 0.13 (8 %); sum 1.55, i.e. about 92 % conversion and all three uracil-type H6/H5 spin systems are accounted for. DBU-derived material: 0.42 bound in the carbamate plus about 0.05 free N-(3-aminopropyl)caprolactam; no free DBU and no acetonitrile are seen. Also present: TMS (0.013) and residual CHCl3 (0.08). About 0.3-0.6 H of broad extra intensity sits under the 1.5-1.75 ppm envelope (water and/or unlocated OH/NH2). Not assigned: (1) carbamate - H1'/C1' HSQC cross-peak (6.15/95.3) is not resolved from the product's 6.142/95.05 peak; its H1'->C6 and H1'->C2' HMBC peaks are blended with the product's; H4'/H5' COSY lies on the diagonal (both at 4.31); NH/CH2 COSY not seen (broad NH). (2) starting material - 5'-OH not located (broad, probably under other signals); C2' not located in 13C (HMBC suggests it coincides with C1' near 90.5); carbonate C=O seen only by HMBC (156.2), in 1D 13C it is at noise level beside the 155.93 line; CH3->C2'/C1' HMBC hidden under the much stronger product/carbamate methyl rows. (3) aminopropyl-caprolactam - no 1D 13C lines (0.05 eq is below the 13C noise; carbons come from HSQC/HMBC only: 174.1, 43.5, 39.4, 34.3, 31.0); ring CH2 protons at positions 7 and 8, the lactam NCH2 carbon and NH2 are buried under the carbamate multiplets at 1.5-1.75/3.2 ppm. (4) product - both OH are broad singlets without COSY, so 2.94 vs 2.04 (3'-OH/5'-OH) is interchangeable. (5) COSY cross-peaks closer than ~0.2 ppm to the diagonal are distorted in F1 (128 increments); for those the second coordinate is taken from the F2 position of the mirror peak. (6) TMS 13C is below the noise. RDKit is not installed in the sandbox, so atom numbers were checked with a small SMILES-order parser I wrote (atoms counted in the order written), not with RDKit itself.\", \"compounds\": [{\"name\": \"2,2'-anhydro-2'-C-methyl-arabinouridine (target product)\", \"smiles\": \"C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"reference; H6 7.758 (1.000), H5 (0.999), H3' (1.003), H4' (1.007), H5' (2.006/2), CH3 (3.007/3) agree within 1 %\", \"confidence\": \"certain\", \"reason\": \"Full spin system H6/H5, H1' singlet, H3'-H4'-H5'2, CH3 singlet; C2 160.7 / C4 170.2 (anhydro-type base, no NH), H1'->C2 and H6->C1' HMBC, CH3->C1'/C2'/C3'; free CH2OH at 3.50/61.8.\", \"forms_by\": \"DBU-promoted attack of uracil O2 on C2' with loss of the 2',3'-carbonate as CO2\", \"assignments\": [{\"atoms\": \"H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"7.758\"}, {\"atoms\": \"H1' (s, 1H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"6.142\"}, {\"atoms\": \"H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.745\"}, {\"atoms\": \"H3' (d, J 7.0 Hz, 1H)\", \"atom_numbers\": [16], \"nucleus\": \"1H\", \"shift\": \"4.208\"}, {\"atoms\": \"H4' (q-like dt, J 7.0 Hz, 1H)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"4.104\"}, {\"atoms\": \"H5'a/b (d, J 7.0 Hz, 2H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"3.503\"}, {\"atoms\": \"5'-OH (br s, 1H; interchangeable with 2.04)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"2.94\"}, {\"atoms\": \"3'-OH (br s, 1H; interchangeable with 2.94)\", \"atom_numbers\": [17], \"nucleus\": \"1H\", \"shift\": \"2.04\"}, {\"atoms\": \"2'-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.574\"}, {\"atoms\": \"C4 (C=O)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"170.23\"}, {\"atoms\": \"C2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"160.72\"}, {\"atoms\": \"C6\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"140.06\"}, {\"atoms\": \"C5\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"104.19\"}, {\"atoms\": \"C1'\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"94.97\"}, {\"atoms\": \"C2'\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"90.79\"}, {\"atoms\": \"C4'\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"85.03\"}, {\"atoms\": \"C3'\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"74.98\"}, {\"atoms\": \"C5'\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"61.76\"}, {\"atoms\": \"2'-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"18.71\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.756, 140.07\"}, {\"atoms\": \"H1'/C1' (unresolved from the carbamate H1'/C1')\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"6.142, 95.05\"}, {\"atoms\": \"H5/C5\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"5.743, 104.19\"}, {\"atoms\": \"H3'/C3'\", \"atom_numbers\": [16, 16], \"nucleus\": \"HSQC\", \"shift\": \"4.205, 74.98\"}, {\"atoms\": \"H4'/C4'\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"4.102, 85.02\"}, {\"atoms\": \"H5'/C5' (CH2, negative)\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"3.501, 61.75\"}, {\"atoms\": \"CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"1.571, 18.71\"}, {\"atoms\": \"H6->C4\", \"atom_numbers\": [9, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.758, 170.24\"}, {\"atoms\": \"H6->C2\", \"atom_numbers\": [9, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.758, 160.70\"}, {\"atoms\": \"H6->C5\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.757, 104.19\"}, {\"atoms\": \"H6->C1'\", \"atom_numbers\": [9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.758, 94.93\"}, {\"atoms\": \"H1'->C2\", \"atom_numbers\": [11, 4], \"nucleus\": \"HMBC\", \"shift\": \"6.143, 160.79\"}, {\"atoms\": \"H1'->C6 (blended with the carbamate's)\", \"atom_numbers\": [11, 9], \"nucleus\": \"HMBC\", \"shift\": \"6.146, 140.30\"}, {\"atoms\": \"H1'->C2' (blended with the carbamate's)\", \"atom_numbers\": [11, 2], \"nucleus\": \"HMBC\", \"shift\": \"6.147, 90.87\"}, {\"atoms\": \"H1'->C3'\", \"atom_numbers\": [11, 16], \"nucleus\": \"HMBC\", \"shift\": \"6.144, 75.12\"}, {\"atoms\": \"H1'->CH3\", \"atom_numbers\": [11, 1], \"nucleus\": \"HMBC\", \"shift\": \"6.139, 18.91\"}, {\"atoms\": \"H5->C4\", \"atom_numbers\": [8, 6], \"nucleus\": \"HMBC\", \"shift\": \"5.745, 170.24\"}, {\"atoms\": \"H3'->C1'\", \"atom_numbers\": [16, 11], \"nucleus\": \"HMBC\", \"shift\": \"4.207, 95.04\"}, {\"atoms\": \"H3'->C2'\", \"atom_numbers\": [16, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.207, 90.70\"}, {\"atoms\": \"H3'->C5'\", \"atom_numbers\": [16, 14], \"nucleus\": \"HMBC\", \"shift\": \"4.207, 61.78\"}, {\"atoms\": \"H3'->CH3\", \"atom_numbers\": [16, 1], \"nucleus\": \"HMBC\", \"shift\": \"4.207, 18.72\"}, {\"atoms\": \"H4'->C1'\", \"atom_numbers\": [13, 11], \"nucleus\": \"HMBC\", \"shift\": \"4.104, 95.04\"}, {\"atoms\": \"H4'->C2'\", \"atom_numbers\": [13, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.104, 90.70\"}, {\"atoms\": \"H4'->C3'\", \"atom_numbers\": [13, 16], \"nucleus\": \"HMBC\", \"shift\": \"4.105, 74.98\"}, {\"atoms\": \"H4'->C5'\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"4.104, 61.75\"}, {\"atoms\": \"H5'->C4'\", \"atom_numbers\": [14, 13], \"nucleus\": \"HMBC\", \"shift\": \"3.503, 85.01\"}, {\"atoms\": \"H5'->C3'\", \"atom_numbers\": [14, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.503, 74.98\"}, {\"atoms\": \"CH3->C1'\", \"atom_numbers\": [1, 11], \"nucleus\": \"HMBC\", \"shift\": \"1.574, 95.04\"}, {\"atoms\": \"CH3->C2'\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"1.574, 90.70\"}, {\"atoms\": \"CH3->C3'\", \"atom_numbers\": [1, 16], \"nucleus\": \"HMBC\", \"shift\": \"1.574, 74.98\"}, {\"atoms\": \"H6/H5\", \"atom_numbers\": [9, 8], \"nucleus\": \"COSY\", \"shift\": \"7.758, 5.745\"}, {\"atoms\": \"H3'/H4' (F1 unresolved from diagonal; second coordinate from mirror peak)\", \"atom_numbers\": [16, 13], \"nucleus\": \"COSY\", \"shift\": \"4.207, 4.105\"}, {\"atoms\": \"H4'/H5'\", \"atom_numbers\": [13, 14], \"nucleus\": \"COSY\", \"shift\": \"4.105, 3.505\"}]}, {\"name\": \"2,2'-anhydro product 5'-O-[N-(3-(2-oxoazepan-1-yl)propyl)carbamate] (DBU ring-opened carbamate adduct)\", \"smiles\": \"C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN4CCCCCC4=O)[C@H]2O\", \"role\": \"side product (DBU adduct)\", \"amount\": 0.42, \"amount_basis\": \"H6 7.861 (0.411), H5 (0.414), H1' (0.431), H3' (0.426), CH3 (0.429), NHCH2 3.101 (0.409), COCH2 2.317 (0.416); mean 0.42\", \"confidence\": \"probable\", \"reason\": \"Second anhydro-type nucleoside (C2 160.9, C4 169.2, no NH near 11) whose 5'-CH2 is acylated (4.31/64.5 vs 3.50/61.8; C4' 81.5 vs 85.0). H5' and an NH-CH2 triplet (3.10/39.2) both show HMBC to the same carbonyl at 155.9 (carbamate). The NH-CH2-CH2-CH2-N chain continues into an N-alkyl caprolactam (C=O 173.4 with HMBC from both NCH2 and COCH2; five ring CH2), i.e. hydrolytically ring-opened DBU, in 1:1 ratio with the nucleoside signals. Not listed in the scheme and no MS, hence probable.\", \"forms_by\": \"DBU acting as nucleophile on the carbonate carbonyl (acyl-amidinium), acyl transfer to the 5'-oxygen, and hydrolysis of the amidinium to the caprolactam on aqueous work-up; route itself is not proven by the NMR\", \"assignments\": [{\"atoms\": \"H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"7.861\"}, {\"atoms\": \"H1' (s, 1H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"6.152\"}, {\"atoms\": \"H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"5.940\"}, {\"atoms\": \"carbamate NH (br s, 1H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"4.61\"}, {\"atoms\": \"H3' (d, J 7.0 Hz, 1H)\", \"atom_numbers\": [30], \"nucleus\": \"1H\", \"shift\": \"4.402\"}, {\"atoms\": \"H4' (m, 1H, strongly coupled with H5')\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"4.313\"}, {\"atoms\": \"H5'a/b (m, 2H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"4.316\"}, {\"atoms\": \"NCH2 of propyl chain (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [21], \"nucleus\": \"1H\", \"shift\": \"3.216\"}, {\"atoms\": \"lactam NCH2 (t, 2H, coincident)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"3.216\"}, {\"atoms\": \"NHCH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [19], \"nucleus\": \"1H\", \"shift\": \"3.101\"}, {\"atoms\": \"lactam COCH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [27], \"nucleus\": \"1H\", \"shift\": \"2.317\"}, {\"atoms\": \"3'-OH (br s, 1H)\", \"atom_numbers\": [31], \"nucleus\": \"1H\", \"shift\": \"2.245\"}, {\"atoms\": \"central CH2 of propyl chain (quint, 2H)\", \"atom_numbers\": [20], \"nucleus\": \"1H\", \"shift\": \"1.719\"}, {\"atoms\": \"lactam CH2 beta to C=O (quint, 2H)\", \"atom_numbers\": [26], \"nucleus\": \"1H\", \"shift\": \"1.663\"}, {\"atoms\": \"lactam CH2 beta to N (quint, 2H)\", \"atom_numbers\": [24], \"nucleus\": \"1H\", \"shift\": \"1.611\"}, {\"atoms\": \"lactam CH2 gamma (quint, 2H)\", \"atom_numbers\": [25], \"nucleus\": \"1H\", \"shift\": \"1.550\"}, {\"atoms\": \"2'-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.521\"}, {\"atoms\": \"lactam C=O\", \"atom_numbers\": [28], \"nucleus\": \"13C\", \"shift\": \"173.42\"}, {\"atoms\": \"C4 (C=O)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"169.23\"}, {\"atoms\": \"C2\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"160.93\"}, {\"atoms\": \"carbamate C=O\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"155.93\"}, {\"atoms\": \"C6\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"140.79\"}, {\"atoms\": \"C5\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"104.45\"}, {\"atoms\": \"C1'\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"95.29\"}, {\"atoms\": \"C2'\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"90.96\"}, {\"atoms\": \"C4'\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"81.45\"}, {\"atoms\": \"C3'\", \"atom_numbers\": [30], \"nucleus\": \"13C\", \"shift\": \"75.62\"}, {\"atoms\": \"C5'\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"64.45\"}, {\"atoms\": \"lactam NCH2\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"48.59\"}, {\"atoms\": \"chain NCH2\", \"atom_numbers\": [21], \"nucleus\": \"13C\", \"shift\": \"43.78\"}, {\"atoms\": \"NHCH2\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"39.23\"}, {\"atoms\": \"lactam COCH2\", \"atom_numbers\": [27], \"nucleus\": \"13C\", \"shift\": \"33.35\"}, {\"atoms\": \"lactam CH2 beta to N\", \"atom_numbers\": [24], \"nucleus\": \"13C\", \"shift\": \"28.55\"}, {\"atoms\": \"lactam CH2 gamma\", \"atom_numbers\": [25], \"nucleus\": \"13C\", \"shift\": \"26.32\"}, {\"atoms\": \"chain central CH2\", \"atom_numbers\": [20], \"nucleus\": \"13C\", \"shift\": \"25.84\"}, {\"atoms\": \"lactam CH2 beta to C=O\", \"atom_numbers\": [26], \"nucleus\": \"13C\", \"shift\": \"24.82\"}, {\"atoms\": \"2'-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"17.79\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"7.858, 140.82\"}, {\"atoms\": \"H5/C5\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"5.937, 104.45\"}, {\"atoms\": \"H3'/C3'\", \"atom_numbers\": [30, 30], \"nucleus\": \"HSQC\", \"shift\": \"4.399, 75.64\"}, {\"atoms\": \"H4'/C4'\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"4.312, 81.45\"}, {\"atoms\": \"H5'/C5' (CH2)\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"4.314, 64.45\"}, {\"atoms\": \"CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"1.519, 17.90\"}, {\"atoms\": \"NHCH2\", \"atom_numbers\": [19, 19], \"nucleus\": \"HSQC\", \"shift\": \"3.099, 39.23\"}, {\"atoms\": \"chain central CH2\", \"atom_numbers\": [20, 20], \"nucleus\": \"HSQC\", \"shift\": \"1.717, 25.84\"}, {\"atoms\": \"chain NCH2\", \"atom_numbers\": [21, 21], \"nucleus\": \"HSQC\", \"shift\": \"3.213, 43.78\"}, {\"atoms\": \"lactam NCH2\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"3.214, 48.58\"}, {\"atoms\": \"lactam COCH2\", \"atom_numbers\": [27, 27], \"nucleus\": \"HSQC\", \"shift\": \"2.315, 33.36\"}, {\"atoms\": \"lactam CH2\", \"atom_numbers\": [26, 26], \"nucleus\": \"HSQC\", \"shift\": \"1.661, 24.85\"}, {\"atoms\": \"lactam CH2\", \"atom_numbers\": [24, 24], \"nucleus\": \"HSQC\", \"shift\": \"1.610, 28.53\"}, {\"atoms\": \"lactam CH2\", \"atom_numbers\": [25, 25], \"nucleus\": \"HSQC\", \"shift\": \"1.548, 26.29\"}, {\"atoms\": \"H6->C4\", \"atom_numbers\": [9, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.861, 169.25\"}, {\"atoms\": \"H6->C2\", \"atom_numbers\": [9, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.861, 160.97\"}, {\"atoms\": \"H6->C5\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.861, 104.47\"}, {\"atoms\": \"H6->C1'\", \"atom_numbers\": [9, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.862, 95.28\"}, {\"atoms\": \"H5->C4\", \"atom_numbers\": [8, 6], \"nucleus\": \"HMBC\", \"shift\": \"5.939, 169.24\"}, {\"atoms\": \"H5->C6 (may also contain SM H1'->C6)\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"5.940, 140.73\"}, {\"atoms\": \"H1'->C4'\", \"atom_numbers\": [11, 13], \"nucleus\": \"HMBC\", \"shift\": \"6.151, 81.68\"}, {\"atoms\": \"H3'->C2'\", \"atom_numbers\": [30, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.401, 90.88\"}, {\"atoms\": \"H3'->CH3\", \"atom_numbers\": [30, 1], \"nucleus\": \"HMBC\", \"shift\": \"4.401, 17.79\"}, {\"atoms\": \"H5'->carbamate C=O\", \"atom_numbers\": [14, 16], \"nucleus\": \"HMBC\", \"shift\": \"4.316, 155.92\"}, {\"atoms\": \"H5'->C4'\", \"atom_numbers\": [14, 13], \"nucleus\": \"HMBC\", \"shift\": \"4.316, 81.43\"}, {\"atoms\": \"H5'->C3'\", \"atom_numbers\": [14, 30], \"nucleus\": \"HMBC\", \"shift\": \"4.313, 75.31\"}, {\"atoms\": \"H4'->C5'\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"4.314, 64.41\"}, {\"atoms\": \"CH3->C2'\", \"atom_numbers\": [1, 2], \"nucleus\": \"HMBC\", \"shift\": \"1.519, 91.01\"}, {\"atoms\": \"CH3->C3'\", \"atom_numbers\": [1, 30], \"nucleus\": \"HMBC\", \"shift\": \"1.524, 75.71\"}, {\"atoms\": \"NHCH2->carbamate C=O\", \"atom_numbers\": [19, 16], \"nucleus\": \"HMBC\", \"shift\": \"3.100, 155.96\"}, {\"atoms\": \"NHCH2->chain NCH2\", \"atom_numbers\": [19, 21], \"nucleus\": \"HMBC\", \"shift\": \"3.100, 43.79\"}, {\"atoms\": \"NHCH2->central CH2\", \"atom_numbers\": [19, 20], \"nucleus\": \"HMBC\", \"shift\": \"3.100, 25.85\"}, {\"atoms\": \"chain NCH2 and lactam NCH2->lactam C=O\", \"atom_numbers\": [21, 28, 23, 28], \"nucleus\": \"HMBC\", \"shift\": \"3.216, 173.43\"}, {\"atoms\": \"chain NCH2->lactam NCH2\", \"atom_numbers\": [21, 23], \"nucleus\": \"HMBC\", \"shift\": \"3.215, 48.51\"}, {\"atoms\": \"lactam NCH2->chain NCH2\", \"atom_numbers\": [23, 21], \"nucleus\": \"HMBC\", \"shift\": \"3.216, 43.78\"}, {\"atoms\": \"chain NCH2->central CH2 (lactam NCH2->C-gamma not excluded)\", \"atom_numbers\": [21, 20], \"nucleus\": \"HMBC\", \"shift\": \"3.216, 25.98\"}, {\"atoms\": \"COCH2->lactam C=O\", \"atom_numbers\": [27, 28], \"nucleus\": \"HMBC\", \"shift\": \"2.317, 173.36\"}, {\"atoms\": \"COCH2->C-gamma\", \"atom_numbers\": [27, 25], \"nucleus\": \"HMBC\", \"shift\": \"2.317, 26.31\"}, {\"atoms\": \"central CH2->chain NCH2\", \"atom_numbers\": [20, 21], \"nucleus\": \"HMBC\", \"shift\": \"1.719, 43.79\"}, {\"atoms\": \"central CH2->NHCH2\", \"atom_numbers\": [20, 19], \"nucleus\": \"HMBC\", \"shift\": \"1.719, 39.23\"}, {\"atoms\": \"H26->lactam C=O\", \"atom_numbers\": [26, 28], \"nucleus\": \"HMBC\", \"shift\": \"1.663, 173.41\"}, {\"atoms\": \"H26->COCH2\", \"atom_numbers\": [26, 27], \"nucleus\": \"HMBC\", \"shift\": \"1.663, 33.29\"}, {\"atoms\": \"H26->C24\", \"atom_numbers\": [26, 24], \"nucleus\": \"HMBC\", \"shift\": \"1.664, 28.86\"}, {\"atoms\": \"H26->C25\", \"atom_numbers\": [26, 25], \"nucleus\": \"HMBC\", \"shift\": \"1.664, 25.87\"}, {\"atoms\": \"H24->lactam NCH2\", \"atom_numbers\": [24, 23], \"nucleus\": \"HMBC\", \"shift\": \"1.612, 48.58\"}, {\"atoms\": \"H24->C25\", \"atom_numbers\": [24, 25], \"nucleus\": \"HMBC\", \"shift\": \"1.611, 26.34\"}, {\"atoms\": \"H25->lactam NCH2\", \"atom_numbers\": [25, 23], \"nucleus\": \"HMBC\", \"shift\": \"1.550, 48.61\"}, {\"atoms\": \"H25->C24\", \"atom_numbers\": [25, 24], \"nucleus\": \"HMBC\", \"shift\": \"1.550, 28.60\"}, {\"atoms\": \"H25->C26\", \"atom_numbers\": [25, 26], \"nucleus\": \"HMBC\", \"shift\": \"1.550, 24.71\"}, {\"atoms\": \"H6/H5\", \"atom_numbers\": [9, 8], \"nucleus\": \"COSY\", \"shift\": \"7.861, 5.940\"}, {\"atoms\": \"H3'/H4' (second coordinate from mirror peak)\", \"atom_numbers\": [30, 13], \"nucleus\": \"COSY\", \"shift\": \"4.400, 4.314\"}, {\"atoms\": \"NHCH2/central CH2\", \"atom_numbers\": [19, 20], \"nucleus\": \"COSY\", \"shift\": \"3.100, 1.719\"}, {\"atoms\": \"chain NCH2/central CH2 (second coordinate from mirror peak)\", \"atom_numbers\": [21, 20], \"nucleus\": \"COSY\", \"shift\": \"3.216, 1.719\"}, {\"atoms\": \"lactam NCH2/H24 (second coordinate from mirror peak)\", \"atom_numbers\": [23, 24], \"nucleus\": \"COSY\", \"shift\": \"3.216, 1.611\"}, {\"atoms\": \"COCH2/H26\", \"atom_numbers\": [27, 26], \"nucleus\": \"COSY\", \"shift\": \"2.317, 1.663\"}, {\"atoms\": \"H26/H25 (second coordinate from mirror peak)\", \"atom_numbers\": [26, 25], \"nucleus\": \"COSY\", \"shift\": \"1.663, 1.550\"}]}, {\"name\": \"2'-C-methyluridine 2',3'-cyclic carbonate (starting material)\", \"smiles\": \"C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O\", \"role\": \"starting material (unreacted)\", \"amount\": 0.127, \"amount_basis\": \"H6 7.677 (0.128), H5 (0.126), H1' (0.127), H3' (0.130), H4' (0.125), H5' (0.254/2), CH3 (0.380/3)\", \"confidence\": \"certain\", \"reason\": \"Uracil with NH (11.08, C4 162.3, C2 151.9, C5 101.2), H3' strongly deshielded (4.95/81.4) with HMBC to a carbonate C=O at 156.2, free CH2OH (3.72/60.7), H1' singlet.\", \"forms_by\": \"unconverted starting material\", \"assignments\": [{\"atoms\": \"N3-H (br s, 1H)\", \"atom_numbers\": [18], \"nucleus\": \"1H\", \"shift\": \"11.08\"}, {\"atoms\": \"H6 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"7.677\"}, {\"atoms\": \"H1' (s, 1H, between the lines of the carbamate H5 doublet)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"5.940\"}, {\"atoms\": \"H5 (d, J 5.0 Hz, 1H)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"5.655\"}, {\"atoms\": \"H3' (d, J 7.0 Hz, 1H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"4.946\"}, {\"atoms\": \"H4' (q-like, J 7.0 Hz, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"4.475\"}, {\"atoms\": \"H5'a/b (d, J 7.0 Hz, 2H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"3.715\"}, {\"atoms\": \"2'-CH3 (s, 3H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.541\"}, {\"atoms\": \"C4 (C=O; noise-level line, confirmed by HMBC)\", \"atom_numbers\": [16], \"nucleus\": \"13C\", \"shift\": \"162.34\"}, {\"atoms\": \"C2 (C=O; noise-level line, confirmed by HMBC)\", \"atom_numbers\": [19], \"nucleus\": \"13C\", \"shift\": \"151.79\"}, {\"atoms\": \"C6\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"140.61\"}, {\"atoms\": \"C5\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"101.18\"}, {\"atoms\": \"C1' (weak)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"90.49\"}, {\"atoms\": \"C4' (shoulder on the carbamate C4')\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"81.55\"}, {\"atoms\": \"C3'\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"81.37\"}, {\"atoms\": \"C5'\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"60.69\"}, {\"atoms\": \"2'-CH3\", \"atom_numbers\": [1], \"nucleus\": \"13C\", \"shift\": \"20.65\"}, {\"atoms\": \"H6/C6\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"7.675, 140.48\"}, {\"atoms\": \"H5/C5\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"5.653, 101.16\"}, {\"atoms\": \"H1'/C1'\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"5.938, 90.50\"}, {\"atoms\": \"H3'/C3'\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"4.945, 81.39\"}, {\"atoms\": \"H4'/C4'\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"4.472, 81.55\"}, {\"atoms\": \"H5'/C5' (CH2)\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"3.713, 60.66\"}, {\"atoms\": \"CH3\", \"atom_numbers\": [1, 1], \"nucleus\": \"HSQC\", \"shift\": \"1.539, 20.64\"}, {\"atoms\": \"H6->C4\", \"atom_numbers\": [14, 16], \"nucleus\": \"HMBC\", \"shift\": \"7.678, 162.25\"}, {\"atoms\": \"H6->C5\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"7.676, 101.14\"}, {\"atoms\": \"H6->C1'\", \"atom_numbers\": [14, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.679, 90.56\"}, {\"atoms\": \"H1'->C2\", \"atom_numbers\": [12, 19], \"nucleus\": \"HMBC\", \"shift\": \"5.942, 151.93\"}, {\"atoms\": \"H1'->C3'\", \"atom_numbers\": [12, 7], \"nucleus\": \"HMBC\", \"shift\": \"5.938, 81.36\"}, {\"atoms\": \"H5->C6 (weak)\", \"atom_numbers\": [15, 14], \"nucleus\": \"HMBC\", \"shift\": \"5.654, 140.40\"}, {\"atoms\": \"H3'->carbonate C=O\", \"atom_numbers\": [7, 4], \"nucleus\": \"HMBC\", \"shift\": \"4.947, 156.24\"}, {\"atoms\": \"H3'->C2' (C1'/C2' not distinguished at ~90.5)\", \"atom_numbers\": [7, 2], \"nucleus\": \"HMBC\", \"shift\": \"4.946, 90.53\"}, {\"atoms\": \"H3'->C5'\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"4.947, 60.69\"}, {\"atoms\": \"H4'->C1' (C1'/C2' not distinguished)\", \"atom_numbers\": [8, 12], \"nucleus\": \"HMBC\", \"shift\": \"4.474, 90.46\"}, {\"atoms\": \"H4'->C3'\", \"atom_numbers\": [8, 7], \"nucleus\": \"HMBC\", \"shift\": \"4.474, 81.28\"}, {\"atoms\": \"H4'->C5'\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"4.475, 60.68\"}, {\"atoms\": \"H5'->C4'\", \"atom_numbers\": [9, 8], \"nucleus\": \"HMBC\", \"shift\": \"3.715, 81.50\"}, {\"atoms\": \"CH3->C3'\", \"atom_numbers\": [1, 7], \"nucleus\": \"HMBC\", \"shift\": \"1.542, 81.38\"}, {\"atoms\": \"H6/H5\", \"atom_numbers\": [14, 15], \"nucleus\": \"COSY\", \"shift\": \"7.676, 5.653\"}, {\"atoms\": \"H3'/H4'\", \"atom_numbers\": [7, 8], \"nucleus\": \"COSY\", \"shift\": \"4.946, 4.474\"}, {\"atoms\": \"H4'/H5'\", \"atom_numbers\": [8, 9], \"nucleus\": \"COSY\", \"shift\": \"4.475, 3.717\"}]}, {\"name\": \"1-(3-aminopropyl)azepan-2-one (hydrolysed DBU)\", \"smiles\": \"NCCCN1CCCCCC1=O\", \"role\": \"reagent-derived by-product\", \"amount\": 0.05, \"amount_basis\": \"2.785 t (0.099/2), 1.908 quint (0.093/2), 2.352 t (0.103/2), 3.271 t (0.123/2)\", \"confidence\": \"probable\", \"reason\": \"Minor CH2-CH2-CH2 chain (2.785/39.4 - 1.908/31.0 - 3.271/43.5 by COSY/HSQC/HMBC) with HMBC from the NCH2 and from a COCH2 triplet (2.352) to a lactam C=O at 174.1; the 2.79 ppm CH2 and the 31 ppm central carbon fit a free primary amine rather than DBU/DBU-H+ (central CH2 would be near 20-23 ppm) or a carbamate (3.10). A salt of the amine cannot be excluded.\", \"forms_by\": \"hydrolysis of DBU (water during reaction/work-up)\", \"assignments\": [{\"atoms\": \"chain NCH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"3.271\"}, {\"atoms\": \"lactam NCH2 (t, 2H; centre line under the carbamate 3.216 t)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"3.201\"}, {\"atoms\": \"H2N-CH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"2.785\"}, {\"atoms\": \"lactam COCH2 (t, J 7.0 Hz, 2H)\", \"atom_numbers\": [10], \"nucleus\": \"1H\", \"shift\": \"2.352\"}, {\"atoms\": \"central CH2 (quint, 2H)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"1.908\"}, {\"atoms\": \"lactam CH2 beta to C=O (located by COSY only)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"1.59\"}, {\"atoms\": \"H2N-CH2\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"2.782, 39.42\"}, {\"atoms\": \"central CH2\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"1.906, 30.96\"}, {\"atoms\": \"chain NCH2\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"3.269, 43.51\"}, {\"atoms\": \"COCH2 (shoulder on the carbamate COCH2 peak)\", \"atom_numbers\": [10, 10], \"nucleus\": \"HSQC\", \"shift\": \"2.349, 34.35\"}, {\"atoms\": \"chain NCH2->lactam C=O\", \"atom_numbers\": [4, 11], \"nucleus\": \"HMBC\", \"shift\": \"3.273, 174.13\"}, {\"atoms\": \"chain NCH2->central CH2\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"3.272, 30.89\"}, {\"atoms\": \"H2N-CH2->central CH2\", \"atom_numbers\": [2, 3], \"nucleus\": \"HMBC\", \"shift\": \"2.783, 30.98\"}, {\"atoms\": \"central CH2->chain NCH2\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"1.907, 43.57\"}, {\"atoms\": \"COCH2->lactam C=O\", \"atom_numbers\": [10, 11], \"nucleus\": \"HMBC\", \"shift\": \"2.353, 174.11\"}, {\"atoms\": \"H9->COCH2 carbon\", \"atom_numbers\": [9, 10], \"nucleus\": \"HMBC\", \"shift\": \"1.591, 34.24\"}, {\"atoms\": \"chain NCH2/central CH2\", \"atom_numbers\": [4, 3], \"nucleus\": \"COSY\", \"shift\": \"3.271, 1.907\"}, {\"atoms\": \"H2N-CH2/central CH2\", \"atom_numbers\": [2, 3], \"nucleus\": \"COSY\", \"shift\": \"2.784, 1.909\"}, {\"atoms\": \"H9/COCH2\", \"atom_numbers\": [9, 10], \"nucleus\": \"COSY\", \"shift\": \"1.590, 2.353\"}]}, {\"name\": \"tetramethylsilane\", \"smiles\": \"C[Si](C)(C)C\", \"role\": \"internal shift reference\", \"amount\": 0.013, \"amount_basis\": \"singlet 0.000 ppm, 0.159 H / 12\", \"confidence\": \"certain\", \"reason\": \"sharp singlet at 0.000 ppm\", \"forms_by\": \"added with the NMR solvent\", \"assignments\": [{\"atoms\": \"Si(CH3)4 (s, 12H)\", \"atom_numbers\": [1, 3, 4, 5], \"nucleus\": \"1H\", \"shift\": \"0.000\"}]}, {\"name\": \"chloroform (residual CHCl3 in CDCl3)\", \"smiles\": \"ClC(Cl)Cl\", \"role\": \"NMR solvent\", \"amount\": 0.079, \"amount_basis\": \"1H singlet 7.260 (0.079 H); the 13C triplet is the deuterated solvent and is not quantitative\", \"confidence\": \"certain\", \"reason\": \"7.260 singlet, 77.16 triplet\", \"forms_by\": \"NMR solvent\", \"assignments\": [{\"atoms\": \"CHCl3 (s)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"7.260\"}, {\"atoms\": \"CDCl3 (t, 77.41/77.16/76.90)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"77.16\"}, {\"atoms\": \"CHCl3 one-bond\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"7.258, 77.23\"}]}], \"sets\": [], \"unknowns\": [{\"name\": \"broad extra intensity under the 1.5-1.75 ppm envelope (centre about 1.58)\", \"amount\": \"about 0.3-0.6 H (not a compound amount)\", \"amount_basis\": \"1.48-1.76 ppm integrates 8.9 H against 8.25 H expected from the assigned compounds; line fitting places a broad component of 0.2-0.5 H near 1.58 under the product CH3\", \"tried\": \"Lorentzian deconvolution of the region with and without a broad component; no HSQC/HMBC/COSY correlation, so it is exchangeable H\", \"candidates\": [{\"smiles\": \"O\", \"settles\": \"D2O shake or a spectrum of a dried sample; water in CDCl3 is expected near 1.56\"}, {\"smiles\": \"NCCCN1CCCCCC1=O\", \"settles\": \"NH2 of the amine (0.1 H) and the unlocated 5'-OH of the starting material (0.13 H) may contribute; D2O exchange or 1H-15N HSQC would show it\"}], \"assignments\": [{\"atoms\": \"broad exchangeable H\", \"atom_numbers\": [], \"nucleus\": \"1H\", \"shift\": \"1.58\"}]}], \"absent\": [{\"name\": \"DBU (free base or DBU-H+)\", \"smiles\": \"C1CCC2=NCCCN2CC1\", \"at_most\": 0.02, \"amount_basis\": \"every CH2 multiplet above ~0.01 eq is assigned to the carbamate or the amino-lactam; no amidine carbon (161-166 ppm) other than the two nucleoside C2 lines; carbamate integrals agree within 0.02\"}, {\"name\": \"acetonitrile\", \"smiles\": \"CC#N\", \"at_most\": 0.003, \"amount_basis\": \"no sharp singlet at 1.95-2.15 ppm above 6x noise (the 2.04 signal is a 28 Hz broad OH); no 13C at 116.4/1.9\"}, {\"name\": \"2'-C-methyluridine (carbonate hydrolysis product)\", \"smiles\": \"CC1(O)C(O)C(CO)OC1n1ccc(=O)[nH]c1=O\", \"at_most\": 0.01, \"amount_basis\": \"no fourth H6/H5 doublet pair or H1' singlet above 6x noise between 5.5 and 8.2 ppm\"}]}\n```",
+ "report": {
+  "unit": "2,2'-anhydro product (C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O) = 1.0 mol; all amounts are mol per mol of product from 1H integrals",
+  "mass_balance": "Scale: 2,2'-anhydro product = 1.00 (1H integrals). Nucleoside balance: product 1.00 (65 %), product 5'-O-carbamate carrying ring-opened DBU 0.42 (27 %), unreacted cyclic-carbonate starting material 0.13 (8 %); sum 1.55, i.e. about 92 % conversion and all three uracil-type H6/H5 spin systems are accounted for. DBU-derived material: 0.42 bound in the carbamate plus about 0.05 free N-(3-aminopropyl)caprolactam; no free DBU and no acetonitrile are seen. Also present: TMS (0.013) and residual CHCl3 (0.08). About 0.3-0.6 H of broad extra intensity sits under the 1.5-1.75 ppm envelope (water and/or unlocated OH/NH2). Not assigned: (1) carbamate - H1'/C1' HSQC cross-peak (6.15/95.3) is not resolved from the product's 6.142/95.05 peak; its H1'->C6 and H1'->C2' HMBC peaks are blended with the product's; H4'/H5' COSY lies on the diagonal (both at 4.31); NH/CH2 COSY not seen (broad NH). (2) starting material - 5'-OH not located (broad, probably under other signals); C2' not located in 13C (HMBC suggests it coincides with C1' near 90.5); carbonate C=O seen only by HMBC (156.2), in 1D 13C it is at noise level beside the 155.93 line; CH3->C2'/C1' HMBC hidden under the much stronger product/carbamate methyl rows. (3) aminopropyl-caprolactam - no 1D 13C lines (0.05 eq is below the 13C noise; carbons come from HSQC/HMBC only: 174.1, 43.5, 39.4, 34.3, 31.0); ring CH2 protons at positions 7 and 8, the lactam NCH2 carbon and NH2 are buried under the carbamate multiplets at 1.5-1.75/3.2 ppm. (4) product - both OH are broad singlets without COSY, so 2.94 vs 2.04 (3'-OH/5'-OH) is interchangeable. (5) COSY cross-peaks closer than ~0.2 ppm to the diagonal are distorted in F1 (128 increments); for those the second coordinate is taken from the F2 position of the mirror peak. (6) TMS 13C is below the noise. RDKit is not installed in the sandbox, so atom numbers were checked with a small SMILES-order parser I wrote (atoms counted in the order written), not with RDKit itself.",
+  "compounds": [
+   {
+    "name": "2,2'-anhydro-2'-C-methyl-arabinouridine (target product)",
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](CO)[C@H]2O",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "reference; H6 7.758 (1.000), H5 (0.999), H3' (1.003), H4' (1.007), H5' (2.006/2), CH3 (3.007/3) agree within 1 %",
+    "confidence": "certain",
+    "reason": "Full spin system H6/H5, H1' singlet, H3'-H4'-H5'2, CH3 singlet; C2 160.7 / C4 170.2 (anhydro-type base, no NH), H1'->C2 and H6->C1' HMBC, CH3->C1'/C2'/C3'; free CH2OH at 3.50/61.8.",
+    "forms_by": "DBU-promoted attack of uracil O2 on C2' with loss of the 2',3'-carbonate as CO2",
+    "assignments": [
+     {
+      "atoms": "H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.758"
+     },
+     {
+      "atoms": "H1' (s, 1H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.142"
+     },
+     {
+      "atoms": "H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.745"
+     },
+     {
+      "atoms": "H3' (d, J 7.0 Hz, 1H)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "4.208"
+     },
+     {
+      "atoms": "H4' (q-like dt, J 7.0 Hz, 1H)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "4.104"
+     },
+     {
+      "atoms": "H5'a/b (d, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "3.503"
+     },
+     {
+      "atoms": "5'-OH (br s, 1H; interchangeable with 2.04)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "2.94"
+     },
+     {
+      "atoms": "3'-OH (br s, 1H; interchangeable with 2.94)",
+      "atom_numbers": [
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "2.04"
+     },
+     {
+      "atoms": "2'-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.574"
+     },
+     {
+      "atoms": "C4 (C=O)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "170.23"
+     },
+     {
+      "atoms": "C2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "160.72"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "140.06"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "104.19"
+     },
+     {
+      "atoms": "C1'",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "94.97"
+     },
+     {
+      "atoms": "C2'",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "90.79"
+     },
+     {
+      "atoms": "C4'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "85.03"
+     },
+     {
+      "atoms": "C3'",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "74.98"
+     },
+     {
+      "atoms": "C5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "61.76"
+     },
+     {
+      "atoms": "2'-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "18.71"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.756, 140.07"
+     },
+     {
+      "atoms": "H1'/C1' (unresolved from the carbamate H1'/C1')",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.142, 95.05"
+     },
+     {
+      "atoms": "H5/C5",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.743, 104.19"
+     },
+     {
+      "atoms": "H3'/C3'",
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.205, 74.98"
+     },
+     {
+      "atoms": "H4'/C4'",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.102, 85.02"
+     },
+     {
+      "atoms": "H5'/C5' (CH2, negative)",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.501, 61.75"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.571, 18.71"
+     },
+     {
+      "atoms": "H6->C4",
+      "atom_numbers": [
+       9,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.758, 170.24"
+     },
+     {
+      "atoms": "H6->C2",
+      "atom_numbers": [
+       9,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.758, 160.70"
+     },
+     {
+      "atoms": "H6->C5",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.757, 104.19"
+     },
+     {
+      "atoms": "H6->C1'",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.758, 94.93"
+     },
+     {
+      "atoms": "H1'->C2",
+      "atom_numbers": [
+       11,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.143, 160.79"
+     },
+     {
+      "atoms": "H1'->C6 (blended with the carbamate's)",
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.146, 140.30"
+     },
+     {
+      "atoms": "H1'->C2' (blended with the carbamate's)",
+      "atom_numbers": [
+       11,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.147, 90.87"
+     },
+     {
+      "atoms": "H1'->C3'",
+      "atom_numbers": [
+       11,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.144, 75.12"
+     },
+     {
+      "atoms": "H1'->CH3",
+      "atom_numbers": [
+       11,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.139, 18.91"
+     },
+     {
+      "atoms": "H5->C4",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.745, 170.24"
+     },
+     {
+      "atoms": "H3'->C1'",
+      "atom_numbers": [
+       16,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.207, 95.04"
+     },
+     {
+      "atoms": "H3'->C2'",
+      "atom_numbers": [
+       16,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.207, 90.70"
+     },
+     {
+      "atoms": "H3'->C5'",
+      "atom_numbers": [
+       16,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.207, 61.78"
+     },
+     {
+      "atoms": "H3'->CH3",
+      "atom_numbers": [
+       16,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.207, 18.72"
+     },
+     {
+      "atoms": "H4'->C1'",
+      "atom_numbers": [
+       13,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.104, 95.04"
+     },
+     {
+      "atoms": "H4'->C2'",
+      "atom_numbers": [
+       13,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.104, 90.70"
+     },
+     {
+      "atoms": "H4'->C3'",
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.105, 74.98"
+     },
+     {
+      "atoms": "H4'->C5'",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.104, 61.75"
+     },
+     {
+      "atoms": "H5'->C4'",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.503, 85.01"
+     },
+     {
+      "atoms": "H5'->C3'",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.503, 74.98"
+     },
+     {
+      "atoms": "CH3->C1'",
+      "atom_numbers": [
+       1,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.574, 95.04"
+     },
+     {
+      "atoms": "CH3->C2'",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.574, 90.70"
+     },
+     {
+      "atoms": "CH3->C3'",
+      "atom_numbers": [
+       1,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.574, 74.98"
+     },
+     {
+      "atoms": "H6/H5",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "7.758, 5.745"
+     },
+     {
+      "atoms": "H3'/H4' (F1 unresolved from diagonal; second coordinate from mirror peak)",
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "4.207, 4.105"
+     },
+     {
+      "atoms": "H4'/H5'",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "COSY",
+      "shift": "4.105, 3.505"
+     }
+    ]
+   },
+   {
+    "name": "2,2'-anhydro product 5'-O-[N-(3-(2-oxoazepan-1-yl)propyl)carbamate] (DBU ring-opened carbamate adduct)",
+    "smiles": "C[C@@]12Oc3nc(=O)ccn3[C@@H]1O[C@H](COC(=O)NCCCN4CCCCCC4=O)[C@H]2O",
+    "role": "side product (DBU adduct)",
+    "amount": 0.42,
+    "amount_basis": "H6 7.861 (0.411), H5 (0.414), H1' (0.431), H3' (0.426), CH3 (0.429), NHCH2 3.101 (0.409), COCH2 2.317 (0.416); mean 0.42",
+    "confidence": "probable",
+    "reason": "Second anhydro-type nucleoside (C2 160.9, C4 169.2, no NH near 11) whose 5'-CH2 is acylated (4.31/64.5 vs 3.50/61.8; C4' 81.5 vs 85.0). H5' and an NH-CH2 triplet (3.10/39.2) both show HMBC to the same carbonyl at 155.9 (carbamate). The NH-CH2-CH2-CH2-N chain continues into an N-alkyl caprolactam (C=O 173.4 with HMBC from both NCH2 and COCH2; five ring CH2), i.e. hydrolytically ring-opened DBU, in 1:1 ratio with the nucleoside signals. Not listed in the scheme and no MS, hence probable.",
+    "forms_by": "DBU acting as nucleophile on the carbonate carbonyl (acyl-amidinium), acyl transfer to the 5'-oxygen, and hydrolysis of the amidinium to the caprolactam on aqueous work-up; route itself is not proven by the NMR",
+    "assignments": [
+     {
+      "atoms": "H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "7.861"
+     },
+     {
+      "atoms": "H1' (s, 1H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "6.152"
+     },
+     {
+      "atoms": "H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "5.940"
+     },
+     {
+      "atoms": "carbamate NH (br s, 1H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "4.61"
+     },
+     {
+      "atoms": "H3' (d, J 7.0 Hz, 1H)",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "1H",
+      "shift": "4.402"
+     },
+     {
+      "atoms": "H4' (m, 1H, strongly coupled with H5')",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "4.313"
+     },
+     {
+      "atoms": "H5'a/b (m, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "4.316"
+     },
+     {
+      "atoms": "NCH2 of propyl chain (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "1H",
+      "shift": "3.216"
+     },
+     {
+      "atoms": "lactam NCH2 (t, 2H, coincident)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "3.216"
+     },
+     {
+      "atoms": "NHCH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "1H",
+      "shift": "3.101"
+     },
+     {
+      "atoms": "lactam COCH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "1H",
+      "shift": "2.317"
+     },
+     {
+      "atoms": "3'-OH (br s, 1H)",
+      "atom_numbers": [
+       31
+      ],
+      "nucleus": "1H",
+      "shift": "2.245"
+     },
+     {
+      "atoms": "central CH2 of propyl chain (quint, 2H)",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "1.719"
+     },
+     {
+      "atoms": "lactam CH2 beta to C=O (quint, 2H)",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "1H",
+      "shift": "1.663"
+     },
+     {
+      "atoms": "lactam CH2 beta to N (quint, 2H)",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "1H",
+      "shift": "1.611"
+     },
+     {
+      "atoms": "lactam CH2 gamma (quint, 2H)",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "1H",
+      "shift": "1.550"
+     },
+     {
+      "atoms": "2'-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.521"
+     },
+     {
+      "atoms": "lactam C=O",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "13C",
+      "shift": "173.42"
+     },
+     {
+      "atoms": "C4 (C=O)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "169.23"
+     },
+     {
+      "atoms": "C2",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "160.93"
+     },
+     {
+      "atoms": "carbamate C=O",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "155.93"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "140.79"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "104.45"
+     },
+     {
+      "atoms": "C1'",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "95.29"
+     },
+     {
+      "atoms": "C2'",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "90.96"
+     },
+     {
+      "atoms": "C4'",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "81.45"
+     },
+     {
+      "atoms": "C3'",
+      "atom_numbers": [
+       30
+      ],
+      "nucleus": "13C",
+      "shift": "75.62"
+     },
+     {
+      "atoms": "C5'",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "64.45"
+     },
+     {
+      "atoms": "lactam NCH2",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "48.59"
+     },
+     {
+      "atoms": "chain NCH2",
+      "atom_numbers": [
+       21
+      ],
+      "nucleus": "13C",
+      "shift": "43.78"
+     },
+     {
+      "atoms": "NHCH2",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "39.23"
+     },
+     {
+      "atoms": "lactam COCH2",
+      "atom_numbers": [
+       27
+      ],
+      "nucleus": "13C",
+      "shift": "33.35"
+     },
+     {
+      "atoms": "lactam CH2 beta to N",
+      "atom_numbers": [
+       24
+      ],
+      "nucleus": "13C",
+      "shift": "28.55"
+     },
+     {
+      "atoms": "lactam CH2 gamma",
+      "atom_numbers": [
+       25
+      ],
+      "nucleus": "13C",
+      "shift": "26.32"
+     },
+     {
+      "atoms": "chain central CH2",
+      "atom_numbers": [
+       20
+      ],
+      "nucleus": "13C",
+      "shift": "25.84"
+     },
+     {
+      "atoms": "lactam CH2 beta to C=O",
+      "atom_numbers": [
+       26
+      ],
+      "nucleus": "13C",
+      "shift": "24.82"
+     },
+     {
+      "atoms": "2'-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "17.79"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.858, 140.82"
+     },
+     {
+      "atoms": "H5/C5",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.937, 104.45"
+     },
+     {
+      "atoms": "H3'/C3'",
+      "atom_numbers": [
+       30,
+       30
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.399, 75.64"
+     },
+     {
+      "atoms": "H4'/C4'",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.312, 81.45"
+     },
+     {
+      "atoms": "H5'/C5' (CH2)",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.314, 64.45"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.519, 17.90"
+     },
+     {
+      "atoms": "NHCH2",
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.099, 39.23"
+     },
+     {
+      "atoms": "chain central CH2",
+      "atom_numbers": [
+       20,
+       20
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.717, 25.84"
+     },
+     {
+      "atoms": "chain NCH2",
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.213, 43.78"
+     },
+     {
+      "atoms": "lactam NCH2",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.214, 48.58"
+     },
+     {
+      "atoms": "lactam COCH2",
+      "atom_numbers": [
+       27,
+       27
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.315, 33.36"
+     },
+     {
+      "atoms": "lactam CH2",
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.661, 24.85"
+     },
+     {
+      "atoms": "lactam CH2",
+      "atom_numbers": [
+       24,
+       24
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.610, 28.53"
+     },
+     {
+      "atoms": "lactam CH2",
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.548, 26.29"
+     },
+     {
+      "atoms": "H6->C4",
+      "atom_numbers": [
+       9,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 169.25"
+     },
+     {
+      "atoms": "H6->C2",
+      "atom_numbers": [
+       9,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 160.97"
+     },
+     {
+      "atoms": "H6->C5",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.861, 104.47"
+     },
+     {
+      "atoms": "H6->C1'",
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.862, 95.28"
+     },
+     {
+      "atoms": "H5->C4",
+      "atom_numbers": [
+       8,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.939, 169.24"
+     },
+     {
+      "atoms": "H5->C6 (may also contain SM H1'->C6)",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.940, 140.73"
+     },
+     {
+      "atoms": "H1'->C4'",
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.151, 81.68"
+     },
+     {
+      "atoms": "H3'->C2'",
+      "atom_numbers": [
+       30,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.401, 90.88"
+     },
+     {
+      "atoms": "H3'->CH3",
+      "atom_numbers": [
+       30,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.401, 17.79"
+     },
+     {
+      "atoms": "H5'->carbamate C=O",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.316, 155.92"
+     },
+     {
+      "atoms": "H5'->C4'",
+      "atom_numbers": [
+       14,
+       13
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.316, 81.43"
+     },
+     {
+      "atoms": "H5'->C3'",
+      "atom_numbers": [
+       14,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.313, 75.31"
+     },
+     {
+      "atoms": "H4'->C5'",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.314, 64.41"
+     },
+     {
+      "atoms": "CH3->C2'",
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.519, 91.01"
+     },
+     {
+      "atoms": "CH3->C3'",
+      "atom_numbers": [
+       1,
+       30
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.524, 75.71"
+     },
+     {
+      "atoms": "NHCH2->carbamate C=O",
+      "atom_numbers": [
+       19,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.100, 155.96"
+     },
+     {
+      "atoms": "NHCH2->chain NCH2",
+      "atom_numbers": [
+       19,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.100, 43.79"
+     },
+     {
+      "atoms": "NHCH2->central CH2",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.100, 25.85"
+     },
+     {
+      "atoms": "chain NCH2 and lactam NCH2->lactam C=O",
+      "atom_numbers": [
+       21,
+       28,
+       23,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.216, 173.43"
+     },
+     {
+      "atoms": "chain NCH2->lactam NCH2",
+      "atom_numbers": [
+       21,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.215, 48.51"
+     },
+     {
+      "atoms": "lactam NCH2->chain NCH2",
+      "atom_numbers": [
+       23,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.216, 43.78"
+     },
+     {
+      "atoms": "chain NCH2->central CH2 (lactam NCH2->C-gamma not excluded)",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.216, 25.98"
+     },
+     {
+      "atoms": "COCH2->lactam C=O",
+      "atom_numbers": [
+       27,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.317, 173.36"
+     },
+     {
+      "atoms": "COCH2->C-gamma",
+      "atom_numbers": [
+       27,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.317, 26.31"
+     },
+     {
+      "atoms": "central CH2->chain NCH2",
+      "atom_numbers": [
+       20,
+       21
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.719, 43.79"
+     },
+     {
+      "atoms": "central CH2->NHCH2",
+      "atom_numbers": [
+       20,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.719, 39.23"
+     },
+     {
+      "atoms": "H26->lactam C=O",
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.663, 173.41"
+     },
+     {
+      "atoms": "H26->COCH2",
+      "atom_numbers": [
+       26,
+       27
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.663, 33.29"
+     },
+     {
+      "atoms": "H26->C24",
+      "atom_numbers": [
+       26,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.664, 28.86"
+     },
+     {
+      "atoms": "H26->C25",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.664, 25.87"
+     },
+     {
+      "atoms": "H24->lactam NCH2",
+      "atom_numbers": [
+       24,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.612, 48.58"
+     },
+     {
+      "atoms": "H24->C25",
+      "atom_numbers": [
+       24,
+       25
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.611, 26.34"
+     },
+     {
+      "atoms": "H25->lactam NCH2",
+      "atom_numbers": [
+       25,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.550, 48.61"
+     },
+     {
+      "atoms": "H25->C24",
+      "atom_numbers": [
+       25,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.550, 28.60"
+     },
+     {
+      "atoms": "H25->C26",
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.550, 24.71"
+     },
+     {
+      "atoms": "H6/H5",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "7.861, 5.940"
+     },
+     {
+      "atoms": "H3'/H4' (second coordinate from mirror peak)",
+      "atom_numbers": [
+       30,
+       13
+      ],
+      "nucleus": "COSY",
+      "shift": "4.400, 4.314"
+     },
+     {
+      "atoms": "NHCH2/central CH2",
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "3.100, 1.719"
+     },
+     {
+      "atoms": "chain NCH2/central CH2 (second coordinate from mirror peak)",
+      "atom_numbers": [
+       21,
+       20
+      ],
+      "nucleus": "COSY",
+      "shift": "3.216, 1.719"
+     },
+     {
+      "atoms": "lactam NCH2/H24 (second coordinate from mirror peak)",
+      "atom_numbers": [
+       23,
+       24
+      ],
+      "nucleus": "COSY",
+      "shift": "3.216, 1.611"
+     },
+     {
+      "atoms": "COCH2/H26",
+      "atom_numbers": [
+       27,
+       26
+      ],
+      "nucleus": "COSY",
+      "shift": "2.317, 1.663"
+     },
+     {
+      "atoms": "H26/H25 (second coordinate from mirror peak)",
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "nucleus": "COSY",
+      "shift": "1.663, 1.550"
+     }
+    ]
+   },
+   {
+    "name": "2'-C-methyluridine 2',3'-cyclic carbonate (starting material)",
+    "smiles": "C[C@@]12OC(=O)O[C@@H]1[C@@H](CO)O[C@H]2n1ccc(=O)[nH]c1=O",
+    "role": "starting material (unreacted)",
+    "amount": 0.127,
+    "amount_basis": "H6 7.677 (0.128), H5 (0.126), H1' (0.127), H3' (0.130), H4' (0.125), H5' (0.254/2), CH3 (0.380/3)",
+    "confidence": "certain",
+    "reason": "Uracil with NH (11.08, C4 162.3, C2 151.9, C5 101.2), H3' strongly deshielded (4.95/81.4) with HMBC to a carbonate C=O at 156.2, free CH2OH (3.72/60.7), H1' singlet.",
+    "forms_by": "unconverted starting material",
+    "assignments": [
+     {
+      "atoms": "N3-H (br s, 1H)",
+      "atom_numbers": [
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "11.08"
+     },
+     {
+      "atoms": "H6 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "7.677"
+     },
+     {
+      "atoms": "H1' (s, 1H, between the lines of the carbamate H5 doublet)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "5.940"
+     },
+     {
+      "atoms": "H5 (d, J 5.0 Hz, 1H)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "5.655"
+     },
+     {
+      "atoms": "H3' (d, J 7.0 Hz, 1H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "4.946"
+     },
+     {
+      "atoms": "H4' (q-like, J 7.0 Hz, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "4.475"
+     },
+     {
+      "atoms": "H5'a/b (d, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "3.715"
+     },
+     {
+      "atoms": "2'-CH3 (s, 3H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.541"
+     },
+     {
+      "atoms": "C4 (C=O; noise-level line, confirmed by HMBC)",
+      "atom_numbers": [
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "162.34"
+     },
+     {
+      "atoms": "C2 (C=O; noise-level line, confirmed by HMBC)",
+      "atom_numbers": [
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "151.79"
+     },
+     {
+      "atoms": "C6",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "140.61"
+     },
+     {
+      "atoms": "C5",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "101.18"
+     },
+     {
+      "atoms": "C1' (weak)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "90.49"
+     },
+     {
+      "atoms": "C4' (shoulder on the carbamate C4')",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "81.55"
+     },
+     {
+      "atoms": "C3'",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "81.37"
+     },
+     {
+      "atoms": "C5'",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "60.69"
+     },
+     {
+      "atoms": "2'-CH3",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "13C",
+      "shift": "20.65"
+     },
+     {
+      "atoms": "H6/C6",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.675, 140.48"
+     },
+     {
+      "atoms": "H5/C5",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.653, 101.16"
+     },
+     {
+      "atoms": "H1'/C1'",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.938, 90.50"
+     },
+     {
+      "atoms": "H3'/C3'",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.945, 81.39"
+     },
+     {
+      "atoms": "H4'/C4'",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.472, 81.55"
+     },
+     {
+      "atoms": "H5'/C5' (CH2)",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.713, 60.66"
+     },
+     {
+      "atoms": "CH3",
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.539, 20.64"
+     },
+     {
+      "atoms": "H6->C4",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.678, 162.25"
+     },
+     {
+      "atoms": "H6->C5",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.676, 101.14"
+     },
+     {
+      "atoms": "H6->C1'",
+      "atom_numbers": [
+       14,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.679, 90.56"
+     },
+     {
+      "atoms": "H1'->C2",
+      "atom_numbers": [
+       12,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.942, 151.93"
+     },
+     {
+      "atoms": "H1'->C3'",
+      "atom_numbers": [
+       12,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.938, 81.36"
+     },
+     {
+      "atoms": "H5->C6 (weak)",
+      "atom_numbers": [
+       15,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.654, 140.40"
+     },
+     {
+      "atoms": "H3'->carbonate C=O",
+      "atom_numbers": [
+       7,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.947, 156.24"
+     },
+     {
+      "atoms": "H3'->C2' (C1'/C2' not distinguished at ~90.5)",
+      "atom_numbers": [
+       7,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.946, 90.53"
+     },
+     {
+      "atoms": "H3'->C5'",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.947, 60.69"
+     },
+     {
+      "atoms": "H4'->C1' (C1'/C2' not distinguished)",
+      "atom_numbers": [
+       8,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.474, 90.46"
+     },
+     {
+      "atoms": "H4'->C3'",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.474, 81.28"
+     },
+     {
+      "atoms": "H4'->C5'",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.475, 60.68"
+     },
+     {
+      "atoms": "H5'->C4'",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.715, 81.50"
+     },
+     {
+      "atoms": "CH3->C3'",
+      "atom_numbers": [
+       1,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.542, 81.38"
+     },
+     {
+      "atoms": "H6/H5",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "COSY",
+      "shift": "7.676, 5.653"
+     },
+     {
+      "atoms": "H3'/H4'",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "4.946, 4.474"
+     },
+     {
+      "atoms": "H4'/H5'",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "COSY",
+      "shift": "4.475, 3.717"
+     }
+    ]
+   },
+   {
+    "name": "1-(3-aminopropyl)azepan-2-one (hydrolysed DBU)",
+    "smiles": "NCCCN1CCCCCC1=O",
+    "role": "reagent-derived by-product",
+    "amount": 0.05,
+    "amount_basis": "2.785 t (0.099/2), 1.908 quint (0.093/2), 2.352 t (0.103/2), 3.271 t (0.123/2)",
+    "confidence": "probable",
+    "reason": "Minor CH2-CH2-CH2 chain (2.785/39.4 - 1.908/31.0 - 3.271/43.5 by COSY/HSQC/HMBC) with HMBC from the NCH2 and from a COCH2 triplet (2.352) to a lactam C=O at 174.1; the 2.79 ppm CH2 and the 31 ppm central carbon fit a free primary amine rather than DBU/DBU-H+ (central CH2 would be near 20-23 ppm) or a carbamate (3.10). A salt of the amine cannot be excluded.",
+    "forms_by": "hydrolysis of DBU (water during reaction/work-up)",
+    "assignments": [
+     {
+      "atoms": "chain NCH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "3.271"
+     },
+     {
+      "atoms": "lactam NCH2 (t, 2H; centre line under the carbamate 3.216 t)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "3.201"
+     },
+     {
+      "atoms": "H2N-CH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "2.785"
+     },
+     {
+      "atoms": "lactam COCH2 (t, J 7.0 Hz, 2H)",
+      "atom_numbers": [
+       10
+      ],
+      "nucleus": "1H",
+      "shift": "2.352"
+     },
+     {
+      "atoms": "central CH2 (quint, 2H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "1.908"
+     },
+     {
+      "atoms": "lactam CH2 beta to C=O (located by COSY only)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "1.59"
+     },
+     {
+      "atoms": "H2N-CH2",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.782, 39.42"
+     },
+     {
+      "atoms": "central CH2",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "1.906, 30.96"
+     },
+     {
+      "atoms": "chain NCH2",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.269, 43.51"
+     },
+     {
+      "atoms": "COCH2 (shoulder on the carbamate COCH2 peak)",
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.349, 34.35"
+     },
+     {
+      "atoms": "chain NCH2->lactam C=O",
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.273, 174.13"
+     },
+     {
+      "atoms": "chain NCH2->central CH2",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.272, 30.89"
+     },
+     {
+      "atoms": "H2N-CH2->central CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.783, 30.98"
+     },
+     {
+      "atoms": "central CH2->chain NCH2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.907, 43.57"
+     },
+     {
+      "atoms": "COCH2->lactam C=O",
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.353, 174.11"
+     },
+     {
+      "atoms": "H9->COCH2 carbon",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "1.591, 34.24"
+     },
+     {
+      "atoms": "chain NCH2/central CH2",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "3.271, 1.907"
+     },
+     {
+      "atoms": "H2N-CH2/central CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "COSY",
+      "shift": "2.784, 1.909"
+     },
+     {
+      "atoms": "H9/COCH2",
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "nucleus": "COSY",
+      "shift": "1.590, 2.353"
+     }
+    ]
+   },
+   {
+    "name": "tetramethylsilane",
+    "smiles": "C[Si](C)(C)C",
+    "role": "internal shift reference",
+    "amount": 0.013,
+    "amount_basis": "singlet 0.000 ppm, 0.159 H / 12",
+    "confidence": "certain",
+    "reason": "sharp singlet at 0.000 ppm",
+    "forms_by": "added with the NMR solvent",
+    "assignments": [
+     {
+      "atoms": "Si(CH3)4 (s, 12H)",
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "0.000"
+     }
+    ]
+   },
+   {
+    "name": "chloroform (residual CHCl3 in CDCl3)",
+    "smiles": "ClC(Cl)Cl",
+    "role": "NMR solvent",
+    "amount": 0.079,
+    "amount_basis": "1H singlet 7.260 (0.079 H); the 13C triplet is the deuterated solvent and is not quantitative",
+    "confidence": "certain",
+    "reason": "7.260 singlet, 77.16 triplet",
+    "forms_by": "NMR solvent",
+    "assignments": [
+     {
+      "atoms": "CHCl3 (s)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "7.260"
+     },
+     {
+      "atoms": "CDCl3 (t, 77.41/77.16/76.90)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "77.16"
+     },
+     {
+      "atoms": "CHCl3 one-bond",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.258, 77.23"
+     }
+    ]
+   }
+  ],
+  "sets": [],
+  "unknowns": [
+   {
+    "name": "broad extra intensity under the 1.5-1.75 ppm envelope (centre about 1.58)",
+    "amount": "about 0.3-0.6 H (not a compound amount)",
+    "amount_basis": "1.48-1.76 ppm integrates 8.9 H against 8.25 H expected from the assigned compounds; line fitting places a broad component of 0.2-0.5 H near 1.58 under the product CH3",
+    "tried": "Lorentzian deconvolution of the region with and without a broad component; no HSQC/HMBC/COSY correlation, so it is exchangeable H",
+    "candidates": [
+     {
+      "smiles": "O",
+      "settles": "D2O shake or a spectrum of a dried sample; water in CDCl3 is expected near 1.56"
+     },
+     {
+      "smiles": "NCCCN1CCCCCC1=O",
+      "settles": "NH2 of the amine (0.1 H) and the unlocated 5'-OH of the starting material (0.13 H) may contribute; D2O exchange or 1H-15N HSQC would show it"
+     }
+    ],
+    "assignments": [
+     {
+      "atoms": "broad exchangeable H",
+      "atom_numbers": [],
+      "nucleus": "1H",
+      "shift": "1.58"
+     }
+    ]
+   }
+  ],
+  "absent": [
+   {
+    "name": "DBU (free base or DBU-H+)",
+    "smiles": "C1CCC2=NCCCN2CC1",
+    "at_most": 0.02,
+    "amount_basis": "every CH2 multiplet above ~0.01 eq is assigned to the carbamate or the amino-lactam; no amidine carbon (161-166 ppm) other than the two nucleoside C2 lines; carbamate integrals agree within 0.02"
+   },
+   {
+    "name": "acetonitrile",
+    "smiles": "CC#N",
+    "at_most": 0.003,
+    "amount_basis": "no sharp singlet at 1.95-2.15 ppm above 6x noise (the 2.04 signal is a 28 Hz broad OH); no 13C at 116.4/1.9"
+   },
+   {
+    "name": "2'-C-methyluridine (carbonate hydrolysis product)",
+    "smiles": "CC1(O)C(O)C(CO)OC1n1ccc(=O)[nH]c1=O",
+    "at_most": 0.01,
+    "amount_basis": "no fourth H6/H5 doublet pair or H1' singlet above 6x noise between 5.5 and 8.2 ppm"
+   }
+  ]
+ }
+}

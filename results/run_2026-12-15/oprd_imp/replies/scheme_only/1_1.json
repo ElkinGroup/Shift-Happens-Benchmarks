@@ -1,0 +1,6 @@
+{
+ "question": "A chemist runs the reaction below. Which impurities and side products are most likely to form in this step?\n\nStarting materials: CC(C)(C)OC(=O)N[C@H](CO)C(=O)O\nReagents: COS(=O)(=O)OC . [Na+].[OH-] . O . CCCC[N+](CCCC)(CCCC)CCCC.[Br-]\nIntended product: COC[C@@H](NC(=O)OC(C)(C)C)C(=O)O\n\nReply with a JSON list of SMILES and nothing else: one complete molecule each, most likely first, at most 15, none of the compounds given above.\n",
+ "reply": "[\"COS(=O)(=O)O\", \"CO\", \"COC[C@@H](NC(=O)OC(C)(C)C)C(=O)OC\", \"COC[C@H](NC(=O)OC(C)(C)C)C(=O)O\", \"COC[C@@H](N(C)C(=O)OC(C)(C)C)C(=O)O\", \"CC(C)(C)OC(=O)N[C@H](CO)C(=O)OC\", \"C=C(NC(=O)OC(C)(C)C)C(=O)O\", \"CC(C)(C)OC(=O)N(C)[C@H](CO)C(=O)O\", \"COC[C@@H](N(C)C(=O)OC(C)(C)C)C(=O)OC\", \"C=C(NC(=O)OC(C)(C)C)C(=O)OC\"]",
+ "input_tokens": 219,
+ "output_tokens": 909
+}

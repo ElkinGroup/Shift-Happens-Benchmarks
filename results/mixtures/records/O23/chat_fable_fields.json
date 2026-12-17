@@ -1,0 +1,1429 @@
+{
+ "arm": "chat_fable_fields",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O23",
+ "seconds": 736.4,
+ "dollars": 3.9496,
+ "dollars_exact": true,
+ "cut": null,
+ "dropped": [],
+ "code_steps": 33,
+ "tokens_detail": {
+  "input": 70,
+  "output": 69838,
+  "cache_write": 92901,
+  "cache_read": 1132602
+ },
+ "calls": [
+  {
+   "seconds": 675.1,
+   "stop": "end_turn",
+   "tokens": [
+    70,
+    69838,
+    92901,
+    1132602
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "reply": "Now the 2D spectra.The crude contains four pyranone species: the product aldehyde, unreacted enamine, and two side products that are not in your scheme. I processed the raw FIDs myself, referenced to TMS at 0.000 ppm, and quantified by fitting the 1H lines.\n\n| Compound | Mol per 1.00 product | Share of pyranone units | Key evidence |\n|---|---|---|---|\n| Product aldehyde | 1.000 | 50.7 % | CHO 10.07 / 181.7; H\u20116 7.46 and H\u20115 6.87 (d, 5.0 Hz); OCH2 5.11 / 75.4; all carbons seen |\n| Aldol\u2011condensation dimer, ArCH=C(Ar)CHO (probable) | 0.337 | 34.1 % (two units) | CHO 10.28 / 189.3 (s); vinyl CH 7.73 / 138.3 (s); two pyranone H\u20115/H\u20116 pairs; two OCH2 (5.15, 4.89) |\n| Homologous aldehyde, ArCH2CHO (probable) | 0.169 | 8.6 % | CHO 9.72 (t, 1.9 Hz) / 196.0, coupled to CH2 3.62 (d) / 43.6; CH2 correlates to ring C\u20112 and C\u20113 |\n| Enamine starting material | 0.131 | 6.6 % | NMe2 2.97 / 41.4; vinyl doublets 7.52 and 5.19 (16.0 Hz) |\n| Water | 0.164 | \u2013 | 1.56 ppm |\n\n- **Conversion:** about 93 % of the enamine has reacted, but only about half of the pyranone material is the wanted aldehyde.\n- **Dimer:** its signals share one intensity, and HMBC links the vinyl H to the CHO carbon and the CHO H to C\u2011\u03b1 and to C\u20112 of one ring. It fits condensation of the homologous aldehyde with the product. The E/Z geometry is not determined, as there is no NOESY.\n- **Homologous aldehyde:** it fits hydrolysis of the enamine in aqueous THF instead of C=C cleavage.\n- **Not detected:** DMF, THF, dimethylamine and the over\u2011oxidised carboxylic acid. Periodate/iodate salts are NMR\u2011silent, so these spectra say nothing about them.\n- **Completeness:** no unassigned signal exceeds about 0.005 eq, and the phenyl integral matches the four species to within about 2 %.\n\n- **Atom numbers:** RDKit is not installed in the sandbox, so the atom numbers were checked with a small SMILES atom\u2011order script rather than with RDKit itself.\n- **Weak 13C spectrum:** most quaternary carbons of the minor species are known only from HMBC; the gaps are listed on the \"Not assigned:\" line.\n- **Shift values:** the product's ring shifts (H\u20116 7.46, H\u20115 6.87) are as measured here; I did not compare them against literature values.\n\n```json\n{\"unit\": \"3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde (the product) = 1.0; all amounts are molar ratios from the 1H spectrum\", \"mass_balance\": \"Conversion is high but only about half of the pyranone material is the wanted aldehyde. Per 1.00 product: 0.337 of an aldol-condensation dimer (two pyranone units), 0.169 of the homologous arylacetaldehyde (enamine hydrolysis product) and 0.131 unreacted enamine. Counted in pyranone units (1.974 in total): product 50.7 %, dimer 34.1 %, homologous aldehyde 8.6 %, starting material 6.6 %; enamine conversion about 93 %. The four species account for every signal above about 0.005 eq: the phenyl/CHCl3 envelope (7.20-7.42 ppm) integrates to 10.58 H against 10.34 H expected from them, the remainder (~0.25 H) being residual CHCl3. Also present: water 0.16 (1.56 ppm) and TMS 0.014 (0 ppm, shift reference). No DMF, THF, dimethylamine or carboxylic acid is seen. Periodate/iodate salts are NMR-silent and cannot be judged from these data. The dimer's double-bond geometry (E/Z) is not determined (no NOESY); the 'sets' entry is the same 0.337, not additional material. No chromatogram and no 19F/31P spectra were supplied, so there are no such assignments. Atom numbers follow SMILES atom order (which RDKit preserves); RDKit is not installed in this sandbox, so they were checked with a small SMILES atom-order script, not with RDKit itself. Not assigned: dimer - 13C lines of the nine quaternary carbons (2 x C-2, 2 x C-3, 2 x C-4, C-alpha, 2 x Ph ipso) are below the noise in the 1D 13C and are known only from HMBC (given there); the two para-C lines and the individual phenyl 1H multiplets, HSQC and COSY peaks are not resolved from the other benzyl groups; which OCH2 (5.147/73.6 vs 4.891/74.6) sits on which ring is not decided. Homologous aldehyde - C-2, C-3, C-4 and Ph ipso below the noise in 1D 13C (C-2/C-3/C-4 from HMBC); phenyl 13C lines and phenyl 1H/HSQC/HMBC/COSY peaks overlapped; OCH2 HMBC peaks to ipso/ortho carbons overlapped by the product's. Starting material - C-2, C-3, C-4, C-5, N-CH= and Ph ipso below the noise in 1D 13C (C-5 109.8 and N-CH= 148.2 from HSQC only); phenyl 13C/1H/2D peaks overlapped. Product - phenyl COSY cross-peaks lie on the unresolved diagonal (F1 resolution 0.1 ppm); OCH2 -> C-3 HMBC peak not found.\", \"compounds\": [{\"name\": \"3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde\", \"smiles\": \"O=Cc1occc(=O)c1OCc1ccccc1\", \"role\": \"product\", \"amount\": 1.0, \"amount_basis\": \"1H, Lorentzian line fits: CHO 10.068 (1H) = 1.000 (reference); H-6 7.458 = 0.997; H-5 6.866 = 1.000; OCH2 5.106 (2H) = 1.999/2\", \"confidence\": \"certain\", \"reason\": \"Listed product. Aldehyde singlet 10.07/181.7 with HMBC to ring C-2 (150.2) and C-3 (141.5); pyranone H-5/H-6 doublets (J = 5.0 Hz, COSY) with HMBC to C-4 175.1; one OCH2Ph (5.11/75.4). All 11 distinct carbons are seen in the 1D 13C.\", \"forms_by\": \"Periodate cleavage of the enamine C=C bond of the starting material\", \"assignments\": [{\"atoms\": \"CHO (s, 1H)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"10.068\"}, {\"atoms\": \"H-6 (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"7.458\"}, {\"atoms\": \"H-5 (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"6.866\"}, {\"atoms\": \"OCH2Ph (s, 2H)\", \"atom_numbers\": [11], \"nucleus\": \"1H\", \"shift\": \"5.106\"}, {\"atoms\": \"Ph ortho-H (m, 2H, overlapped with other benzyl groups)\", \"atom_numbers\": [13, 17], \"nucleus\": \"1H\", \"shift\": \"7.36\"}, {\"atoms\": \"Ph meta-H (m, 2H, overlapped)\", \"atom_numbers\": [14, 16], \"nucleus\": \"1H\", \"shift\": \"7.32\"}, {\"atoms\": \"Ph para-H (m, 1H, overlapped, next to CHCl3)\", \"atom_numbers\": [15], \"nucleus\": \"1H\", \"shift\": \"7.25\"}, {\"atoms\": \"CHO\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"181.74\"}, {\"atoms\": \"C-4 (C=O)\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"175.07\"}, {\"atoms\": \"C-6\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"152.64\"}, {\"atoms\": \"C-2\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"150.21\"}, {\"atoms\": \"C-3\", \"atom_numbers\": [9], \"nucleus\": \"13C\", \"shift\": \"141.54\"}, {\"atoms\": \"Ph ipso-C\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"135.63\"}, {\"atoms\": \"Ph para-C\", \"atom_numbers\": [15], \"nucleus\": \"13C\", \"shift\": \"128.55\"}, {\"atoms\": \"Ph meta-C\", \"atom_numbers\": [14, 16], \"nucleus\": \"13C\", \"shift\": \"128.25\"}, {\"atoms\": \"Ph ortho-C\", \"atom_numbers\": [13, 17], \"nucleus\": \"13C\", \"shift\": \"127.93\"}, {\"atoms\": \"C-5\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"116.69\"}, {\"atoms\": \"OCH2Ph\", \"atom_numbers\": [11], \"nucleus\": \"13C\", \"shift\": \"75.39\"}, {\"atoms\": \"CHO\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"10.07, 181.8\"}, {\"atoms\": \"H-6/C-6\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"7.46, 152.7\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"6.87, 116.6\"}, {\"atoms\": \"OCH2 (CH2 phase)\", \"atom_numbers\": [11, 11], \"nucleus\": \"HSQC\", \"shift\": \"5.11, 75.4\"}, {\"atoms\": \"Ph ortho CH\", \"atom_numbers\": [13, 13, 17, 17], \"nucleus\": \"HSQC\", \"shift\": \"7.36, 127.9\"}, {\"atoms\": \"Ph meta CH\", \"atom_numbers\": [14, 14, 16, 16], \"nucleus\": \"HSQC\", \"shift\": \"7.32, 128.3\"}, {\"atoms\": \"Ph para CH\", \"atom_numbers\": [15, 15], \"nucleus\": \"HSQC\", \"shift\": \"7.26, 128.5\"}, {\"atoms\": \"CHO-H -> C-2\", \"atom_numbers\": [2, 3], \"nucleus\": \"HMBC\", \"shift\": \"10.07, 150.2\"}, {\"atoms\": \"CHO-H -> C-3\", \"atom_numbers\": [2, 9], \"nucleus\": \"HMBC\", \"shift\": \"10.07, 141.6\"}, {\"atoms\": \"H-6 -> C-4\", \"atom_numbers\": [5, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.46, 175.1\"}, {\"atoms\": \"H-6 -> C-2\", \"atom_numbers\": [5, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.46, 150.2\"}, {\"atoms\": \"H-6 -> C-5\", \"atom_numbers\": [5, 6], \"nucleus\": \"HMBC\", \"shift\": \"7.46, 116.7\"}, {\"atoms\": \"H-5 -> C-4\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"6.87, 175.1\"}, {\"atoms\": \"H-5 -> C-6\", \"atom_numbers\": [6, 5], \"nucleus\": \"HMBC\", \"shift\": \"6.87, 152.6\"}, {\"atoms\": \"H-5 -> C-3\", \"atom_numbers\": [6, 9], \"nucleus\": \"HMBC\", \"shift\": \"6.87, 141.6\"}, {\"atoms\": \"OCH2 -> Ph ipso-C\", \"atom_numbers\": [11, 12], \"nucleus\": \"HMBC\", \"shift\": \"5.10, 135.6\"}, {\"atoms\": \"OCH2 -> Ph ortho-C\", \"atom_numbers\": [11, 13, 11, 17], \"nucleus\": \"HMBC\", \"shift\": \"5.11, 127.9\"}, {\"atoms\": \"Ph ortho-H -> OCH2\", \"atom_numbers\": [13, 11, 17, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.37, 75.4\"}, {\"atoms\": \"Ph ortho-H -> ipso-C (overlaps the same correlation of the other benzyl groups)\", \"atom_numbers\": [13, 12, 17, 12], \"nucleus\": \"HMBC\", \"shift\": \"7.37, 135.8\"}, {\"atoms\": \"H-6/H-5\", \"atom_numbers\": [5, 6], \"nucleus\": \"COSY\", \"shift\": \"7.46, 6.87\"}]}, {\"name\": \"2,3-bis[3-(benzyloxy)-4-oxo-4H-pyran-2-yl]prop-2-enal (aldol-condensation dimer, E/Z not determined)\", \"smiles\": \"O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1\", \"role\": \"side product\", \"amount\": 0.337, \"amount_basis\": \"1H, line fits: CHO 10.276 = 0.337; vinyl H 7.725 = 0.337; H-6 7.609 = 0.337; H-5 doublets 6.553 + 6.511 = 0.674/2; OCH2 5.147 = 0.672/2; OCH2 4.891 = 0.673/2\", \"confidence\": \"probable\", \"reason\": \"Not in the scheme. One set of signals with a common intensity (0.337) and line width: conjugated CHO singlet (10.28/189.3), an olefinic CH singlet (7.73/138.3), two different pyranone H-5/H-6 pairs (two COSY pairs) and two OCH2Ph singlets. HMBC ties them together: vinyl H -> CHO carbon (189.2), C-alpha (133.3) and ring carbons; CHO-H -> C-alpha (133.5) and C-2 (150.2) of the ring whose H-6 is at 7.61, placing that ring on C-alpha. Quaternary carbons are seen only by HMBC and the geometry is open, hence probable.\", \"forms_by\": \"Aldol condensation (loss of water) of the homologous aldehyde's CH2 with the CHO of the product\", \"assignments\": [{\"atoms\": \"CHO (s, 1H)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"10.276\"}, {\"atoms\": \"ArCH=C vinyl H (s, 1H)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.725\"}, {\"atoms\": \"H-6 of the pyranone on C-alpha (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [22], \"nucleus\": \"1H\", \"shift\": \"7.609\"}, {\"atoms\": \"H-5 of the pyranone on C-alpha (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [23], \"nucleus\": \"1H\", \"shift\": \"6.511\"}, {\"atoms\": \"H-6 of the pyranone on C-beta (d, 1H, buried under the phenyl multiplet; located by HSQC/COSY)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"7.35\"}, {\"atoms\": \"H-5 of the pyranone on C-beta (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"6.553\"}, {\"atoms\": \"OCH2Ph (s, 2H); which of the two OCH2 belongs to which ring is not decided (interchangeable with 4.891)\", \"atom_numbers\": [13], \"nucleus\": \"1H\", \"shift\": \"5.147\"}, {\"atoms\": \"OCH2Ph (s, 2H); interchangeable with 5.147\", \"atom_numbers\": [28], \"nucleus\": \"1H\", \"shift\": \"4.891\"}, {\"atoms\": \"2 x Ph (m, 10H, overlapped with the other benzyl groups; ortho-H of the 4.89 benzyl near 7.23 by HMBC)\", \"atom_numbers\": [15, 16, 17, 18, 19, 30, 31, 32, 33, 34], \"nucleus\": \"1H\", \"shift\": \"7.22-7.40\"}, {\"atoms\": \"CHO\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"189.33\"}, {\"atoms\": \"ArCH= (beta CH)\", \"atom_numbers\": [4], \"nucleus\": \"13C\", \"shift\": \"138.31\"}, {\"atoms\": \"C-6, pyranone on C-beta\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"152.27\"}, {\"atoms\": \"C-6, pyranone on C-alpha\", \"atom_numbers\": [22], \"nucleus\": \"13C\", \"shift\": \"151.50\"}, {\"atoms\": \"C-5, pyranone on C-beta\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"114.01\"}, {\"atoms\": \"C-5, pyranone on C-alpha\", \"atom_numbers\": [23], \"nucleus\": \"13C\", \"shift\": \"112.82\"}, {\"atoms\": \"OCH2Ph (carbon of the 4.891 CH2)\", \"atom_numbers\": [28], \"nucleus\": \"13C\", \"shift\": \"74.60\"}, {\"atoms\": \"OCH2Ph (carbon of the 5.147 CH2)\", \"atom_numbers\": [13], \"nucleus\": \"13C\", \"shift\": \"73.61\"}, {\"atoms\": \"Ph ortho-C of the 5.147 benzyl (HMBC from OCH2)\", \"atom_numbers\": [15, 19], \"nucleus\": \"13C\", \"shift\": \"127.34\"}, {\"atoms\": \"Ph ortho-C of the 4.891 benzyl (HMBC from OCH2; tentative)\", \"atom_numbers\": [30, 34], \"nucleus\": \"13C\", \"shift\": \"128.04\"}, {\"atoms\": \"Ph meta-C of both benzyl groups (two 2C lines, not distinguished)\", \"atom_numbers\": [16, 18, 31, 33], \"nucleus\": \"13C\", \"shift\": \"128.48, 128.37\"}, {\"atoms\": \"CHO\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"10.28, 189.4\"}, {\"atoms\": \"vinyl CH\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.73, 138.4\"}, {\"atoms\": \"H-6/C-6 (alpha ring)\", \"atom_numbers\": [22, 22], \"nucleus\": \"HSQC\", \"shift\": \"7.61, 151.5\"}, {\"atoms\": \"H-5/C-5 (alpha ring)\", \"atom_numbers\": [23, 23], \"nucleus\": \"HSQC\", \"shift\": \"6.51, 112.9\"}, {\"atoms\": \"H-6/C-6 (beta ring)\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"7.35, 152.3\"}, {\"atoms\": \"H-5/C-5 (beta ring)\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"6.55, 114.0\"}, {\"atoms\": \"OCH2 (CH2 phase)\", \"atom_numbers\": [13, 13], \"nucleus\": \"HSQC\", \"shift\": \"5.15, 73.5\"}, {\"atoms\": \"OCH2 (CH2 phase)\", \"atom_numbers\": [28, 28], \"nucleus\": \"HSQC\", \"shift\": \"4.89, 74.6\"}, {\"atoms\": \"CHO-H -> C-2 of the alpha ring\", \"atom_numbers\": [2, 20], \"nucleus\": \"HMBC\", \"shift\": \"10.28, 150.2\"}, {\"atoms\": \"CHO-H -> C-alpha\", \"atom_numbers\": [2, 3], \"nucleus\": \"HMBC\", \"shift\": \"10.28, 133.5\"}, {\"atoms\": \"vinyl H -> CHO\", \"atom_numbers\": [4, 2], \"nucleus\": \"HMBC\", \"shift\": \"7.73, 189.2\"}, {\"atoms\": \"vinyl H -> C-2 of the alpha ring\", \"atom_numbers\": [4, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.73, 150.4\"}, {\"atoms\": \"vinyl H -> C-3 of the beta ring\", \"atom_numbers\": [4, 11], \"nucleus\": \"HMBC\", \"shift\": \"7.73, 136.2\"}, {\"atoms\": \"vinyl H -> C-alpha\", \"atom_numbers\": [4, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.73, 133.3\"}, {\"atoms\": \"H-6 -> C-4 (alpha ring)\", \"atom_numbers\": [22, 24], \"nucleus\": \"HMBC\", \"shift\": \"7.61, 172.4\"}, {\"atoms\": \"H-6 -> C-2 (alpha ring, weak)\", \"atom_numbers\": [22, 20], \"nucleus\": \"HMBC\", \"shift\": \"7.61, 150.2\"}, {\"atoms\": \"H-6 -> C-5 (alpha ring, weak)\", \"atom_numbers\": [22, 23], \"nucleus\": \"HMBC\", \"shift\": \"7.61, 112.9\"}, {\"atoms\": \"H-5 -> C-4 (alpha ring)\", \"atom_numbers\": [23, 24], \"nucleus\": \"HMBC\", \"shift\": \"6.51, 172.6\"}, {\"atoms\": \"H-5 -> C-6 (alpha ring)\", \"atom_numbers\": [23, 22], \"nucleus\": \"HMBC\", \"shift\": \"6.51, 151.7\"}, {\"atoms\": \"H-5 -> C-3 (alpha ring)\", \"atom_numbers\": [23, 26], \"nucleus\": \"HMBC\", \"shift\": \"6.51, 136.2\"}, {\"atoms\": \"H-6 -> C-4 (beta ring)\", \"atom_numbers\": [7, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.34, 174.4\"}, {\"atoms\": \"H-6 -> C-2 (beta ring)\", \"atom_numbers\": [7, 5], \"nucleus\": \"HMBC\", \"shift\": \"7.34, 148.4\"}, {\"atoms\": \"H-6 -> C-5 (beta ring)\", \"atom_numbers\": [7, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.35, 114.0\"}, {\"atoms\": \"H-5 -> C-4 (beta ring)\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"6.55, 174.6\"}, {\"atoms\": \"H-5 -> C-6 (beta ring)\", \"atom_numbers\": [8, 7], \"nucleus\": \"HMBC\", \"shift\": \"6.55, 152.2\"}, {\"atoms\": \"H-5 -> C-3 (beta ring)\", \"atom_numbers\": [8, 11], \"nucleus\": \"HMBC\", \"shift\": \"6.55, 136.0\"}, {\"atoms\": \"OCH2 (5.15) -> Ph ipso-C (C-3 of the ring may coincide)\", \"atom_numbers\": [13, 14], \"nucleus\": \"HMBC\", \"shift\": \"5.15, 136.2\"}, {\"atoms\": \"OCH2 (5.15) -> Ph ortho-C\", \"atom_numbers\": [13, 15, 13, 19], \"nucleus\": \"HMBC\", \"shift\": \"5.15, 127.2\"}, {\"atoms\": \"OCH2 (4.89) -> Ph ipso-C (C-3 of the ring may coincide)\", \"atom_numbers\": [28, 29], \"nucleus\": \"HMBC\", \"shift\": \"4.89, 136.0\"}, {\"atoms\": \"OCH2 (4.89) -> Ph ortho-C\", \"atom_numbers\": [28, 30, 28, 34], \"nucleus\": \"HMBC\", \"shift\": \"4.89, 127.9\"}, {\"atoms\": \"Ph ortho-H -> OCH2 (4.89 benzyl)\", \"atom_numbers\": [30, 28, 34, 28], \"nucleus\": \"HMBC\", \"shift\": \"7.23, 74.7\"}, {\"atoms\": \"H-6/H-5 (alpha ring)\", \"atom_numbers\": [22, 23], \"nucleus\": \"COSY\", \"shift\": \"7.61, 6.52\"}, {\"atoms\": \"H-5/H-6 (beta ring; read on the clean side of the diagonal, F2 = 6.55)\", \"atom_numbers\": [8, 7], \"nucleus\": \"COSY\", \"shift\": \"6.55, 7.34\"}]}, {\"name\": \"2-[3-(benzyloxy)-4-oxo-4H-pyran-2-yl]acetaldehyde (homologous aldehyde)\", \"smiles\": \"O=CCc1occc(=O)c1OCc1ccccc1\", \"role\": \"side product\", \"amount\": 0.169, \"amount_basis\": \"1H, line fits: CHO triplet 9.724 = 0.169; H-5 6.619 = 0.169; CH2 3.625 (2H) = 0.338/2; H-6 7.539 = 0.166; OCH2 5.087 (2H) = 0.340/2\", \"confidence\": \"probable\", \"reason\": \"Not in the scheme. CHO triplet (9.72, J = 1.9 Hz; C 196.0) coupled in COSY to a 2H doublet at 3.62 (CH2, C 43.6, negative in edited HSQC); that CH2 shows HMBC to pyranone C-2 (153.5) and C-3 (138.9); own H-5/H-6 pair (COSY) and own OCH2Ph singlet at the same 0.169 intensity. Several 13C lines are at or below the noise, hence probable.\", \"forms_by\": \"Hydrolysis of the enamine starting material in aqueous THF (loss of dimethylamine) instead of C=C cleavage\", \"assignments\": [{\"atoms\": \"CHO (t, J = 1.9 Hz, 1H)\", \"atom_numbers\": [2], \"nucleus\": \"1H\", \"shift\": \"9.724\"}, {\"atoms\": \"CH2CHO (d, J = 1.9 Hz, 2H)\", \"atom_numbers\": [3], \"nucleus\": \"1H\", \"shift\": \"3.625\"}, {\"atoms\": \"H-6 (d, J = 5.0 Hz, 1H; interleaved with the 7.52 vinyl doublet of the starting material)\", \"atom_numbers\": [6], \"nucleus\": \"1H\", \"shift\": \"7.539\"}, {\"atoms\": \"H-5 (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [7], \"nucleus\": \"1H\", \"shift\": \"6.619\"}, {\"atoms\": \"OCH2Ph (s, 2H)\", \"atom_numbers\": [12], \"nucleus\": \"1H\", \"shift\": \"5.087\"}, {\"atoms\": \"Ph (m, 5H, overlapped with the other benzyl groups)\", \"atom_numbers\": [14, 15, 16, 17, 18], \"nucleus\": \"1H\", \"shift\": \"7.22-7.40\"}, {\"atoms\": \"CHO (weak, ~4 x noise)\", \"atom_numbers\": [2], \"nucleus\": \"13C\", \"shift\": \"196.08\"}, {\"atoms\": \"C-6 (weak)\", \"atom_numbers\": [6], \"nucleus\": \"13C\", \"shift\": \"153.06\"}, {\"atoms\": \"C-5\", \"atom_numbers\": [7], \"nucleus\": \"13C\", \"shift\": \"113.66\"}, {\"atoms\": \"CH2CHO (weak, ~4 x noise)\", \"atom_numbers\": [3], \"nucleus\": \"13C\", \"shift\": \"43.67\"}, {\"atoms\": \"OCH2Ph (weak; 74.03/73.95 pair shared with the starting material, interchangeable)\", \"atom_numbers\": [12], \"nucleus\": \"13C\", \"shift\": \"74.03\"}, {\"atoms\": \"CHO\", \"atom_numbers\": [2, 2], \"nucleus\": \"HSQC\", \"shift\": \"9.72, 196.0\"}, {\"atoms\": \"CH2CHO (CH2 phase)\", \"atom_numbers\": [3, 3], \"nucleus\": \"HSQC\", \"shift\": \"3.62, 43.6\"}, {\"atoms\": \"H-6/C-6\", \"atom_numbers\": [6, 6], \"nucleus\": \"HSQC\", \"shift\": \"7.54, 153.1\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [7, 7], \"nucleus\": \"HSQC\", \"shift\": \"6.62, 113.7\"}, {\"atoms\": \"OCH2 (CH2 phase; shoulder beside the product's 5.11/75.4 peak)\", \"atom_numbers\": [12, 12], \"nucleus\": \"HSQC\", \"shift\": \"5.09, 74.0\"}, {\"atoms\": \"CHO-H -> CH2\", \"atom_numbers\": [2, 3], \"nucleus\": \"HMBC\", \"shift\": \"9.72, 43.5\"}, {\"atoms\": \"CH2 -> C-2\", \"atom_numbers\": [3, 4], \"nucleus\": \"HMBC\", \"shift\": \"3.62, 153.5\"}, {\"atoms\": \"CH2 -> C-3\", \"atom_numbers\": [3, 10], \"nucleus\": \"HMBC\", \"shift\": \"3.62, 138.9\"}, {\"atoms\": \"H-6 -> C-4\", \"atom_numbers\": [6, 8], \"nucleus\": \"HMBC\", \"shift\": \"7.54, 173.3\"}, {\"atoms\": \"H-6 -> C-2\", \"atom_numbers\": [6, 4], \"nucleus\": \"HMBC\", \"shift\": \"7.54, 153.5\"}, {\"atoms\": \"H-6 -> C-5\", \"atom_numbers\": [6, 7], \"nucleus\": \"HMBC\", \"shift\": \"7.54, 113.8\"}, {\"atoms\": \"H-5 -> C-6\", \"atom_numbers\": [7, 6], \"nucleus\": \"HMBC\", \"shift\": \"6.62, 153.1\"}, {\"atoms\": \"H-5 -> C-3\", \"atom_numbers\": [7, 10], \"nucleus\": \"HMBC\", \"shift\": \"6.62, 138.9\"}, {\"atoms\": \"OCH2 -> C-3\", \"atom_numbers\": [12, 10], \"nucleus\": \"HMBC\", \"shift\": \"5.09, 138.9\"}, {\"atoms\": \"CH2/CHO\", \"atom_numbers\": [3, 2], \"nucleus\": \"COSY\", \"shift\": \"3.62, 9.73\"}, {\"atoms\": \"H-6/H-5\", \"atom_numbers\": [6, 7], \"nucleus\": \"COSY\", \"shift\": \"7.54, 6.62\"}]}, {\"name\": \"(E)-3-(benzyloxy)-2-[2-(dimethylamino)vinyl]-4H-pyran-4-one\", \"smiles\": \"CN(C)/C=C/c1occc(=O)c1OCc1ccccc1\", \"role\": \"starting material\", \"amount\": 0.131, \"amount_basis\": \"1H, line fits: N(CH3)2 2.972 (6H) = 0.785/6 = 0.131; H-5 6.326 = 0.131; =CH 5.189 = 0.131; N-CH= 7.520 = 0.130; OCH2 5.048 (2H) = 0.262/2\", \"confidence\": \"certain\", \"reason\": \"Listed starting material. NMe2 singlet (2.97/41.4), two trans-vinyl doublets (J = 16.0 Hz, COSY) at 7.52/148.2 and 5.19/87.5 with HMBC between N-CH= and NMe2, pyranone H-5/H-6 pair (COSY) and OCH2Ph, all at 0.131.\", \"forms_by\": \"Unreacted\", \"assignments\": [{\"atoms\": \"N(CH3)2 (s, 6H)\", \"atom_numbers\": [1, 3], \"nucleus\": \"1H\", \"shift\": \"2.972\"}, {\"atoms\": \"N-CH= (d, J = 16.0 Hz, 1H; interleaved with the 7.54 doublet of the homologous aldehyde)\", \"atom_numbers\": [4], \"nucleus\": \"1H\", \"shift\": \"7.520\"}, {\"atoms\": \"=CH-pyranone (d, J = 16.0 Hz, 1H)\", \"atom_numbers\": [5], \"nucleus\": \"1H\", \"shift\": \"5.189\"}, {\"atoms\": \"H-5 (d, J = 5.0 Hz, 1H)\", \"atom_numbers\": [9], \"nucleus\": \"1H\", \"shift\": \"6.326\"}, {\"atoms\": \"H-6 (d, 1H, buried under the phenyl multiplet/CHCl3; located by HSQC/COSY)\", \"atom_numbers\": [8], \"nucleus\": \"1H\", \"shift\": \"7.25\"}, {\"atoms\": \"OCH2Ph (s, 2H)\", \"atom_numbers\": [14], \"nucleus\": \"1H\", \"shift\": \"5.048\"}, {\"atoms\": \"Ph (m, 5H, overlapped with the other benzyl groups)\", \"atom_numbers\": [16, 17, 18, 19, 20], \"nucleus\": \"1H\", \"shift\": \"7.22-7.40\"}, {\"atoms\": \"N(CH3)2\", \"atom_numbers\": [1, 3], \"nucleus\": \"13C\", \"shift\": \"41.41\"}, {\"atoms\": \"=CH-pyranone (weak, ~4.5 x noise)\", \"atom_numbers\": [5], \"nucleus\": \"13C\", \"shift\": \"87.53\"}, {\"atoms\": \"C-6 (weak, ~4 x noise)\", \"atom_numbers\": [8], \"nucleus\": \"13C\", \"shift\": \"151.70\"}, {\"atoms\": \"OCH2Ph (weak; 73.95/74.03 pair shared with the homologous aldehyde, interchangeable)\", \"atom_numbers\": [14], \"nucleus\": \"13C\", \"shift\": \"73.95\"}, {\"atoms\": \"N(CH3)2\", \"atom_numbers\": [1, 1, 3, 3], \"nucleus\": \"HSQC\", \"shift\": \"2.97, 41.3\"}, {\"atoms\": \"N-CH=\", \"atom_numbers\": [4, 4], \"nucleus\": \"HSQC\", \"shift\": \"7.52, 148.2\"}, {\"atoms\": \"=CH-pyranone\", \"atom_numbers\": [5, 5], \"nucleus\": \"HSQC\", \"shift\": \"5.19, 87.5\"}, {\"atoms\": \"H-5/C-5\", \"atom_numbers\": [9, 9], \"nucleus\": \"HSQC\", \"shift\": \"6.33, 109.8\"}, {\"atoms\": \"H-6/C-6\", \"atom_numbers\": [8, 8], \"nucleus\": \"HSQC\", \"shift\": \"7.25, 151.7\"}, {\"atoms\": \"OCH2 (CH2 phase)\", \"atom_numbers\": [14, 14], \"nucleus\": \"HSQC\", \"shift\": \"5.05, 74.0\"}, {\"atoms\": \"N-CH= -> N(CH3)2\", \"atom_numbers\": [4, 1, 4, 3], \"nucleus\": \"HMBC\", \"shift\": \"7.52, 41.4\"}, {\"atoms\": \"N(CH3)2 -> N-CH=\", \"atom_numbers\": [1, 4, 3, 4], \"nucleus\": \"HMBC\", \"shift\": \"2.97, 148.4\"}, {\"atoms\": \"N-CH3 -> the other N-CH3\", \"atom_numbers\": [1, 3, 3, 1], \"nucleus\": \"HMBC\", \"shift\": \"2.97, 41.4\"}, {\"atoms\": \"H-6 -> C-5 (weak)\", \"atom_numbers\": [8, 9], \"nucleus\": \"HMBC\", \"shift\": \"7.25, 109.7\"}, {\"atoms\": \"OCH2 -> Ph ortho-C\", \"atom_numbers\": [14, 16, 14, 20], \"nucleus\": \"HMBC\", \"shift\": \"5.05, 127.9\"}, {\"atoms\": \"OCH2 -> Ph ipso-C (weak)\", \"atom_numbers\": [14, 15], \"nucleus\": \"HMBC\", \"shift\": \"5.05, 136.0\"}, {\"atoms\": \"=CH-pyranone / N-CH= (3J = 16 Hz)\", \"atom_numbers\": [5, 4], \"nucleus\": \"COSY\", \"shift\": \"5.19, 7.52\"}, {\"atoms\": \"H-5/H-6\", \"atom_numbers\": [9, 8], \"nucleus\": \"COSY\", \"shift\": \"6.33, 7.25\"}]}, {\"name\": \"water\", \"smiles\": \"O\", \"role\": \"reagent / moisture in CDCl3\", \"amount\": 0.164, \"amount_basis\": \"1H: broad singlet 1.560 (2H) = 0.327/2\", \"confidence\": \"certain\", \"reason\": \"Broad singlet at the usual position of H2O in CDCl3; no HSQC partner.\", \"forms_by\": \"Reaction co-solvent / work-up residue and CDCl3 moisture (not separable)\", \"assignments\": [{\"atoms\": \"H2O (br s, 2H)\", \"atom_numbers\": [1], \"nucleus\": \"1H\", \"shift\": \"1.560\"}]}], \"sets\": [{\"name\": \"E and Z isomers of the aldol dimer: one isomer is present, but the data (no NOESY/ROESY) do not say which; this is the same material as the dimer above, not extra\", \"members\": [{\"smiles\": \"O=C/C(=C/c1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1\"}, {\"smiles\": \"O=C/C(=C\\\\c1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1\"}], \"confidence\": \"probable\", \"amount\": 0.337}], \"unknowns\": [], \"absent\": [{\"name\": \"N,N-dimethylformamide (expected co-product of the enamine cleavage)\", \"smiles\": \"CN(C)C=O\", \"at_most\": 0.002, \"amount_basis\": \"1H: nothing above 3.5 x noise at 8.02 (CHO) or 2.96/2.88 (N-CH3) beyond the starting material's NMe2 singlet; a 1H singlet of 1.0 eq is ~2650 x noise\"}, {\"name\": \"tetrahydrofuran (reaction solvent)\", \"smiles\": \"C1CCOC1\", \"at_most\": 0.005, \"amount_basis\": \"1H: nothing above 2.5 x noise at 3.74 or 1.85\"}, {\"name\": \"3-(benzyloxy)-4-oxo-4H-pyran-2-carboxylic acid (over-oxidation)\", \"smiles\": \"O=C(O)c1occc(=O)c1OCc1ccccc1\", \"at_most\": 0.005, \"amount_basis\": \"1H: no unassigned pyranone doublet or OCH2 singlet above ~5 x noise; phenyl integral leaves no room for another benzyl species beyond ~2 %\"}, {\"name\": \"dimethylamine (hydrolysis co-product)\", \"smiles\": \"CNC\", \"at_most\": 0.001, \"amount_basis\": \"1H: nothing above 3.5 x noise at 2.3-2.6\"}]}\n```",
+ "report": {
+  "unit": "3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde (the product) = 1.0; all amounts are molar ratios from the 1H spectrum",
+  "mass_balance": "Conversion is high but only about half of the pyranone material is the wanted aldehyde. Per 1.00 product: 0.337 of an aldol-condensation dimer (two pyranone units), 0.169 of the homologous arylacetaldehyde (enamine hydrolysis product) and 0.131 unreacted enamine. Counted in pyranone units (1.974 in total): product 50.7 %, dimer 34.1 %, homologous aldehyde 8.6 %, starting material 6.6 %; enamine conversion about 93 %. The four species account for every signal above about 0.005 eq: the phenyl/CHCl3 envelope (7.20-7.42 ppm) integrates to 10.58 H against 10.34 H expected from them, the remainder (~0.25 H) being residual CHCl3. Also present: water 0.16 (1.56 ppm) and TMS 0.014 (0 ppm, shift reference). No DMF, THF, dimethylamine or carboxylic acid is seen. Periodate/iodate salts are NMR-silent and cannot be judged from these data. The dimer's double-bond geometry (E/Z) is not determined (no NOESY); the 'sets' entry is the same 0.337, not additional material. No chromatogram and no 19F/31P spectra were supplied, so there are no such assignments. Atom numbers follow SMILES atom order (which RDKit preserves); RDKit is not installed in this sandbox, so they were checked with a small SMILES atom-order script, not with RDKit itself. Not assigned: dimer - 13C lines of the nine quaternary carbons (2 x C-2, 2 x C-3, 2 x C-4, C-alpha, 2 x Ph ipso) are below the noise in the 1D 13C and are known only from HMBC (given there); the two para-C lines and the individual phenyl 1H multiplets, HSQC and COSY peaks are not resolved from the other benzyl groups; which OCH2 (5.147/73.6 vs 4.891/74.6) sits on which ring is not decided. Homologous aldehyde - C-2, C-3, C-4 and Ph ipso below the noise in 1D 13C (C-2/C-3/C-4 from HMBC); phenyl 13C lines and phenyl 1H/HSQC/HMBC/COSY peaks overlapped; OCH2 HMBC peaks to ipso/ortho carbons overlapped by the product's. Starting material - C-2, C-3, C-4, C-5, N-CH= and Ph ipso below the noise in 1D 13C (C-5 109.8 and N-CH= 148.2 from HSQC only); phenyl 13C/1H/2D peaks overlapped. Product - phenyl COSY cross-peaks lie on the unresolved diagonal (F1 resolution 0.1 ppm); OCH2 -> C-3 HMBC peak not found.",
+  "compounds": [
+   {
+    "name": "3-(benzyloxy)-4-oxo-4H-pyran-2-carbaldehyde",
+    "smiles": "O=Cc1occc(=O)c1OCc1ccccc1",
+    "role": "product",
+    "amount": 1.0,
+    "amount_basis": "1H, Lorentzian line fits: CHO 10.068 (1H) = 1.000 (reference); H-6 7.458 = 0.997; H-5 6.866 = 1.000; OCH2 5.106 (2H) = 1.999/2",
+    "confidence": "certain",
+    "reason": "Listed product. Aldehyde singlet 10.07/181.7 with HMBC to ring C-2 (150.2) and C-3 (141.5); pyranone H-5/H-6 doublets (J = 5.0 Hz, COSY) with HMBC to C-4 175.1; one OCH2Ph (5.11/75.4). All 11 distinct carbons are seen in the 1D 13C.",
+    "forms_by": "Periodate cleavage of the enamine C=C bond of the starting material",
+    "assignments": [
+     {
+      "atoms": "CHO (s, 1H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "10.068"
+     },
+     {
+      "atoms": "H-6 (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "7.458"
+     },
+     {
+      "atoms": "H-5 (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "6.866"
+     },
+     {
+      "atoms": "OCH2Ph (s, 2H)",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "1H",
+      "shift": "5.106"
+     },
+     {
+      "atoms": "Ph ortho-H (m, 2H, overlapped with other benzyl groups)",
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "nucleus": "1H",
+      "shift": "7.36"
+     },
+     {
+      "atoms": "Ph meta-H (m, 2H, overlapped)",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "1H",
+      "shift": "7.32"
+     },
+     {
+      "atoms": "Ph para-H (m, 1H, overlapped, next to CHCl3)",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "1H",
+      "shift": "7.25"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "181.74"
+     },
+     {
+      "atoms": "C-4 (C=O)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "175.07"
+     },
+     {
+      "atoms": "C-6",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "152.64"
+     },
+     {
+      "atoms": "C-2",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "150.21"
+     },
+     {
+      "atoms": "C-3",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "13C",
+      "shift": "141.54"
+     },
+     {
+      "atoms": "Ph ipso-C",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "135.63"
+     },
+     {
+      "atoms": "Ph para-C",
+      "atom_numbers": [
+       15
+      ],
+      "nucleus": "13C",
+      "shift": "128.55"
+     },
+     {
+      "atoms": "Ph meta-C",
+      "atom_numbers": [
+       14,
+       16
+      ],
+      "nucleus": "13C",
+      "shift": "128.25"
+     },
+     {
+      "atoms": "Ph ortho-C",
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "nucleus": "13C",
+      "shift": "127.93"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "116.69"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "atom_numbers": [
+       11
+      ],
+      "nucleus": "13C",
+      "shift": "75.39"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "10.07, 181.8"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.46, 152.7"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.87, 116.6"
+     },
+     {
+      "atoms": "OCH2 (CH2 phase)",
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.11, 75.4"
+     },
+     {
+      "atoms": "Ph ortho CH",
+      "atom_numbers": [
+       13,
+       13,
+       17,
+       17
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.36, 127.9"
+     },
+     {
+      "atoms": "Ph meta CH",
+      "atom_numbers": [
+       14,
+       14,
+       16,
+       16
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.32, 128.3"
+     },
+     {
+      "atoms": "Ph para CH",
+      "atom_numbers": [
+       15,
+       15
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.26, 128.5"
+     },
+     {
+      "atoms": "CHO-H -> C-2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.07, 150.2"
+     },
+     {
+      "atoms": "CHO-H -> C-3",
+      "atom_numbers": [
+       2,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.07, 141.6"
+     },
+     {
+      "atoms": "H-6 -> C-4",
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.46, 175.1"
+     },
+     {
+      "atoms": "H-6 -> C-2",
+      "atom_numbers": [
+       5,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.46, 150.2"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.46, 116.7"
+     },
+     {
+      "atoms": "H-5 -> C-4",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.87, 175.1"
+     },
+     {
+      "atoms": "H-5 -> C-6",
+      "atom_numbers": [
+       6,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.87, 152.6"
+     },
+     {
+      "atoms": "H-5 -> C-3",
+      "atom_numbers": [
+       6,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.87, 141.6"
+     },
+     {
+      "atoms": "OCH2 -> Ph ipso-C",
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.10, 135.6"
+     },
+     {
+      "atoms": "OCH2 -> Ph ortho-C",
+      "atom_numbers": [
+       11,
+       13,
+       11,
+       17
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.11, 127.9"
+     },
+     {
+      "atoms": "Ph ortho-H -> OCH2",
+      "atom_numbers": [
+       13,
+       11,
+       17,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.37, 75.4"
+     },
+     {
+      "atoms": "Ph ortho-H -> ipso-C (overlaps the same correlation of the other benzyl groups)",
+      "atom_numbers": [
+       13,
+       12,
+       17,
+       12
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.37, 135.8"
+     },
+     {
+      "atoms": "H-6/H-5",
+      "atom_numbers": [
+       5,
+       6
+      ],
+      "nucleus": "COSY",
+      "shift": "7.46, 6.87"
+     }
+    ]
+   },
+   {
+    "name": "2,3-bis[3-(benzyloxy)-4-oxo-4H-pyran-2-yl]prop-2-enal (aldol-condensation dimer, E/Z not determined)",
+    "smiles": "O=CC(=Cc1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1",
+    "role": "side product",
+    "amount": 0.337,
+    "amount_basis": "1H, line fits: CHO 10.276 = 0.337; vinyl H 7.725 = 0.337; H-6 7.609 = 0.337; H-5 doublets 6.553 + 6.511 = 0.674/2; OCH2 5.147 = 0.672/2; OCH2 4.891 = 0.673/2",
+    "confidence": "probable",
+    "reason": "Not in the scheme. One set of signals with a common intensity (0.337) and line width: conjugated CHO singlet (10.28/189.3), an olefinic CH singlet (7.73/138.3), two different pyranone H-5/H-6 pairs (two COSY pairs) and two OCH2Ph singlets. HMBC ties them together: vinyl H -> CHO carbon (189.2), C-alpha (133.3) and ring carbons; CHO-H -> C-alpha (133.5) and C-2 (150.2) of the ring whose H-6 is at 7.61, placing that ring on C-alpha. Quaternary carbons are seen only by HMBC and the geometry is open, hence probable.",
+    "forms_by": "Aldol condensation (loss of water) of the homologous aldehyde's CH2 with the CHO of the product",
+    "assignments": [
+     {
+      "atoms": "CHO (s, 1H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "10.276"
+     },
+     {
+      "atoms": "ArCH=C vinyl H (s, 1H)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.725"
+     },
+     {
+      "atoms": "H-6 of the pyranone on C-alpha (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "1H",
+      "shift": "7.609"
+     },
+     {
+      "atoms": "H-5 of the pyranone on C-alpha (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "1H",
+      "shift": "6.511"
+     },
+     {
+      "atoms": "H-6 of the pyranone on C-beta (d, 1H, buried under the phenyl multiplet; located by HSQC/COSY)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "7.35"
+     },
+     {
+      "atoms": "H-5 of the pyranone on C-beta (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "6.553"
+     },
+     {
+      "atoms": "OCH2Ph (s, 2H); which of the two OCH2 belongs to which ring is not decided (interchangeable with 4.891)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "1H",
+      "shift": "5.147"
+     },
+     {
+      "atoms": "OCH2Ph (s, 2H); interchangeable with 5.147",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "1H",
+      "shift": "4.891"
+     },
+     {
+      "atoms": "2 x Ph (m, 10H, overlapped with the other benzyl groups; ortho-H of the 4.89 benzyl near 7.23 by HMBC)",
+      "atom_numbers": [
+       15,
+       16,
+       17,
+       18,
+       19,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      "nucleus": "1H",
+      "shift": "7.22-7.40"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "189.33"
+     },
+     {
+      "atoms": "ArCH= (beta CH)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "13C",
+      "shift": "138.31"
+     },
+     {
+      "atoms": "C-6, pyranone on C-beta",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "152.27"
+     },
+     {
+      "atoms": "C-6, pyranone on C-alpha",
+      "atom_numbers": [
+       22
+      ],
+      "nucleus": "13C",
+      "shift": "151.50"
+     },
+     {
+      "atoms": "C-5, pyranone on C-beta",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "114.01"
+     },
+     {
+      "atoms": "C-5, pyranone on C-alpha",
+      "atom_numbers": [
+       23
+      ],
+      "nucleus": "13C",
+      "shift": "112.82"
+     },
+     {
+      "atoms": "OCH2Ph (carbon of the 4.891 CH2)",
+      "atom_numbers": [
+       28
+      ],
+      "nucleus": "13C",
+      "shift": "74.60"
+     },
+     {
+      "atoms": "OCH2Ph (carbon of the 5.147 CH2)",
+      "atom_numbers": [
+       13
+      ],
+      "nucleus": "13C",
+      "shift": "73.61"
+     },
+     {
+      "atoms": "Ph ortho-C of the 5.147 benzyl (HMBC from OCH2)",
+      "atom_numbers": [
+       15,
+       19
+      ],
+      "nucleus": "13C",
+      "shift": "127.34"
+     },
+     {
+      "atoms": "Ph ortho-C of the 4.891 benzyl (HMBC from OCH2; tentative)",
+      "atom_numbers": [
+       30,
+       34
+      ],
+      "nucleus": "13C",
+      "shift": "128.04"
+     },
+     {
+      "atoms": "Ph meta-C of both benzyl groups (two 2C lines, not distinguished)",
+      "atom_numbers": [
+       16,
+       18,
+       31,
+       33
+      ],
+      "nucleus": "13C",
+      "shift": "128.48, 128.37"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "10.28, 189.4"
+     },
+     {
+      "atoms": "vinyl CH",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.73, 138.4"
+     },
+     {
+      "atoms": "H-6/C-6 (alpha ring)",
+      "atom_numbers": [
+       22,
+       22
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.61, 151.5"
+     },
+     {
+      "atoms": "H-5/C-5 (alpha ring)",
+      "atom_numbers": [
+       23,
+       23
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.51, 112.9"
+     },
+     {
+      "atoms": "H-6/C-6 (beta ring)",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.35, 152.3"
+     },
+     {
+      "atoms": "H-5/C-5 (beta ring)",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.55, 114.0"
+     },
+     {
+      "atoms": "OCH2 (CH2 phase)",
+      "atom_numbers": [
+       13,
+       13
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.15, 73.5"
+     },
+     {
+      "atoms": "OCH2 (CH2 phase)",
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "nucleus": "HSQC",
+      "shift": "4.89, 74.6"
+     },
+     {
+      "atoms": "CHO-H -> C-2 of the alpha ring",
+      "atom_numbers": [
+       2,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.28, 150.2"
+     },
+     {
+      "atoms": "CHO-H -> C-alpha",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "10.28, 133.5"
+     },
+     {
+      "atoms": "vinyl H -> CHO",
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.73, 189.2"
+     },
+     {
+      "atoms": "vinyl H -> C-2 of the alpha ring",
+      "atom_numbers": [
+       4,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.73, 150.4"
+     },
+     {
+      "atoms": "vinyl H -> C-3 of the beta ring",
+      "atom_numbers": [
+       4,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.73, 136.2"
+     },
+     {
+      "atoms": "vinyl H -> C-alpha",
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.73, 133.3"
+     },
+     {
+      "atoms": "H-6 -> C-4 (alpha ring)",
+      "atom_numbers": [
+       22,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.61, 172.4"
+     },
+     {
+      "atoms": "H-6 -> C-2 (alpha ring, weak)",
+      "atom_numbers": [
+       22,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.61, 150.2"
+     },
+     {
+      "atoms": "H-6 -> C-5 (alpha ring, weak)",
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.61, 112.9"
+     },
+     {
+      "atoms": "H-5 -> C-4 (alpha ring)",
+      "atom_numbers": [
+       23,
+       24
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.51, 172.6"
+     },
+     {
+      "atoms": "H-5 -> C-6 (alpha ring)",
+      "atom_numbers": [
+       23,
+       22
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.51, 151.7"
+     },
+     {
+      "atoms": "H-5 -> C-3 (alpha ring)",
+      "atom_numbers": [
+       23,
+       26
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.51, 136.2"
+     },
+     {
+      "atoms": "H-6 -> C-4 (beta ring)",
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.34, 174.4"
+     },
+     {
+      "atoms": "H-6 -> C-2 (beta ring)",
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.34, 148.4"
+     },
+     {
+      "atoms": "H-6 -> C-5 (beta ring)",
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.35, 114.0"
+     },
+     {
+      "atoms": "H-5 -> C-4 (beta ring)",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.55, 174.6"
+     },
+     {
+      "atoms": "H-5 -> C-6 (beta ring)",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.55, 152.2"
+     },
+     {
+      "atoms": "H-5 -> C-3 (beta ring)",
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.55, 136.0"
+     },
+     {
+      "atoms": "OCH2 (5.15) -> Ph ipso-C (C-3 of the ring may coincide)",
+      "atom_numbers": [
+       13,
+       14
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.15, 136.2"
+     },
+     {
+      "atoms": "OCH2 (5.15) -> Ph ortho-C",
+      "atom_numbers": [
+       13,
+       15,
+       13,
+       19
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.15, 127.2"
+     },
+     {
+      "atoms": "OCH2 (4.89) -> Ph ipso-C (C-3 of the ring may coincide)",
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.89, 136.0"
+     },
+     {
+      "atoms": "OCH2 (4.89) -> Ph ortho-C",
+      "atom_numbers": [
+       28,
+       30,
+       28,
+       34
+      ],
+      "nucleus": "HMBC",
+      "shift": "4.89, 127.9"
+     },
+     {
+      "atoms": "Ph ortho-H -> OCH2 (4.89 benzyl)",
+      "atom_numbers": [
+       30,
+       28,
+       34,
+       28
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.23, 74.7"
+     },
+     {
+      "atoms": "H-6/H-5 (alpha ring)",
+      "atom_numbers": [
+       22,
+       23
+      ],
+      "nucleus": "COSY",
+      "shift": "7.61, 6.52"
+     },
+     {
+      "atoms": "H-5/H-6 (beta ring; read on the clean side of the diagonal, F2 = 6.55)",
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "6.55, 7.34"
+     }
+    ]
+   },
+   {
+    "name": "2-[3-(benzyloxy)-4-oxo-4H-pyran-2-yl]acetaldehyde (homologous aldehyde)",
+    "smiles": "O=CCc1occc(=O)c1OCc1ccccc1",
+    "role": "side product",
+    "amount": 0.169,
+    "amount_basis": "1H, line fits: CHO triplet 9.724 = 0.169; H-5 6.619 = 0.169; CH2 3.625 (2H) = 0.338/2; H-6 7.539 = 0.166; OCH2 5.087 (2H) = 0.340/2",
+    "confidence": "probable",
+    "reason": "Not in the scheme. CHO triplet (9.72, J = 1.9 Hz; C 196.0) coupled in COSY to a 2H doublet at 3.62 (CH2, C 43.6, negative in edited HSQC); that CH2 shows HMBC to pyranone C-2 (153.5) and C-3 (138.9); own H-5/H-6 pair (COSY) and own OCH2Ph singlet at the same 0.169 intensity. Several 13C lines are at or below the noise, hence probable.",
+    "forms_by": "Hydrolysis of the enamine starting material in aqueous THF (loss of dimethylamine) instead of C=C cleavage",
+    "assignments": [
+     {
+      "atoms": "CHO (t, J = 1.9 Hz, 1H)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "1H",
+      "shift": "9.724"
+     },
+     {
+      "atoms": "CH2CHO (d, J = 1.9 Hz, 2H)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "3.625"
+     },
+     {
+      "atoms": "H-6 (d, J = 5.0 Hz, 1H; interleaved with the 7.52 vinyl doublet of the starting material)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "1H",
+      "shift": "7.539"
+     },
+     {
+      "atoms": "H-5 (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "1H",
+      "shift": "6.619"
+     },
+     {
+      "atoms": "OCH2Ph (s, 2H)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "1H",
+      "shift": "5.087"
+     },
+     {
+      "atoms": "Ph (m, 5H, overlapped with the other benzyl groups)",
+      "atom_numbers": [
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "nucleus": "1H",
+      "shift": "7.22-7.40"
+     },
+     {
+      "atoms": "CHO (weak, ~4 x noise)",
+      "atom_numbers": [
+       2
+      ],
+      "nucleus": "13C",
+      "shift": "196.08"
+     },
+     {
+      "atoms": "C-6 (weak)",
+      "atom_numbers": [
+       6
+      ],
+      "nucleus": "13C",
+      "shift": "153.06"
+     },
+     {
+      "atoms": "C-5",
+      "atom_numbers": [
+       7
+      ],
+      "nucleus": "13C",
+      "shift": "113.66"
+     },
+     {
+      "atoms": "CH2CHO (weak, ~4 x noise)",
+      "atom_numbers": [
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "43.67"
+     },
+     {
+      "atoms": "OCH2Ph (weak; 74.03/73.95 pair shared with the starting material, interchangeable)",
+      "atom_numbers": [
+       12
+      ],
+      "nucleus": "13C",
+      "shift": "74.03"
+     },
+     {
+      "atoms": "CHO",
+      "atom_numbers": [
+       2,
+       2
+      ],
+      "nucleus": "HSQC",
+      "shift": "9.72, 196.0"
+     },
+     {
+      "atoms": "CH2CHO (CH2 phase)",
+      "atom_numbers": [
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "3.62, 43.6"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       6,
+       6
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.54, 153.1"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.62, 113.7"
+     },
+     {
+      "atoms": "OCH2 (CH2 phase; shoulder beside the product's 5.11/75.4 peak)",
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.09, 74.0"
+     },
+     {
+      "atoms": "CHO-H -> CH2",
+      "atom_numbers": [
+       2,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "9.72, 43.5"
+     },
+     {
+      "atoms": "CH2 -> C-2",
+      "atom_numbers": [
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.62, 153.5"
+     },
+     {
+      "atoms": "CH2 -> C-3",
+      "atom_numbers": [
+       3,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "3.62, 138.9"
+     },
+     {
+      "atoms": "H-6 -> C-4",
+      "atom_numbers": [
+       6,
+       8
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.54, 173.3"
+     },
+     {
+      "atoms": "H-6 -> C-2",
+      "atom_numbers": [
+       6,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.54, 153.5"
+     },
+     {
+      "atoms": "H-6 -> C-5",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.54, 113.8"
+     },
+     {
+      "atoms": "H-5 -> C-6",
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.62, 153.1"
+     },
+     {
+      "atoms": "H-5 -> C-3",
+      "atom_numbers": [
+       7,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "6.62, 138.9"
+     },
+     {
+      "atoms": "OCH2 -> C-3",
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.09, 138.9"
+     },
+     {
+      "atoms": "CH2/CHO",
+      "atom_numbers": [
+       3,
+       2
+      ],
+      "nucleus": "COSY",
+      "shift": "3.62, 9.73"
+     },
+     {
+      "atoms": "H-6/H-5",
+      "atom_numbers": [
+       6,
+       7
+      ],
+      "nucleus": "COSY",
+      "shift": "7.54, 6.62"
+     }
+    ]
+   },
+   {
+    "name": "(E)-3-(benzyloxy)-2-[2-(dimethylamino)vinyl]-4H-pyran-4-one",
+    "smiles": "CN(C)/C=C/c1occc(=O)c1OCc1ccccc1",
+    "role": "starting material",
+    "amount": 0.131,
+    "amount_basis": "1H, line fits: N(CH3)2 2.972 (6H) = 0.785/6 = 0.131; H-5 6.326 = 0.131; =CH 5.189 = 0.131; N-CH= 7.520 = 0.130; OCH2 5.048 (2H) = 0.262/2",
+    "confidence": "certain",
+    "reason": "Listed starting material. NMe2 singlet (2.97/41.4), two trans-vinyl doublets (J = 16.0 Hz, COSY) at 7.52/148.2 and 5.19/87.5 with HMBC between N-CH= and NMe2, pyranone H-5/H-6 pair (COSY) and OCH2Ph, all at 0.131.",
+    "forms_by": "Unreacted",
+    "assignments": [
+     {
+      "atoms": "N(CH3)2 (s, 6H)",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "1H",
+      "shift": "2.972"
+     },
+     {
+      "atoms": "N-CH= (d, J = 16.0 Hz, 1H; interleaved with the 7.54 doublet of the homologous aldehyde)",
+      "atom_numbers": [
+       4
+      ],
+      "nucleus": "1H",
+      "shift": "7.520"
+     },
+     {
+      "atoms": "=CH-pyranone (d, J = 16.0 Hz, 1H)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "1H",
+      "shift": "5.189"
+     },
+     {
+      "atoms": "H-5 (d, J = 5.0 Hz, 1H)",
+      "atom_numbers": [
+       9
+      ],
+      "nucleus": "1H",
+      "shift": "6.326"
+     },
+     {
+      "atoms": "H-6 (d, 1H, buried under the phenyl multiplet/CHCl3; located by HSQC/COSY)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "1H",
+      "shift": "7.25"
+     },
+     {
+      "atoms": "OCH2Ph (s, 2H)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "1H",
+      "shift": "5.048"
+     },
+     {
+      "atoms": "Ph (m, 5H, overlapped with the other benzyl groups)",
+      "atom_numbers": [
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "nucleus": "1H",
+      "shift": "7.22-7.40"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "nucleus": "13C",
+      "shift": "41.41"
+     },
+     {
+      "atoms": "=CH-pyranone (weak, ~4.5 x noise)",
+      "atom_numbers": [
+       5
+      ],
+      "nucleus": "13C",
+      "shift": "87.53"
+     },
+     {
+      "atoms": "C-6 (weak, ~4 x noise)",
+      "atom_numbers": [
+       8
+      ],
+      "nucleus": "13C",
+      "shift": "151.70"
+     },
+     {
+      "atoms": "OCH2Ph (weak; 73.95/74.03 pair shared with the homologous aldehyde, interchangeable)",
+      "atom_numbers": [
+       14
+      ],
+      "nucleus": "13C",
+      "shift": "73.95"
+     },
+     {
+      "atoms": "N(CH3)2",
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "nucleus": "HSQC",
+      "shift": "2.97, 41.3"
+     },
+     {
+      "atoms": "N-CH=",
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.52, 148.2"
+     },
+     {
+      "atoms": "=CH-pyranone",
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.19, 87.5"
+     },
+     {
+      "atoms": "H-5/C-5",
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "nucleus": "HSQC",
+      "shift": "6.33, 109.8"
+     },
+     {
+      "atoms": "H-6/C-6",
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "nucleus": "HSQC",
+      "shift": "7.25, 151.7"
+     },
+     {
+      "atoms": "OCH2 (CH2 phase)",
+      "atom_numbers": [
+       14,
+       14
+      ],
+      "nucleus": "HSQC",
+      "shift": "5.05, 74.0"
+     },
+     {
+      "atoms": "N-CH= -> N(CH3)2",
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.52, 41.4"
+     },
+     {
+      "atoms": "N(CH3)2 -> N-CH=",
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.97, 148.4"
+     },
+     {
+      "atoms": "N-CH3 -> the other N-CH3",
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "nucleus": "HMBC",
+      "shift": "2.97, 41.4"
+     },
+     {
+      "atoms": "H-6 -> C-5 (weak)",
+      "atom_numbers": [
+       8,
+       9
+      ],
+      "nucleus": "HMBC",
+      "shift": "7.25, 109.7"
+     },
+     {
+      "atoms": "OCH2 -> Ph ortho-C",
+      "atom_numbers": [
+       14,
+       16,
+       14,
+       20
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.05, 127.9"
+     },
+     {
+      "atoms": "OCH2 -> Ph ipso-C (weak)",
+      "atom_numbers": [
+       14,
+       15
+      ],
+      "nucleus": "HMBC",
+      "shift": "5.05, 136.0"
+     },
+     {
+      "atoms": "=CH-pyranone / N-CH= (3J = 16 Hz)",
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "nucleus": "COSY",
+      "shift": "5.19, 7.52"
+     },
+     {
+      "atoms": "H-5/H-6",
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "nucleus": "COSY",
+      "shift": "6.33, 7.25"
+     }
+    ]
+   },
+   {
+    "name": "water",
+    "smiles": "O",
+    "role": "reagent / moisture in CDCl3",
+    "amount": 0.164,
+    "amount_basis": "1H: broad singlet 1.560 (2H) = 0.327/2",
+    "confidence": "certain",
+    "reason": "Broad singlet at the usual position of H2O in CDCl3; no HSQC partner.",
+    "forms_by": "Reaction co-solvent / work-up residue and CDCl3 moisture (not separable)",
+    "assignments": [
+     {
+      "atoms": "H2O (br s, 2H)",
+      "atom_numbers": [
+       1
+      ],
+      "nucleus": "1H",
+      "shift": "1.560"
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "name": "E and Z isomers of the aldol dimer: one isomer is present, but the data (no NOESY/ROESY) do not say which; this is the same material as the dimer above, not extra",
+    "members": [
+     {
+      "smiles": "O=C/C(=C/c1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1"
+     },
+     {
+      "smiles": "O=C/C(=C\\c1occc(=O)c1OCc1ccccc1)c1occc(=O)c1OCc1ccccc1"
+     }
+    ],
+    "confidence": "probable",
+    "amount": 0.337
+   }
+  ],
+  "unknowns": [],
+  "absent": [
+   {
+    "name": "N,N-dimethylformamide (expected co-product of the enamine cleavage)",
+    "smiles": "CN(C)C=O",
+    "at_most": 0.002,
+    "amount_basis": "1H: nothing above 3.5 x noise at 8.02 (CHO) or 2.96/2.88 (N-CH3) beyond the starting material's NMe2 singlet; a 1H singlet of 1.0 eq is ~2650 x noise"
+   },
+   {
+    "name": "tetrahydrofuran (reaction solvent)",
+    "smiles": "C1CCOC1",
+    "at_most": 0.005,
+    "amount_basis": "1H: nothing above 2.5 x noise at 3.74 or 1.85"
+   },
+   {
+    "name": "3-(benzyloxy)-4-oxo-4H-pyran-2-carboxylic acid (over-oxidation)",
+    "smiles": "O=C(O)c1occc(=O)c1OCc1ccccc1",
+    "at_most": 0.005,
+    "amount_basis": "1H: no unassigned pyranone doublet or OCH2 singlet above ~5 x noise; phenyl integral leaves no room for another benzyl species beyond ~2 %"
+   },
+   {
+    "name": "dimethylamine (hydrolysis co-product)",
+    "smiles": "CNC",
+    "at_most": 0.001,
+    "amount_basis": "1H: nothing above 3.5 x noise at 2.3-2.6"
+   }
+  ]
+ }
+}

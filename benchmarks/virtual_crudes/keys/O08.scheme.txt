@@ -1,0 +1,7 @@
+name: O08
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: COC(=O)C1=C(O)c2ccccc2S(=O)(=O)N1C
+product: Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1
+reagent: Cc1cnc(N)s1
+reagent: Cc1cccc(C)c1
+timepoint: crude (reaction): crude

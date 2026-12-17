@@ -1,0 +1,717 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O09",
+ "seconds": 1815.0,
+ "dollars": 10.3205,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 42,
+ "tokens_detail": {
+  "input": 86,
+  "output": 157148,
+  "cache_write": 355168,
+  "cache_read": 2410954
+ },
+ "calls": [
+  {
+   "seconds": 1813.7,
+   "stop": "end_turn",
+   "tokens": [
+    86,
+    157148,
+    355168,
+    2410954
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.65,
+ "reply": "**Result:** the crude contains the product (obeticholic acid) plus four steroidal minor components; the starting material itself was not detected. The data cannot fully decide which of the two 7\u2011keto species carries a CH2OH end group instead of CO2H, so those two structures are my best reading, not a certainty.\n\n| # | Compound | Mol ratio (product = 1) | mol % | Diagnostic signals (1H / 13C, ppm) |\n|---|---|---|---|---|\n| 1 | Obeticholic acid (product) | 1.00 | 57 | H7 3.889 t / 72.82; H3 3.733 quint / 72.59; H23 2.442 t / 32.62; CO2H 11.59 br / 177.60 |\n| 2 | 3\u03b1,7\u03b1\u2011Dihydroxy\u20116\u2011ethylidene\u20115\u03b2\u2011cholan\u201124\u2011oic acid | 0.33 | 19 | =CH 5.684 q / 124.10; H7 4.224 d / 80.74; =CH\u2011CH3 1.685 d / 14.09; C6 142.4; CO2H 12.29 |\n| 3 | 3\u03b1\u2011Hydroxy\u20116\u2011ethylidene\u20117\u2011oxo\u20115\u03b2\u2011cholan\u201124\u2011oic acid (enone) | 0.14 | 8 | =CH 6.959 q / 133.0; C7=O 205.2 (HMBC); H5 2.768 t; H8 2.615 t; H3 3.794 / 68.67 |\n| 4 | 6\u03b1\u2011Ethyl\u20113\u03b1,24\u2011dihydroxy\u20115\u03b2\u2011cholan\u20117\u2011one (24\u2011alcohol analogue of the starting material) | 0.14 | 8 | C7=O 214.7 (HMBC); H8 2.694 t / 50.80; H6 2.42 / 54.98; CH2OH 3.546 t / 62.95 |\n| 5 | 6\u03b1\u2011Ethyl\u20115\u03b2\u2011cholane\u20113\u03b1,7\u03b1,24\u2011triol (24\u2011alcohol analogue of the product) | 0.13 | 8 | H7 3.685 t / 75.58; H3 3.889 quint (under product H7); CH2OH 3.612 t / 62.77; CH3 1.044 t |\n\nResidual CHCl3 (7.260, about 0.09 equiv) and TMS (0.000, about 0.015 equiv) are also present.\n\n**How the amounts were obtained.** The 1H spectrum (d1 = 10 s) needed a \u221210.5\u00b0 zero\u2011order phase correction; I then fitted resolved multiplets line by line. Each compound has its own linewidth (product about 1.05 Hz, compound 2 about 1.15 Hz, compounds 3 and 4 about 0.80 Hz, compound 5 about 1.22 Hz), which let me sort overlapping lines. Independent signals of each component agree within a few percent, so ratios are good to roughly \u00b10.01.\n\n**Points you should know before relying on this:**\n\n- **Starting material.** Only three CO2H protons (11.59, 12.29, 11.29) and three CH2CO2H triplets are present, against two CH2OH triplets (HSQC CH2 at about 63 ppm). So one of the two 7\u2011keto species must be a 24\u2011alcohol, not an acid.\n- **Which ketone is the alcohol.** I assigned the CH2OH to the saturated 6\u2011ethyl ketone and the CO2H to the enone. This rests on C17/H17 shift trends and on chemical coherence (enone acid \u2192 compound 2; keto\u2011alcohol \u2192 triol). The reverse allocation \u2014 starting material acid at 0.14 plus an enone 24\u2011alcohol \u2014 cannot be excluded.\n- **Triol.** Its constitution is secure (ethyl, 3\u2011OH quintet, 7\u2011OH triplet, CH2OH, no CO2H). Its ring shifts differ noticeably from the product's, so it may be a ring stereoisomer (for example 7\u03b2\u2011OH).\n- **Stereochemistry.** Every coupling in the data is a uniform 7.0 Hz, so no configuration can be read from the spectra. All stereocentres and the E\u2011ethylidene geometry are carried over from the scheme, not determined.\n- **Ring CH/CH2 assignments.** The 2D carbon dimension is coarse (about 1.6\u20131.8 ppm per point), so ring methine and methylene assignments for the product are tentative; C19/C21 may be interchanged.\n\n```json\n{\n  \"unit\": \"obeticholic acid (product) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"Obeticholic acid (6alpha-ethyl-3alpha,7alpha-dihydroxy-5beta-cholan-24-oic acid, product)\",\n      \"smiles\": \"CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"3.889 (t, 1H)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"3.733 (quint-like, 1H)\"},\n        {\"atoms\": \"H23 (CH2CO2H)\", \"nucleus\": \"1H\", \"shift\": \"2.442 (t, 2H)\"},\n        {\"atoms\": \"CO2H\", \"nucleus\": \"1H\", \"shift\": \"11.59 (br s)\"},\n        {\"atoms\": \"OH\", \"nucleus\": \"1H\", \"shift\": \"2.23 (br)\"},\n        {\"atoms\": \"H18 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.687 (s, 3H)\"},\n        {\"atoms\": \"H19 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.915 (s, 3H)\"},\n        {\"atoms\": \"H21 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.910 (d, 3H)\"},\n        {\"atoms\": \"ethyl CH3\", \"nucleus\": \"1H\", \"shift\": \"0.994 (t, 3H)\"},\n        {\"atoms\": \"ethyl CH2\", \"nucleus\": \"1H\", \"shift\": \"1.40\"},\n        {\"atoms\": \"H17\", \"nucleus\": \"1H\", \"shift\": \"1.279\"},\n        {\"atoms\": \"H14\", \"nucleus\": \"1H\", \"shift\": \"1.49\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"1.57\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"1.74\"},\n        {\"atoms\": \"H20\", \"nucleus\": \"1H\", \"shift\": \"1.36\"},\n        {\"atoms\": \"H22\", \"nucleus\": \"1H\", \"shift\": \"1.53\"},\n        {\"atoms\": \"C24\", \"nucleus\": \"13C\", \"shift\": \"177.60\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"72.82\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"72.59\"},\n        {\"atoms\": \"C17\", \"nucleus\": \"13C\", \"shift\": \"57.77\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"54.17\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"45.95\"},\n        {\"atoms\": \"C13\", \"nucleus\": \"13C\", \"shift\": \"44.53\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"42.14\"},\n        {\"atoms\": \"C12 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"41.94\"},\n        {\"atoms\": \"C5 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"40.87\"},\n        {\"atoms\": \"C9 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"38.71\"},\n        {\"atoms\": \"C20\", \"nucleus\": \"13C\", \"shift\": \"37.65\"},\n        {\"atoms\": \"C1 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"36.70\"},\n        {\"atoms\": \"C10\", \"nucleus\": \"13C\", \"shift\": \"36.45\"},\n        {\"atoms\": \"C4 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"35.59\"},\n        {\"atoms\": \"C23\", \"nucleus\": \"13C\", \"shift\": \"32.62\"},\n        {\"atoms\": \"C2 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"30.89\"},\n        {\"atoms\": \"C22\", \"nucleus\": \"13C\", \"shift\": \"30.69\"},\n        {\"atoms\": \"C16 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"28.87\"},\n        {\"atoms\": \"C15 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"25.68\"},\n        {\"atoms\": \"C11 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"22.33\"},\n        {\"atoms\": \"ethyl CH2\", \"nucleus\": \"13C\", \"shift\": \"21.26\"},\n        {\"atoms\": \"C19 (may be interchanged with C21)\", \"nucleus\": \"13C\", \"shift\": \"20.57\"},\n        {\"atoms\": \"C21 (may be interchanged with C19)\", \"nucleus\": \"13C\", \"shift\": \"19.18\"},\n        {\"atoms\": \"ethyl CH3\", \"nucleus\": \"13C\", \"shift\": \"14.02\"},\n        {\"atoms\": \"C18\", \"nucleus\": \"13C\", \"shift\": \"13.09\"}\n      ]\n    },\n    {\n      \"name\": \"3alpha,7alpha-Dihydroxy-6-ethylidene-5beta-cholan-24-oic acid (allylic alcohol; E geometry and C7 configuration assumed)\",\n      \"smiles\": \"C/C=C1/[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12\",\n      \"amount\": 0.33,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"=CH (ethylidene)\", \"nucleus\": \"1H\", \"shift\": \"5.684 (q, 1H)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"4.224 (d, 1H)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"3.729 (quint-like, 1H)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"2.710 (t, 1H)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"2.083 (t, 2H)\"},\n        {\"atoms\": \"H23 (CH2CO2H)\", \"nucleus\": \"1H\", \"shift\": \"2.446 (t, 2H)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"1.80\"},\n        {\"atoms\": \"=CH-CH3\", \"nucleus\": \"1H\", \"shift\": \"1.685 (d, 3H)\"},\n        {\"atoms\": \"H17\", \"nucleus\": \"1H\", \"shift\": \"1.206 (q-like, 1H)\"},\n        {\"atoms\": \"H21 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.9005 (d, 3H)\"},\n        {\"atoms\": \"H19 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.845 (s, 3H)\"},\n        {\"atoms\": \"H18 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.712 (s, 3H)\"},\n        {\"atoms\": \"CO2H\", \"nucleus\": \"1H\", \"shift\": \"12.29 (br s)\"},\n        {\"atoms\": \"C24\", \"nucleus\": \"13C\", \"shift\": \"177.47\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"142.4\"},\n        {\"atoms\": \"=CH (ethylidene)\", \"nucleus\": \"13C\", \"shift\": \"124.10\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"80.74\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"70.99\"},\n        {\"atoms\": \"C17\", \"nucleus\": \"13C\", \"shift\": \"56.49\"},\n        {\"atoms\": \"C14\", \"nucleus\": \"13C\", \"shift\": \"52.98\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"42.85\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"41.87\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"35.91\"},\n        {\"atoms\": \"C23\", \"nucleus\": \"13C\", \"shift\": \"32.53\"},\n        {\"atoms\": \"C22\", \"nucleus\": \"13C\", \"shift\": \"30.75\"},\n        {\"atoms\": \"C21\", \"nucleus\": \"13C\", \"shift\": \"18.96\"},\n        {\"atoms\": \"C19\", \"nucleus\": \"13C\", \"shift\": \"15.37\"},\n        {\"atoms\": \"=CH-CH3\", \"nucleus\": \"13C\", \"shift\": \"14.09\"},\n        {\"atoms\": \"C18\", \"nucleus\": \"13C\", \"shift\": \"13.39\"}\n      ]\n    },\n    {\n      \"name\": \"3alpha-Hydroxy-6-ethylidene-7-oxo-5beta-cholan-24-oic acid (enone; CO2H end group assigned by inference, E geometry assumed)\",\n      \"smiles\": \"C/C=C1/C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12\",\n      \"amount\": 0.14,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"=CH (ethylidene)\", \"nucleus\": \"1H\", \"shift\": \"6.959 (q, 1H)\"},\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"3.794 (quint-like, 1H)\"},\n        {\"atoms\": \"H5\", \"nucleus\": \"1H\", \"shift\": \"2.768 (t, 1H)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"2.615 (t, 1H)\"},\n        {\"atoms\": \"H23 (CH2CO2H)\", \"nucleus\": \"1H\", \"shift\": \"2.456 (t, 2H)\"},\n        {\"atoms\": \"H4\", \"nucleus\": \"1H\", \"shift\": \"2.003 (t, 2H)\"},\n        {\"atoms\": \"=CH-CH3\", \"nucleus\": \"1H\", \"shift\": \"1.88 (d, 3H)\"},\n        {\"atoms\": \"H19 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.942 (s, 3H)\"},\n        {\"atoms\": \"H21 (CH3; may be interchanged with the 0.874 doublet)\", \"nucleus\": \"1H\", \"shift\": \"0.879 (d, 3H)\"},\n        {\"atoms\": \"H18 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.730 (s, 3H)\"},\n        {\"atoms\": \"CO2H\", \"nucleus\": \"1H\", \"shift\": \"11.29 (br s)\"},\n        {\"atoms\": \"C7 (C=O, from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"205.2\"},\n        {\"atoms\": \"C6 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"142.1\"},\n        {\"atoms\": \"=CH (ethylidene)\", \"nucleus\": \"13C\", \"shift\": \"133.00\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"68.67\"},\n        {\"atoms\": \"C17 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"57.13\"},\n        {\"atoms\": \"C14 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"53.78\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"48.96\"},\n        {\"atoms\": \"C5\", \"nucleus\": \"13C\", \"shift\": \"45.20\"},\n        {\"atoms\": \"C13 (tentative)\", \"nucleus\": \"13C\", \"shift\": \"43.79\"},\n        {\"atoms\": \"C4\", \"nucleus\": \"13C\", \"shift\": \"36.15\"},\n        {\"atoms\": \"=CH-CH3\", \"nucleus\": \"13C\", \"shift\": \"15.00\"}\n      ]\n    },\n    {\n      \"name\": \"6alpha-Ethyl-3alpha,24-dihydroxy-5beta-cholan-7-one (24-alcohol analogue of the starting material; alternatively the starting-material acid itself if the CH2OH belongs to the enone)\",\n      \"smiles\": \"CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12\",\n      \"amount\": 0.14,\n      \"confidence\": \"possible\",\n      \"assignments\": [\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"3.761 (quint-like, 1H)\"},\n        {\"atoms\": \"H24 (CH2OH)\", \"nucleus\": \"1H\", \"shift\": \"3.546 (t, 2H)\"},\n        {\"atoms\": \"H8\", \"nucleus\": \"1H\", \"shift\": \"2.694 (t, 1H)\"},\n        {\"atoms\": \"H6\", \"nucleus\": \"1H\", \"shift\": \"2.42 (q-like, 1H)\"},\n        {\"atoms\": \"H23\", \"nucleus\": \"1H\", \"shift\": \"1.56\"},\n        {\"atoms\": \"H19 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"1.109 (s, 3H)\"},\n        {\"atoms\": \"H17\", \"nucleus\": \"1H\", \"shift\": \"1.102 (q-like, 1H)\"},\n        {\"atoms\": \"ethyl CH3\", \"nucleus\": \"1H\", \"shift\": \"0.924 (t, 3H)\"},\n        {\"atoms\": \"H21 (CH3; may be interchanged with the 0.879 doublet)\", \"nucleus\": \"1H\", \"shift\": \"0.874 (d, 3H)\"},\n        {\"atoms\": \"H18 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.624 (s, 3H)\"},\n        {\"atoms\": \"C7 (C=O, from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"214.7\"},\n        {\"atoms\": \"C3\", \"nucleus\": \"13C\", \"shift\": \"70.80\"},\n        {\"atoms\": \"C24 (CH2OH)\", \"nucleus\": \"13C\", \"shift\": \"62.95\"},\n        {\"atoms\": \"C17\", \"nucleus\": \"13C\", \"shift\": \"55.86\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"54.98\"},\n        {\"atoms\": \"C8\", \"nucleus\": \"13C\", \"shift\": \"50.80\"},\n        {\"atoms\": \"C19\", \"nucleus\": \"13C\", \"shift\": \"16.21\"},\n        {\"atoms\": \"ethyl CH3\", \"nucleus\": \"13C\", \"shift\": \"12.8\"},\n        {\"atoms\": \"C18\", \"nucleus\": \"13C\", \"shift\": \"12.58\"}\n      ]\n    },\n    {\n      \"name\": \"6alpha-Ethyl-5beta-cholane-3alpha,7alpha,24-triol (24-alcohol analogue of the product; ring configuration not established, may be an epimer)\",\n      \"smiles\": \"CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12\",\n      \"amount\": 0.13,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"H3\", \"nucleus\": \"1H\", \"shift\": \"3.889 (quint-like, 1H, under product H7)\"},\n        {\"atoms\": \"H7\", \"nucleus\": \"1H\", \"shift\": \"3.685 (t, 1H)\"},\n        {\"atoms\": \"H24 (CH2OH)\", \"nucleus\": \"1H\", \"shift\": \"3.612 (t, 2H)\"},\n        {\"atoms\": \"H23\", \"nucleus\": \"1H\", \"shift\": \"1.53\"},\n        {\"atoms\": \"ethyl CH2\", \"nucleus\": \"1H\", \"shift\": \"1.46\"},\n        {\"atoms\": \"H17\", \"nucleus\": \"1H\", \"shift\": \"1.153 (q-like, 1H)\"},\n        {\"atoms\": \"ethyl CH3\", \"nucleus\": \"1H\", \"shift\": \"1.044 (t, 3H)\"},\n        {\"atoms\": \"H21 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.878 (d, 3H)\"},\n        {\"atoms\": \"H19 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.875 (s, 3H)\"},\n        {\"atoms\": \"H18 (CH3)\", \"nucleus\": \"1H\", \"shift\": \"0.694 (s, 3H)\"},\n        {\"atoms\": \"C7\", \"nucleus\": \"13C\", \"shift\": \"75.58\"},\n        {\"atoms\": \"C3 (overlapped with product, approximate)\", \"nucleus\": \"13C\", \"shift\": \"72.6\"},\n        {\"atoms\": \"C24 (CH2OH)\", \"nucleus\": \"13C\", \"shift\": \"62.77\"},\n        {\"atoms\": \"C17\", \"nucleus\": \"13C\", \"shift\": \"56.21\"},\n        {\"atoms\": \"C6\", \"nucleus\": \"13C\", \"shift\": \"45.2\"},\n        {\"atoms\": \"ethyl CH2 (from HMBC)\", \"nucleus\": \"13C\", \"shift\": \"21.0\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "obeticholic acid (product) = 1.0",
+  "compounds": [
+   {
+    "name": "Obeticholic acid (6alpha-ethyl-3alpha,7alpha-dihydroxy-5beta-cholan-24-oic acid, product)",
+    "smiles": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "3.889 (t, 1H)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "3.733 (quint-like, 1H)"
+     },
+     {
+      "atoms": "H23 (CH2CO2H)",
+      "nucleus": "1H",
+      "shift": "2.442 (t, 2H)"
+     },
+     {
+      "atoms": "CO2H",
+      "nucleus": "1H",
+      "shift": "11.59 (br s)"
+     },
+     {
+      "atoms": "OH",
+      "nucleus": "1H",
+      "shift": "2.23 (br)"
+     },
+     {
+      "atoms": "H18 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.687 (s, 3H)"
+     },
+     {
+      "atoms": "H19 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.915 (s, 3H)"
+     },
+     {
+      "atoms": "H21 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.910 (d, 3H)"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "nucleus": "1H",
+      "shift": "0.994 (t, 3H)"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "nucleus": "1H",
+      "shift": "1.40"
+     },
+     {
+      "atoms": "H17",
+      "nucleus": "1H",
+      "shift": "1.279"
+     },
+     {
+      "atoms": "H14",
+      "nucleus": "1H",
+      "shift": "1.49"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "1.57"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "1.74"
+     },
+     {
+      "atoms": "H20",
+      "nucleus": "1H",
+      "shift": "1.36"
+     },
+     {
+      "atoms": "H22",
+      "nucleus": "1H",
+      "shift": "1.53"
+     },
+     {
+      "atoms": "C24",
+      "nucleus": "13C",
+      "shift": "177.60"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "72.82"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "72.59"
+     },
+     {
+      "atoms": "C17",
+      "nucleus": "13C",
+      "shift": "57.77"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "54.17"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "45.95"
+     },
+     {
+      "atoms": "C13",
+      "nucleus": "13C",
+      "shift": "44.53"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "42.14"
+     },
+     {
+      "atoms": "C12 (tentative)",
+      "nucleus": "13C",
+      "shift": "41.94"
+     },
+     {
+      "atoms": "C5 (tentative)",
+      "nucleus": "13C",
+      "shift": "40.87"
+     },
+     {
+      "atoms": "C9 (tentative)",
+      "nucleus": "13C",
+      "shift": "38.71"
+     },
+     {
+      "atoms": "C20",
+      "nucleus": "13C",
+      "shift": "37.65"
+     },
+     {
+      "atoms": "C1 (tentative)",
+      "nucleus": "13C",
+      "shift": "36.70"
+     },
+     {
+      "atoms": "C10",
+      "nucleus": "13C",
+      "shift": "36.45"
+     },
+     {
+      "atoms": "C4 (tentative)",
+      "nucleus": "13C",
+      "shift": "35.59"
+     },
+     {
+      "atoms": "C23",
+      "nucleus": "13C",
+      "shift": "32.62"
+     },
+     {
+      "atoms": "C2 (tentative)",
+      "nucleus": "13C",
+      "shift": "30.89"
+     },
+     {
+      "atoms": "C22",
+      "nucleus": "13C",
+      "shift": "30.69"
+     },
+     {
+      "atoms": "C16 (tentative)",
+      "nucleus": "13C",
+      "shift": "28.87"
+     },
+     {
+      "atoms": "C15 (tentative)",
+      "nucleus": "13C",
+      "shift": "25.68"
+     },
+     {
+      "atoms": "C11 (tentative)",
+      "nucleus": "13C",
+      "shift": "22.33"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "nucleus": "13C",
+      "shift": "21.26"
+     },
+     {
+      "atoms": "C19 (may be interchanged with C21)",
+      "nucleus": "13C",
+      "shift": "20.57"
+     },
+     {
+      "atoms": "C21 (may be interchanged with C19)",
+      "nucleus": "13C",
+      "shift": "19.18"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "nucleus": "13C",
+      "shift": "14.02"
+     },
+     {
+      "atoms": "C18",
+      "nucleus": "13C",
+      "shift": "13.09"
+     }
+    ]
+   },
+   {
+    "name": "3alpha,7alpha-Dihydroxy-6-ethylidene-5beta-cholan-24-oic acid (allylic alcohol; E geometry and C7 configuration assumed)",
+    "smiles": "C/C=C1/[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "amount": 0.33,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "=CH (ethylidene)",
+      "nucleus": "1H",
+      "shift": "5.684 (q, 1H)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "4.224 (d, 1H)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "3.729 (quint-like, 1H)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "2.710 (t, 1H)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "2.083 (t, 2H)"
+     },
+     {
+      "atoms": "H23 (CH2CO2H)",
+      "nucleus": "1H",
+      "shift": "2.446 (t, 2H)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "1.80"
+     },
+     {
+      "atoms": "=CH-CH3",
+      "nucleus": "1H",
+      "shift": "1.685 (d, 3H)"
+     },
+     {
+      "atoms": "H17",
+      "nucleus": "1H",
+      "shift": "1.206 (q-like, 1H)"
+     },
+     {
+      "atoms": "H21 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.9005 (d, 3H)"
+     },
+     {
+      "atoms": "H19 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.845 (s, 3H)"
+     },
+     {
+      "atoms": "H18 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.712 (s, 3H)"
+     },
+     {
+      "atoms": "CO2H",
+      "nucleus": "1H",
+      "shift": "12.29 (br s)"
+     },
+     {
+      "atoms": "C24",
+      "nucleus": "13C",
+      "shift": "177.47"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "142.4"
+     },
+     {
+      "atoms": "=CH (ethylidene)",
+      "nucleus": "13C",
+      "shift": "124.10"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "80.74"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "70.99"
+     },
+     {
+      "atoms": "C17",
+      "nucleus": "13C",
+      "shift": "56.49"
+     },
+     {
+      "atoms": "C14",
+      "nucleus": "13C",
+      "shift": "52.98"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "42.85"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "41.87"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "35.91"
+     },
+     {
+      "atoms": "C23",
+      "nucleus": "13C",
+      "shift": "32.53"
+     },
+     {
+      "atoms": "C22",
+      "nucleus": "13C",
+      "shift": "30.75"
+     },
+     {
+      "atoms": "C21",
+      "nucleus": "13C",
+      "shift": "18.96"
+     },
+     {
+      "atoms": "C19",
+      "nucleus": "13C",
+      "shift": "15.37"
+     },
+     {
+      "atoms": "=CH-CH3",
+      "nucleus": "13C",
+      "shift": "14.09"
+     },
+     {
+      "atoms": "C18",
+      "nucleus": "13C",
+      "shift": "13.39"
+     }
+    ]
+   },
+   {
+    "name": "3alpha-Hydroxy-6-ethylidene-7-oxo-5beta-cholan-24-oic acid (enone; CO2H end group assigned by inference, E geometry assumed)",
+    "smiles": "C/C=C1/C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "amount": 0.14,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "=CH (ethylidene)",
+      "nucleus": "1H",
+      "shift": "6.959 (q, 1H)"
+     },
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "3.794 (quint-like, 1H)"
+     },
+     {
+      "atoms": "H5",
+      "nucleus": "1H",
+      "shift": "2.768 (t, 1H)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "2.615 (t, 1H)"
+     },
+     {
+      "atoms": "H23 (CH2CO2H)",
+      "nucleus": "1H",
+      "shift": "2.456 (t, 2H)"
+     },
+     {
+      "atoms": "H4",
+      "nucleus": "1H",
+      "shift": "2.003 (t, 2H)"
+     },
+     {
+      "atoms": "=CH-CH3",
+      "nucleus": "1H",
+      "shift": "1.88 (d, 3H)"
+     },
+     {
+      "atoms": "H19 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.942 (s, 3H)"
+     },
+     {
+      "atoms": "H21 (CH3; may be interchanged with the 0.874 doublet)",
+      "nucleus": "1H",
+      "shift": "0.879 (d, 3H)"
+     },
+     {
+      "atoms": "H18 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.730 (s, 3H)"
+     },
+     {
+      "atoms": "CO2H",
+      "nucleus": "1H",
+      "shift": "11.29 (br s)"
+     },
+     {
+      "atoms": "C7 (C=O, from HMBC)",
+      "nucleus": "13C",
+      "shift": "205.2"
+     },
+     {
+      "atoms": "C6 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "142.1"
+     },
+     {
+      "atoms": "=CH (ethylidene)",
+      "nucleus": "13C",
+      "shift": "133.00"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "68.67"
+     },
+     {
+      "atoms": "C17 (tentative)",
+      "nucleus": "13C",
+      "shift": "57.13"
+     },
+     {
+      "atoms": "C14 (tentative)",
+      "nucleus": "13C",
+      "shift": "53.78"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "48.96"
+     },
+     {
+      "atoms": "C5",
+      "nucleus": "13C",
+      "shift": "45.20"
+     },
+     {
+      "atoms": "C13 (tentative)",
+      "nucleus": "13C",
+      "shift": "43.79"
+     },
+     {
+      "atoms": "C4",
+      "nucleus": "13C",
+      "shift": "36.15"
+     },
+     {
+      "atoms": "=CH-CH3",
+      "nucleus": "13C",
+      "shift": "15.00"
+     }
+    ]
+   },
+   {
+    "name": "6alpha-Ethyl-3alpha,24-dihydroxy-5beta-cholan-7-one (24-alcohol analogue of the starting material; alternatively the starting-material acid itself if the CH2OH belongs to the enone)",
+    "smiles": "CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "amount": 0.14,
+    "confidence": "possible",
+    "assignments": [
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "3.761 (quint-like, 1H)"
+     },
+     {
+      "atoms": "H24 (CH2OH)",
+      "nucleus": "1H",
+      "shift": "3.546 (t, 2H)"
+     },
+     {
+      "atoms": "H8",
+      "nucleus": "1H",
+      "shift": "2.694 (t, 1H)"
+     },
+     {
+      "atoms": "H6",
+      "nucleus": "1H",
+      "shift": "2.42 (q-like, 1H)"
+     },
+     {
+      "atoms": "H23",
+      "nucleus": "1H",
+      "shift": "1.56"
+     },
+     {
+      "atoms": "H19 (CH3)",
+      "nucleus": "1H",
+      "shift": "1.109 (s, 3H)"
+     },
+     {
+      "atoms": "H17",
+      "nucleus": "1H",
+      "shift": "1.102 (q-like, 1H)"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "nucleus": "1H",
+      "shift": "0.924 (t, 3H)"
+     },
+     {
+      "atoms": "H21 (CH3; may be interchanged with the 0.879 doublet)",
+      "nucleus": "1H",
+      "shift": "0.874 (d, 3H)"
+     },
+     {
+      "atoms": "H18 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.624 (s, 3H)"
+     },
+     {
+      "atoms": "C7 (C=O, from HMBC)",
+      "nucleus": "13C",
+      "shift": "214.7"
+     },
+     {
+      "atoms": "C3",
+      "nucleus": "13C",
+      "shift": "70.80"
+     },
+     {
+      "atoms": "C24 (CH2OH)",
+      "nucleus": "13C",
+      "shift": "62.95"
+     },
+     {
+      "atoms": "C17",
+      "nucleus": "13C",
+      "shift": "55.86"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "54.98"
+     },
+     {
+      "atoms": "C8",
+      "nucleus": "13C",
+      "shift": "50.80"
+     },
+     {
+      "atoms": "C19",
+      "nucleus": "13C",
+      "shift": "16.21"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "nucleus": "13C",
+      "shift": "12.8"
+     },
+     {
+      "atoms": "C18",
+      "nucleus": "13C",
+      "shift": "12.58"
+     }
+    ]
+   },
+   {
+    "name": "6alpha-Ethyl-5beta-cholane-3alpha,7alpha,24-triol (24-alcohol analogue of the product; ring configuration not established, may be an epimer)",
+    "smiles": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+    "amount": 0.13,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "H3",
+      "nucleus": "1H",
+      "shift": "3.889 (quint-like, 1H, under product H7)"
+     },
+     {
+      "atoms": "H7",
+      "nucleus": "1H",
+      "shift": "3.685 (t, 1H)"
+     },
+     {
+      "atoms": "H24 (CH2OH)",
+      "nucleus": "1H",
+      "shift": "3.612 (t, 2H)"
+     },
+     {
+      "atoms": "H23",
+      "nucleus": "1H",
+      "shift": "1.53"
+     },
+     {
+      "atoms": "ethyl CH2",
+      "nucleus": "1H",
+      "shift": "1.46"
+     },
+     {
+      "atoms": "H17",
+      "nucleus": "1H",
+      "shift": "1.153 (q-like, 1H)"
+     },
+     {
+      "atoms": "ethyl CH3",
+      "nucleus": "1H",
+      "shift": "1.044 (t, 3H)"
+     },
+     {
+      "atoms": "H21 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.878 (d, 3H)"
+     },
+     {
+      "atoms": "H19 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.875 (s, 3H)"
+     },
+     {
+      "atoms": "H18 (CH3)",
+      "nucleus": "1H",
+      "shift": "0.694 (s, 3H)"
+     },
+     {
+      "atoms": "C7",
+      "nucleus": "13C",
+      "shift": "75.58"
+     },
+     {
+      "atoms": "C3 (overlapped with product, approximate)",
+      "nucleus": "13C",
+      "shift": "72.6"
+     },
+     {
+      "atoms": "C24 (CH2OH)",
+      "nucleus": "13C",
+      "shift": "62.77"
+     },
+     {
+      "atoms": "C17",
+      "nucleus": "13C",
+      "shift": "56.21"
+     },
+     {
+      "atoms": "C6",
+      "nucleus": "13C",
+      "shift": "45.2"
+     },
+     {
+      "atoms": "ethyl CH2 (from HMBC)",
+      "nucleus": "13C",
+      "shift": "21.0"
+     }
+    ]
+   }
+  ]
+ }
+}

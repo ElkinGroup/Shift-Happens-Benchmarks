@@ -1,0 +1,296 @@
+{
+ "arm": "chat_fable",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "tube": "O21",
+ "seconds": 533.3,
+ "dollars": 3.779,
+ "dollars_exact": true,
+ "cut": null,
+ "code_steps": 31,
+ "tokens_detail": {
+  "input": 64,
+  "output": 47267,
+  "cache_write": 135834,
+  "cache_read": 2647530
+ },
+ "calls": [
+  {
+   "seconds": 532.0,
+   "stop": "end_turn",
+   "tokens": [
+    64,
+    47267,
+    135834,
+    2647530
+   ],
+   "model": "claude-fable-5-2"
+  }
+ ],
+ "zip_mb": 3.79,
+ "reply": "The crude contains three compounds: the alcohol product (1.00), unreacted starting acid (0.485) and a cyclised by-product, 4-phenyl-1,3-oxazinan-2-one (0.168). That is roughly 60.5 : 29.3 : 10.2 mol %. I reprocessed the raw FIDs (\u00b9H, \u00b9\u00b3C, HSQC, HMBC, COSY) and took the amounts from line-fitted \u00b9H areas (relaxation delay 10 s), normalised to product = 1.\n\n## How the amounts were obtained\n\n| Compound | Signals used (area \u00f7 number of H) | Amount |\n|---|---|---|\n| Product | 3.557 (2.000/2), 4.864 (1.000/1), 5.143 (2.001/2), 1.969 (2.000/2) | 1.00 |\n| Starting acid | 2.803 (0.970/2), 5.074 (0.969/2), 5.105 (0.485/1), 12.34 (0.485/1) | 0.485 \u00b1 0.005 |\n| 4-Phenyl-1,3-oxazinan-2-one | 4.368 (0.338/2), 4.433 (0.165/1), 1.987 (0.341/2) | 0.168 \u00b1 0.005 |\n\n- **Cross-check:** the aromatic envelope integrates to about 15.7\u201315.9 H against 15.7 H expected (10 + 4.85 + 0.84), so there is no room for a significant further aromatic species.\n- **Grouping:** each compound has its own linewidth in the fit (product 1.22 Hz, acid 1.41 Hz, by-product 1.25 Hz), which supports the signal grouping independently of the 2D data.\n\n## Evidence for each structure\n\n- **Product:** COSY links 1.97 to both 3.56 and 4.86. HMBC from the OCH\u2082 singlet (5.14) reaches 156.0, 136.8 and 128.1, and from the NCH (4.86) reaches 142.6, 126.4, 40.5, 59.8 and 156.0.\n- **Starting acid:** COSY links 2.80 to 5.10. HMBC from CH\u2082 (2.80) reaches 52.6 and 142.0. The broad 12.34 signal is the COOH.\n- **By-product:** COSY links 1.99 to both 4.37 and 4.43. HSQC gives OCH\u2082 at 65.3, NCH at 54.5 and CH\u2082 at 30.7. HMBC from the OCH\u2082 reaches a carbonyl at 153.5, which requires a cyclic carbamate, and there is no extra benzylic CH\u2082.\n\n## Caveats\n\n- Cyclisation to the oxazinanone should release one equivalent of benzyl alcohol, but none is seen (no singlet near 4.6\u20134.7 with a carbon near 65). I assume it was lost on work-up or evaporation; this is why I rate the by-product \"probable\" rather than \"certain\".\n- The by-product's NH is not resolved. The broad 4.59 signal integrates to about 1.2 H, consistent with product NH plus the by-product NH, but that assignment is tentative.\n- The product's NH (4.59) and OH (1.78) are assigned by typical shift ranges; neither shows 2D correlations.\n- The \u00b9\u00b3C spectrum is noisy. The acid's COOH and carbamate carbons and most by-product carbons are not visible in 1D; their shifts come from HSQC/HMBC. Aromatic \u00b9\u00b3C assignments between the two rings rest on intensities and HMBC and should be read as best-fit.\n- THF is not detected (nothing at 3.74). Water (1.56, about 0.17 mol), TMS and residual CHCl\u2083 (7.26) are present.\n\n```json\n{\n  \"unit\": \"benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product) = 1.0\",\n  \"compounds\": [\n    {\n      \"name\": \"benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product)\",\n      \"smiles\": \"O=C(N[C@@H](CCO)c1ccccc1)OCc1ccccc1\",\n      \"amount\": 1.0,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"ArH (Ph + Bn, 10H)\", \"nucleus\": \"1H\", \"shift\": \"7.24-7.35 (m)\"},\n        {\"atoms\": \"OCH2Ph (2H)\", \"nucleus\": \"1H\", \"shift\": \"5.143 (s)\"},\n        {\"atoms\": \"NCH (1H)\", \"nucleus\": \"1H\", \"shift\": \"4.864 (t, J = 7.0 Hz)\"},\n        {\"atoms\": \"NH (1H)\", \"nucleus\": \"1H\", \"shift\": \"4.59 (br s)\"},\n        {\"atoms\": \"CH2OH (2H)\", \"nucleus\": \"1H\", \"shift\": \"3.557 (t, J = 7.0 Hz)\"},\n        {\"atoms\": \"CH-CH2-CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.969 (q, J = 7.0 Hz)\"},\n        {\"atoms\": \"OH (1H)\", \"nucleus\": \"1H\", \"shift\": \"1.78 (br s)\"},\n        {\"atoms\": \"NC(=O)O\", \"nucleus\": \"13C\", \"shift\": \"155.98\"},\n        {\"atoms\": \"Ph C-ipso\", \"nucleus\": \"13C\", \"shift\": \"142.63\"},\n        {\"atoms\": \"Bn C-ipso\", \"nucleus\": \"13C\", \"shift\": \"136.77\"},\n        {\"atoms\": \"Ph and Bn C-meta (4C)\", \"nucleus\": \"13C\", \"shift\": \"128.48, 128.46\"},\n        {\"atoms\": \"Bn C-ortho (2C)\", \"nucleus\": \"13C\", \"shift\": \"128.09\"},\n        {\"atoms\": \"Bn C-para\", \"nucleus\": \"13C\", \"shift\": \"127.89\"},\n        {\"atoms\": \"Ph C-para\", \"nucleus\": \"13C\", \"shift\": \"126.95\"},\n        {\"atoms\": \"Ph C-ortho (2C)\", \"nucleus\": \"13C\", \"shift\": \"126.43\"},\n        {\"atoms\": \"OCH2Ph\", \"nucleus\": \"13C\", \"shift\": \"66.95\"},\n        {\"atoms\": \"CH2OH\", \"nucleus\": \"13C\", \"shift\": \"59.79\"},\n        {\"atoms\": \"NCH\", \"nucleus\": \"13C\", \"shift\": \"54.01\"},\n        {\"atoms\": \"CH-CH2-CH2\", \"nucleus\": \"13C\", \"shift\": \"40.50\"}\n      ]\n    },\n    {\n      \"name\": \"(S)-3-(benzyloxycarbonylamino)-3-phenylpropanoic acid (unreacted starting material)\",\n      \"smiles\": \"O=C(O)C[C@H](NC(=O)OCc1ccccc1)c1ccccc1\",\n      \"amount\": 0.485,\n      \"confidence\": \"certain\",\n      \"assignments\": [\n        {\"atoms\": \"COOH (1H)\", \"nucleus\": \"1H\", \"shift\": \"12.34 (br s)\"},\n        {\"atoms\": \"ArH (Ph + Bn, 10H)\", \"nucleus\": \"1H\", \"shift\": \"7.24-7.35 (m, overlapped)\"},\n        {\"atoms\": \"NH (1H)\", \"nucleus\": \"1H\", \"shift\": \"5.12 (br, under the 5.07-5.14 signals)\"},\n        {\"atoms\": \"NCH (1H)\", \"nucleus\": \"1H\", \"shift\": \"5.105 (t, J = 7.0 Hz)\"},\n        {\"atoms\": \"OCH2Ph (2H)\", \"nucleus\": \"1H\", \"shift\": \"5.074 (s)\"},\n        {\"atoms\": \"CH2COOH (2H)\", \"nucleus\": \"1H\", \"shift\": \"2.803 (d, J = 7.0 Hz)\"},\n        {\"atoms\": \"COOH\", \"nucleus\": \"13C\", \"shift\": \"not seen in 1D; about 174.7 from a very weak HMBC (tentative)\"},\n        {\"atoms\": \"NC(=O)O\", \"nucleus\": \"13C\", \"shift\": \"not observed\"},\n        {\"atoms\": \"Ph C-ipso\", \"nucleus\": \"13C\", \"shift\": \"142.0 (from HMBC)\"},\n        {\"atoms\": \"Bn C-ipso\", \"nucleus\": \"13C\", \"shift\": \"136.7 (from HMBC, overlaps product 136.77)\"},\n        {\"atoms\": \"Ph and Bn C-meta (4C)\", \"nucleus\": \"13C\", \"shift\": \"128.59, 128.46 (overlapped)\"},\n        {\"atoms\": \"Bn C-ortho (2C)\", \"nucleus\": \"13C\", \"shift\": \"128.27\"},\n        {\"atoms\": \"Bn C-para\", \"nucleus\": \"13C\", \"shift\": \"127.97\"},\n        {\"atoms\": \"Ph C-para\", \"nucleus\": \"13C\", \"shift\": \"127.33\"},\n        {\"atoms\": \"Ph C-ortho (2C)\", \"nucleus\": \"13C\", \"shift\": \"126.58\"},\n        {\"atoms\": \"OCH2Ph\", \"nucleus\": \"13C\", \"shift\": \"67.05\"},\n        {\"atoms\": \"NCH\", \"nucleus\": \"13C\", \"shift\": \"52.56\"},\n        {\"atoms\": \"CH2COOH\", \"nucleus\": \"13C\", \"shift\": \"42.26\"}\n      ]\n    },\n    {\n      \"name\": \"(S)-4-phenyl-1,3-oxazinan-2-one (cyclic carbamate by-product)\",\n      \"smiles\": \"O=C1N[C@@H](CCO1)c1ccccc1\",\n      \"amount\": 0.168,\n      \"confidence\": \"probable\",\n      \"assignments\": [\n        {\"atoms\": \"ArH (5H)\", \"nucleus\": \"1H\", \"shift\": \"7.24-7.35 (m, overlapped)\"},\n        {\"atoms\": \"H-4, NCH (1H)\", \"nucleus\": \"1H\", \"shift\": \"4.433 (t, J = 7.0 Hz)\"},\n        {\"atoms\": \"H-6, OCH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"4.368 (t, J = 7.0 Hz)\"},\n        {\"atoms\": \"H-5, CH2 (2H)\", \"nucleus\": \"1H\", \"shift\": \"1.987 (q, J = 7.0 Hz)\"},\n        {\"atoms\": \"NH (1H)\", \"nucleus\": \"1H\", \"shift\": \"about 4.6 (br, tentative, under the product NH)\"},\n        {\"atoms\": \"C-2, NC(=O)O\", \"nucleus\": \"13C\", \"shift\": \"153.5 (from HMBC)\"},\n        {\"atoms\": \"C-6, OCH2\", \"nucleus\": \"13C\", \"shift\": \"65.34 (from HSQC)\"},\n        {\"atoms\": \"C-4, NCH\", \"nucleus\": \"13C\", \"shift\": \"54.47 (from HSQC)\"},\n        {\"atoms\": \"C-5, CH2\", \"nucleus\": \"13C\", \"shift\": \"30.68 (from HSQC)\"},\n        {\"atoms\": \"Ph C-meta / C-ortho\", \"nucleus\": \"13C\", \"shift\": \"128.77 / 126.17 (tentative)\"}\n      ]\n    }\n  ]\n}\n```",
+ "report": {
+  "unit": "benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product) = 1.0",
+  "compounds": [
+   {
+    "name": "benzyl N-[(1S)-3-hydroxy-1-phenylpropyl]carbamate (product)",
+    "smiles": "O=C(N[C@@H](CCO)c1ccccc1)OCc1ccccc1",
+    "amount": 1.0,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "ArH (Ph + Bn, 10H)",
+      "nucleus": "1H",
+      "shift": "7.24-7.35 (m)"
+     },
+     {
+      "atoms": "OCH2Ph (2H)",
+      "nucleus": "1H",
+      "shift": "5.143 (s)"
+     },
+     {
+      "atoms": "NCH (1H)",
+      "nucleus": "1H",
+      "shift": "4.864 (t, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "NH (1H)",
+      "nucleus": "1H",
+      "shift": "4.59 (br s)"
+     },
+     {
+      "atoms": "CH2OH (2H)",
+      "nucleus": "1H",
+      "shift": "3.557 (t, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "CH-CH2-CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "1.969 (q, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "OH (1H)",
+      "nucleus": "1H",
+      "shift": "1.78 (br s)"
+     },
+     {
+      "atoms": "NC(=O)O",
+      "nucleus": "13C",
+      "shift": "155.98"
+     },
+     {
+      "atoms": "Ph C-ipso",
+      "nucleus": "13C",
+      "shift": "142.63"
+     },
+     {
+      "atoms": "Bn C-ipso",
+      "nucleus": "13C",
+      "shift": "136.77"
+     },
+     {
+      "atoms": "Ph and Bn C-meta (4C)",
+      "nucleus": "13C",
+      "shift": "128.48, 128.46"
+     },
+     {
+      "atoms": "Bn C-ortho (2C)",
+      "nucleus": "13C",
+      "shift": "128.09"
+     },
+     {
+      "atoms": "Bn C-para",
+      "nucleus": "13C",
+      "shift": "127.89"
+     },
+     {
+      "atoms": "Ph C-para",
+      "nucleus": "13C",
+      "shift": "126.95"
+     },
+     {
+      "atoms": "Ph C-ortho (2C)",
+      "nucleus": "13C",
+      "shift": "126.43"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "nucleus": "13C",
+      "shift": "66.95"
+     },
+     {
+      "atoms": "CH2OH",
+      "nucleus": "13C",
+      "shift": "59.79"
+     },
+     {
+      "atoms": "NCH",
+      "nucleus": "13C",
+      "shift": "54.01"
+     },
+     {
+      "atoms": "CH-CH2-CH2",
+      "nucleus": "13C",
+      "shift": "40.50"
+     }
+    ]
+   },
+   {
+    "name": "(S)-3-(benzyloxycarbonylamino)-3-phenylpropanoic acid (unreacted starting material)",
+    "smiles": "O=C(O)C[C@H](NC(=O)OCc1ccccc1)c1ccccc1",
+    "amount": 0.485,
+    "confidence": "certain",
+    "assignments": [
+     {
+      "atoms": "COOH (1H)",
+      "nucleus": "1H",
+      "shift": "12.34 (br s)"
+     },
+     {
+      "atoms": "ArH (Ph + Bn, 10H)",
+      "nucleus": "1H",
+      "shift": "7.24-7.35 (m, overlapped)"
+     },
+     {
+      "atoms": "NH (1H)",
+      "nucleus": "1H",
+      "shift": "5.12 (br, under the 5.07-5.14 signals)"
+     },
+     {
+      "atoms": "NCH (1H)",
+      "nucleus": "1H",
+      "shift": "5.105 (t, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "OCH2Ph (2H)",
+      "nucleus": "1H",
+      "shift": "5.074 (s)"
+     },
+     {
+      "atoms": "CH2COOH (2H)",
+      "nucleus": "1H",
+      "shift": "2.803 (d, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "COOH",
+      "nucleus": "13C",
+      "shift": "not seen in 1D; about 174.7 from a very weak HMBC (tentative)"
+     },
+     {
+      "atoms": "NC(=O)O",
+      "nucleus": "13C",
+      "shift": "not observed"
+     },
+     {
+      "atoms": "Ph C-ipso",
+      "nucleus": "13C",
+      "shift": "142.0 (from HMBC)"
+     },
+     {
+      "atoms": "Bn C-ipso",
+      "nucleus": "13C",
+      "shift": "136.7 (from HMBC, overlaps product 136.77)"
+     },
+     {
+      "atoms": "Ph and Bn C-meta (4C)",
+      "nucleus": "13C",
+      "shift": "128.59, 128.46 (overlapped)"
+     },
+     {
+      "atoms": "Bn C-ortho (2C)",
+      "nucleus": "13C",
+      "shift": "128.27"
+     },
+     {
+      "atoms": "Bn C-para",
+      "nucleus": "13C",
+      "shift": "127.97"
+     },
+     {
+      "atoms": "Ph C-para",
+      "nucleus": "13C",
+      "shift": "127.33"
+     },
+     {
+      "atoms": "Ph C-ortho (2C)",
+      "nucleus": "13C",
+      "shift": "126.58"
+     },
+     {
+      "atoms": "OCH2Ph",
+      "nucleus": "13C",
+      "shift": "67.05"
+     },
+     {
+      "atoms": "NCH",
+      "nucleus": "13C",
+      "shift": "52.56"
+     },
+     {
+      "atoms": "CH2COOH",
+      "nucleus": "13C",
+      "shift": "42.26"
+     }
+    ]
+   },
+   {
+    "name": "(S)-4-phenyl-1,3-oxazinan-2-one (cyclic carbamate by-product)",
+    "smiles": "O=C1N[C@@H](CCO1)c1ccccc1",
+    "amount": 0.168,
+    "confidence": "probable",
+    "assignments": [
+     {
+      "atoms": "ArH (5H)",
+      "nucleus": "1H",
+      "shift": "7.24-7.35 (m, overlapped)"
+     },
+     {
+      "atoms": "H-4, NCH (1H)",
+      "nucleus": "1H",
+      "shift": "4.433 (t, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "H-6, OCH2 (2H)",
+      "nucleus": "1H",
+      "shift": "4.368 (t, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "H-5, CH2 (2H)",
+      "nucleus": "1H",
+      "shift": "1.987 (q, J = 7.0 Hz)"
+     },
+     {
+      "atoms": "NH (1H)",
+      "nucleus": "1H",
+      "shift": "about 4.6 (br, tentative, under the product NH)"
+     },
+     {
+      "atoms": "C-2, NC(=O)O",
+      "nucleus": "13C",
+      "shift": "153.5 (from HMBC)"
+     },
+     {
+      "atoms": "C-6, OCH2",
+      "nucleus": "13C",
+      "shift": "65.34 (from HSQC)"
+     },
+     {
+      "atoms": "C-4, NCH",
+      "nucleus": "13C",
+      "shift": "54.47 (from HSQC)"
+     },
+     {
+      "atoms": "C-5, CH2",
+      "nucleus": "13C",
+      "shift": "30.68 (from HSQC)"
+     },
+     {
+      "atoms": "Ph C-meta / C-ortho",
+      "nucleus": "13C",
+      "shift": "128.77 / 126.17 (tentative)"
+     }
+    ]
+   }
+  ]
+ }
+}

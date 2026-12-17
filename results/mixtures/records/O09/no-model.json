@@ -1,0 +1,104 @@
+{
+ "stage": "no-model",
+ "code": "tb",
+ "commit": "021650b6",
+ "reaction": "O09-tb",
+ "when": "2026-12-15 10:54:41",
+ "analysis_seconds": 1134.4,
+ "finished": true,
+ "problem": "",
+ "notes": [
+  "Not checked: Na+. Its prediction could not be completed (CSP5: CSP5 has no trained element token for: Na; nmrshiftdb2: No matching local reference environments for this structure).",
+  "crude/2 13C: The spectrum's chemical-shift scale appears offset: the 16 signals of the compounds found lay off their predicted places by one amount, so it was re-referenced by -1.13 ppm (\u00b9\u00b3C).",
+  "7 of 9 compounds predicted; 7 compared with the spectra.",
+  "1H: referenced on TMS (+0.000 ppm 1H); phase fine; tallest point 6092 times the noise, 0.21 Hz a point; quantitative (repetition 12.3 s, 30\u00b0 pulse).",
+  "13C: referenced on residual chloroform (+0.877 ppm 13C); phase fine; tallest point 194 times the noise, 0.46 Hz a point.",
+  "HSQC: referenced on residual chloroform (-0.005 ppm 1H, +0.042 ppm 13C); signs usable; tallest point 676 times the noise.",
+  "HMBC: not referenced: no known compound's line was found; stored as magnitude; tallest point 345 times the noise. Caution: No known compound's line was found to reference on: the shifts are as stored. Unreliable: the comparison of shifts with predicted and measured values. Caution: The map is stored as magnitude: its cross-peaks have no sign. Unreliable: telling CH2 from CH and CH3 by the sign of a cross-peak (the HSQC verdicts that rest on it).",
+  "COSY: referenced on TMS (+0.000 ppm 1H); tallest point 4608 times the noise.",
+  "No structures were proposed (The prediction took longer than its time limit and was stopped. (timeout)).",
+  "29 less likely compounds from the reaction's checklist are suggested. A suggestion is compared with the spectra once you keep it."
+ ],
+ "compounds": [
+  {
+   "name": "Starting material 1 (C26H42O4)",
+   "smiles": "CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+   "word": "Possibly",
+   "amount": 0.6506696313491068,
+   "source": "scheme",
+   "role": "reactant"
+  },
+  {
+   "name": "Obeticholic acid",
+   "smiles": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+   "word": "Found",
+   "amount": 1.0,
+   "source": "scheme",
+   "role": "product"
+  },
+  {
+   "name": "Water",
+   "smiles": "O",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "solvent"
+  },
+  {
+   "name": "Na+",
+   "smiles": "[Na+]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Hydroxide ion",
+   "smiles": "[OH-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Borohydride",
+   "smiles": "[BH4-]",
+   "word": "Not checked",
+   "amount": null,
+   "source": "scheme",
+   "role": "reagent"
+  },
+  {
+   "name": "Acid reduction to alcohol (C26H44O3)",
+   "smiles": "CC[C@H]1C(=O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+   "word": "Possibly",
+   "amount": 0.20547992537050455,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Acid reduction to alcohol (C26H46O3)",
+   "smiles": "CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCCO)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12",
+   "word": "Possibly",
+   "amount": 0.32323824126938594,
+   "source": "suggested by the app",
+   "role": ""
+  },
+  {
+   "name": "Chloroform (residual of the NMR solvent)",
+   "smiles": "ClC(Cl)Cl",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  },
+  {
+   "name": "Tetramethylsilane (TMS)",
+   "smiles": "C[Si](C)(C)C",
+   "word": "Found",
+   "amount": null,
+   "source": "scheme",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,1725 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O10",
+ "seconds": 187.5,
+ "dollars": 1.2189,
+ "turns": 5,
+ "passes": 1,
+ "tokens_detail": {
+  "input": 12,
+  "output": 17038,
+  "cache_write": 50231,
+  "cache_read": 174846
+ },
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 5 turns, ran its own code 4 times and made 1 other data request in 3 min, about $1.22. Its report is kept.",
+  "error": null,
+  "dollars": 1.2188952,
+  "turns": 5,
+  "seconds": 187.0871662000136,
+  "record_id": "6f9ad4eb-e945-43a8-b801-ca8af6a9d7fc",
+  "compounds": 5,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "No CH2Br signal at 3.85-3.98 (integral below three times the noise); a 2 H quartet at five times the noise would be about 0.01.",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1-Bromo-2-butyne",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC#CCBr",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No lines at 8.02, 2.96 or 2.88 above the noise; a 3 H singlet at five times the noise is 0.003.",
+    "at_most": 0.005,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Dimethylformamide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)C=O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No line at 1.28 on the wing of the tert-butyl signals (wing about 10 times the noise there).",
+    "at_most": 0.01,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tert-butyl alcohol",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No third phenol ring pattern near 6.7/7.0 and no second CH-CH2 pair; the tert-butyl region holds slightly more, not fewer, hydrogens than the three compounds need. No clear region of its own for a bound.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Ester hydrolysis product (C14H19NO5)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC(C)(C)OC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "Only one OCH2 singlet (4.56) and one butynyl CH3 (1.90); OCH2, CH3, aromatic and tert-butyl integrals agree in the product ratio within 4 %. No clear region of its own for a bound.",
+    "at_most": null,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Ester hydrolysis product (C18H23NO5)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CC#CCOc1ccc(C[C@H](NC(=O)OC(C)(C)C)C(=O)O)cc1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000, CHCl3 at 7.260. 13C on CDCl3 at 77.16. The HSQC and HMBC carbon axes read about 0.3 ppm higher than the 1D 13C (CH at 130.7 against 130.4); map shifts are given as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report (no internal standard). Mean area per hydrogen 1.33e6 from 7.02 (2 H), 6.83 (2 H), 4.56 (2 H), 3.29 (2 H), 4.08 (1 H) and 1.90 (3 H); these agree within 4 %.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "One stereocentre; NMR in an achiral solvent cannot show whether the L configuration of the starting material was kept.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       8,
+       27
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.02 d, J 7.6, 2 H",
+      "shows": "H-2/H-6 (ortho to CH2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7,
+       28
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.83 d, J 7.6, 2 H",
+      "shows": "H-3/H-5 (ortho to O)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.56 s, 2 H",
+      "shows": "OCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.51 br, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.08 t, J 7.0, 1 H",
+      "shows": "alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.29 d, J 7.0, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.90 s, 3 H",
+      "shows": "C\u2261C-CH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18,
+       19
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.405 s, 9 H",
+      "shows": "Boc C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25,
+       26
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.382 s, 9 H",
+      "shows": "ester C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "170.9 (weak line; HMBC 171.0)",
+      "shows": "ester C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "156.9 (weak line; HMBC 156.7-157.1)",
+      "shows": "aromatic C-O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "154.3",
+      "shows": "carbamate C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       27
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "130.4",
+      "shows": "aromatic CH ortho to CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "129.2",
+      "shows": "aromatic C-CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       28
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "115.1",
+      "shows": "aromatic CH ortho to O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       2
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "81.6",
+      "shows": "CH3-C\u2261",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "81.2",
+      "shows": "ester C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "79.5",
+      "shows": "Boc C(CH3)3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       3
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "75.3",
+      "shows": "\u2261C-CH2O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "56.1",
+      "shows": "OCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "55.3",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "38.2",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18,
+       19
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "28.3",
+      "shows": "Boc CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       24,
+       25,
+       26
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "28.1",
+      "shows": "ester CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.3",
+      "shows": "C\u2261C-CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8,
+       27,
+       27
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 130.7",
+      "shows": "H-2/H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7,
+       28,
+       28
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.833, 115.5",
+      "shows": "H-3/H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.561, 56.4",
+      "shows": "OCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 55.6",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.291, 38.4",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.907, 3.5",
+      "shows": "C\u2261C-CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17,
+       18,
+       18,
+       19,
+       19,
+       24,
+       24,
+       25,
+       25,
+       26,
+       26
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.399, 28.5",
+      "shows": "both C(CH3)3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6,
+       27,
+       6
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 157.1",
+      "shows": "H-2/H-6 to C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10,
+       27,
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 38.1",
+      "shows": "H-2/H-6 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       27,
+       27,
+       8
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 129.7",
+      "shows": "H-2/H-6 to C-6/C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7,
+       27,
+       28
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 114.9",
+      "shows": "H-2/H-6 to C-3/C-5",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6,
+       28,
+       6
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.833, 156.7",
+      "shows": "H-3/H-5 to C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       28,
+       28,
+       7
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.833, 115.3",
+      "shows": "H-3/H-5 to C-5/C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9,
+       28,
+       9
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.833, 128.8",
+      "shows": "H-3/H-5 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       3
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.561, 75.3",
+      "shows": "OCH2 to \u2261C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       6
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.561, 156.7",
+      "shows": "OCH2 to aromatic C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       2
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.561, 81.6",
+      "shows": "OCH2 to CH3-C\u2261",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       20
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 171.0",
+      "shows": "alpha-CH to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 129.3",
+      "shows": "alpha-CH to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       13
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 154.4",
+      "shows": "alpha-CH to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 38.5",
+      "shows": "alpha-CH to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       8,
+       10,
+       27
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.291, 130.6",
+      "shows": "ArCH2 to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       20
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.291, 171.0",
+      "shows": "ArCH2 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.291, 55.6",
+      "shows": "ArCH2 to alpha-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       2
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.907, 81.6",
+      "shows": "CH3 to CH3-C\u2261",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.907, 75.3",
+      "shows": "CH3 to \u2261C-CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16,
+       18,
+       16,
+       19,
+       16
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.399, 79.8",
+      "shows": "Boc CH3 to Boc C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       24,
+       23,
+       25,
+       23,
+       26,
+       23
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "1.387, 81.2",
+      "shows": "ester CH3 to ester C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7,
+       27,
+       28
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "7.023, 6.820",
+      "shows": "H-2/H-6 with H-3/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8,
+       28,
+       27
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "6.833, 7.023",
+      "shows": "H-3/H-5 with H-2/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       11,
+       10
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "4.078, 3.291",
+      "shows": "alpha-CH with ArCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+      "observed": "3.291, 4.078",
+      "shows": "ArCH2 with alpha-CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "O-alkylation of the phenol of the starting material with 1-bromo-2-butyne and base.",
+    "name": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M6",
+     "M8",
+     "M9",
+     "M11",
+     "M12",
+     "M15",
+     "M17",
+     "M2"
+    ],
+    "smiles": "CC#CCOc1ccc(CC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.36",
+    "amount_basis": "0.35 to 0.38 from 4.36 (1 H, 0.36), 3.19 doublet (2 H, 0.37), 7.08-7.17 (4 H, 0.38) and the 1.474 singlet (9 H, 0.35), each against 1.33e6 per product hydrogen.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "One stereocentre; not shown by these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.15 d, J 7.7, 2 H",
+      "shows": "H-2/H-6 (ortho to CH2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       23
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.105 d, J 7.7, 2 H",
+      "shows": "H-3/H-5 (ortho to OBoc)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.61 br, 1 H",
+      "shows": "NH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.36 t, J 7.0, 1 H",
+      "shows": "alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.19 d, J 7.0, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.474 s, 9 H",
+      "shows": "carbonate C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.416 s, 9 H",
+      "shows": "N-Boc C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29,
+       30,
+       31
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.396 s, 9 H",
+      "shows": "ester C(CH3)3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "130.2",
+      "shows": "aromatic CH ortho to CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       23
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "121.1",
+      "shows": "aromatic CH ortho to OBoc",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "55.6",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "38.2 (shoulder)",
+      "shows": "ArCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "27.8",
+      "shows": "carbonate CH3",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12,
+       24,
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.150, 130.7",
+      "shows": "H-2/H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       23,
+       23
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.112, 121.6",
+      "shows": "H-3/H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.357, 56.0",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.189, 38.4",
+      "shows": "ArCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       20,
+       21,
+       21,
+       22,
+       22
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.476, 28.1",
+      "shows": "carbonate CH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14,
+       24,
+       14
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.150, 151.7",
+      "shows": "H-2/H-6 to aromatic C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       24,
+       24,
+       12
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.150, 130.2",
+      "shows": "H-2/H-6 to C-6/C-2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10,
+       24,
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.150, 38.5",
+      "shows": "H-2/H-6 to ArCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       23,
+       23,
+       13
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.112, 121.2",
+      "shows": "H-3/H-5 to C-5/C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       11,
+       23,
+       11
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "7.112, 134.2",
+      "shows": "H-3/H-5 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       6
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.357, 154.9",
+      "shows": "alpha-CH to carbamate C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.357, 134.2",
+      "shows": "alpha-CH to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       12,
+       10,
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.189, 130.2",
+      "shows": "ArCH2 to C-2/C-6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       11
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.189, 134.2",
+      "shows": "ArCH2 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       10,
+       25
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.189, 171.5",
+      "shows": "ArCH2 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       19,
+       21,
+       19,
+       22,
+       19
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.476, 83.0",
+      "shows": "carbonate CH3 to carbonate C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       21,
+       21,
+       22,
+       22,
+       20
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.476, 27.7",
+      "shows": "carbonate CH3 to its neighbours",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.357, 3.189",
+      "shows": "alpha-CH with ArCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.189, 4.357",
+      "shows": "ArCH2 with alpha-CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "Not from the listed reagents: it needs a Boc source. Most likely it came in with the starting material, from Boc2O acylating the phenol when the N-Boc group was put on; it cannot be alkylated and survives.",
+    "name": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M3",
+     "M10",
+     "M13",
+     "M18",
+     "M7",
+     "M2"
+    ],
+    "smiles": "CC(C)(C)OC(=O)NC(Cc1ccc(OC(=O)OC(C)(C)C)cc1)C(=O)OC(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "0.11",
+    "amount_basis": "0.10 to 0.12 from 6.95 (2 H, 0.105) and 6.68 (2 H, 0.12); the 3.215 doublet (2 H) gives about 0.09 by line fit.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "One stereocentre; not shown by these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       12,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.95 d, J 7.6, 2 H",
+      "shows": "H-2/H-6 (ortho to CH2)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.68 d, J 7.7, 2 H",
+      "shows": "H-3/H-5 (ortho to OH)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "5.83 br, 1 H",
+      "shows": "OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "4.12 t, J 7.0, 1 H",
+      "shows": "alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.215 d, J 7.0, 2 H",
+      "shows": "ArCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.386 s (shoulder), 9 H",
+      "shows": "C(CH3)3 (one of two)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22,
+       23,
+       24
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "1.369 s, 9 H",
+      "shows": "C(CH3)3 (other)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "130.4 (under the product line)",
+      "shows": "aromatic CH ortho to CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "116.3",
+      "shows": "aromatic CH ortho to OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12,
+       17,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.947, 130.7",
+      "shows": "H-2/H-6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       13,
+       16,
+       16
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.681, 116.7",
+      "shows": "H-3/H-5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       13,
+       16,
+       16,
+       13
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.681, 116.2",
+      "shows": "H-3/H-5 to C-5/C-3",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       13,
+       17,
+       16
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.947, 6.668",
+      "shows": "H-2/H-6 with H-3/H-5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       13,
+       12,
+       16,
+       17
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "6.681, 6.947",
+      "shows": "H-3/H-5 with H-2/H-6",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       10,
+       9
+      ],
+      "atoms_in": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+      "observed": "3.215, 4.129",
+      "shows": "ArCH2 with alpha-CH",
+      "technique": "COSY"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (Boc-Tyr-OtBu)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M14",
+     "M16",
+     "M9",
+     "M7",
+     "M2"
+    ],
+    "smiles": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)OC(C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "TMS, a singlet at 0.000 ppm.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C[Si](C)(C)C",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M20",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.26,
+    "size": "0.26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact (foot: foot of residual chloroform)",
+    "id": "M19",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.1368,
+    "size": "0.02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 7.1268,
+    "size": "5.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.0191,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-Tyr-OtBu)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.9496,
+    "size": "0.89 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.8339,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (Boc-Tyr-OtBu)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.6766,
+    "size": "0.88 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.612,
+    "size": "0.69 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 4.5583,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 4.5116,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.3591,
+    "size": "1.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "dt",
+    "ppm": 4.0981,
+    "size": "4.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.2894,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 3.2019,
+    "size": "3.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.9028,
+    "size": "10 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M5",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.8972,
+    "size": "9.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (known: Water)",
+    "id": "M4",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.56,
+    "size": "0.71 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "id": "M3",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 1.4737,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 1.3948,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue",
+    "id": "M1",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": -0.0,
+    "size": "0.55 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended O-but-2-ynyl ether (Product 1). It also holds about one third as much of an O-Boc aryl carbonate that is not in the scheme, and about a tenth of unreacted starting material.\nMain compound: Product 1, set to 1 (no internal standard, so all amounts are mol per mol of product).\nMinor: the O-Boc carbonate of the starting material, 0.36; Starting material 1, 0.11. Water (1.56) and TMS are traces. 1-Bromo-2-butyne and DMF are not seen (each below 0.01), so work-up and evaporation removed them.\nWhere the material went: of the tyrosine skeletons seen, 68 % are product, 24 % the O-Boc carbonate and 7 % free phenol. Counting only the free phenol and the product, conversion is about 90 %. The O-Boc carbonate has no free phenol and cannot react; none of the listed reagents can make it, so it most likely came in with the starting material. No loading was given, so no yield can be stated.\nDo the integrals add up? Yes. The tert-butyl region 1.36-1.43 holds 27.4 H against 26.5 H expected (18 H product, 6.5 H carbonate, 2 H starting material). The broad NH humps at 4.4-4.7 hold about 1.2 to 1.4 H against 1.47 H expected. The broad OH at 5.83 holds 0.12 to 0.2 H against 0.11 H.\nStill unexplained: nothing above five times the noise in the 1H. The origin of the O-Boc carbonate is not shown by these data; a 1H spectrum of the starting material lot would decide it. The absolute configuration is not shown; chiral HPLC would be needed. All three compounds show alpha-CH as a triplet and ArCH2 as a doublet about 0.3 ppm to low field of the usual shifts, with no visible NH coupling; the 2D connectivity is unambiguous all the same.\nNot assigned: quaternary carbons of the two minor compounds are given only from HMBC (151.7, 134.2, 83.0, 154.9, 171.5 for the carbonate); their 13C lines are at or below the noise. The carbonate C=O itself has no cross-peak. Starting material carbons other than 130.7 and 116.3 are hidden under the product's. Which of the two tert-butyl singlets of each minor compound is Boc and which is ester is not resolved in the HMBC. No LC-MS was run.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended O-but-2-ynyl ether (Product 1). It also holds about one third as much of an O-Boc aryl carbonate that is not in the scheme, and about a tenth of unreacted starting material.\nMain compound: Product 1, set to 1 (no internal standard, so all amounts are mol per mol of product).\nMinor: the O-Boc carbonate of the starting material, 0.36; Starting material 1, 0.11. Water (1.56) and TMS are traces. 1-Bromo-2-butyne and DMF are not seen (each below 0.01), so work-up and evaporation removed them.\nWhere the material went: of the tyrosine skeletons seen, 68 % are product, 24 % the O-Boc carbonate and 7 % free phenol. Counting only the free phenol and the product, conversion is about 90 %. The O-Boc carbonate has no free phenol and cannot react; none of the listed reagents can make it, so it most likely came in with the starting material. No loading was given, so no yield can be stated.\nDo the integrals add up? Yes. The tert-butyl region 1.36-1.43 holds 27.4 H against 26.5 H expected (18 H product, 6.5 H carbonate, 2 H starting material). The broad NH humps at 4.4-4.7 hold about 1.2 to 1.4 H against 1.47 H expected. The broad OH at 5.83 holds 0.12 to 0.2 H against 0.11 H.\nStill unexplained: nothing above five times the noise in the 1H. The origin of the O-Boc carbonate is not shown by these data; a 1H spectrum of the starting material lot would decide it. The absolute configuration is not shown; chiral HPLC would be needed. All three compounds show alpha-CH as a triplet and ArCH2 as a doublet about 0.3 ppm to low field of the usual shifts, with no visible NH coupling; the 2D connectivity is unambiguous all the same.\nNot assigned: quaternary carbons of the two minor compounds are given only from HMBC (151.7, 134.2, 83.0, 154.9, 171.5 for the carbonate); their 13C lines are at or below the noise. The carbonate C=O itself has no cross-peak. Starting material carbons other than 130.7 and 116.3 are hidden under the product's. Which of the two tert-butyl singlets of each minor compound is Boc and which is ester is not resolved in the HMBC. No LC-MS was run."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "1H NMR (or LC-MS) of the starting material lot: Whether the O-Boc carbonate (singlet at 1.474, aromatic doublets 7.15/7.11) was already in the starting material."
+    },
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude: Confirms the three masses (product 389, O-Boc carbonate 437, starting material 337) and shows any hydrolysed acid hidden in the NMR."
+    },
+    {
+     "settle_by": "",
+     "text": "Chiral HPLC against a racemic sample: Whether the stereocentre kept its configuration under the basic conditions."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "O-alkylation of Boc-Tyr-OtBu with 1-bromo-2-butyne (K2CO3, DMF), crude after work-up; 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000, CHCl3 at 7.260. 13C on CDCl3 at 77.16. The HSQC and HMBC carbon axes read about 0.3 ppm higher than the 1D 13C (CH at 130.7 against 130.4); map shifts are given as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "residue",
+   "M10": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+   "M11": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M12": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M13": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+   "M14": "Starting material 1 (Boc-Tyr-OtBu)",
+   "M15": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M16": "Starting material 1 (Boc-Tyr-OtBu)",
+   "M17": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M18": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+   "M19": "artifact",
+   "M2": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M20": "solvent",
+   "M3": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+   "M4": "residue",
+   "M5": "artifact",
+   "M6": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M7": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+   "M8": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+   "M9": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)"
+  },
+  "retracted": [],
+  "sample": "O-alkylation of Boc-Tyr-OtBu with 1-bromo-2-butyne (K2CO3, DMF), crude after work-up; 1H 500 MHz, 13C, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended O-but-2-ynyl ether (Product 1). It also holds about one third as much of an O-Boc aryl carbonate that is not in the scheme, and about a tenth of unreacted starting material.\nMain compound: Product 1, set to 1 (no internal standard, so all amounts are mol per mol of product).\nMinor: the O-Boc carbonate of the starting material, 0.36; Starting material 1, 0.11. Water (1.56) and TMS are traces. 1-Bromo-2-butyne and DMF are not seen (each below 0.01), so work-up and evaporation removed them.\nWhere the material went: of the tyrosine skeletons seen, 68 % are product, 24 % the O-Boc carbonate and 7 % free phenol. Counting only the free phenol and the product, conversion is about 90 %. The O-Boc carbonate has no free phenol and cannot react; none of the listed reagents can make it, so it most likely came in with the starting material. No loading was given, so no yield can be stated.\nDo the integrals add up? Yes. The tert-butyl region 1.36-1.43 holds 27.4 H against 26.5 H expected (18 H product, 6.5 H carbonate, 2 H starting material). The broad NH humps at 4.4-4.7 hold about 1.2 to 1.4 H against 1.47 H expected. The broad OH at 5.83 holds 0.12 to 0.2 H against 0.11 H.\nStill unexplained: nothing above five times the noise in the 1H. The origin of the O-Boc carbonate is not shown by these data; a 1H spectrum of the starting material lot would decide it. The absolute configuration is not shown; chiral HPLC would be needed. All three compounds show alpha-CH as a triplet and ArCH2 as a doublet about 0.3 ppm to low field of the usual shifts, with no visible NH coupling; the 2D connectivity is unambiguous all the same.\nNot assigned: quaternary carbons of the two minor compounds are given only from HMBC (151.7, 134.2, 83.0, 154.9, 171.5 for the carbonate); their 13C lines are at or below the noise. The carbonate C=O itself has no cross-peak. Starting material carbons other than 130.7 and 116.3 are hidden under the product's. Which of the two tert-butyl singlets of each minor compound is Boc and which is ester is not resolved in the HMBC. No LC-MS was run.",
+  "unexplained": [],
+  "unit": "Product 1 (O-but-2-ynyl ether of Boc-Tyr-OtBu)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.11",
+    "candidate_id": "87960847-3293-491f-842c-2d22bdde2eb1",
+    "name": "Starting material 1 (C18H27NO5)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "No third phenol ring pattern near 6.7/7.0 and no second CH-CH2 pair; the tert-butyl region holds slightly more, not fewer, hydrogens than the three compounds need. No clear region of its own for a bound.",
+    "candidate_id": "7eb856d0-2112-4342-bf6d-d9675e8d03a5",
+    "name": "Ester hydrolysis product (C14H19NO5)",
+    "verdict": "absent"
+   },
+   "C11": {
+    "basis": "Only one OCH2 singlet (4.56) and one butynyl CH3 (1.90); OCH2, CH3, aromatic and tert-butyl integrals agree in the product ratio within 4 %. No clear region of its own for a bound.",
+    "candidate_id": "82630b5f-1f4b-4186-8395-39f3b9acf1d2",
+    "name": "Ester hydrolysis product (C18H23NO5)",
+    "verdict": "absent"
+   },
+   "C12": {
+    "basis": "No line at 1.28 on the wing of the tert-butyl signals (wing about 10 times the noise there).",
+    "candidate_id": "d18ca029-39ab-4183-b424-8dc3f79a9aee",
+    "name": "Tert-butyl alcohol",
+    "verdict": "absent"
+   },
+   "C13": {
+    "basis": "the app's word, as the report left it out: Residual chloroform C-H, measured at 7.26 / 77.4 ppm",
+    "candidate_id": "1fc0ff3e-2de1-43d6-b19e-605a38eb55b9",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C14": {
+    "basis": "the app's word, as the report left it out: TMS, a singlet at 0.000 ppm.",
+    "candidate_id": "3a1e71ea-cbfc-4ebe-8635-30be2ee961ee",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "9f43f178-7017-4e8f-b96e-1fabcde19a83",
+    "name": "Product 1 (C22H31NO5)",
+    "verdict": "present"
+   },
+   "C26": {
+    "basis": "recorded by the report: certain, 0.36",
+    "candidate_id": "187acfe4-0358-4231-8ce0-e0559cf027b4",
+    "name": "O-Boc carbonate of the starting material (N,O-bis-Boc-Tyr-OtBu)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "e0a5adeb-ba55-4cbb-8607-5cd72ca46fa9",
+    "name": "Water",
+    "verdict": "not examined"
+   },
+   "C4": {
+    "basis": "No lines at 8.02, 2.96 or 2.88 above the noise; a 3 H singlet at five times the noise is 0.003.",
+    "candidate_id": "1a22a673-36d3-43bd-aa1a-2a087417d466",
+    "name": "Dimethylformamide",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "eb16f984-3d70-41d3-b112-a3459c3a8ca9",
+    "name": "Carbonate ion",
+    "verdict": "not examined"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "103cedd8-3e32-48f8-8bfa-85799640f2ce",
+    "name": "K+",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "No CH2Br signal at 3.85-3.98 (integral below three times the noise); a 2 H quartet at five times the noise would be about 0.01.",
+    "candidate_id": "82080a9d-f849-416b-b4f5-16f8e007afbf",
+    "name": "1-Bromo-2-butyne",
+    "verdict": "absent"
+   },
+   "C8": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "7277199d-aa9e-4cc8-8d51-19c5c43288be",
+    "name": "Fluoride ion",
+    "verdict": "not examined"
+   },
+   "C9": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "b9bbc46b-5ddc-466b-b0a3-9d35ff117cb8",
+    "name": "O-Alkylation again",
+    "verdict": "present"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 1.2188952,
+  "turns": 5,
+  "input_tokens": 12,
+  "output_tokens": 17038,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

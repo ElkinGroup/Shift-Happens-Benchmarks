@@ -1,0 +1,205 @@
+{
+ "environment": {
+  "python": "3.13.1",
+  "torch": "2.15.0+cpu",
+  "csp5": "0.2.19",
+  "threads": 4,
+  "platform": "Windows",
+  "device": "cpu"
+ },
+ "models": {
+  "tetrahydrofuran": "CSP5-1H-thf-d8",
+  "dichloromethane": "CSP5-1H-cd2cl2",
+  "benzene": "CSP5-1H-c6d6",
+  "acetone": "CSP5-1H-cd3cocd3",
+  "dimethylsulfoxide": "CSP5-1H-dmso-d6",
+  "acetonitrile": "CSP5-1H-cd3cn",
+  "methanol": "CSP5-1H-cd3od",
+  "water": "CSP5-1H-d2o",
+  "chloroform": "CSP5q-1H"
+ },
+ "signals": 94,
+ "compounds": 49,
+ "overlap_ppm": 0.03,
+ "resolved_ppm": 0.05,
+ "starts": {
+  "chloroform": {
+   "shift_change": {
+    "error_mean_abs_ppm": 0.06727891310929456,
+    "pearson_r": 0.7362202797721659,
+    "same_sign_among_moved": 0.8918918918918919
+   },
+   "one_solvent": {
+    "pairs": 51,
+    "top_choice_resolved": 35,
+    "benzene_resolved": 38,
+    "random_solvent_resolves": 0.5805322128851541
+   },
+   "listed": {
+    "switches": 385,
+    "by_predicted_separation": [
+     {
+      "at_least_ppm": 0.05,
+      "listed": 170,
+      "resolved": 138
+     },
+     {
+      "at_least_ppm": 0.1,
+      "listed": 84,
+      "resolved": 72
+     },
+     {
+      "at_least_ppm": 0.15,
+      "listed": 48,
+      "resolved": 46
+     },
+     {
+      "at_least_ppm": 0.2,
+      "listed": 28,
+      "resolved": 28
+     }
+    ]
+   }
+  },
+  "dimethylsulfoxide": {
+   "shift_change": {
+    "error_mean_abs_ppm": 0.06046654556463818,
+    "pearson_r": 0.7653199344424096,
+    "same_sign_among_moved": 0.9487179487179487
+   },
+   "one_solvent": {
+    "pairs": 24,
+    "top_choice_resolved": 14,
+    "benzene_resolved": 14,
+    "random_solvent_resolves": 0.4270833333333333
+   },
+   "listed": {
+    "switches": 186,
+    "by_predicted_separation": [
+     {
+      "at_least_ppm": 0.05,
+      "listed": 104,
+      "resolved": 76
+     },
+     {
+      "at_least_ppm": 0.1,
+      "listed": 57,
+      "resolved": 51
+     },
+     {
+      "at_least_ppm": 0.15,
+      "listed": 32,
+      "resolved": 30
+     },
+     {
+      "at_least_ppm": 0.2,
+      "listed": 26,
+      "resolved": 25
+     }
+    ]
+   }
+  },
+  "acetonitrile": {
+   "shift_change": {
+    "error_mean_abs_ppm": 0.057503216772630934,
+    "pearson_r": 0.7530004193294506,
+    "same_sign_among_moved": 0.8725490196078431
+   },
+   "one_solvent": {
+    "pairs": 29,
+    "top_choice_resolved": 15,
+    "benzene_resolved": 18,
+    "random_solvent_resolves": 0.40332512315270935
+   },
+   "listed": {
+    "switches": 225,
+    "by_predicted_separation": [
+     {
+      "at_least_ppm": 0.05,
+      "listed": 104,
+      "resolved": 65
+     },
+     {
+      "at_least_ppm": 0.1,
+      "listed": 50,
+      "resolved": 40
+     },
+     {
+      "at_least_ppm": 0.15,
+      "listed": 29,
+      "resolved": 25
+     },
+     {
+      "at_least_ppm": 0.2,
+      "listed": 23,
+      "resolved": 21
+     }
+    ]
+   }
+  },
+  "methanol": {
+   "shift_change": {
+    "error_mean_abs_ppm": 0.06273406751438085,
+    "pearson_r": 0.7422668677302268,
+    "same_sign_among_moved": 0.837465564738292
+   },
+   "one_solvent": {
+    "pairs": 32,
+    "top_choice_resolved": 16,
+    "benzene_resolved": 20,
+    "random_solvent_resolves": 0.41183035714285715
+   },
+   "listed": {
+    "switches": 247,
+    "by_predicted_separation": [
+     {
+      "at_least_ppm": 0.05,
+      "listed": 113,
+      "resolved": 69
+     },
+     {
+      "at_least_ppm": 0.1,
+      "listed": 54,
+      "resolved": 41
+     },
+     {
+      "at_least_ppm": 0.15,
+      "listed": 35,
+      "resolved": 30
+     },
+     {
+      "at_least_ppm": 0.2,
+      "listed": 22,
+      "resolved": 20
+     }
+    ]
+   }
+  }
+ },
+ "all_starts": {
+  "pairs": 136,
+  "switches": 1043,
+  "by_predicted_separation": [
+   {
+    "at_least_ppm": 0.05,
+    "listed": 491,
+    "resolved": 348
+   },
+   {
+    "at_least_ppm": 0.1,
+    "listed": 245,
+    "resolved": 204
+   },
+   {
+    "at_least_ppm": 0.15,
+    "listed": 144,
+    "resolved": 131
+   },
+   {
+    "at_least_ppm": 0.2,
+    "listed": 99,
+    "resolved": 94
+   }
+  ]
+ }
+}

@@ -1,0 +1,3718 @@
+{
+ "schema_version": "fig3-v0.4.0",
+ "arm": "full_analysis",
+ "route": "api",
+ "model": "claude-fable-5-2",
+ "sample_id": "O07",
+ "seconds": 1157.9,
+ "dollars": 7.7467,
+ "turns": 30,
+ "passes": 2,
+ "tokens_detail_second_pass": {
+  "input": 40,
+  "output": 71586,
+  "cache_write": 151065,
+  "cache_read": 1854575
+ },
+ "dollars_second_pass": 4.7453,
+ "summary": {
+  "status": "finished",
+  "message": "The LLM worked 19 turns, ran its own code 19 times and made 1 other data request in a second pass on what the first pass of 11 turns left open; both took 19 min, about $7.75. Its report is kept.",
+  "error": null,
+  "dollars": 7.7467374000000015,
+  "turns": 30,
+  "seconds": 1156.5672789999808,
+  "record_id": "15117b00-8b14-4ab1-a0d9-8fbd56ca3cd3",
+  "compounds": 8,
+  "unexplained": 0
+ },
+ "report": {
+  "absent": [
+   {
+    "amount": "",
+    "amount_basis": "The only singlet near 3.7 (3.682) has a CH3-type carbon at 55.2 in the edited HSQC and is the OCH3 of the methyl ether. No CH2 cross-peak at 3.6-3.75/67.1 above five times the HSQC noise and no 13C line at 67.1.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "1,4-dioxane",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "C1COCCO1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No CH2Cl triplet near 3.5-3.6 with an HSQC carbon near 41-42; noise-limited.",
+    "at_most": 0.02,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "2-Chloro-N,N-dimethylethan-1-amine",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CCCl",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "No free HOCH2 triplet at 3.6 with a carbon near 59-61 in the HSQC; the 3.57-3.64 lines are assigned otherwise.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Alcohol from the alkyl halide",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CCO",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The ether-bearing compound has its Tyr CH2 (3.17) correlating to an O-alkylated ring carbon (131.1), and the free-phenol ring (6.68/7.00) correlates with a different Tyr CH2 (3.14, ipso 127.9).",
+    "at_most": 0.05,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 1",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "The 4.29/3.63/2.79 spin system the first pass gave to it belongs to the starting material (it carries the phenol ring: same amount, Tyr CH2 3.008 to ring carbons 130.6 and 127.7). Every CH multiplet between 4.1 and 5.0 is now assigned; none is left above 0.03 H. An epimer whose signals all coincide with the product cannot be excluded.",
+    "at_most": 0.03,
+    "confidence": "absent",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Diastereomer of the product (epimer at one stereocentre)",
+    "reason": "",
+    "role": "",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "CN(C)CCOc1ccc(C[C@@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "source": "report"
+   }
+  ],
+  "axis_note": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; HSQC 13C axis moved -0.05 ppm by the app on the residual CHCl3 cross-peak; shifts as recorded.",
+  "compounds": [
+   {
+    "amount": "1",
+    "amount_basis": "Unit of the report. Tyr alpha-CH 4.683 t (1 H) = 1.01e6 area; NCH2 2.861 t reads 1.96 H and ArOCH2 2 H on the same scale.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "No NOE or chiral measurement; the configuration is taken from the starting material, not shown by these spectra.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.393 s, 6 H",
+      "shows": "N(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.861 t, J 7.0, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.959 t, J 7.0, 2 H",
+      "shows": "ArOCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.787 d, 2 H",
+      "shows": "ArH ortho to O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.10 d, 2 H",
+      "shows": "ArH meta to O",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.125 d, J 7.0, 2 H",
+      "shows": "Tyr CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.683 t, J 7.0, 1 H",
+      "shows": "Tyr alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.90 d, 2 H",
+      "shows": "benzamide H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.29 m, 2 H",
+      "shows": "benzamide H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.32 m, 1 H",
+      "shows": "benzamide H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.006 quint, J 7.0, 1 H",
+      "shows": "NCH (phenylalaninol)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.485 d, J 7.1, 2 H",
+      "shows": "CH2OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.711 d, J 7.0, 2 H",
+      "shows": "CH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       30,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.14 m, 2 H",
+      "shows": "Ph H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       31,
+       33
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.20 m, 2 H",
+      "shows": "Ph H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       32
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.20 m, 1 H",
+      "shows": "Ph H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.37 br, 1 H",
+      "shows": "NH (one of two amide NH, tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.03 br, 1 H",
+      "shows": "NH (the other amide NH, tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.53 br, 1 H",
+      "shows": "OH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "45.4",
+      "shows": "N(CH3)2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "58.6",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "62.9",
+      "shows": "ArOCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "157.3",
+      "shows": "C-O aromatic",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "115.6",
+      "shows": "ArCH ortho to O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "130.8",
+      "shows": "ArCH meta to O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       10
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "129.3",
+      "shows": "Ar C ipso (Tyr)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "37.1",
+      "shows": "Tyr CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "56.2",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       14
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "167.4",
+      "shows": "benzamide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "134.6",
+      "shows": "benzamide C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "127.4",
+      "shows": "benzamide C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       18,
+       20
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "128.6",
+      "shows": "benzamide C-3/C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "131.5",
+      "shows": "benzamide C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "171.7",
+      "shows": "amide C=O",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "55.6",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "64.0",
+      "shows": "CH2OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "36.1",
+      "shows": "CH2Ph",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "137.9",
+      "shows": "Ph C-1",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       30,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "128.8",
+      "shows": "Ph C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       31,
+       33
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "129.0",
+      "shows": "Ph C-3/C-5",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       32
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "127.0",
+      "shows": "Ph C-4",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.390, 45.4",
+      "shows": "N(CH3)2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.859, 58.5",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.964, 63.0",
+      "shows": "ArOCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8,
+       36,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.782, 115.5",
+      "shows": "ArH ortho to O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       9,
+       35,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.100, 130.7",
+      "shows": "ArH meta to O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.126, 37.2",
+      "shows": "Tyr CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 56.1",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17,
+       21,
+       21
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.900, 127.4",
+      "shows": "benzamide H-2/6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       18,
+       20,
+       20
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.290, 128.7",
+      "shows": "benzamide H-3/5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.316, 131.5",
+      "shows": "benzamide H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.002, 55.7",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.482, 63.9",
+      "shows": "CH2OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.707, 36.4",
+      "shows": "CH2Ph",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       30,
+       34,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.138, 128.7",
+      "shows": "Ph H-2/6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       31,
+       31,
+       33,
+       33
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.201, 129.1",
+      "shows": "Ph H-3/5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       32
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.201, 127.0",
+      "shows": "Ph H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       4,
+       3,
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.390, 58.7",
+      "shows": "NMe2 to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.390, 45.7",
+      "shows": "NMe to NMe",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.859, 62.8",
+      "shows": "NCH2 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.859, 45.2",
+      "shows": "NCH2 to NMe2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7,
+       35,
+       7
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.100, 157.6",
+      "shows": "ArH meta-to-O to C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       11,
+       35,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.100, 37.2",
+      "shows": "ArH meta-to-O to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7,
+       36,
+       7
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.795, 158.0",
+      "shows": "ArH ortho-to-O to C-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10,
+       36,
+       10
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.782, 128.8",
+      "shows": "ArH ortho-to-O to C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       36,
+       36,
+       8
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "6.782, 115.3",
+      "shows": "ArH ortho-to-O to its partner CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9,
+       11,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.126, 131.1",
+      "shows": "Tyr CH2 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.126, 56.0",
+      "shows": "Tyr CH2 to alpha-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       22
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.126, 171.9",
+      "shows": "Tyr CH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       14
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 167.4",
+      "shows": "alpha-H to benzamide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       22
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 171.9",
+      "shows": "alpha-H to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 129.3",
+      "shows": "alpha-H to Ar C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 37.2",
+      "shows": "alpha-H to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       14,
+       21,
+       14
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.900, 167.4",
+      "shows": "benzamide H-2/6 to C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       18,
+       16,
+       20,
+       16
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.290, 134.7",
+      "shows": "benzamide H-3/5 to C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       29
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.002, 137.8",
+      "shows": "NCH to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.002, 64.1",
+      "shows": "NCH to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.482, 55.6",
+      "shows": "CH2OH to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.482, 36.7",
+      "shows": "CH2OH to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.707, 64.1",
+      "shows": "CH2Ph to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       29
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.707, 137.8",
+      "shows": "CH2Ph to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.707, 55.6",
+      "shows": "CH2Ph to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       28,
+       30,
+       28,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.707, 128.8",
+      "shows": "CH2Ph to Ph C-2/6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       30,
+       28,
+       34,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.150, 36.3",
+      "shows": "Ph H-2/6 to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       31,
+       29,
+       33,
+       29
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.201, 137.8",
+      "shows": "Ph H-3/5 to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "3.964, 2.859",
+      "shows": "OCH2 / NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8,
+       35,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.100, 6.770",
+      "shows": "ArH / ArH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.688, 3.113",
+      "shows": "alpha-H / Tyr CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.002, 3.494",
+      "shows": "NCH / CH2OH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       25,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "4.002, 2.682",
+      "shows": "NCH / CH2Ph",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17,
+       18,
+       21,
+       20
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "7.900, 7.303",
+      "shows": "benzamide H-2/6 / H-3/5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+      "observed": "2.716 d, J 7.0, 2 H",
+      "shows": "CH2Ph (the same doublet under the table's second entry)",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Product 1 (C29H35N3O4)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "intended product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M5",
+     "M12",
+     "M19",
+     "M28",
+     "M35",
+     "M37",
+     "M14",
+     "M21",
+     "M15",
+     "M8",
+     "M9",
+     "M38",
+     "M39",
+     "M40",
+     "M42",
+     "M43",
+     "M49",
+     "M33",
+     "M32",
+     "M6"
+    ],
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](CO)Cc2ccccc2)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.31 (0.28 to 0.33)",
+    "amount_basis": "alpha-CH 4.816 t (1 H) 0.33; NCH 4.361 (1 H) 0.31; CH2-O-benzoyl 4.212 d (2 H) 0.30; benzoate H-2/H-6 7.938 (2 H) about 0.30; NCH2 2.782 t (2 H) 0.31; all per mole of product.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measured.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.405 s, 6 H",
+      "shows": "N(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.782 t, J 7.0, 2 H",
+      "shows": "NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "3.996 t, J 7.0, 2 H",
+      "shows": "ArOCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "3.078 d, J 7.0, 2 H",
+      "shows": "Tyr CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.816 t, J 7.0, 1 H",
+      "shows": "Tyr alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.361 quint, J 7.0, 1 H",
+      "shows": "NCH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.212 d, J 7.0, 2 H",
+      "shows": "CH2-O-benzoyl",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.971 d, J 7.0, 2 H",
+      "shows": "CH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       31,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.938 d, 2 H",
+      "shows": "benzoate H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       32,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.366 t, 2 H",
+      "shows": "benzoate H-3/H-5",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17,
+       21
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.865 d, 2 H",
+      "shows": "benzamide H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       44
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "6.78 d, 2 H",
+      "shows": "ArH ortho to O (overlapped with the product)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9,
+       43
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.10 d, 2 H",
+      "shows": "ArH meta to O (overlapped with the product)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "5.80 br, 1 H",
+      "shows": "NH (tentative)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "65.5",
+      "shows": "CH2-O-benzoyl",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "52.9",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       36,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "36.7",
+      "shows": "CH2Ph and Tyr CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       31,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "130.3",
+      "shows": "benzoate C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "56.2",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "58.6",
+      "shows": "NCH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       26,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.218, 65.5",
+      "shows": "CH2-O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.358, 52.8",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.815, 56.1",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "3.075, 36.8",
+      "shows": "Tyr CH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       36,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.974, 36.8",
+      "shows": "CH2Ph",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.783, 58.5",
+      "shows": "NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       31,
+       31,
+       35,
+       35
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.938, 130.3",
+      "shows": "benzoate H-2/6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       32,
+       32,
+       34,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.366, 128.7",
+      "shows": "benzoate H-3/5",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.218, 167.0",
+      "shows": "CH2-O to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.218, 52.9",
+      "shows": "CH2-O to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       26,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.218, 37.2",
+      "shows": "CH2-O to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       31,
+       28,
+       35,
+       28
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.938, 167.0",
+      "shows": "benzoate H-2/6 to ester C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       31,
+       33,
+       35,
+       33
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.938, 133.3",
+      "shows": "benzoate H-2/6 to C-4",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.358, 65.5",
+      "shows": "NCH to CH2-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       37
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.358, 137.8",
+      "shows": "NCH to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       25,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.358, 36.7",
+      "shows": "NCH to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       36,
+       26
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.974, 65.5",
+      "shows": "CH2Ph to CH2-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       36,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.974, 52.9",
+      "shows": "CH2Ph to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       22
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.815, 170.6",
+      "shows": "alpha-H to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.815, 36.7",
+      "shows": "alpha-H to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       10
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.815, 128.8",
+      "shows": "alpha-H to Ar C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       9,
+       11,
+       43
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "3.075, 131.1",
+      "shows": "Tyr CH2 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       11,
+       12
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "3.075, 56.0",
+      "shows": "Tyr CH2 to alpha-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       1,
+       4,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.783, 44.3",
+      "shows": "NCH2 to NMe2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.783, 63.7",
+      "shows": "NCH2 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.402, 43.5",
+      "shows": "NMe to NMe",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       12,
+       11
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.815, 3.088",
+      "shows": "alpha-H / Tyr CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       25,
+       36
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.358, 2.961",
+      "shows": "NCH / CH2Ph",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       26,
+       25
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "4.218, 4.383",
+      "shows": "CH2-O / NCH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       31,
+       32,
+       35,
+       34
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "7.938, 7.354",
+      "shows": "benzoate H-2/6 / H-3/5",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "2.783, 4.002",
+      "shows": "NCH2 / OCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+      "observed": "44.2",
+      "shows": "N(CH3)2",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M29",
+     "M26",
+     "M24",
+     "M13",
+     "M20",
+     "M10",
+     "M44",
+     "M31",
+     "M5",
+     "M14",
+     "M49",
+     "M35",
+     "M37"
+    ],
+    "smiles": "CN(C)CCOc1ccc(C[C@H](NC(=O)c2ccccc2)C(=O)N[C@H](COC(=O)c2ccccc2)Cc2ccccc2)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.18 (0.17 to 0.19)",
+    "amount_basis": "Per mole of product (Tyr alpha-CH 4.683 t = 1 H): OCH3 3.682 s 0.54 H counted as 3 H gives 0.18; alpha-CH 4.608 t (1 H, line fit of the two overlapped triplets) 0.18 to 0.19; NCH 4.172 (1 H) 0.17 by its line heights against the 4.166 multiplet of the doubly alkylated product; hidden CH2OH doublet 3.482 (2 H) 0.34 to 0.47 H.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measured; presumably that of the starting material.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "3.682 s, 3 H",
+      "shows": "ArOCH3",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.608 t, J 7.0, 1 H",
+      "shows": "Tyr alpha-CH (the larger of two overlapped triplets)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.172 quint, J 7.0, 1 H",
+      "shows": "NCH (the larger of two overlapped multiplets; inner three lines of a quintet seen)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "3.139 d, J 7.0, 2 H",
+      "shows": "Tyr CH2 (line 3.146 resolved, the other under the product doublet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "3.482 d, J 7.0, 2 H",
+      "shows": "CH2OH (shoulders 3.489 and 3.475 on the product doublet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       24
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "2.71 d, 2 H",
+      "shows": "CH2Ph (under the product doublet, placed by COSY)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "6.774 d, 2 H",
+      "shows": "ArH ortho to OCH3 (tentative, line 6.766)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5,
+       31
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "7.084 d, 2 H",
+      "shows": "ArH meta to OCH3 (tentative, line 7.076)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       13,
+       17
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "7.78 d, 2 H",
+      "shows": "benzamide H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "7.47 t, 1 H",
+      "shows": "benzamide H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "55.2",
+      "shows": "OCH3 (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       21
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "54.9",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "55.9",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4,
+       32
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "114.8",
+      "shows": "ArCH ortho to OCH3 (tentative)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "3.685, 55.2",
+      "shows": "OCH3",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       21
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 54.8",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.611, 55.7",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       18
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 172.4",
+      "shows": "NCH to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 64.1",
+      "shows": "NCH to CH2OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       24
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 36.7",
+      "shows": "NCH to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       21,
+       25
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 138.2",
+      "shows": "NCH to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       18
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.611, 172.4",
+      "shows": "alpha-H to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       10
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.611, 167.9",
+      "shows": "alpha-H to benzamide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.611, 37.2",
+      "shows": "alpha-H to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "3.139, 127.9",
+      "shows": "Tyr CH2 to C ipso (tentative)",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       7
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.611, 3.139",
+      "shows": "alpha-H / Tyr CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       22
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 3.469",
+      "shows": "NCH / CH2OH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       21,
+       24
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "4.167, 2.707",
+      "shows": "NCH / CH2Ph",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       22
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "63.9",
+      "shows": "CH2OH (one of the weak lines 63.7-63.9)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "37.1",
+      "shows": "Tyr CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       15
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "132.3",
+      "shows": "benzamide C-4 (one line for the minor benzamides)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+      "observed": "127.7",
+      "shows": "Tyr ring C ipso (tentative; HMBC from 3.14 at 127.9)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M17",
+     "M23",
+     "M27",
+     "M14",
+     "M15",
+     "M8",
+     "M35",
+     "M37",
+     "M48",
+     "M46"
+    ],
+    "smiles": "COc1ccc(CC(NC(=O)c2ccccc2)C(=O)NC(CO)Cc2ccccc2)cc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.12 (0.10 to 0.14)",
+    "amount_basis": "Per mole of product (Tyr alpha-CH 4.683 t = 1 H): phenol ring doublets 6.677 and 7.003 (2 H each) 0.26 and 0.25 H; CH2OH 3.635 d (2 H) 0.25 H; Tyr CH2 3.008 d (2 H) 0.22 H; NCH 4.288 (1 H) 0.10 to 0.12.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measured; drawn as charged.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       7,
+       12
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "7.003 d, J 7.7, 2 H",
+      "shows": "ArH meta to OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.677 d, J 7.6, 2 H",
+      "shows": "ArH ortho to OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.613 t, J 7.0, 1 H",
+      "shows": "Tyr alpha-CH (the smaller of two overlapped triplets)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.008 d, J 7.0, 2 H",
+      "shows": "Tyr CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.288 quint, J 7.0, 1 H",
+      "shows": "NCH (inner three lines of a quintet seen)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.635 d, J 7.0, 2 H",
+      "shows": "CH2OH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.794 d, J 7.0, 2 H",
+      "shows": "CH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27,
+       31
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "7.77 d, 2 H",
+      "shows": "benzamide H-2/H-6",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "7.46 t, 1 H",
+      "shows": "benzamide H-4",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8,
+       11
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "116.5",
+      "shows": "ArCH ortho to OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       12
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "130.3",
+      "shows": "ArCH meta to OH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       16
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "56.0",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "55.9",
+      "shows": "alpha-CH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "156.9",
+      "shows": "C-OH (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       27,
+       31
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "127.4",
+      "shows": "benzamide C-2/C-6",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7,
+       12,
+       12
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.998, 130.3",
+      "shows": "ArH meta to OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8,
+       11,
+       11
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.681, 116.4",
+      "shows": "ArH ortho to OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       16
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.294, 56.1",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       17
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.634, 63.9",
+      "shows": "CH2OH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.796, 37.2",
+      "shows": "CH2Ph",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.611, 55.7",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       27,
+       27,
+       31,
+       31
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "7.773, 127.4",
+      "shows": "benzamide H-2/6",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       29,
+       29
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "7.468, 131.9",
+      "shows": "benzamide H-4",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9,
+       12,
+       9
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.998, 156.7",
+      "shows": "ArH meta-to-OH to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5,
+       12,
+       5
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.998, 37.2",
+      "shows": "ArH meta-to-OH to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       6,
+       12,
+       6
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.998, 127.9",
+      "shows": "ArH meta-to-OH to C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       9,
+       11,
+       9
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.681, 156.7",
+      "shows": "ArH ortho-to-OH to C-OH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       6,
+       11,
+       6
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.681, 127.5",
+      "shows": "ArH ortho-to-OH to C ipso",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       11,
+       11,
+       8
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.681, 116.2",
+      "shows": "ArH ortho-to-OH to its partner CH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       13
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.012, 171.5",
+      "shows": "Tyr CH2 to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7,
+       5,
+       12
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.999, 130.6",
+      "shows": "Tyr CH2 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.012, 56.0",
+      "shows": "Tyr CH2 to alpha-C",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       16,
+       13
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.281, 171.5",
+      "shows": "NCH to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       16
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.634, 56.0",
+      "shows": "CH2OH to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       17,
+       19
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.634, 37.2",
+      "shows": "CH2OH to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.796, 138.7",
+      "shows": "CH2Ph to Ph C-1",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       21,
+       19,
+       25
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.796, 129.3",
+      "shows": "CH2Ph to Ph C-2/6",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       16
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "2.796, 56.0",
+      "shows": "CH2Ph to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8,
+       12,
+       11
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "6.998, 6.668",
+      "shows": "ArH / ArH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       17
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.281, 3.621",
+      "shows": "NCH / CH2OH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       16,
+       19
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "4.281, 2.783",
+      "shows": "NCH / CH2Ph",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "3.012, 4.611",
+      "shows": "Tyr CH2 / alpha-H",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       17
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "63.8",
+      "shows": "CH2OH (one of the weak lines 63.7-63.9)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "37.1",
+      "shows": "CH2Ph",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "37.0",
+      "shows": "Tyr CH2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       29
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "132.3",
+      "shows": "benzamide C-4 (one line for the minor benzamides)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       6
+      ],
+      "atoms_in": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+      "observed": "127.7",
+      "shows": "Tyr ring C ipso (tentative; HMBC from 3.01, 6.68 and 7.00 at 127.5-127.9)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "Starting material 1 (C25H26N2O4)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "h_ratio",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "starting material left",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M34",
+     "M36",
+     "M25",
+     "M27",
+     "M13",
+     "M16",
+     "M11",
+     "M48",
+     "M46"
+    ],
+    "smiles": "O=C(N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](CO)Cc1ccccc1)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.10 (0.08 to 0.13)",
+    "amount_basis": "Ether-side N(CH3)2 2.312 s (6 H) 0.64 H; aryl-side N(CH3)2 2.368 s (6 H) of the same height; ether OCH2 pair 3.57-3.59 (4 H) 0.43 H; alpha-CH 4.922 t (1 H) 0.09 to 0.12; per mole of product.",
+    "at_most": null,
+    "claude_confidence": "probable",
+    "confidence": "certain",
+    "configuration": "open",
+    "configuration_basis": "Not measured.",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.312 s, 6 H",
+      "shows": "ether-side N(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.587 t, J 7.0, 2 H",
+      "shows": "ether-side NCH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.58 t, 2 H",
+      "shows": "ether OCH2CH2N",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.573 d, 2 H",
+      "shows": "CH-CH2-O ether",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.166 quint, J 7.0, 1 H",
+      "shows": "NCH (the smaller of two overlapped multiplets; inner three lines of a quintet seen)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       9
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.81 d, 2 H",
+      "shows": "CH2Ph",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       19
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.922 t, J 7.0, 1 H",
+      "shows": "Tyr alpha-CH",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       20
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.170 d, J 7.0, 2 H",
+      "shows": "Tyr CH2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       1,
+       1,
+       3,
+       3
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.314, 45.0",
+      "shows": "ether-side N(CH3)2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       4
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.580, 58.9",
+      "shows": "ether-side NCH2",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       5
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.583, 66.7",
+      "shows": "OCH2CH2N",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       7
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.570, 72.5",
+      "shows": "CH-CH2-O",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       8,
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.167, 52.8",
+      "shows": "NCH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       19
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.916, 56.9",
+      "shows": "alpha-CH",
+      "technique": "HSQC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       7
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.583, 72.2",
+      "shows": "OCH2CH2N to CH-CH2-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.583, 59.2",
+      "shows": "OCH2CH2N to NCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       5
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.570, 66.8",
+      "shows": "CH-CH2-O to OCH2CH2N",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.570, 52.9",
+      "shows": "CH-CH2-O to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       7,
+       9
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.570, 38.5",
+      "shows": "CH-CH2-O to CH2Ph",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       4,
+       5
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.580, 66.4",
+      "shows": "NCH2 to OCH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.314, 44.8",
+      "shows": "NMe to NMe",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       7
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.809, 72.2",
+      "shows": "CH2Ph to CH-CH2-O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       9,
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.809, 52.9",
+      "shows": "CH2Ph to NCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       17
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.916, 170.6",
+      "shows": "alpha-H to amide C=O",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.916, 36.7",
+      "shows": "alpha-H to Tyr CH2",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       20,
+       22,
+       20,
+       32
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.177, 131.1",
+      "shows": "Tyr CH2 to ArCH",
+      "technique": "HMBC"
+     },
+     {
+      "atom_numbers": [
+       5,
+       4
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.583, 2.580",
+      "shows": "OCH2 / NCH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       19,
+       20
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "4.929, 3.164",
+      "shows": "alpha-H / Tyr CH2",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       7,
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.570, 4.154",
+      "shows": "CH-CH2-O / NCH",
+      "technique": "COSY"
+     },
+     {
+      "atom_numbers": [
+       29,
+       30
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.368 s, 6 H",
+      "shows": "aryl-side N(CH3)2",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       26
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "3.945 t, J 7.0, 2 H",
+      "shows": "ArOCH2 (outer line 3.931 resolved, the other two under the product triplet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       27
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "2.725 t, J 7.0, 2 H",
+      "shows": "aryl-side NCH2 (outer line 2.739 resolved, the rest under the product CH2Ph doublet)",
+      "technique": "1H"
+     },
+     {
+      "atom_numbers": [
+       7
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "72.3",
+      "shows": "ether CH2O (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       5
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "66.6",
+      "shows": "ether OCH2CH2N (weak line)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       4
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "58.5",
+      "shows": "ether-side NCH2 (in the 58.5 cluster)",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       1,
+       3
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "45.0",
+      "shows": "ether-side N(CH3)2",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       8
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "52.9",
+      "shows": "NCH",
+      "technique": "13C"
+     },
+     {
+      "atom_numbers": [
+       23,
+       31
+      ],
+      "atoms_in": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+      "observed": "115.2",
+      "shows": "ArCH ortho to O (tentative)",
+      "technique": "13C"
+     }
+    ],
+    "forms_by": "",
+    "name": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets",
+     "hsqc",
+     "hmbc_or_cosy",
+     "c13_lines"
+    ],
+    "role": "side product",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M4",
+     "M7",
+     "M30",
+     "M22",
+     "M18",
+     "M16",
+     "M11",
+     "M14",
+     "M5"
+    ],
+    "smiles": "CN(C)CCOC[C@H](Cc1ccccc1)NC(=O)[C@H](Cc1ccc(OCCN(C)C)cc1)NC(=O)c1ccccc1",
+    "source": "report"
+   },
+   {
+    "amount": "0.015",
+    "amount_basis": "0.000 s, 12 H, 0.18 H per product.",
+    "at_most": null,
+    "claude_confidence": "certain",
+    "confidence": "certain",
+    "configuration": "",
+    "configuration_basis": "",
+    "evidence": [
+     {
+      "atom_numbers": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "atoms_in": "C[Si](C)(C)C",
+      "observed": "0.000 s, 12 H",
+      "shows": "Si(CH3)4",
+      "technique": "1H"
+     }
+    ],
+    "forms_by": "",
+    "name": "Tetramethylsilane (TMS)",
+    "reason": "",
+    "rests_on": [
+     "own_1h_multiplets"
+    ],
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [
+     "M2",
+     "M1"
+    ],
+    "smiles": "C[Si](C)(C)C",
+    "source": "report"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Water",
+    "reason": "Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "O",
+    "source": "app"
+   },
+   {
+    "amount": "",
+    "amount_basis": "",
+    "at_most": null,
+    "confidence": "certain",
+    "evidence": [],
+    "forms_by": "",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "reason": "Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "role": "solvent, standard or contaminant",
+    "set": "",
+    "set_amount": "",
+    "set_confidence": "",
+    "signals": [],
+    "smiles": "ClC(Cl)Cl",
+    "source": "app"
+   }
+  ],
+  "decisions": [],
+  "dropped": [],
+  "items": [],
+  "keep": [],
+  "ledger": [
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M49",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.9035,
+    "size": "40 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "id": "M48",
+    "note": "recorded by the run",
+    "pattern": "td",
+    "ppm": 7.7777,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "artifact",
+    "id": "M47",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 7.7674,
+    "size": "0.06 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "id": "M46",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.4656,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "",
+    "id": "M45",
+    "note": "the report gave it no owner",
+    "pattern": "m",
+    "ppm": 7.4466,
+    "size": "1.3 % of the largest",
+    "state": "unexplained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M44",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 7.3638,
+    "size": "8.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M43",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.3086,
+    "size": "84 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M42",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.297,
+    "size": "47 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "solvent (residual solvent: residual chloroform)",
+    "id": "M41",
+    "note": "owned by the report",
+    "pattern": "br",
+    "ppm": 7.2633,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M40",
+    "note": "recorded by the run",
+    "pattern": "q",
+    "ppm": 7.2323,
+    "size": "8.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M39",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.2072,
+    "size": "39 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M38",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 7.1294,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M37",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 7.1213,
+    "size": "41 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C25H26N2O4)",
+    "id": "M36",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 7.003,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M35",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 6.7871,
+    "size": "38 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C25H26N2O4)",
+    "id": "M34",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 6.6767,
+    "size": "2.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M33",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.3741,
+    "size": "12 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M32",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 6.0271,
+    "size": "8.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M31",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 5.8014,
+    "size": "2.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "id": "M30",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.9222,
+    "size": "1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M29",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.8156,
+    "size": "3.5 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M28",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.6825,
+    "size": "11 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "id": "M27",
+    "note": "recorded by the run",
+    "pattern": "td",
+    "ppm": 4.6103,
+    "size": "3.4 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M26",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.3614,
+    "size": "3.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C25H26N2O4)",
+    "id": "M25",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.2877,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M24",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 4.2124,
+    "size": "7.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "id": "M23",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.1717,
+    "size": "2.7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "id": "M22",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 4.1664,
+    "size": "2.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M21",
+    "note": "recorded by the run",
+    "pattern": "quint",
+    "ppm": 4.006,
+    "size": "23 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M20",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.9959,
+    "size": "7.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M19",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 3.9595,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "id": "M18",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.9307,
+    "size": "1.1 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "id": "M17",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 3.6819,
+    "size": "5.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C25H26N2O4)",
+    "id": "M16",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.5985,
+    "size": "7.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M15",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 3.4853,
+    "size": "25 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M14",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 3.1184,
+    "size": "35 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M13",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 2.9901,
+    "size": "9.6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M12",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.8608,
+    "size": "21 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Starting material 1 (C25H26N2O4)",
+    "id": "M11",
+    "note": "recorded by the run",
+    "pattern": "dd",
+    "ppm": 2.8035,
+    "size": "4.3 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "id": "M10",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.7819,
+    "size": "7 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M9",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.7163,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M8",
+    "note": "recorded by the run",
+    "pattern": "d",
+    "ppm": 2.7111,
+    "size": "26 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "id": "M7",
+    "note": "recorded by the run",
+    "pattern": "t",
+    "ppm": 2.5867,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M6",
+    "note": "recorded by the run",
+    "pattern": "br",
+    "ppm": 2.5301,
+    "size": "6 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Product 1 (C29H35N3O4)",
+    "id": "M5",
+    "note": "recorded by the run",
+    "pattern": "m",
+    "ppm": 2.3925,
+    "size": "1e+02 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "id": "M4",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": 2.3121,
+    "size": "8.2 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "residue (water: water)",
+    "id": "M3",
+    "note": "owned by the report",
+    "pattern": "s",
+    "ppm": 1.5594,
+    "size": "2.8 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M2",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0001,
+    "size": "1.9 % of the largest",
+    "state": "explained"
+   },
+   {
+    "by": "Tetramethylsilane (TMS)",
+    "id": "M1",
+    "note": "recorded by the run",
+    "pattern": "s",
+    "ppm": -0.0039,
+    "size": "2.1 % of the largest",
+    "state": "explained"
+   }
+  ],
+  "mass_balance": "The crude is mainly the intended O-(2-dimethylaminoethyl) aryl ether (Product 1), with four related compounds; the phenol alkylation was done and about 0.12 mol of starting material per mol of product is left. This second pass names the 3.68 singlet: it is the OCH3 of an O-methyl ether analogue (0.18, probable), and the spin system first read as a diastereomer of the product is the starting material's own backbone.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: O-benzoate ester of the product 0.31; O-methyl ether analogue 0.18 (probable); starting material 0.12; doubly alkylated product (aryl ether and alkyl ether, C33H44N4O4) 0.10; TMS 0.015.\nWhere the material went: the Tyr alpha-CH hydrogens (1.76 H at 4.61, 4.68, 4.82 and 4.92) are 57 % product, 19 % benzoate ester, 10 % methyl ether, 7 % starting material and 6 % doubly alkylated product. The aminoalkyl chloride, its alcohol and dioxane are not seen.\nDo the integrals add up? Yes within baseline error, counting the product alpha-CH as 1 H. The 4.61 multiplet holds 0.32 H against 0.30 (two triplets, methyl ether 0.18 and starting material 0.12). The CH2OH doublet region 3.46-3.51 holds 2.47 H against 2.36 (product 2, methyl ether 0.36). The ArOCH2 and NCH region 3.92-4.06 holds 4.08 H against 3.85, and the product NCH2 triplet 1.9 H against 2, so the fifth backbone has no aminoethoxy chain. The NMe2 lines 2.355-2.42 hold 9.3 H against 8.5 on a broad hump. Benzamide H-2/H-6 of the three minor benzamides at 7.77 hold 0.96 H against 0.80.\nChanged from the first pass: (1) the starting material keeps its phenol doublets but its backbone is NCH 4.288, CH2OH 3.635, CH2Ph 2.794, Tyr CH2 3.008 (each 0.11 to 0.14, as the phenol doublets); the 'diastereomer' entry is withdrawn. (2) NCH 4.172/54.8 with CH2OH 3.48 and Tyr CH2 3.139 (0.17 to 0.19) is the methyl ether. (3) The NCH of the doubly alkylated product is the smaller multiplet at 4.166; its aryl-side chain is found at 2.368 (NMe2), 3.945 (ArOCH2, outer line 3.931) and 2.725 (NCH2, outer line 2.739).\nStill unexplained: where the methyl of the methyl ether and the extra benzoyl of the benzoate ester come from; LC-MS of the crude and of the starting material lot would show m/z 433 and 594 and whether they were already in the starting material. The OCH3 is tied to its backbone by amount only (0.54 H against 0.18 mol), not by an HMBC peak; an HMBC with more scans (OCH3 to C-O near 159) would prove it. Which of the two minor backbones carries the phenol also rests on amounts (0.12 against 0.18) and on the Tyr CH2 3.008 to ring-carbon HMBC peaks; a spike with authentic starting material would confirm it.\nNot assigned: quaternary carbons of the minor compounds and their phenyl CH (overlap with the product, below noise in 13C); the Tyr CH2 HSQC cross-peaks of the starting material (3.01/37.0, a shoulder of the benzoate CH2Ph peak) and of the methyl ether (under the product's 3.126/37.2); the methyl ether's ring CH and CH2OH, CH2Ph HSQC peaks (under the product's); NH and OH of all minor compounds; the product's NH and OH assignments are tentative (broad, no COSY); the benzoate ester's phenyl ring and benzoate H-4 lie under the 7.1-7.5 envelope.",
+  "notes": {
+   "co-products": [],
+   "contradicts the scheme": [],
+   "data and quality": [],
+   "duplicates and controls": [],
+   "isomer ratios": [],
+   "mass balance": [
+    {
+     "settle_by": "",
+     "text": "The crude is mainly the intended O-(2-dimethylaminoethyl) aryl ether (Product 1), with four related compounds; the phenol alkylation was done and about 0.12 mol of starting material per mol of product is left. This second pass names the 3.68 singlet: it is the OCH3 of an O-methyl ether analogue (0.18, probable), and the spin system first read as a diastereomer of the product is the starting material's own backbone.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: O-benzoate ester of the product 0.31; O-methyl ether analogue 0.18 (probable); starting material 0.12; doubly alkylated product (aryl ether and alkyl ether, C33H44N4O4) 0.10; TMS 0.015.\nWhere the material went: the Tyr alpha-CH hydrogens (1.76 H at 4.61, 4.68, 4.82 and 4.92) are 57 % product, 19 % benzoate ester, 10 % methyl ether, 7 % starting material and 6 % doubly alkylated product. The aminoalkyl chloride, its alcohol and dioxane are not seen.\nDo the integrals add up? Yes within baseline error, counting the product alpha-CH as 1 H. The 4.61 multiplet holds 0.32 H against 0.30 (two triplets, methyl ether 0.18 and starting material 0.12). The CH2OH doublet region 3.46-3.51 holds 2.47 H against 2.36 (product 2, methyl ether 0.36). The ArOCH2 and NCH region 3.92-4.06 holds 4.08 H against 3.85, and the product NCH2 triplet 1.9 H against 2, so the fifth backbone has no aminoethoxy chain. The NMe2 lines 2.355-2.42 hold 9.3 H against 8.5 on a broad hump. Benzamide H-2/H-6 of the three minor benzamides at 7.77 hold 0.96 H against 0.80.\nChanged from the first pass: (1) the starting material keeps its phenol doublets but its backbone is NCH 4.288, CH2OH 3.635, CH2Ph 2.794, Tyr CH2 3.008 (each 0.11 to 0.14, as the phenol doublets); the 'diastereomer' entry is withdrawn. (2) NCH 4.172/54.8 with CH2OH 3.48 and Tyr CH2 3.139 (0.17 to 0.19) is the methyl ether. (3) The NCH of the doubly alkylated product is the smaller multiplet at 4.166; its aryl-side chain is found at 2.368 (NMe2), 3.945 (ArOCH2, outer line 3.931) and 2.725 (NCH2, outer line 2.739).\nStill unexplained: where the methyl of the methyl ether and the extra benzoyl of the benzoate ester come from; LC-MS of the crude and of the starting material lot would show m/z 433 and 594 and whether they were already in the starting material. The OCH3 is tied to its backbone by amount only (0.54 H against 0.18 mol), not by an HMBC peak; an HMBC with more scans (OCH3 to C-O near 159) would prove it. Which of the two minor backbones carries the phenol also rests on amounts (0.12 against 0.18) and on the Tyr CH2 3.008 to ring-carbon HMBC peaks; a spike with authentic starting material would confirm it.\nNot assigned: quaternary carbons of the minor compounds and their phenyl CH (overlap with the product, below noise in 13C); the Tyr CH2 HSQC cross-peaks of the starting material (3.01/37.0, a shoulder of the benzoate CH2Ph peak) and of the methyl ether (under the product's 3.126/37.2); the methyl ether's ring CH and CH2OH, CH2Ph HSQC peaks (under the product's); NH and OH of all minor compounds; the product's NH and OH assignments are tentative (broad, no COSY); the benzoate ester's phenyl ring and benzoate H-4 lie under the 7.1-7.5 envelope."
+    }
+   ],
+   "next experiment": [
+    {
+     "settle_by": "",
+     "text": "LC-MS of the crude and of the starting material lot: Confirms the methyl ether (M+H 433), the benzoate ester (M+H 594), the doubly alkylated product (M+H 561) and residual starting material (M+H 419), and shows whether the methyl ether and the benzoate were already in the starting material."
+    },
+    {
+     "settle_by": "",
+     "text": "HMBC and 13C with more scans: OCH3 3.68 to the ring C-O near 159 for the methyl ether; quaternary and aromatic carbons of the minor compounds."
+    },
+    {
+     "settle_by": "",
+     "text": "Spiking the tube with authentic starting material: Whether the 4.29, 3.63, 3.01 and 2.79 multiplets grow with the phenol doublets (starting material) or the 4.17, 3.14 set does."
+    }
+   ],
+   "open question": [],
+   "sample and amount basis": [
+    {
+     "settle_by": "",
+     "text": "Crude after work-up of the K2CO3 alkylation of the Tyr-phenol with 2-chloro-N,N-dimethylethylamine (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS."
+    },
+    {
+     "settle_by": "",
+     "text": "1H on TMS at 0.000 (no offset); 13C on CDCl3 at 77.16; HSQC 13C axis moved -0.05 ppm by the app on the residual CHCl3 cross-peak; shifts as recorded."
+    },
+    {
+     "settle_by": "",
+     "text": "Amounts are moles per mole of Product 1 (C29H35N3O4)."
+    }
+   ],
+   "what changed": [],
+   "what happened": []
+  },
+  "owners": {
+   "M1": "Tetramethylsilane (TMS)",
+   "M10": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M11": "Starting material 1 (C25H26N2O4)",
+   "M12": "Product 1 (C29H35N3O4)",
+   "M13": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M14": "Product 1 (C29H35N3O4)",
+   "M15": "Product 1 (C29H35N3O4)",
+   "M16": "Starting material 1 (C25H26N2O4)",
+   "M17": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+   "M18": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "M19": "Product 1 (C29H35N3O4)",
+   "M2": "Tetramethylsilane (TMS)",
+   "M20": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M21": "Product 1 (C29H35N3O4)",
+   "M22": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "M23": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+   "M24": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M25": "Starting material 1 (C25H26N2O4)",
+   "M26": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M27": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+   "M28": "Product 1 (C29H35N3O4)",
+   "M29": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M3": "residue",
+   "M30": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "M31": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M32": "Product 1 (C29H35N3O4)",
+   "M33": "Product 1 (C29H35N3O4)",
+   "M34": "Starting material 1 (C25H26N2O4)",
+   "M35": "Product 1 (C29H35N3O4)",
+   "M36": "Starting material 1 (C25H26N2O4)",
+   "M37": "Product 1 (C29H35N3O4)",
+   "M38": "Product 1 (C29H35N3O4)",
+   "M39": "Product 1 (C29H35N3O4)",
+   "M4": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "M40": "Product 1 (C29H35N3O4)",
+   "M41": "solvent",
+   "M42": "Product 1 (C29H35N3O4)",
+   "M43": "Product 1 (C29H35N3O4)",
+   "M44": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+   "M46": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+   "M47": "artifact",
+   "M48": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+   "M49": "Product 1 (C29H35N3O4)",
+   "M5": "Product 1 (C29H35N3O4)",
+   "M6": "Product 1 (C29H35N3O4)",
+   "M7": "O-Alkylation again (C33H44N4O4), isomer 1",
+   "M8": "Product 1 (C29H35N3O4)",
+   "M9": "Product 1 (C29H35N3O4)"
+  },
+  "retracted": [],
+  "sample": "Crude after work-up of the K2CO3 alkylation of the Tyr-phenol with 2-chloro-N,N-dimethylethylamine (T1); 1H 500 MHz, 13C 126 MHz, edited HSQC, HMBC, COSY in CDCl3; no LC-MS.",
+  "sets": [],
+  "summary": "The crude is mainly the intended O-(2-dimethylaminoethyl) aryl ether (Product 1), with four related compounds; the phenol alkylation was done and about 0.12 mol of starting material per mol of product is left. This second pass names the 3.68 singlet: it is the OCH3 of an O-methyl ether analogue (0.18, probable), and the spin system first read as a diastereomer of the product is the starting material's own backbone.\nMain compound: Product 1, amount 1 (the unit; no internal standard was added, so no absolute yield).\nMinor: O-benzoate ester of the product 0.31; O-methyl ether analogue 0.18 (probable); starting material 0.12; doubly alkylated product (aryl ether and alkyl ether, C33H44N4O4) 0.10; TMS 0.015.\nWhere the material went: the Tyr alpha-CH hydrogens (1.76 H at 4.61, 4.68, 4.82 and 4.92) are 57 % product, 19 % benzoate ester, 10 % methyl ether, 7 % starting material and 6 % doubly alkylated product. The aminoalkyl chloride, its alcohol and dioxane are not seen.\nDo the integrals add up? Yes within baseline error, counting the product alpha-CH as 1 H. The 4.61 multiplet holds 0.32 H against 0.30 (two triplets, methyl ether 0.18 and starting material 0.12). The CH2OH doublet region 3.46-3.51 holds 2.47 H against 2.36 (product 2, methyl ether 0.36). The ArOCH2 and NCH region 3.92-4.06 holds 4.08 H against 3.85, and the product NCH2 triplet 1.9 H against 2, so the fifth backbone has no aminoethoxy chain. The NMe2 lines 2.355-2.42 hold 9.3 H against 8.5 on a broad hump. Benzamide H-2/H-6 of the three minor benzamides at 7.77 hold 0.96 H against 0.80.\nChanged from the first pass: (1) the starting material keeps its phenol doublets but its backbone is NCH 4.288, CH2OH 3.635, CH2Ph 2.794, Tyr CH2 3.008 (each 0.11 to 0.14, as the phenol doublets); the 'diastereomer' entry is withdrawn. (2) NCH 4.172/54.8 with CH2OH 3.48 and Tyr CH2 3.139 (0.17 to 0.19) is the methyl ether. (3) The NCH of the doubly alkylated product is the smaller multiplet at 4.166; its aryl-side chain is found at 2.368 (NMe2), 3.945 (ArOCH2, outer line 3.931) and 2.725 (NCH2, outer line 2.739).\nStill unexplained: where the methyl of the methyl ether and the extra benzoyl of the benzoate ester come from; LC-MS of the crude and of the starting material lot would show m/z 433 and 594 and whether they were already in the starting material. The OCH3 is tied to its backbone by amount only (0.54 H against 0.18 mol), not by an HMBC peak; an HMBC with more scans (OCH3 to C-O near 159) would prove it. Which of the two minor backbones carries the phenol also rests on amounts (0.12 against 0.18) and on the Tyr CH2 3.008 to ring-carbon HMBC peaks; a spike with authentic starting material would confirm it.\nNot assigned: quaternary carbons of the minor compounds and their phenyl CH (overlap with the product, below noise in 13C); the Tyr CH2 HSQC cross-peaks of the starting material (3.01/37.0, a shoulder of the benzoate CH2Ph peak) and of the methyl ether (under the product's 3.126/37.2); the methyl ether's ring CH and CH2OH, CH2Ph HSQC peaks (under the product's); NH and OH of all minor compounds; the product's NH and OH assignments are tentative (broad, no COSY); the benzoate ester's phenyl ring and benzoate H-4 lie under the 7.1-7.5 envelope.",
+  "unexplained": [],
+  "unit": "Product 1 (C29H35N3O4)",
+  "unknowns": [],
+  "verdicts": {
+   "C1": {
+    "basis": "recorded by the report: certain, 0.12 (0.10 to 0.14)",
+    "candidate_id": "27107805-bab0-4241-a6c0-575faf44e43d",
+    "name": "Starting material 1 (C25H26N2O4)",
+    "verdict": "present"
+   },
+   "C10": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "01e48790-df28-434f-b66b-ffc921d0b261",
+    "name": "Conjugate acid of the base (C29H36N3O4+)",
+    "verdict": "not examined"
+   },
+   "C11": {
+    "basis": "The ether-bearing compound has its Tyr CH2 (3.17) correlating to an O-alkylated ring carbon (131.1), and the free-phenol ring (6.68/7.00) correlates with a different Tyr CH2 (3.14, ipso 127.9).",
+    "candidate_id": "3c121b80-a2b6-4707-96c2-10e32f4d3d56",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 1",
+    "verdict": "absent"
+   },
+   "C12": {
+    "basis": "recorded by the report: certain, 0.10 (0.08 to 0.13)",
+    "candidate_id": "2d2047fd-6ccb-4ae6-939a-089b507c6dd9",
+    "name": "O-Alkylation again (C33H44N4O4), isomer 1",
+    "verdict": "present"
+   },
+   "C13": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "a53eb4cb-16a7-44ab-ad20-45996e84966a",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 2, (R*,R*)",
+    "verdict": "not examined"
+   },
+   "C14": {
+    "basis": "The 4.29/3.63/2.79 spin system the first pass gave to it belongs to the starting material (it carries the phenol ring: same amount, Tyr CH2 3.008 to ring carbons 130.6 and 127.7). Every CH multiplet between 4.1 and 5.0 is now assigned; none is left above 0.03 H. An epimer whose signals all coincide with the product cannot be excluded.",
+    "candidate_id": "70a45d9c-850e-4c4a-861c-d78f1fe792bc",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 2, (R*,S*)",
+    "verdict": "absent"
+   },
+   "C15": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "923cfaef-35a0-4ba6-abba-5a6c3258aa46",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 3, (R*,R*)",
+    "verdict": "not examined"
+   },
+   "C16": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "c9232edb-2837-4b74-a967-d6a74f0879bd",
+    "name": "O-Alkylation again (C29H35N3O4), isomer 3, (R*,S*)",
+    "verdict": "not examined"
+   },
+   "C17": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "0283f87a-fe5e-4ddd-ae94-9b6905c76fbc",
+    "name": "O-Alkylation again (C33H44N4O4), isomer 2, (R*,R*)",
+    "verdict": "not examined"
+   },
+   "C18": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "47ee6a04-6134-4519-b8d7-e189258dfda0",
+    "name": "O-Alkylation again (C33H44N4O4), isomer 2, (R*,S*)",
+    "verdict": "not examined"
+   },
+   "C19": {
+    "basis": "the app's word, as the report left it out: Water, measured at 1.56 ppm in this solvent: the tallest line within 0.15 ppm",
+    "candidate_id": "0e360c92-7b1a-411e-87b0-688a2bd05128",
+    "name": "Water",
+    "verdict": "present"
+   },
+   "C2": {
+    "basis": "recorded by the report: certain, 1",
+    "candidate_id": "f829d1d0-da4a-4220-9417-b54cc3eaf75b",
+    "name": "Product 1 (C29H35N3O4)",
+    "verdict": "present"
+   },
+   "C20": {
+    "basis": "the app's word, as the report left it out: Residual of the NMR solvent, always in the tube; its line at 7.26 ppm is hidden under other signals, so it is given no amount.",
+    "candidate_id": "b0884e85-fa68-44b1-b1c1-f68b4ca86d6f",
+    "name": "Chloroform (residual of the NMR solvent)",
+    "verdict": "present"
+   },
+   "C21": {
+    "basis": "recorded by the report: certain, 0.015",
+    "candidate_id": "54718141-5c6a-4dd1-8d37-7b0a9bafe13e",
+    "name": "Tetramethylsilane (TMS)",
+    "verdict": "present"
+   },
+   "C3": {
+    "basis": "The only singlet near 3.7 (3.682) has a CH3-type carbon at 55.2 in the edited HSQC and is the OCH3 of the methyl ether. No CH2 cross-peak at 3.6-3.75/67.1 above five times the HSQC noise and no 13C line at 67.1.",
+    "candidate_id": "ae494d22-0ced-4e87-a278-9c1677d815f8",
+    "name": "1,4-dioxane",
+    "verdict": "absent"
+   },
+   "C4": {
+    "basis": "No CH2Cl triplet near 3.5-3.6 with an HSQC carbon near 41-42; noise-limited.",
+    "candidate_id": "d3859e68-0575-465d-8e6d-bd89f41542fe",
+    "name": "2-Chloro-N,N-dimethylethan-1-amine",
+    "verdict": "absent"
+   },
+   "C5": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "10ccb6a4-6e8e-4b63-bb01-4dbdacfffaad",
+    "name": "Hydrogen chloride",
+    "verdict": "not examined"
+   },
+   "C58": {
+    "basis": "recorded by the report: certain, 0.31 (0.28 to 0.33)",
+    "candidate_id": "ccd629b7-02db-47f3-a9bd-71b2a3771169",
+    "name": "O-benzoate ester of the product (benzoyl on the CH2OH oxygen)",
+    "verdict": "present"
+   },
+   "C59": {
+    "basis": "recorded by the report: certain, 0.18 (0.17 to 0.19)",
+    "candidate_id": "d68fe239-c606-46a8-b3d9-bfda229d4db9",
+    "name": "O-methyl ether analogue of the product (OCH3 in place of OCH2CH2NMe2)",
+    "verdict": "present"
+   },
+   "C6": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "942f758f-8467-4537-a48a-c1f586c2caba",
+    "name": "Carbonate ion",
+    "verdict": "not examined"
+   },
+   "C7": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "8ce63aed-7bf1-46cb-9bae-d67e3f75135b",
+    "name": "K+",
+    "verdict": "not examined"
+   },
+   "C8": {
+    "basis": "No free HOCH2 triplet at 3.6 with a carbon near 59-61 in the HSQC; the 3.57-3.64 lines are assigned otherwise.",
+    "candidate_id": "ad0147ab-6fef-49b1-9029-1b90ad5e8aa9",
+    "name": "Alcohol from the alkyl halide",
+    "verdict": "absent"
+   },
+   "C9": {
+    "basis": "the report recorded no compound of this structure and gave it no verdict",
+    "candidate_id": "0d3e310b-4c46-4c9c-a097-c56c78d5d540",
+    "name": "Conjugate acid of the base (C4H11ClN+)",
+    "verdict": "not examined"
+   }
+  }
+ },
+ "saved_meta": {
+  "dollars": 4.745325000000001,
+  "turns": 19,
+  "input_tokens": 40,
+  "output_tokens": 71586,
+  "model": "claude-fable-5-2",
+  "status": "finished",
+  "error": null
+ }
+}

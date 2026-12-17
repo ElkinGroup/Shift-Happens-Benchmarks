@@ -1,0 +1,8 @@
+name: O03
+conditions: crude after work-up and evaporation of the reaction solvent; NMR solvent CDCl3
+starting material: Cc1c2ccc(N)cc2nn1C
+product: Cc1c2ccc(Nc3ccnc(Cl)n3)cc2nn1C
+reagent: Clc1ccnc(Cl)n1
+reagent: O=C([O-])O.[Na+]
+reagent: CO
+timepoint: crude (reaction): crude
